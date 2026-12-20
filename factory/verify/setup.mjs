@@ -208,6 +208,16 @@ function collectEnvRefs(value, out) {
   for (const item of Object.values(value)) collectEnvRefs(item, out);
 }
 
+export function bindUpstream(config,raw){
+  if(!raw) return;
+  const allowed=new Set();
+  collectEnvRefs(config.search?.sources,allowed);
+  const values=JSON.parse(raw);
+  for(const key of allowed){
+    if(typeof values[key]==='string' && process.env[key]===undefined) process.env[key]=values[key];
+  }
+}
+
 function searchSources(config) {
   if (!isPlainObject(config.search) || !isPlainObject(config.search.sources)) return {};
   return config.search.sources;
@@ -304,17 +314,23 @@ function usesMcp(manifest) {
 function analyzePrerequisites(config, manifest, report) {
   addEnvironmentChecks(config, report);
   addSourceCommandChecks(config, report);
-  if (!usesMcp(manifest)) return null;
+  if (!usesMcp(manifest) && !manifest.configured) return null;
+  return unavailableReason(config,manifest,report);
+}
+
+function unavailableReason(config,manifest,report){
   const sources = searchSources(config);
-  for (const sid of mcpSourceIds(config, manifest)) {
+  const ids=manifest.configured ? Object.keys(sources) : mcpSourceIds(config, manifest);
+  const missing=[];
+  for (const sid of ids) {
     const reason = sourceSkipReason(sid, sources);
     if (!reason) continue;
     if (reason !== "UPSTREAM_COMMAND_MISSING") {
       addCheck(report, { kind: "environment", ref: `source:${sid}`, status: "untested", code: reason });
     }
-    return reason;
+    missing.push(reason);
   }
-  return null;
+  return missing.length===ids.length ? missing.at(0) ?? null : null;
 }
 
 function copyWorkspaceFiles(tempRoot, adapterDir, manifest) {
@@ -365,6 +381,9 @@ export async function prepareWorkspace(adapterDir, manifest, asgRoot, report) {
     return null;
   }
   const config = mergeConfig(RUNTIME_BASE, fragment.config);
+  const raw=process.env.ASG_UPSTREAM_ENV;
+  delete process.env.ASG_UPSTREAM_ENV;
+  bindUpstream(config,raw);
   const tempRoot = createTempRoot();
   if (!writeWorkspace(tempRoot, adapterDir, manifest, yaml, config)) {
     rmSync(tempRoot, { recursive: true, force: true });

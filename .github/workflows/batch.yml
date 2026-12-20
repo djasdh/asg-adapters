@@ -1,8 +1,8 @@
 name: 适配与收录
 on:
-  # UTC，对应北京时间 08:11 首发；之后每两小时检查未完成的首批任务。
+  # UTC，对应北京时间 08:11 首发；白天每两小时补派未完成的首批任务。
   schedule:
-    - cron: '11 */2 * * *'
+    - cron: '11 0,2,4,6,8,10,12 * * *'
   workflow_dispatch:
     inputs:
       size:
@@ -75,12 +75,22 @@ jobs:
           OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
       - run: node factory/check.mjs .out "$TASK_ID"
       - run: bash factory/runtime.sh
+      - id: binding
+        run: echo "name=UPSTREAM_${TASK_ID//-/_}" >> "$GITHUB_OUTPUT"
       - run: timeout 210s node factory/verify.mjs .out .out/verification.json
+        env:
+          ASG_UPSTREAM_ENV: ${{ secrets[steps.binding.outputs.name] }}
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: ${{ matrix.id }}
-          path: .out/
+          path: |
+            .out/asg-extension.json
+            .out/index.mjs
+            .out/gateway.yaml
+            .out/README.md
+            .out/generation.json
+            .out/verification.json
           include-hidden-files: true
           retention-days: 5
           if-no-files-found: error
