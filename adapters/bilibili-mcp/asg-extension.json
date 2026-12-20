@@ -1,0 +1,121 @@
+{
+  "id": "bilibili-mcp",
+  "name": "Bilibili MCP 适配器",
+  "version": "0.1.0",
+  "api_version": 2,
+  "description": "通过 Bilibili MCP 搜索 B 站视频，并读取视频详情、评论、字幕、弹幕与用户资料",
+  "provides": ["search"],
+  "entry": "index.mjs",
+  "search_engines": [
+    {
+      "id": "gateway.search:bilibili-mcp",
+      "name": "B站视频（Bilibili MCP）",
+      "description": "按关键词搜索哔哩哔哩视频"
+    }
+  ],
+  "objects": [
+    {
+      "type": "video",
+      "description": "B站视频详情，包含标题、UP主、时长、标签与统计数据",
+      "ref_syntax": "bilibili-mcp@video=<bvid>",
+      "examples": ["bilibili-mcp@video=BV1uNk1YxEJQ"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "bvid": { "type": "string" },
+          "aid": { "type": "number" },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "author": { "type": "string" },
+          "duration": { "type": "number" },
+          "pages": { "type": "number" },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "stat": { "type": "object" },
+          "url": { "type": "string" }
+        },
+        "required": ["bvid"]
+      }
+    },
+    {
+      "type": "video.comments",
+      "description": "B站视频的热门评论集合，含回复预览",
+      "ref_syntax": "bilibili-mcp@comments=<bvid>",
+      "examples": ["bilibili-mcp@comments=BV1uNk1YxEJQ"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "bvid": { "type": "string" },
+          "count": { "type": "number" },
+          "comments": { "type": "array", "items": { "type": "object" } }
+        },
+        "required": ["bvid", "comments"]
+      }
+    },
+    {
+      "type": "video.subtitle",
+      "description": "B站视频的 AI/人工字幕全文与语言信息",
+      "ref_syntax": "bilibili-mcp@subtitle=<bvid>",
+      "examples": ["bilibili-mcp@subtitle=BV1uNk1YxEJQ"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "bvid": { "type": "string" },
+          "title": { "type": "string" },
+          "language": { "type": "string" },
+          "segments": { "type": "number" },
+          "text": { "type": "string" }
+        },
+        "required": ["bvid", "text"]
+      }
+    },
+    {
+      "type": "video.danmaku",
+      "description": "B站视频的弹幕集合，含弹幕文本与出现时间",
+      "ref_syntax": "bilibili-mcp@danmaku=<bvid>",
+      "examples": ["bilibili-mcp@danmaku=BV1uNk1YxEJQ"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "bvid": { "type": "string" },
+          "count": { "type": "number" },
+          "danmakus": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": { "type": "string" },
+                "time": { "type": "number" }
+              }
+            }
+          }
+        },
+        "required": ["bvid", "danmakus"]
+      }
+    },
+    {
+      "type": "user",
+      "description": "B站用户资料，包含昵称、签名、等级、粉丝与获赞等",
+      "ref_syntax": "bilibili-mcp@user=<uid>",
+      "examples": ["bilibili-mcp@user=123456"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "uid": { "type": "number" },
+          "name": { "type": "string" },
+          "sign": { "type": "string" },
+          "level": { "type": "number" },
+          "face": { "type": "string" },
+          "fans": { "type": "number" },
+          "following": { "type": "number" },
+          "likes": { "type": "number" },
+          "archive_view": { "type": "number" },
+          "article_view": { "type": "number" },
+          "is_senior_member": { "type": "number" },
+          "top_photo": { "type": "string" }
+        },
+        "required": ["uid"]
+      }
+    }
+  ],
+  "services": ["mcp"]
+}
