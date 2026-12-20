@@ -31,7 +31,10 @@ async function source(task){
   if(!/^[\w.-]+\/[\w.-]+$/.test(task.repo)) return '';
   if(!/^[a-f\d]{40}$/.test(task.revision)) task.revision=(await github(task.repo,'commits/HEAD')).sha;
   const {tree}=await github(task.repo,`git/trees/${task.revision}?recursive=1`);
-  const chunks=await Promise.all(files(tree).map(p=>snippet(task,p,priority(p)===1?1700:6000).catch(()=>'')));
+  const dir=task.server?.repository?.subfolder;
+  const nested=dir?tree.filter(x=>x.path.startsWith(`${dir}/`)).map(x=>({...x,path:x.path.slice(dir.length+1)})):[];
+  const paths=files(nested).map(p=>`${dir}/${p}`).concat(files(tree)).slice(0,7);
+  const chunks=await Promise.all(paths.map(p=>snippet(task,p,priority(p)===1?1700:6000).catch(()=>'')));
   return chunks.join('').slice(0,22000);
 }
 

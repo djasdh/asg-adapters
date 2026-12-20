@@ -140,6 +140,12 @@ test('固定种子的版本化运行包不丢失，重复种子不占名额',()=
   assert.equal(others.length,0);
 });
 
+test('相等条件下，同一发布方的多个实现排在新发布方之后',()=>{
+  const candidates=['a','b','z'].map(id=>makeCandidate(id,{repo:id==='z'?'different/z':`acme/${id}`}));
+  const picked=select(candidates,{limit:2});
+  assert.ok(picked.some(t=>t.repo==='different/z'));
+});
+
 test('select 合并同一身份的跨平台分类', () => {
   const base = {
     repo: 'acme/cross-platform',

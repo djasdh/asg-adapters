@@ -1,6 +1,11 @@
 name: 发现与选材
 on:
   workflow_dispatch:
+    inputs:
+      reselect:
+        type: boolean
+        description: 仅首批开始前可调整选材
+        default: false
   schedule:
     - cron: '37 3 * * *'
 permissions:
@@ -25,8 +30,14 @@ jobs:
           GITHUB_SEARCH_BUDGET: '20'
       - if: always() && steps.collect.outcome != 'skipped'
         run: bash factory/state.sh save
-      - run: |
+      - env:
+          RESELECT: ${{ inputs.reselect }}
+        run: |
           git pull --ff-only origin main
+          if [[ "$RESELECT" == true ]]; then
+            node -e 'if(Date.now()>=Date.parse("2026-12-21T00:10:00Z")) process.exit(1)'
+            rm -f batches/001/selection.jsonl
+          fi
           node --max-old-space-size=6144 factory/select.mjs
           git add batches/001/selection.jsonl
           if ! git diff --cached --quiet; then

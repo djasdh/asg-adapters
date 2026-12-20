@@ -280,10 +280,16 @@ function mergeSeedClassification(seed, classification = {}) {
 }
 
 function emptyCoverage() {
-  return { platforms: new Set(), objects: new Set(), access: new Set() };
+  return { platforms: new Set(), objects: new Set(), access: new Set(), publishers:new Map() };
+}
+
+function publisher(item){
+  return fold(item.repo?.split('/')[0] || item.id.split('/')[0]);
 }
 
 function markCoverage(coverage, item) {
+  const key=publisher(item);
+  coverage.publishers.set(key,(coverage.publishers.get(key)??0)+1);
   for (const platformId of item.platforms) coverage.platforms.add(platformId);
   for (const objectId of item.objects) coverage.objects.add(objectId);
   for (const accessId of item.access) coverage.access.add(accessId);
@@ -447,6 +453,9 @@ function baseScore(item, maxUpdated, frequency) {
   return score;
 }
 
+function publisherPenalty(item, coverage) {
+  return Math.log2(1+(coverage.publishers.get(publisher(item))??0))*1.4;
+}
 function dynamicScore(item, coverage) {
   let newPlatforms = 0;
   let newObjects = 0;
@@ -460,7 +469,7 @@ function dynamicScore(item, coverage) {
   for (const accessId of item.access) {
     if (!coverage.access.has(accessId)) newAccess += 1;
   }
-  return item.baseScore
+  return item.baseScore - publisherPenalty(item,coverage)
     + Math.min(newPlatforms * 1.15, 2.6)
     + Math.min(newObjects * 0.85, 2.0)
     + Math.min(newAccess * 0.45, 1.0);
