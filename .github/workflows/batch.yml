@@ -1,0 +1,112 @@
+name: 适配与收录
+on:
+  workflow_dispatch:
+    inputs:
+      size:
+        description: 本轮数量（1–100，最多同时 10 个）
+        type: number
+        default: 10
+      continue_batch:
+        description: 自动派发后续轮次，额度不足暂停
+        type: boolean
+        default: false
+      verify_only:
+        description: 只复测仓库内指定适配器（不消耗模型额度）
+        type: string
+        default: ''
+permissions:
+  contents: read
+concurrency: asg-batch-001
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    outputs:
+      ids: ${{ steps.queue.outputs.ids }}
+      available: ${{ steps.allowance.outputs.available }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with: {node-version: '24'}
+      - id: queue
+        run: node factory/dispatch.mjs "$SIZE" >> "$GITHUB_OUTPUT"
+        env:
+          SIZE: ${{ inputs.size }}
+          VERIFY_ONLY: ${{ inputs.verify_only }}
+      - id: allowance
+        if: steps.queue.outputs.ids != '[]' && !inputs.verify_only
+        run: node factory/allowance.mjs
+        env:
+          OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
+  adapt:
+    needs: prepare
+    if: needs.prepare.outputs.ids != '[]' && (needs.prepare.outputs.available == 'true' || inputs.verify_only != '')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        id: ${{ fromJSON(needs.prepare.outputs.ids) }}
+    env:
+      TASK_ID: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with: {node-version: '24'}
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - if: inputs.verify_only != ''
+        run: cp -r "adapters/$TASK_ID" .out
+      - if: inputs.verify_only == ''
+        run: npm install -g @opencode/cli@2.6.6
+      - if: inputs.verify_only == ''
+        run: node factory/prepare.mjs "$TASK_ID"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - if: inputs.verify_only == ''
+        run: node factory/generate.mjs
+        env:
+          OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
+      - run: node factory/check.mjs .out "$TASK_ID"
+      - run: bash factory/runtime.sh
+      - run: timeout 210s node factory/verify.mjs .out .out/verification.json
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: ${{ matrix.id }}
+          path: .out/
+          include-hidden-files: true
+          retention-days: 5
+          if-no-files-found: error
+  publish:
+    needs: [prepare,adapt]
+    if: always() && !cancelled() && needs.prepare.result == 'success' && needs.prepare.outputs.ids != '[]' && (needs.prepare.outputs.available == 'true' || inputs.verify_only != '')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {ref: main}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with: {node-version: '24'}
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with: {path: .out}
+      - id: publish
+        run: node factory/publish.mjs
+        env:
+          TASKS: ${{ needs.prepare.outputs.ids }}
+          VERIFY_ONLY: ${{ inputs.verify_only }}
+      - run: |
+          git add adapters catalog batches/001
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "batch: 首批适配结果 $GITHUB_RUN_ID"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - if: inputs.continue_batch && !inputs.verify_only && steps.publish.outputs.more == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run batch.yml --ref main -f size=100 -f continue_batch=true

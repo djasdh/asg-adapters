@@ -14,4 +14,7 @@ export const saveRows = (path, values) => save(path, values.map(v=>JSON.stringif
 export function validId(id) {
   return typeof id === 'string' && /^[a-z][a-z0-9_-]{0,99}$/.test(id) && !['web','file'].includes(id);
 }
-export const tasks = () => rows(`${batch}/selection.jsonl`).length===1000 ? rows(`${batch}/selection.jsonl`) : rows(`${batch}/seeds.jsonl`);
+export function tasks(){
+  const selected=rows(`${batch}/selection.jsonl`);
+  return selected.length===1000 ? selected : rows(`${batch}/seeds.jsonl`);
+}
