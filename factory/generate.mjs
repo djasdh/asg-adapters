@@ -1,5 +1,6 @@
 import {complete,model} from './model.mjs';
 import {read,save,saveJson,json} from './files.mjs';
+import {startAt} from './dispatch.mjs';
 
 export const allowed=['asg-extension.json','index.mjs','gateway.yaml','README.md'];
 export function splitFiles(text){
@@ -13,6 +14,7 @@ export function splitFiles(text){
 }
 
 function generate(){
+  if(Date.now()<startAt) throw Error('尚未到首批生成时间');
   const task=json('.inputs/task.json');
   const start=Date.now();
   const {text,reason,usage}=complete(read('.inputs/prompt.txt'));

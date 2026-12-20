@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {plan, resultOf} from '../factory/dispatch.mjs';
+import {generationReady,plan, resultOf} from '../factory/dispatch.mjs';
 import {available} from '../factory/allowance.mjs';
 
 test('任意一种 Go 额度用完或未知时不派发',()=>{
@@ -13,6 +13,13 @@ test('任意一种 Go 额度用完或未知时不派发',()=>{
 });
 
 const candidates=Array.from({length:1000},(_,i)=>({adapterId:`demo-${i}`,domain:`group-${i%10}`}));
+test('北京时间 08:10 前禁止派发，之后仅允许完整唯一名单',()=>{
+  const cutoff=Date.parse('2026-12-21T00:10:00Z');
+  assert.equal(generationReady(cutoff-1,candidates),false);
+  assert.equal(generationReady(cutoff,candidates),true);
+  assert.equal(generationReady(cutoff+1,candidates.slice(1)),false);
+  assert.equal(generationReady(cutoff+1,[...candidates.slice(1),candidates[2]]),false);
+});
 test('首组平衡来源，排除已有、已尝试和无效的 ID；每轮至多 100 个',()=>{
   const source=[{adapterId:'../xx'},...candidates];
   const progress=[{adapterId:'demo-0',state:'failed'},{adapterId:'demo-1',state:'generated'}];

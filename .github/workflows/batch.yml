@@ -1,5 +1,8 @@
 name: 适配与收录
 on:
+  # UTC，对应北京时间 08:11 首发；之后每两小时检查未完成的首批任务。
+  schedule:
+    - cron: '11 */2 * * *'
   workflow_dispatch:
     inputs:
       size:
@@ -31,7 +34,7 @@ jobs:
       - id: queue
         run: node factory/dispatch.mjs "$SIZE" >> "$GITHUB_OUTPUT"
         env:
-          SIZE: ${{ inputs.size }}
+          SIZE: ${{ inputs.size || 10 }}
           VERIFY_ONLY: ${{ inputs.verify_only }}
       - id: allowance
         if: steps.queue.outputs.ids != '[]' && !inputs.verify_only
@@ -60,13 +63,13 @@ jobs:
         run: |
           cp -r "adapters/$TASK_ID" .out
           rm -f .out/verification.json
-      - if: inputs.verify_only == ''
+      - if: ${{ !inputs.verify_only }}
         run: npm install -g @opencode/cli@2.6.6
-      - if: inputs.verify_only == ''
+      - if: ${{ !inputs.verify_only }}
         run: node factory/prepare.mjs "$TASK_ID"
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - if: inputs.verify_only == ''
+      - if: ${{ !inputs.verify_only }}
         run: node factory/generate.mjs
         env:
           OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
@@ -108,7 +111,7 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
-      - if: inputs.continue_batch && !inputs.verify_only && steps.publish.outputs.more == 'true'
+      - if: (github.event_name == 'schedule' || inputs.continue_batch) && !inputs.verify_only && steps.publish.outputs.more == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run batch.yml --ref main -f size=100 -f continue_batch=true
+        run: gh workflow run batch.yml --ref main -f size=10 -f continue_batch=true
