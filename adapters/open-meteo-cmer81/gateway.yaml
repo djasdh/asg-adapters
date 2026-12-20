@@ -1,0 +1,47 @@
+search:
+  sources:
+    open_meteo_cmer81_weather_forecast:
+      type: mcp
+      adapter_only: true
+      tool: weather_forecast
+      transport:
+        type: stdio
+        command: npx
+        args:
+          - -y
+          - -p
+          - open-meteo-mcp-server@2.5.8
+          - open-meteo-mcp-server
+      timeout_ms: 30000
+    open_meteo_cmer81_geocoding:
+      type: mcp
+      adapter_only: true
+      tool: geocoding
+      transport:
+        type: stdio
+        command: npx
+        args:
+          - -y
+          - -p
+          - open-meteo-mcp-server@2.5.8
+          - open-meteo-mcp-server
+      timeout_ms: 30000
+    open_meteo_cmer81_weather_archive:
+      type: mcp
+      adapter_only: true
+      tool: weather_archive
+      transport:
+        type: stdio
+        command: npx
+        args:
+          - -y
+          - -p
+          - open-meteo-mcp-server@2.5.8
+          - open-meteo-mcp-server
+      timeout_ms: 30000
+extensions:
+  open-meteo-cmer81:
+    mcp_sources:
+      - open_meteo_cmer81_weather_forecast
+      - open_meteo_cmer81_geocoding
+      - open_meteo_cmer81_weather_archive

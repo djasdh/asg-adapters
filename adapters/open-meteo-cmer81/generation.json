@@ -1,0 +1,17 @@
+{
+  "adapterId": "open-meteo-cmer81",
+  "revision": "2df6d9673c82a8de0462d48591dff62bf8387e52",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "usage": [
+    {
+      "input": 7452,
+      "output": 3894,
+      "reasoning": 17497,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 121917
+}

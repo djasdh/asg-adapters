@@ -1,0 +1,32 @@
+[
+  {
+    "adapterId": "bilibili-mcp",
+    "platforms": [
+      "bilibili"
+    ],
+    "domain": "multimedia",
+    "repo": "adoresever/bilibili-mcp",
+    "objects": [
+      "video",
+      "video.comments",
+      "video.subtitle",
+      "video.danmaku",
+      "user"
+    ],
+    "status": "partial"
+  },
+  {
+    "adapterId": "open-meteo-cmer81",
+    "platforms": [
+      "open-meteo"
+    ],
+    "domain": "environment",
+    "repo": "cmer81/open-meteo-mcp",
+    "objects": [
+      "forecast",
+      "geocoding",
+      "weather_archive"
+    ],
+    "status": "untested"
+  }
+]
