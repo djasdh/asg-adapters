@@ -31,7 +31,7 @@ export function complete(prompt) {
   const env={HOME:cwd,PATH:process.env.PATH,OPENCODE_API_KEY:process.env.OPENCODE_API_KEY,CI:'true'};
   try {
     saveJson(join(cwd,'opencode.json'),{permissions:[{action:'*',resource:'*',effect:'deny'}]});
-    const result=spawnSync('opencode',['run','--standalone','--model',model,'--format','json'],{
+    const result=spawnSync('opencode',['run','--standalone','--model',`${model}#low`,'--format','json'],{
       cwd,env,input:prompt,encoding:'utf8',timeout:480000,maxBuffer:8*1024*1024,killSignal:'SIGKILL'
     });
     return decode(result);

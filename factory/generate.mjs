@@ -19,7 +19,7 @@ function generate(){
   const files=splitFiles(text??'');
   if(Object.values(files).some(v=>v.includes(process.env.OPENCODE_API_KEY))) throw Error('输出包含凭据');
   for(const [name,content] of Object.entries(files)) save(`.out/${name}`,content);
-  const info={adapterId:task.adapterId,revision:task.revision,model,usage,reason,elapsedMs:Date.now()-start};
+  const info={adapterId:task.adapterId,revision:task.revision,model,variant:'low',usage,reason,elapsedMs:Date.now()-start};
   saveJson('.out/generation.json',info);
   console.log(JSON.stringify(info),Object.keys(files));
   if(!files['gateway.yaml']) process.exitCode=1;

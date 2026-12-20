@@ -1,0 +1,36 @@
+name: 发现与选材
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 3 * * *'
+permissions:
+  contents: write
+concurrency: asg-discover
+jobs:
+  discover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+      - run: bash factory/state.sh load
+      - id: collect
+        run: node --max-old-space-size=6144 factory/collect.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_SEARCH_BUDGET: '20'
+      - if: always() && steps.collect.outcome != 'skipped'
+        run: bash factory/state.sh save
+      - run: |
+          git pull --ff-only origin main
+          if [[ ! -f factory/select.mjs ]]; then exit 0; fi
+          node --max-old-space-size=6144 factory/select.mjs
+          git add batches/001/selection.jsonl
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'data: 首批多垂域名单'
+            git push origin HEAD:main
+          fi
