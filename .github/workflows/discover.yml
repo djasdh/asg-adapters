@@ -27,7 +27,6 @@ jobs:
         run: bash factory/state.sh save
       - run: |
           git pull --ff-only origin main
-          if [[ ! -f factory/select.mjs ]]; then exit 0; fi
           node --max-old-space-size=6144 factory/select.mjs
           git add batches/001/selection.jsonl
           if ! git diff --cached --quiet; then

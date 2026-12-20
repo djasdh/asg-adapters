@@ -1,4 +1,4 @@
-import {tasks, validId, saveJson, save, read} from './files.mjs';
+import {tasks, validId, saveJson, save, read,json} from './files.mjs';
 
 async function github(repo, path) {
   const headers={Authorization:`Bearer ${process.env.GITHUB_TOKEN}`};
@@ -37,10 +37,12 @@ async function source(task){
 
 const task=tasks().find(t=>t.adapterId===process.argv[2]);
 if(!task || !validId(task.adapterId)) throw Error('非本批次任务');
+const vocab=json('vocabulary/objects.json');
+const hints=task.objects.map(key=>[key,vocab[key]?.name]).slice(0,12);
 const material=await source(task).catch(e=>{console.log(e.message);return '';});
 saveJson('.inputs/task.json',task);
 save('.inputs/prompt.txt',[
   read('prompts/adapt.md'),read('prompts/asg-contract.md'),
   '以下为任务及上游证据。只实现能查证的能力，不要假设可用凭据。',
-  JSON.stringify(task).slice(0,6000),material
+  JSON.stringify(hints),JSON.stringify(task).slice(0,6000),material
 ].join('\n'));

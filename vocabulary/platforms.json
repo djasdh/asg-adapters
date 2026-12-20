@@ -1,0 +1,5984 @@
+{
+  "1688": {
+    "name": "1688",
+    "aliases": [
+      "阿里巴巴1688",
+      "1688.com"
+    ],
+    "domains": [
+      "1688.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce"
+    ]
+  },
+  "12306": {
+    "name": "12306",
+    "aliases": [
+      "中国铁路12306"
+    ],
+    "domains": [
+      "12306.cn"
+    ],
+    "categories": [
+      "chinese",
+      "geo"
+    ]
+  },
+  "google": {
+    "name": "Google",
+    "aliases": [
+      "Google Search",
+      "谷歌",
+      "谷歌搜索"
+    ],
+    "domains": [
+      "google.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "bing": {
+    "name": "Bing",
+    "aliases": [
+      "必应",
+      "Bing Search"
+    ],
+    "domains": [
+      "bing.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "duckduckgo": {
+    "name": "DuckDuckGo",
+    "aliases": [
+      "DDG",
+      "鸭子搜索"
+    ],
+    "domains": [
+      "duckduckgo.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "brave-search": {
+    "name": "Brave Search",
+    "aliases": [
+      "Brave 搜索",
+      "Brave"
+    ],
+    "domains": [
+      "search.brave.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "kagi": {
+    "name": "Kagi Search",
+    "aliases": [
+      "Kagi"
+    ],
+    "domains": [
+      "kagi.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "startpage": {
+    "name": "Startpage",
+    "aliases": [
+      "Startpage Search"
+    ],
+    "domains": [
+      "startpage.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "yandex": {
+    "name": "Yandex",
+    "aliases": [
+      "Yandex Search",
+      "俄罗斯搜索"
+    ],
+    "domains": [
+      "yandex.com",
+      "yandex.ru"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "searxng": {
+    "name": "SearXNG",
+    "aliases": [
+      "Searx",
+      "SearX"
+    ],
+    "domains": [
+      "searx.be",
+      "searxng.org"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "ecosia": {
+    "name": "Ecosia",
+    "aliases": [],
+    "domains": [
+      "ecosia.org"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "qwant": {
+    "name": "Qwant",
+    "aliases": [],
+    "domains": [
+      "qwant.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "mojeek": {
+    "name": "Mojeek",
+    "aliases": [],
+    "domains": [
+      "mojeek.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "marginalia": {
+    "name": "Marginalia Search",
+    "aliases": [
+      "Marginalia"
+    ],
+    "domains": [
+      "marginalia-search.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "naver": {
+    "name": "Naver",
+    "aliases": [
+      "네이버"
+    ],
+    "domains": [
+      "naver.com"
+    ],
+    "categories": [
+      "web",
+      "chinese"
+    ]
+  },
+  "seznam": {
+    "name": "Seznam",
+    "aliases": [],
+    "domains": [
+      "seznam.cz"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "exa": {
+    "name": "Exa",
+    "aliases": [
+      "Exa Search",
+      "Metaphor"
+    ],
+    "domains": [
+      "exa.ai"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "tavily": {
+    "name": "Tavily",
+    "aliases": [
+      "Tavily Search"
+    ],
+    "domains": [
+      "tavily.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "serper": {
+    "name": "Serper",
+    "aliases": [
+      "Serper.dev"
+    ],
+    "domains": [
+      "serper.dev"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "serpapi": {
+    "name": "SerpApi",
+    "aliases": [
+      "Serp API"
+    ],
+    "domains": [
+      "serpapi.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "firecrawl": {
+    "name": "Firecrawl",
+    "aliases": [
+      "Fire Crawl"
+    ],
+    "domains": [
+      "firecrawl.dev"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "jina": {
+    "name": "Jina AI",
+    "aliases": [
+      "Jina Reader",
+      "r.jina.ai",
+      "Jina"
+    ],
+    "domains": [
+      "jina.ai"
+    ],
+    "categories": [
+      "web",
+      "developer"
+    ]
+  },
+  "crawl4ai": {
+    "name": "Crawl4AI",
+    "aliases": [
+      "Crawl4ai"
+    ],
+    "domains": [
+      "crawl4ai.com"
+    ],
+    "categories": [
+      "web",
+      "developer"
+    ]
+  },
+  "apify": {
+    "name": "Apify",
+    "aliases": [
+      "Apify Actors"
+    ],
+    "domains": [
+      "apify.com"
+    ],
+    "categories": [
+      "web",
+      "data"
+    ]
+  },
+  "perplexity": {
+    "name": "Perplexity",
+    "aliases": [
+      "Perplexity AI",
+      "Perplexity Search"
+    ],
+    "domains": [
+      "perplexity.ai"
+    ],
+    "categories": [
+      "web",
+      "research"
+    ]
+  },
+  "you": {
+    "name": "You.com",
+    "aliases": [
+      "You Search",
+      "YouChat"
+    ],
+    "domains": [
+      "you.com"
+    ],
+    "categories": [
+      "web"
+    ]
+  },
+  "phind": {
+    "name": "Phind",
+    "aliases": [],
+    "domains": [
+      "phind.com"
+    ],
+    "categories": [
+      "web",
+      "developer"
+    ]
+  },
+  "wolframalpha": {
+    "name": "Wolfram Alpha",
+    "aliases": [
+      "WolframAlpha",
+      "Wolfram"
+    ],
+    "domains": [
+      "wolframalpha.com"
+    ],
+    "categories": [
+      "research",
+      "web"
+    ]
+  },
+  "wikipedia": {
+    "name": "Wikipedia",
+    "aliases": [
+      "维基百科",
+      "维基"
+    ],
+    "domains": [
+      "wikipedia.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "wikidata": {
+    "name": "Wikidata",
+    "aliases": [
+      "维基数据"
+    ],
+    "domains": [
+      "wikidata.org"
+    ],
+    "categories": [
+      "research",
+      "data"
+    ]
+  },
+  "openlibrary": {
+    "name": "Open Library",
+    "aliases": [
+      "OpenLibrary"
+    ],
+    "domains": [
+      "openlibrary.org"
+    ],
+    "categories": [
+      "research",
+      "entertainment"
+    ]
+  },
+  "worldcat": {
+    "name": "WorldCat",
+    "aliases": [],
+    "domains": [
+      "worldcat.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "google-scholar": {
+    "name": "Google Scholar",
+    "aliases": [
+      "谷歌学术",
+      "Google 学术"
+    ],
+    "domains": [
+      "scholar.google.com"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "google-maps": {
+    "name": "Google Maps",
+    "aliases": [
+      "谷歌地图"
+    ],
+    "domains": [
+      "maps.google.com"
+    ],
+    "categories": [
+      "geo"
+    ]
+  },
+  "google-news": {
+    "name": "Google News",
+    "aliases": [
+      "谷歌新闻"
+    ],
+    "domains": [
+      "news.google.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "google-sheets": {
+    "name": "Google Sheets",
+    "aliases": [
+      "谷歌表格",
+      "Google Spreadsheets"
+    ],
+    "domains": [
+      "docs.google.com"
+    ],
+    "categories": [
+      "productivity",
+      "data"
+    ]
+  },
+  "google-drive": {
+    "name": "Google Drive",
+    "aliases": [
+      "谷歌云盘",
+      "Google Drive"
+    ],
+    "domains": [
+      "drive.google.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "google-calendar": {
+    "name": "Google Calendar",
+    "aliases": [
+      "谷歌日历"
+    ],
+    "domains": [
+      "calendar.google.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "gmail": {
+    "name": "Gmail",
+    "aliases": [
+      "谷歌邮箱"
+    ],
+    "domains": [
+      "mail.google.com",
+      "gmail.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "google-workspace": {
+    "name": "Google Workspace",
+    "aliases": [
+      "G Suite",
+      "Google Workspace"
+    ],
+    "domains": [
+      "workspace.google.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "baidu": {
+    "name": "Baidu",
+    "aliases": [
+      "百度",
+      "Baidu Search",
+      "百度搜索"
+    ],
+    "domains": [
+      "baidu.com"
+    ],
+    "categories": [
+      "chinese",
+      "web"
+    ]
+  },
+  "weibo": {
+    "name": "Weibo",
+    "aliases": [
+      "微博",
+      "新浪微博",
+      "Weibo"
+    ],
+    "domains": [
+      "weibo.com",
+      "weibo.cn"
+    ],
+    "categories": [
+      "chinese",
+      "social"
+    ]
+  },
+  "wechat": {
+    "name": "WeChat",
+    "aliases": [
+      "微信",
+      "微信公众号",
+      "Weixin"
+    ],
+    "domains": [
+      "weixin.qq.com",
+      "wechat.com"
+    ],
+    "categories": [
+      "chinese",
+      "social"
+    ]
+  },
+  "wecom": {
+    "name": "WeCom",
+    "aliases": [
+      "企业微信"
+    ],
+    "domains": [
+      "work.weixin.qq.com"
+    ],
+    "categories": [
+      "chinese",
+      "productivity"
+    ]
+  },
+  "zhihu": {
+    "name": "Zhihu",
+    "aliases": [
+      "知乎"
+    ],
+    "domains": [
+      "zhihu.com"
+    ],
+    "categories": [
+      "chinese",
+      "social",
+      "research"
+    ]
+  },
+  "xiaohongshu": {
+    "name": "Xiaohongshu",
+    "aliases": [
+      "小红书",
+      "Little Red Book",
+      "RED",
+      "RedNote"
+    ],
+    "domains": [
+      "xiaohongshu.com",
+      "xhslink.com"
+    ],
+    "categories": [
+      "chinese",
+      "social",
+      "commerce"
+    ]
+  },
+  "douyin": {
+    "name": "Douyin",
+    "aliases": [
+      "抖音",
+      "抖音短视频"
+    ],
+    "domains": [
+      "douyin.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "social"
+    ]
+  },
+  "bilibili": {
+    "name": "Bilibili",
+    "aliases": [
+      "哔哩哔哩",
+      "B站",
+      "bili"
+    ],
+    "domains": [
+      "bilibili.com",
+      "b23.tv"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "kuaishou": {
+    "name": "Kuaishou",
+    "aliases": [
+      "快手"
+    ],
+    "domains": [
+      "kuaishou.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "social"
+    ]
+  },
+  "toutiao": {
+    "name": "Toutiao",
+    "aliases": [
+      "今日头条",
+      "Toutiao News"
+    ],
+    "domains": [
+      "toutiao.com"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "douban": {
+    "name": "Douban",
+    "aliases": [
+      "豆瓣"
+    ],
+    "domains": [
+      "douban.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "tieba": {
+    "name": "Baidu Tieba",
+    "aliases": [
+      "百度贴吧",
+      "贴吧",
+      "Tieba"
+    ],
+    "domains": [
+      "tieba.baidu.com"
+    ],
+    "categories": [
+      "chinese",
+      "social"
+    ]
+  },
+  "qq": {
+    "name": "Tencent QQ",
+    "aliases": [
+      "腾讯QQ",
+      "QQ",
+      "QQ空间"
+    ],
+    "domains": [
+      "qq.com"
+    ],
+    "categories": [
+      "chinese",
+      "social"
+    ]
+  },
+  "dingtalk": {
+    "name": "DingTalk",
+    "aliases": [
+      "钉钉"
+    ],
+    "domains": [
+      "dingtalk.com"
+    ],
+    "categories": [
+      "chinese",
+      "productivity"
+    ]
+  },
+  "feishu": {
+    "name": "Feishu",
+    "aliases": [
+      "飞书",
+      "Lark"
+    ],
+    "domains": [
+      "feishu.cn",
+      "larksuite.com"
+    ],
+    "categories": [
+      "chinese",
+      "productivity"
+    ]
+  },
+  "sina": {
+    "name": "Sina",
+    "aliases": [
+      "新浪",
+      "新浪新闻"
+    ],
+    "domains": [
+      "sina.com.cn",
+      "sina.cn"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "sohu": {
+    "name": "Sohu",
+    "aliases": [
+      "搜狐"
+    ],
+    "domains": [
+      "sohu.com"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "netease": {
+    "name": "NetEase",
+    "aliases": [
+      "网易",
+      "网易新闻"
+    ],
+    "domains": [
+      "163.com"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "tencent": {
+    "name": "Tencent",
+    "aliases": [
+      "腾讯",
+      "腾讯新闻"
+    ],
+    "domains": [
+      "tencent.com"
+    ],
+    "categories": [
+      "chinese",
+      "news",
+      "developer"
+    ]
+  },
+  "xinhua": {
+    "name": "Xinhua",
+    "aliases": [
+      "新华网",
+      "新华社"
+    ],
+    "domains": [
+      "xinhuanet.com",
+      "news.cn"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "people": {
+    "name": "People.cn",
+    "aliases": [
+      "人民网",
+      "人民日报"
+    ],
+    "domains": [
+      "people.com.cn"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "thepaper": {
+    "name": "The Paper",
+    "aliases": [
+      "澎湃新闻",
+      "澎湃"
+    ],
+    "domains": [
+      "thepaper.cn"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "caixin": {
+    "name": "Caixin",
+    "aliases": [
+      "财新",
+      "财新网"
+    ],
+    "domains": [
+      "caixin.com"
+    ],
+    "categories": [
+      "chinese",
+      "news",
+      "finance"
+    ]
+  },
+  "36kr": {
+    "name": "36Kr",
+    "aliases": [
+      "36氪"
+    ],
+    "domains": [
+      "36kr.com"
+    ],
+    "categories": [
+      "chinese",
+      "news",
+      "developer"
+    ]
+  },
+  "huxiu": {
+    "name": "Huxiu",
+    "aliases": [
+      "虎嗅",
+      "虎嗅网"
+    ],
+    "domains": [
+      "huxiu.com"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "sspai": {
+    "name": "SSPAI",
+    "aliases": [
+      "少数派"
+    ],
+    "domains": [
+      "sspai.com"
+    ],
+    "categories": [
+      "chinese",
+      "news",
+      "productivity"
+    ]
+  },
+  "ifanr": {
+    "name": "ifanr",
+    "aliases": [
+      "爱范儿"
+    ],
+    "domains": [
+      "ifanr.com"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "geekpark": {
+    "name": "GeekPark",
+    "aliases": [
+      "极客公园"
+    ],
+    "domains": [
+      "geekpark.net"
+    ],
+    "categories": [
+      "chinese",
+      "news",
+      "developer"
+    ]
+  },
+  "leiphone": {
+    "name": "Leiphone",
+    "aliases": [
+      "雷锋网"
+    ],
+    "domains": [
+      "leiphone.com"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "pingwest": {
+    "name": "PingWest",
+    "aliases": [
+      "品玩"
+    ],
+    "domains": [
+      "pingwest.com"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "csdn": {
+    "name": "CSDN",
+    "aliases": [
+      "中国开发者网络"
+    ],
+    "domains": [
+      "csdn.net"
+    ],
+    "categories": [
+      "chinese",
+      "developer"
+    ]
+  },
+  "juejin": {
+    "name": "Juejin",
+    "aliases": [
+      "掘金"
+    ],
+    "domains": [
+      "juejin.cn"
+    ],
+    "categories": [
+      "chinese",
+      "developer"
+    ]
+  },
+  "jianshu": {
+    "name": "Jianshu",
+    "aliases": [
+      "简书"
+    ],
+    "domains": [
+      "jianshu.com"
+    ],
+    "categories": [
+      "chinese",
+      "social"
+    ]
+  },
+  "cnblogs": {
+    "name": "Cnblogs",
+    "aliases": [
+      "博客园"
+    ],
+    "domains": [
+      "cnblogs.com"
+    ],
+    "categories": [
+      "chinese",
+      "developer"
+    ]
+  },
+  "oschina": {
+    "name": "OSChina",
+    "aliases": [
+      "开源中国"
+    ],
+    "domains": [
+      "oschina.net"
+    ],
+    "categories": [
+      "chinese",
+      "developer"
+    ]
+  },
+  "segmentfault": {
+    "name": "SegmentFault",
+    "aliases": [
+      "思否"
+    ],
+    "domains": [
+      "segmentfault.com"
+    ],
+    "categories": [
+      "chinese",
+      "developer"
+    ]
+  },
+  "gitee": {
+    "name": "Gitee",
+    "aliases": [
+      "码云"
+    ],
+    "domains": [
+      "gitee.com"
+    ],
+    "categories": [
+      "chinese",
+      "developer"
+    ]
+  },
+  "cnki": {
+    "name": "CNKI",
+    "aliases": [
+      "中国知网",
+      "知网"
+    ],
+    "domains": [
+      "cnki.net"
+    ],
+    "categories": [
+      "chinese",
+      "research"
+    ]
+  },
+  "wanfang": {
+    "name": "Wanfang",
+    "aliases": [
+      "万方",
+      "万方数据"
+    ],
+    "domains": [
+      "wanfangdata.com.cn"
+    ],
+    "categories": [
+      "chinese",
+      "research"
+    ]
+  },
+  "cqvip": {
+    "name": "CQVIP",
+    "aliases": [
+      "维普",
+      "维普网"
+    ],
+    "domains": [
+      "cqvip.com"
+    ],
+    "categories": [
+      "chinese",
+      "research"
+    ]
+  },
+  "eastmoney": {
+    "name": "Eastmoney",
+    "aliases": [
+      "东方财富",
+      "东方财富网"
+    ],
+    "domains": [
+      "eastmoney.com"
+    ],
+    "categories": [
+      "chinese",
+      "finance"
+    ]
+  },
+  "xueqiu": {
+    "name": "Xueqiu",
+    "aliases": [
+      "雪球"
+    ],
+    "domains": [
+      "xueqiu.com"
+    ],
+    "categories": [
+      "chinese",
+      "finance"
+    ]
+  },
+  "taoguba": {
+    "name": "Taoguba",
+    "aliases": [
+      "淘股吧"
+    ],
+    "domains": [
+      "taoguba.com.cn"
+    ],
+    "categories": [
+      "chinese",
+      "finance",
+      "social"
+    ]
+  },
+  "amap": {
+    "name": "AMap",
+    "aliases": [
+      "高德地图",
+      "高德",
+      "Gaode"
+    ],
+    "domains": [
+      "amap.com"
+    ],
+    "categories": [
+      "chinese",
+      "geo"
+    ]
+  },
+  "baidu-map": {
+    "name": "Baidu Maps",
+    "aliases": [
+      "百度地图"
+    ],
+    "domains": [
+      "map.baidu.com"
+    ],
+    "categories": [
+      "chinese",
+      "geo"
+    ]
+  },
+  "tencent-map": {
+    "name": "Tencent Maps",
+    "aliases": [
+      "腾讯地图"
+    ],
+    "domains": [
+      "map.qq.com"
+    ],
+    "categories": [
+      "chinese",
+      "geo"
+    ]
+  },
+  "aliyun": {
+    "name": "Alibaba Cloud",
+    "aliases": [
+      "阿里云",
+      "Aliyun"
+    ],
+    "domains": [
+      "aliyun.com",
+      "aliyuncs.com"
+    ],
+    "categories": [
+      "chinese",
+      "developer"
+    ]
+  },
+  "taobao": {
+    "name": "Taobao",
+    "aliases": [
+      "淘宝",
+      "淘宝网"
+    ],
+    "domains": [
+      "taobao.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce"
+    ]
+  },
+  "tmall": {
+    "name": "Tmall",
+    "aliases": [
+      "天猫"
+    ],
+    "domains": [
+      "tmall.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce"
+    ]
+  },
+  "jd": {
+    "name": "JD.com",
+    "aliases": [
+      "京东",
+      "Jingdong"
+    ],
+    "domains": [
+      "jd.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce"
+    ]
+  },
+  "pinduoduo": {
+    "name": "Pinduoduo",
+    "aliases": [
+      "拼多多"
+    ],
+    "domains": [
+      "pinduoduo.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce"
+    ]
+  },
+  "dewu": {
+    "name": "Dewu",
+    "aliases": [
+      "得物"
+    ],
+    "domains": [
+      "dewu.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce"
+    ]
+  },
+  "meituan": {
+    "name": "Meituan",
+    "aliases": [
+      "美团"
+    ],
+    "domains": [
+      "meituan.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce"
+    ]
+  },
+  "dianping": {
+    "name": "Dianping",
+    "aliases": [
+      "大众点评"
+    ],
+    "domains": [
+      "dianping.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce"
+    ]
+  },
+  "ctrip": {
+    "name": "Ctrip",
+    "aliases": [
+      "携程",
+      "Trip.com"
+    ],
+    "domains": [
+      "ctrip.com",
+      "trip.com"
+    ],
+    "categories": [
+      "chinese",
+      "commerce",
+      "geo"
+    ]
+  },
+  "qqmusic": {
+    "name": "QQ Music",
+    "aliases": [
+      "QQ音乐"
+    ],
+    "domains": [
+      "y.qq.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "netease-music": {
+    "name": "NetEase Cloud Music",
+    "aliases": [
+      "网易云音乐"
+    ],
+    "domains": [
+      "music.163.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "kugou": {
+    "name": "Kugou Music",
+    "aliases": [
+      "酷狗音乐",
+      "酷狗"
+    ],
+    "domains": [
+      "kugou.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "kuwo": {
+    "name": "Kuwo Music",
+    "aliases": [
+      "酷我音乐",
+      "酷我"
+    ],
+    "domains": [
+      "kuwo.cn"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "migu": {
+    "name": "Migu Music",
+    "aliases": [
+      "咪咕音乐"
+    ],
+    "domains": [
+      "music.migu.cn"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "acfun": {
+    "name": "AcFun",
+    "aliases": [
+      "A站"
+    ],
+    "domains": [
+      "acfun.cn"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "douyu": {
+    "name": "Douyu",
+    "aliases": [
+      "斗鱼"
+    ],
+    "domains": [
+      "douyu.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "huya": {
+    "name": "Huya",
+    "aliases": [
+      "虎牙"
+    ],
+    "domains": [
+      "huya.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "iqiyi": {
+    "name": "iQIYI",
+    "aliases": [
+      "爱奇艺"
+    ],
+    "domains": [
+      "iqiyi.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "youku": {
+    "name": "Youku",
+    "aliases": [
+      "优酷"
+    ],
+    "domains": [
+      "youku.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "tencent-video": {
+    "name": "Tencent Video",
+    "aliases": [
+      "腾讯视频"
+    ],
+    "domains": [
+      "v.qq.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "mgtv": {
+    "name": "Mango TV",
+    "aliases": [
+      "芒果TV"
+    ],
+    "domains": [
+      "mgtv.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "ximalaya": {
+    "name": "Ximalaya",
+    "aliases": [
+      "喜马拉雅"
+    ],
+    "domains": [
+      "ximalaya.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "xiaoyuzhou": {
+    "name": "Xiaoyuzhou",
+    "aliases": [
+      "小宇宙"
+    ],
+    "domains": [
+      "xiaoyuzhoufm.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia"
+    ]
+  },
+  "weread": {
+    "name": "WeRead",
+    "aliases": [
+      "微信读书"
+    ],
+    "domains": [
+      "weread.qq.com"
+    ],
+    "categories": [
+      "chinese",
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "zhihu-daily": {
+    "name": "Zhihu Daily",
+    "aliases": [
+      "知乎日报"
+    ],
+    "domains": [
+      "daily.zhihu.com"
+    ],
+    "categories": [
+      "chinese",
+      "news"
+    ]
+  },
+  "telegram": {
+    "name": "Telegram",
+    "aliases": [
+      "电报",
+      "TG",
+      "Telegram Messenger"
+    ],
+    "domains": [
+      "t.me",
+      "telegram.me",
+      "telegram.org"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "discord": {
+    "name": "Discord",
+    "aliases": [],
+    "domains": [
+      "discord.com",
+      "discord.gg"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "slack": {
+    "name": "Slack",
+    "aliases": [],
+    "domains": [
+      "slack.com"
+    ],
+    "categories": [
+      "social",
+      "productivity"
+    ]
+  },
+  "whatsapp": {
+    "name": "WhatsApp",
+    "aliases": [
+      "瓦次艾普"
+    ],
+    "domains": [
+      "whatsapp.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "signal": {
+    "name": "Signal",
+    "aliases": [
+      "Signal Messenger",
+      "Signal App"
+    ],
+    "domains": [
+      "signal.org"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "line": {
+    "name": "LINE",
+    "aliases": [
+      "LINE Messenger",
+      "LINE App"
+    ],
+    "domains": [
+      "line.me"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "kakaotalk": {
+    "name": "KakaoTalk",
+    "aliases": [
+      "Kakao Talk",
+      "카카오톡"
+    ],
+    "domains": [
+      "kakao.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "viber": {
+    "name": "Viber",
+    "aliases": [],
+    "domains": [
+      "viber.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "matrix": {
+    "name": "Matrix",
+    "aliases": [
+      "Matrix Protocol"
+    ],
+    "domains": [
+      "matrix.org"
+    ],
+    "categories": [
+      "social",
+      "developer"
+    ]
+  },
+  "mattermost": {
+    "name": "Mattermost",
+    "aliases": [],
+    "domains": [
+      "mattermost.com"
+    ],
+    "categories": [
+      "social",
+      "productivity"
+    ]
+  },
+  "zulip": {
+    "name": "Zulip",
+    "aliases": [],
+    "domains": [
+      "zulip.com"
+    ],
+    "categories": [
+      "social",
+      "productivity"
+    ]
+  },
+  "rocket-chat": {
+    "name": "Rocket.Chat",
+    "aliases": [
+      "RocketChat"
+    ],
+    "domains": [
+      "rocket.chat"
+    ],
+    "categories": [
+      "social",
+      "productivity"
+    ]
+  },
+  "twitter": {
+    "name": "X (Twitter)",
+    "aliases": [
+      "Twitter",
+      "X",
+      "推特"
+    ],
+    "domains": [
+      "x.com",
+      "twitter.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "facebook": {
+    "name": "Facebook",
+    "aliases": [
+      "脸书"
+    ],
+    "domains": [
+      "facebook.com",
+      "fb.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "instagram": {
+    "name": "Instagram",
+    "aliases": [
+      "IG",
+      "照片墙"
+    ],
+    "domains": [
+      "instagram.com"
+    ],
+    "categories": [
+      "social",
+      "multimedia"
+    ]
+  },
+  "linkedin": {
+    "name": "LinkedIn",
+    "aliases": [
+      "领英"
+    ],
+    "domains": [
+      "linkedin.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "tiktok": {
+    "name": "TikTok",
+    "aliases": [
+      "抖音国际版"
+    ],
+    "domains": [
+      "tiktok.com"
+    ],
+    "categories": [
+      "social",
+      "multimedia"
+    ]
+  },
+  "threads": {
+    "name": "Threads",
+    "aliases": [
+      "Threads by Instagram",
+      "Threads.net"
+    ],
+    "domains": [
+      "threads.net"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "bluesky": {
+    "name": "Bluesky",
+    "aliases": [
+      "Bluesky Social",
+      "bsky"
+    ],
+    "domains": [
+      "bsky.app"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "mastodon": {
+    "name": "Mastodon",
+    "aliases": [
+      "长毛象"
+    ],
+    "domains": [
+      "mastodon.social"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "pinterest": {
+    "name": "Pinterest",
+    "aliases": [],
+    "domains": [
+      "pinterest.com"
+    ],
+    "categories": [
+      "social",
+      "multimedia"
+    ]
+  },
+  "snapchat": {
+    "name": "Snapchat",
+    "aliases": [],
+    "domains": [
+      "snapchat.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "reddit": {
+    "name": "Reddit",
+    "aliases": [
+      "红迪"
+    ],
+    "domains": [
+      "reddit.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "tumblr": {
+    "name": "Tumblr",
+    "aliases": [],
+    "domains": [
+      "tumblr.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "vk": {
+    "name": "VK",
+    "aliases": [
+      "VKontakte",
+      "ВКонтакте"
+    ],
+    "domains": [
+      "vk.com"
+    ],
+    "categories": [
+      "social"
+    ]
+  },
+  "hackernews": {
+    "name": "Hacker News",
+    "aliases": [
+      "HackerNews",
+      "HN"
+    ],
+    "domains": [
+      "news.ycombinator.com"
+    ],
+    "categories": [
+      "developer",
+      "news"
+    ]
+  },
+  "lobsters": {
+    "name": "Lobsters",
+    "aliases": [],
+    "domains": [
+      "lobste.rs"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "devto": {
+    "name": "DEV Community",
+    "aliases": [
+      "DEV.to",
+      "Dev.to"
+    ],
+    "domains": [
+      "dev.to"
+    ],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "hashnode": {
+    "name": "Hashnode",
+    "aliases": [],
+    "domains": [
+      "hashnode.com"
+    ],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "medium": {
+    "name": "Medium",
+    "aliases": [
+      "Medium.com"
+    ],
+    "domains": [
+      "medium.com"
+    ],
+    "categories": [
+      "social",
+      "news"
+    ]
+  },
+  "substack": {
+    "name": "Substack",
+    "aliases": [],
+    "domains": [
+      "substack.com"
+    ],
+    "categories": [
+      "news",
+      "social"
+    ]
+  },
+  "producthunt": {
+    "name": "Product Hunt",
+    "aliases": [
+      "ProductHunt"
+    ],
+    "domains": [
+      "producthunt.com"
+    ],
+    "categories": [
+      "commerce",
+      "developer"
+    ]
+  },
+  "youtube": {
+    "name": "YouTube",
+    "aliases": [
+      "油管",
+      "YouTube"
+    ],
+    "domains": [
+      "youtube.com",
+      "youtu.be"
+    ],
+    "categories": [
+      "multimedia",
+      "social"
+    ]
+  },
+  "youtube-music": {
+    "name": "YouTube Music",
+    "aliases": [],
+    "domains": [
+      "music.youtube.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "vimeo": {
+    "name": "Vimeo",
+    "aliases": [],
+    "domains": [
+      "vimeo.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "twitch": {
+    "name": "Twitch",
+    "aliases": [],
+    "domains": [
+      "twitch.tv"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "spotify": {
+    "name": "Spotify",
+    "aliases": [
+      "声田"
+    ],
+    "domains": [
+      "spotify.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "soundcloud": {
+    "name": "SoundCloud",
+    "aliases": [],
+    "domains": [
+      "soundcloud.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "apple-music": {
+    "name": "Apple Music",
+    "aliases": [],
+    "domains": [
+      "music.apple.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "bandcamp": {
+    "name": "Bandcamp",
+    "aliases": [],
+    "domains": [
+      "bandcamp.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "lastfm": {
+    "name": "Last.fm",
+    "aliases": [
+      "LastFM"
+    ],
+    "domains": [
+      "last.fm"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "musicbrainz": {
+    "name": "MusicBrainz",
+    "aliases": [],
+    "domains": [
+      "musicbrainz.org"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "discogs": {
+    "name": "Discogs",
+    "aliases": [],
+    "domains": [
+      "discogs.com"
+    ],
+    "categories": [
+      "multimedia",
+      "commerce"
+    ]
+  },
+  "pixiv": {
+    "name": "Pixiv",
+    "aliases": [],
+    "domains": [
+      "pixiv.net"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "unsplash": {
+    "name": "Unsplash",
+    "aliases": [],
+    "domains": [
+      "unsplash.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "flickr": {
+    "name": "Flickr",
+    "aliases": [],
+    "domains": [
+      "flickr.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "pexels": {
+    "name": "Pexels",
+    "aliases": [],
+    "domains": [
+      "pexels.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "imgur": {
+    "name": "Imgur",
+    "aliases": [],
+    "domains": [
+      "imgur.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "giphy": {
+    "name": "GIPHY",
+    "aliases": [
+      "Giphy"
+    ],
+    "domains": [
+      "giphy.com"
+    ],
+    "categories": [
+      "multimedia",
+      "entertainment"
+    ]
+  },
+  "deviantart": {
+    "name": "DeviantArt",
+    "aliases": [],
+    "domains": [
+      "deviantart.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "artstation": {
+    "name": "ArtStation",
+    "aliases": [],
+    "domains": [
+      "artstation.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "tmdb": {
+    "name": "TMDB",
+    "aliases": [
+      "The Movie Database"
+    ],
+    "domains": [
+      "themoviedb.org"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "omdb": {
+    "name": "OMDb",
+    "aliases": [
+      "OMDb API"
+    ],
+    "domains": [
+      "omdbapi.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "imdb": {
+    "name": "IMDb",
+    "aliases": [],
+    "domains": [
+      "imdb.com"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "rottentomatoes": {
+    "name": "Rotten Tomatoes",
+    "aliases": [
+      "烂番茄"
+    ],
+    "domains": [
+      "rottentomatoes.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "trakt": {
+    "name": "Trakt",
+    "aliases": [
+      "Trakt.tv"
+    ],
+    "domains": [
+      "trakt.tv"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "letterboxd": {
+    "name": "Letterboxd",
+    "aliases": [],
+    "domains": [
+      "letterboxd.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "steam": {
+    "name": "Steam",
+    "aliases": [],
+    "domains": [
+      "steampowered.com",
+      "store.steampowered.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "igdb": {
+    "name": "IGDB",
+    "aliases": [],
+    "domains": [
+      "igdb.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "rawg": {
+    "name": "RAWG",
+    "aliases": [
+      "RAWG.io"
+    ],
+    "domains": [
+      "rawg.io"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "epic-games": {
+    "name": "Epic Games",
+    "aliases": [
+      "Epic Games Store"
+    ],
+    "domains": [
+      "epicgames.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "netflix": {
+    "name": "Netflix",
+    "aliases": [
+      "奈飞"
+    ],
+    "domains": [
+      "netflix.com"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "disneyplus": {
+    "name": "Disney+",
+    "aliases": [
+      "Disney Plus"
+    ],
+    "domains": [
+      "disneyplus.com"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "hulu": {
+    "name": "Hulu",
+    "aliases": [],
+    "domains": [
+      "hulu.com"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "prime-video": {
+    "name": "Prime Video",
+    "aliases": [
+      "Amazon Prime Video"
+    ],
+    "domains": [
+      "primevideo.com"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "myanimelist": {
+    "name": "MyAnimeList",
+    "aliases": [
+      "MAL"
+    ],
+    "domains": [
+      "myanimelist.net"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "anilist": {
+    "name": "AniList",
+    "aliases": [],
+    "domains": [
+      "anilist.co"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "kitsu": {
+    "name": "Kitsu",
+    "aliases": [],
+    "domains": [
+      "kitsu.io"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "comicvine": {
+    "name": "Comic Vine",
+    "aliases": [
+      "ComicVine"
+    ],
+    "domains": [
+      "comicvine.gamespot.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "boardgamegeek": {
+    "name": "BoardGameGeek",
+    "aliases": [
+      "BGG"
+    ],
+    "domains": [
+      "boardgamegeek.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "ticketmaster": {
+    "name": "Ticketmaster",
+    "aliases": [],
+    "domains": [
+      "ticketmaster.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "eventbrite": {
+    "name": "Eventbrite",
+    "aliases": [],
+    "domains": [
+      "eventbrite.com"
+    ],
+    "categories": [
+      "entertainment"
+    ]
+  },
+  "goodreads": {
+    "name": "Goodreads",
+    "aliases": [],
+    "domains": [
+      "goodreads.com"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "audible": {
+    "name": "Audible",
+    "aliases": [],
+    "domains": [
+      "audible.com"
+    ],
+    "categories": [
+      "entertainment",
+      "multimedia"
+    ]
+  },
+  "podcastindex": {
+    "name": "Podcast Index",
+    "aliases": [
+      "PodcastIndex"
+    ],
+    "domains": [
+      "podcastindex.org"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "listennotes": {
+    "name": "Listen Notes",
+    "aliases": [
+      "ListenNotes"
+    ],
+    "domains": [
+      "listennotes.com"
+    ],
+    "categories": [
+      "multimedia"
+    ]
+  },
+  "arxiv": {
+    "name": "arXiv",
+    "aliases": [
+      "Arxiv"
+    ],
+    "domains": [
+      "arxiv.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "pubmed": {
+    "name": "PubMed",
+    "aliases": [
+      "PubMed Central",
+      "PMC"
+    ],
+    "domains": [
+      "pubmed.ncbi.nlm.nih.gov",
+      "ncbi.nlm.nih.gov"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "semantic-scholar": {
+    "name": "Semantic Scholar",
+    "aliases": [
+      "SemanticScholar"
+    ],
+    "domains": [
+      "semanticscholar.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "crossref": {
+    "name": "Crossref",
+    "aliases": [],
+    "domains": [
+      "crossref.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "openalex": {
+    "name": "OpenAlex",
+    "aliases": [],
+    "domains": [
+      "openalex.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "doi": {
+    "name": "DOI",
+    "aliases": [
+      "doi.org"
+    ],
+    "domains": [
+      "doi.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "ieee": {
+    "name": "IEEE Xplore",
+    "aliases": [
+      "IEEE"
+    ],
+    "domains": [
+      "ieeexplore.ieee.org",
+      "ieee.org"
+    ],
+    "categories": [
+      "research",
+      "developer"
+    ]
+  },
+  "acm": {
+    "name": "ACM Digital Library",
+    "aliases": [
+      "ACM"
+    ],
+    "domains": [
+      "dl.acm.org",
+      "acm.org"
+    ],
+    "categories": [
+      "research",
+      "developer"
+    ]
+  },
+  "springer": {
+    "name": "Springer",
+    "aliases": [
+      "SpringerLink"
+    ],
+    "domains": [
+      "springer.com",
+      "link.springer.com"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "elsevier": {
+    "name": "Elsevier",
+    "aliases": [],
+    "domains": [
+      "elsevier.com"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "sciencedirect": {
+    "name": "ScienceDirect",
+    "aliases": [],
+    "domains": [
+      "sciencedirect.com"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "nature": {
+    "name": "Nature",
+    "aliases": [
+      "Nature Journal"
+    ],
+    "domains": [
+      "nature.com"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "science": {
+    "name": "Science",
+    "aliases": [
+      "Science Journal"
+    ],
+    "domains": [
+      "science.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "biorxiv": {
+    "name": "bioRxiv",
+    "aliases": [
+      "bioRxiv"
+    ],
+    "domains": [
+      "biorxiv.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "medrxiv": {
+    "name": "medRxiv",
+    "aliases": [
+      "medRxiv"
+    ],
+    "domains": [
+      "medrxiv.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "ssrn": {
+    "name": "SSRN",
+    "aliases": [],
+    "domains": [
+      "ssrn.com"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "researchgate": {
+    "name": "ResearchGate",
+    "aliases": [],
+    "domains": [
+      "researchgate.net"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "jstor": {
+    "name": "JSTOR",
+    "aliases": [],
+    "domains": [
+      "jstor.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "dblp": {
+    "name": "dblp",
+    "aliases": [
+      "DBLP"
+    ],
+    "domains": [
+      "dblp.org"
+    ],
+    "categories": [
+      "research",
+      "developer"
+    ]
+  },
+  "cochrane": {
+    "name": "Cochrane Library",
+    "aliases": [
+      "Cochrane"
+    ],
+    "domains": [
+      "cochranelibrary.com"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "clinicaltrials": {
+    "name": "ClinicalTrials.gov",
+    "aliases": [
+      "ClinicalTrials",
+      "Clinical Trials"
+    ],
+    "domains": [
+      "clinicaltrials.gov"
+    ],
+    "categories": [
+      "research",
+      "public"
+    ]
+  },
+  "pubchem": {
+    "name": "PubChem",
+    "aliases": [],
+    "domains": [
+      "pubchem.ncbi.nlm.nih.gov"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "chembl": {
+    "name": "ChEMBL",
+    "aliases": [],
+    "domains": [
+      "ebi.ac.uk"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "inspirehep": {
+    "name": "INSPIRE-HEP",
+    "aliases": [
+      "INSPIRE HEP"
+    ],
+    "domains": [
+      "inspirehep.net"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "nasa-ads": {
+    "name": "NASA ADS",
+    "aliases": [
+      "NASA Astrophysics Data System"
+    ],
+    "domains": [
+      "ui.adsabs.harvard.edu"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "philpapers": {
+    "name": "PhilPapers",
+    "aliases": [],
+    "domains": [
+      "philpapers.org"
+    ],
+    "categories": [
+      "research"
+    ]
+  },
+  "patentsview": {
+    "name": "PatentsView",
+    "aliases": [],
+    "domains": [
+      "patentsview.org"
+    ],
+    "categories": [
+      "research",
+      "public"
+    ]
+  },
+  "uspto": {
+    "name": "USPTO",
+    "aliases": [
+      "United States Patent and Trademark Office"
+    ],
+    "domains": [
+      "uspto.gov"
+    ],
+    "categories": [
+      "public",
+      "research"
+    ]
+  },
+  "epo": {
+    "name": "EPO",
+    "aliases": [
+      "European Patent Office"
+    ],
+    "domains": [
+      "epo.org"
+    ],
+    "categories": [
+      "public",
+      "research"
+    ]
+  },
+  "bloomberg": {
+    "name": "Bloomberg",
+    "aliases": [
+      "彭博",
+      "彭博社"
+    ],
+    "domains": [
+      "bloomberg.com"
+    ],
+    "categories": [
+      "finance",
+      "news"
+    ]
+  },
+  "yahoo-finance": {
+    "name": "Yahoo Finance",
+    "aliases": [
+      "雅虎财经"
+    ],
+    "domains": [
+      "finance.yahoo.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "sec-edgar": {
+    "name": "SEC EDGAR",
+    "aliases": [
+      "EDGAR",
+      "SEC"
+    ],
+    "domains": [
+      "sec.gov"
+    ],
+    "categories": [
+      "finance",
+      "public"
+    ]
+  },
+  "nasdaq": {
+    "name": "Nasdaq",
+    "aliases": [
+      "纳斯达克"
+    ],
+    "domains": [
+      "nasdaq.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "nyse": {
+    "name": "NYSE",
+    "aliases": [
+      "New York Stock Exchange"
+    ],
+    "domains": [
+      "nyse.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "coingecko": {
+    "name": "CoinGecko",
+    "aliases": [],
+    "domains": [
+      "coingecko.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "coinmarketcap": {
+    "name": "CoinMarketCap",
+    "aliases": [
+      "CMC"
+    ],
+    "domains": [
+      "coinmarketcap.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "binance": {
+    "name": "Binance",
+    "aliases": [
+      "币安"
+    ],
+    "domains": [
+      "binance.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "okx": {
+    "name": "OKX",
+    "aliases": [
+      "欧易"
+    ],
+    "domains": [
+      "okx.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "bybit": {
+    "name": "Bybit",
+    "aliases": [],
+    "domains": [
+      "bybit.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "kraken": {
+    "name": "Kraken",
+    "aliases": [],
+    "domains": [
+      "kraken.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "coinbase": {
+    "name": "Coinbase",
+    "aliases": [],
+    "domains": [
+      "coinbase.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "uniswap": {
+    "name": "Uniswap",
+    "aliases": [],
+    "domains": [
+      "uniswap.org"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "stooq": {
+    "name": "Stooq",
+    "aliases": [],
+    "domains": [
+      "stooq.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "fred": {
+    "name": "FRED",
+    "aliases": [
+      "Federal Reserve Economic Data"
+    ],
+    "domains": [
+      "fred.stlouisfed.org"
+    ],
+    "categories": [
+      "finance",
+      "data",
+      "public"
+    ]
+  },
+  "alphavantage": {
+    "name": "Alpha Vantage",
+    "aliases": [
+      "AlphaVantage"
+    ],
+    "domains": [
+      "alphavantage.co"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "finnhub": {
+    "name": "Finnhub",
+    "aliases": [],
+    "domains": [
+      "finnhub.io"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "polygon-io": {
+    "name": "Polygon.io",
+    "aliases": [
+      "Polygon"
+    ],
+    "domains": [
+      "polygon.io"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "tiingo": {
+    "name": "Tiingo",
+    "aliases": [],
+    "domains": [
+      "tiingo.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "investing-com": {
+    "name": "Investing.com",
+    "aliases": [
+      "Investing"
+    ],
+    "domains": [
+      "investing.com"
+    ],
+    "categories": [
+      "finance",
+      "news"
+    ]
+  },
+  "marketwatch": {
+    "name": "MarketWatch",
+    "aliases": [],
+    "domains": [
+      "marketwatch.com"
+    ],
+    "categories": [
+      "finance",
+      "news"
+    ]
+  },
+  "cnbc": {
+    "name": "CNBC",
+    "aliases": [],
+    "domains": [
+      "cnbc.com"
+    ],
+    "categories": [
+      "finance",
+      "news"
+    ]
+  },
+  "wsj": {
+    "name": "Wall Street Journal",
+    "aliases": [
+      "WSJ",
+      "华尔街日报"
+    ],
+    "domains": [
+      "wsj.com"
+    ],
+    "categories": [
+      "finance",
+      "news"
+    ]
+  },
+  "ft": {
+    "name": "Financial Times",
+    "aliases": [
+      "FT",
+      "金融时报"
+    ],
+    "domains": [
+      "ft.com"
+    ],
+    "categories": [
+      "finance",
+      "news"
+    ]
+  },
+  "reuters": {
+    "name": "Reuters",
+    "aliases": [
+      "路透社",
+      "路透"
+    ],
+    "domains": [
+      "reuters.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "apnews": {
+    "name": "Associated Press",
+    "aliases": [
+      "AP News",
+      "AP",
+      "美联社"
+    ],
+    "domains": [
+      "apnews.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "bbc": {
+    "name": "BBC",
+    "aliases": [
+      "BBC News"
+    ],
+    "domains": [
+      "bbc.com",
+      "bbc.co.uk"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "cnn": {
+    "name": "CNN",
+    "aliases": [],
+    "domains": [
+      "cnn.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "nytimes": {
+    "name": "New York Times",
+    "aliases": [
+      "NYT",
+      "纽约时报"
+    ],
+    "domains": [
+      "nytimes.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "guardian": {
+    "name": "The Guardian",
+    "aliases": [
+      "卫报"
+    ],
+    "domains": [
+      "theguardian.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "techcrunch": {
+    "name": "TechCrunch",
+    "aliases": [],
+    "domains": [
+      "techcrunch.com"
+    ],
+    "categories": [
+      "news",
+      "developer"
+    ]
+  },
+  "theverge": {
+    "name": "The Verge",
+    "aliases": [],
+    "domains": [
+      "theverge.com"
+    ],
+    "categories": [
+      "news",
+      "developer"
+    ]
+  },
+  "arstechnica": {
+    "name": "Ars Technica",
+    "aliases": [
+      "Ars"
+    ],
+    "domains": [
+      "arstechnica.com"
+    ],
+    "categories": [
+      "news",
+      "developer"
+    ]
+  },
+  "wired": {
+    "name": "Wired",
+    "aliases": [
+      "连线"
+    ],
+    "domains": [
+      "wired.com"
+    ],
+    "categories": [
+      "news",
+      "developer"
+    ]
+  },
+  "engadget": {
+    "name": "Engadget",
+    "aliases": [],
+    "domains": [
+      "engadget.com"
+    ],
+    "categories": [
+      "news",
+      "developer"
+    ]
+  },
+  "axios": {
+    "name": "Axios",
+    "aliases": [],
+    "domains": [
+      "axios.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "politico": {
+    "name": "Politico",
+    "aliases": [],
+    "domains": [
+      "politico.com"
+    ],
+    "categories": [
+      "news",
+      "public"
+    ]
+  },
+  "npr": {
+    "name": "NPR",
+    "aliases": [],
+    "domains": [
+      "npr.org"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "aljazeera": {
+    "name": "Al Jazeera",
+    "aliases": [
+      "半岛电视台"
+    ],
+    "domains": [
+      "aljazeera.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "dw": {
+    "name": "Deutsche Welle",
+    "aliases": [
+      "DW"
+    ],
+    "domains": [
+      "dw.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "france24": {
+    "name": "France 24",
+    "aliases": [],
+    "domains": [
+      "france24.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "scmp": {
+    "name": "South China Morning Post",
+    "aliases": [
+      "SCMP",
+      "南华早报"
+    ],
+    "domains": [
+      "scmp.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "nikkei": {
+    "name": "Nikkei",
+    "aliases": [
+      "日经",
+      "日本经济新闻"
+    ],
+    "domains": [
+      "nikkei.com"
+    ],
+    "categories": [
+      "news",
+      "finance"
+    ]
+  },
+  "zaobao": {
+    "name": "Lianhe Zaobao",
+    "aliases": [
+      "联合早报"
+    ],
+    "domains": [
+      "zaobao.com.sg"
+    ],
+    "categories": [
+      "news",
+      "chinese"
+    ]
+  },
+  "rss": {
+    "name": "RSS",
+    "aliases": [
+      "RSS Feed",
+      "Atom"
+    ],
+    "domains": [
+      "rss.com"
+    ],
+    "categories": [
+      "news",
+      "web"
+    ]
+  },
+  "newsapi": {
+    "name": "NewsAPI",
+    "aliases": [
+      "News API"
+    ],
+    "domains": [
+      "newsapi.org"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "gdelt": {
+    "name": "GDELT",
+    "aliases": [
+      "GDELT Project"
+    ],
+    "domains": [
+      "gdeltproject.org"
+    ],
+    "categories": [
+      "news",
+      "data"
+    ]
+  },
+  "mediastack": {
+    "name": "Mediastack",
+    "aliases": [],
+    "domains": [
+      "mediastack.com"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "currents": {
+    "name": "Currents API",
+    "aliases": [
+      "Currents"
+    ],
+    "domains": [
+      "currentsapi.services"
+    ],
+    "categories": [
+      "news"
+    ]
+  },
+  "amazon": {
+    "name": "Amazon",
+    "aliases": [
+      "亚马逊"
+    ],
+    "domains": [
+      "amazon.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "ebay": {
+    "name": "eBay",
+    "aliases": [],
+    "domains": [
+      "ebay.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "shopify": {
+    "name": "Shopify",
+    "aliases": [],
+    "domains": [
+      "shopify.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "etsy": {
+    "name": "Etsy",
+    "aliases": [],
+    "domains": [
+      "etsy.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "walmart": {
+    "name": "Walmart",
+    "aliases": [
+      "沃尔玛"
+    ],
+    "domains": [
+      "walmart.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "aliexpress": {
+    "name": "AliExpress",
+    "aliases": [
+      "速卖通"
+    ],
+    "domains": [
+      "aliexpress.com"
+    ],
+    "categories": [
+      "commerce",
+      "chinese"
+    ]
+  },
+  "shopee": {
+    "name": "Shopee",
+    "aliases": [
+      "虾皮"
+    ],
+    "domains": [
+      "shopee.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "lazada": {
+    "name": "Lazada",
+    "aliases": [
+      "来赞达"
+    ],
+    "domains": [
+      "lazada.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "mercadolibre": {
+    "name": "Mercado Libre",
+    "aliases": [
+      "美客多"
+    ],
+    "domains": [
+      "mercadolibre.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "flipkart": {
+    "name": "Flipkart",
+    "aliases": [],
+    "domains": [
+      "flipkart.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "bestbuy": {
+    "name": "Best Buy",
+    "aliases": [
+      "百思买"
+    ],
+    "domains": [
+      "bestbuy.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "target": {
+    "name": "Target",
+    "aliases": [
+      "塔吉特"
+    ],
+    "domains": [
+      "target.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "temu": {
+    "name": "Temu",
+    "aliases": [
+      "拼多多国际版"
+    ],
+    "domains": [
+      "temu.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "wish": {
+    "name": "Wish",
+    "aliases": [],
+    "domains": [
+      "wish.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "vinted": {
+    "name": "Vinted",
+    "aliases": [],
+    "domains": [
+      "vinted.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "wayfair": {
+    "name": "Wayfair",
+    "aliases": [],
+    "domains": [
+      "wayfair.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "ikea": {
+    "name": "IKEA",
+    "aliases": [
+      "宜家"
+    ],
+    "domains": [
+      "ikea.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "homedepot": {
+    "name": "The Home Depot",
+    "aliases": [
+      "Home Depot"
+    ],
+    "domains": [
+      "homedepot.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "costco": {
+    "name": "Costco",
+    "aliases": [
+      "开市客"
+    ],
+    "domains": [
+      "costco.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "instacart": {
+    "name": "Instacart",
+    "aliases": [],
+    "domains": [
+      "instacart.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "doordash": {
+    "name": "DoorDash",
+    "aliases": [],
+    "domains": [
+      "doordash.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "ubereats": {
+    "name": "Uber Eats",
+    "aliases": [],
+    "domains": [
+      "ubereats.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "airbnb": {
+    "name": "Airbnb",
+    "aliases": [
+      "爱彼迎"
+    ],
+    "domains": [
+      "airbnb.com"
+    ],
+    "categories": [
+      "commerce",
+      "geo"
+    ]
+  },
+  "booking": {
+    "name": "Booking.com",
+    "aliases": [
+      "缤客"
+    ],
+    "domains": [
+      "booking.com"
+    ],
+    "categories": [
+      "commerce",
+      "geo"
+    ]
+  },
+  "tripadvisor": {
+    "name": "Tripadvisor",
+    "aliases": [
+      "猫途鹰"
+    ],
+    "domains": [
+      "tripadvisor.com"
+    ],
+    "categories": [
+      "commerce",
+      "geo"
+    ]
+  },
+  "yelp": {
+    "name": "Yelp",
+    "aliases": [],
+    "domains": [
+      "yelp.com"
+    ],
+    "categories": [
+      "commerce",
+      "geo"
+    ]
+  },
+  "amazon-ads": {
+    "name": "Amazon Ads",
+    "aliases": [
+      "Amazon Advertising"
+    ],
+    "domains": [
+      "advertising.amazon.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "stripe": {
+    "name": "Stripe",
+    "aliases": [],
+    "domains": [
+      "stripe.com"
+    ],
+    "categories": [
+      "finance",
+      "developer"
+    ]
+  },
+  "paypal": {
+    "name": "PayPal",
+    "aliases": [
+      "贝宝"
+    ],
+    "domains": [
+      "paypal.com"
+    ],
+    "categories": [
+      "finance"
+    ]
+  },
+  "square": {
+    "name": "Square",
+    "aliases": [],
+    "domains": [
+      "squareup.com"
+    ],
+    "categories": [
+      "finance",
+      "commerce"
+    ]
+  },
+  "twilio": {
+    "name": "Twilio",
+    "aliases": [],
+    "domains": [
+      "twilio.com"
+    ],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "sendgrid": {
+    "name": "SendGrid",
+    "aliases": [],
+    "domains": [
+      "sendgrid.com"
+    ],
+    "categories": [
+      "developer",
+      "productivity"
+    ]
+  },
+  "resend": {
+    "name": "Resend",
+    "aliases": [],
+    "domains": [
+      "resend.com"
+    ],
+    "categories": [
+      "developer",
+      "productivity"
+    ]
+  },
+  "klaviyo": {
+    "name": "Klaviyo",
+    "aliases": [],
+    "domains": [
+      "klaviyo.com"
+    ],
+    "categories": [
+      "commerce",
+      "productivity"
+    ]
+  },
+  "github": {
+    "name": "GitHub",
+    "aliases": [
+      "GH",
+      "GitHub.com"
+    ],
+    "domains": [
+      "github.com",
+      "api.github.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "gitlab": {
+    "name": "GitLab",
+    "aliases": [],
+    "domains": [
+      "gitlab.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "bitbucket": {
+    "name": "Bitbucket",
+    "aliases": [],
+    "domains": [
+      "bitbucket.org"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "codeberg": {
+    "name": "Codeberg",
+    "aliases": [],
+    "domains": [
+      "codeberg.org"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "sourceforge": {
+    "name": "SourceForge",
+    "aliases": [],
+    "domains": [
+      "sourceforge.net"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "npm": {
+    "name": "npm",
+    "aliases": [
+      "NPM Registry",
+      "npmjs"
+    ],
+    "domains": [
+      "npmjs.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "pypi": {
+    "name": "PyPI",
+    "aliases": [
+      "Python Package Index"
+    ],
+    "domains": [
+      "pypi.org"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "crates": {
+    "name": "crates.io",
+    "aliases": [
+      "Crates.io",
+      "Cargo"
+    ],
+    "domains": [
+      "crates.io"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "maven": {
+    "name": "Maven Central",
+    "aliases": [
+      "Maven"
+    ],
+    "domains": [
+      "search.maven.org",
+      "maven.apache.org"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "nuget": {
+    "name": "NuGet",
+    "aliases": [],
+    "domains": [
+      "nuget.org"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "docker": {
+    "name": "Docker",
+    "aliases": [
+      "Docker Hub"
+    ],
+    "domains": [
+      "docker.com",
+      "hub.docker.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "helm": {
+    "name": "Helm",
+    "aliases": [
+      "Artifact Hub"
+    ],
+    "domains": [
+      "artifacthub.io",
+      "helm.sh"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "packagist": {
+    "name": "Packagist",
+    "aliases": [
+      "Composer"
+    ],
+    "domains": [
+      "packagist.org"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "rubygems": {
+    "name": "RubyGems",
+    "aliases": [
+      "Ruby Gems"
+    ],
+    "domains": [
+      "rubygems.org"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "stackoverflow": {
+    "name": "Stack Overflow",
+    "aliases": [
+      "StackOverflow",
+      "SO"
+    ],
+    "domains": [
+      "stackoverflow.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "stackexchange": {
+    "name": "Stack Exchange",
+    "aliases": [
+      "StackExchange"
+    ],
+    "domains": [
+      "stackexchange.com"
+    ],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "serverfault": {
+    "name": "Server Fault",
+    "aliases": [],
+    "domains": [
+      "serverfault.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "superuser": {
+    "name": "Super User",
+    "aliases": [],
+    "domains": [
+      "superuser.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "askubuntu": {
+    "name": "Ask Ubuntu",
+    "aliases": [],
+    "domains": [
+      "askubuntu.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "sourcegraph": {
+    "name": "Sourcegraph",
+    "aliases": [],
+    "domains": [
+      "sourcegraph.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "grep-app": {
+    "name": "grep.app",
+    "aliases": [
+      "grep.app"
+    ],
+    "domains": [
+      "grep.app"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "jira": {
+    "name": "Jira",
+    "aliases": [
+      "Atlassian Jira"
+    ],
+    "domains": [
+      "jira.atlassian.com",
+      "atlassian.com"
+    ],
+    "categories": [
+      "developer",
+      "productivity"
+    ]
+  },
+  "confluence": {
+    "name": "Confluence",
+    "aliases": [
+      "Atlassian Confluence"
+    ],
+    "domains": [
+      "confluence.atlassian.com"
+    ],
+    "categories": [
+      "productivity",
+      "developer"
+    ]
+  },
+  "linear": {
+    "name": "Linear",
+    "aliases": [
+      "Linear.app"
+    ],
+    "domains": [
+      "linear.app"
+    ],
+    "categories": [
+      "productivity",
+      "developer"
+    ]
+  },
+  "vercel": {
+    "name": "Vercel",
+    "aliases": [
+      "Vercel Platform"
+    ],
+    "domains": [
+      "vercel.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "netlify": {
+    "name": "Netlify",
+    "aliases": [],
+    "domains": [
+      "netlify.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "cloudflare": {
+    "name": "Cloudflare",
+    "aliases": [
+      "Cloudflare Workers",
+      "Cloudflare Pages"
+    ],
+    "domains": [
+      "cloudflare.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "aws": {
+    "name": "AWS",
+    "aliases": [
+      "Amazon Web Services",
+      "AWS"
+    ],
+    "domains": [
+      "aws.amazon.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "azure": {
+    "name": "Microsoft Azure",
+    "aliases": [
+      "Azure"
+    ],
+    "domains": [
+      "azure.microsoft.com",
+      "portal.azure.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "google-cloud": {
+    "name": "Google Cloud",
+    "aliases": [
+      "GCP",
+      "Google Cloud Platform"
+    ],
+    "domains": [
+      "cloud.google.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "digitalocean": {
+    "name": "DigitalOcean",
+    "aliases": [
+      "DO"
+    ],
+    "domains": [
+      "digitalocean.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "heroku": {
+    "name": "Heroku",
+    "aliases": [],
+    "domains": [
+      "heroku.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "flyio": {
+    "name": "Fly.io",
+    "aliases": [
+      "Flyio"
+    ],
+    "domains": [
+      "fly.io"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "railway": {
+    "name": "Railway",
+    "aliases": [],
+    "domains": [
+      "railway.app"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "render": {
+    "name": "Render",
+    "aliases": [
+      "Render Cloud"
+    ],
+    "domains": [
+      "render.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "kubernetes": {
+    "name": "Kubernetes",
+    "aliases": [
+      "K8s",
+      "Kubernetes"
+    ],
+    "domains": [
+      "kubernetes.io"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "terraform": {
+    "name": "Terraform",
+    "aliases": [
+      "HashiCorp Terraform"
+    ],
+    "domains": [
+      "terraform.io"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "ansible": {
+    "name": "Ansible",
+    "aliases": [],
+    "domains": [
+      "ansible.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "jenkins": {
+    "name": "Jenkins",
+    "aliases": [],
+    "domains": [
+      "jenkins.io"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "sentry": {
+    "name": "Sentry",
+    "aliases": [
+      "Sentry.io"
+    ],
+    "domains": [
+      "sentry.io"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "datadog": {
+    "name": "Datadog",
+    "aliases": [],
+    "domains": [
+      "datadoghq.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "grafana": {
+    "name": "Grafana",
+    "aliases": [],
+    "domains": [
+      "grafana.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "prometheus": {
+    "name": "Prometheus",
+    "aliases": [],
+    "domains": [
+      "prometheus.io"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "newrelic": {
+    "name": "New Relic",
+    "aliases": [
+      "NewRelic"
+    ],
+    "domains": [
+      "newrelic.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "elastic": {
+    "name": "Elastic",
+    "aliases": [
+      "Elasticsearch",
+      "Elastic Stack"
+    ],
+    "domains": [
+      "elastic.co"
+    ],
+    "categories": [
+      "developer",
+      "data"
+    ]
+  },
+  "splunk": {
+    "name": "Splunk",
+    "aliases": [],
+    "domains": [
+      "splunk.com"
+    ],
+    "categories": [
+      "developer",
+      "data"
+    ]
+  },
+  "postman": {
+    "name": "Postman",
+    "aliases": [],
+    "domains": [
+      "postman.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "rapidapi": {
+    "name": "RapidAPI",
+    "aliases": [
+      "Rapid API"
+    ],
+    "domains": [
+      "rapidapi.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "supabase": {
+    "name": "Supabase",
+    "aliases": [],
+    "domains": [
+      "supabase.com"
+    ],
+    "categories": [
+      "developer",
+      "data"
+    ]
+  },
+  "firebase": {
+    "name": "Firebase",
+    "aliases": [],
+    "domains": [
+      "firebase.google.com"
+    ],
+    "categories": [
+      "developer",
+      "data"
+    ]
+  },
+  "appwrite": {
+    "name": "Appwrite",
+    "aliases": [],
+    "domains": [
+      "appwrite.io"
+    ],
+    "categories": [
+      "developer",
+      "data"
+    ]
+  },
+  "neon": {
+    "name": "Neon",
+    "aliases": [
+      "Neon Database"
+    ],
+    "domains": [
+      "neon.tech"
+    ],
+    "categories": [
+      "developer",
+      "data"
+    ]
+  },
+  "planetscale": {
+    "name": "PlanetScale",
+    "aliases": [],
+    "domains": [
+      "planetscale.com"
+    ],
+    "categories": [
+      "developer",
+      "data"
+    ]
+  },
+  "mongodb": {
+    "name": "MongoDB",
+    "aliases": [
+      "Mongo"
+    ],
+    "domains": [
+      "mongodb.com"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "postgresql": {
+    "name": "PostgreSQL",
+    "aliases": [
+      "Postgres",
+      "Postgres Pro"
+    ],
+    "domains": [
+      "postgresql.org"
+    ],
+    "categories": [
+      "data",
+      "developer"
+    ]
+  },
+  "mysql": {
+    "name": "MySQL",
+    "aliases": [],
+    "domains": [
+      "mysql.com"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "sqlite": {
+    "name": "SQLite",
+    "aliases": [],
+    "domains": [
+      "sqlite.org"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "redis": {
+    "name": "Redis",
+    "aliases": [],
+    "domains": [
+      "redis.io"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "clickhouse": {
+    "name": "ClickHouse",
+    "aliases": [],
+    "domains": [
+      "clickhouse.com"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "snowflake": {
+    "name": "Snowflake",
+    "aliases": [],
+    "domains": [
+      "snowflake.com"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "bigquery": {
+    "name": "BigQuery",
+    "aliases": [
+      "Google BigQuery"
+    ],
+    "domains": [],
+    "categories": [
+      "data",
+      "developer"
+    ]
+  },
+  "databricks": {
+    "name": "Databricks",
+    "aliases": [],
+    "domains": [
+      "databricks.com"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "duckdb": {
+    "name": "DuckDB",
+    "aliases": [],
+    "domains": [
+      "duckdb.org"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "kafka": {
+    "name": "Apache Kafka",
+    "aliases": [
+      "Kafka"
+    ],
+    "domains": [
+      "kafka.apache.org"
+    ],
+    "categories": [
+      "data",
+      "developer"
+    ]
+  },
+  "rabbitmq": {
+    "name": "RabbitMQ",
+    "aliases": [],
+    "domains": [
+      "rabbitmq.com"
+    ],
+    "categories": [
+      "data",
+      "developer"
+    ]
+  },
+  "neo4j": {
+    "name": "Neo4j",
+    "aliases": [],
+    "domains": [
+      "neo4j.com"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "qdrant": {
+    "name": "Qdrant",
+    "aliases": [],
+    "domains": [
+      "qdrant.tech"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "pinecone": {
+    "name": "Pinecone",
+    "aliases": [],
+    "domains": [
+      "pinecone.io"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "weaviate": {
+    "name": "Weaviate",
+    "aliases": [],
+    "domains": [
+      "weaviate.io"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "milvus": {
+    "name": "Milvus",
+    "aliases": [],
+    "domains": [
+      "milvus.io"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "chroma": {
+    "name": "Chroma",
+    "aliases": [
+      "ChromaDB"
+    ],
+    "domains": [
+      "trychroma.com"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "kaggle": {
+    "name": "Kaggle",
+    "aliases": [],
+    "domains": [
+      "kaggle.com"
+    ],
+    "categories": [
+      "data",
+      "research"
+    ]
+  },
+  "huggingface": {
+    "name": "Hugging Face",
+    "aliases": [
+      "HuggingFace",
+      "HF"
+    ],
+    "domains": [
+      "huggingface.co"
+    ],
+    "categories": [
+      "data",
+      "developer",
+      "research"
+    ]
+  },
+  "openml": {
+    "name": "OpenML",
+    "aliases": [],
+    "domains": [
+      "openml.org"
+    ],
+    "categories": [
+      "data",
+      "research"
+    ]
+  },
+  "uci": {
+    "name": "UCI Machine Learning Repository",
+    "aliases": [
+      "UCI ML Repository",
+      "UCI"
+    ],
+    "domains": [
+      "archive.ics.uci.edu"
+    ],
+    "categories": [
+      "data",
+      "research"
+    ]
+  },
+  "dbnomics": {
+    "name": "DBnomics",
+    "aliases": [],
+    "domains": [
+      "db.nomics.world"
+    ],
+    "categories": [
+      "data",
+      "finance"
+    ]
+  },
+  "eurostat": {
+    "name": "Eurostat",
+    "aliases": [],
+    "domains": [
+      "ec.europa.eu"
+    ],
+    "categories": [
+      "data",
+      "public"
+    ]
+  },
+  "census": {
+    "name": "US Census Bureau",
+    "aliases": [
+      "Census.gov",
+      "US Census"
+    ],
+    "domains": [
+      "census.gov"
+    ],
+    "categories": [
+      "data",
+      "public"
+    ]
+  },
+  "statista": {
+    "name": "Statista",
+    "aliases": [],
+    "domains": [
+      "statista.com"
+    ],
+    "categories": [
+      "data"
+    ]
+  },
+  "openstreetmap": {
+    "name": "OpenStreetMap",
+    "aliases": [
+      "OSM"
+    ],
+    "domains": [
+      "openstreetmap.org"
+    ],
+    "categories": [
+      "geo"
+    ]
+  },
+  "mapbox": {
+    "name": "Mapbox",
+    "aliases": [],
+    "domains": [
+      "mapbox.com"
+    ],
+    "categories": [
+      "geo",
+      "developer"
+    ]
+  },
+  "here": {
+    "name": "HERE",
+    "aliases": [
+      "HERE Maps",
+      "HERE Technologies"
+    ],
+    "domains": [
+      "here.com"
+    ],
+    "categories": [
+      "geo"
+    ]
+  },
+  "waze": {
+    "name": "Waze",
+    "aliases": [],
+    "domains": [
+      "waze.com"
+    ],
+    "categories": [
+      "geo"
+    ]
+  },
+  "nominatim": {
+    "name": "Nominatim",
+    "aliases": [],
+    "domains": [
+      "nominatim.org"
+    ],
+    "categories": [
+      "geo"
+    ]
+  },
+  "geonames": {
+    "name": "GeoNames",
+    "aliases": [],
+    "domains": [
+      "geonames.org"
+    ],
+    "categories": [
+      "geo",
+      "data"
+    ]
+  },
+  "openweather": {
+    "name": "OpenWeather",
+    "aliases": [
+      "OpenWeatherMap"
+    ],
+    "domains": [
+      "openweathermap.org"
+    ],
+    "categories": [
+      "geo",
+      "environment"
+    ]
+  },
+  "weatherapi": {
+    "name": "WeatherAPI",
+    "aliases": [
+      "Weather API"
+    ],
+    "domains": [
+      "weatherapi.com"
+    ],
+    "categories": [
+      "geo"
+    ]
+  },
+  "weather-com": {
+    "name": "The Weather Channel",
+    "aliases": [
+      "Weather.com"
+    ],
+    "domains": [
+      "weather.com"
+    ],
+    "categories": [
+      "geo",
+      "news"
+    ]
+  },
+  "accuweather": {
+    "name": "AccuWeather",
+    "aliases": [],
+    "domains": [
+      "accuweather.com"
+    ],
+    "categories": [
+      "geo"
+    ]
+  },
+  "windy": {
+    "name": "Windy",
+    "aliases": [
+      "Windy.com"
+    ],
+    "domains": [
+      "windy.com"
+    ],
+    "categories": [
+      "geo",
+      "environment"
+    ]
+  },
+  "ipinfo": {
+    "name": "IPinfo",
+    "aliases": [
+      "IP Info"
+    ],
+    "domains": [
+      "ipinfo.io"
+    ],
+    "categories": [
+      "geo",
+      "developer"
+    ]
+  },
+  "ipapi": {
+    "name": "ipapi",
+    "aliases": [
+      "IP-API"
+    ],
+    "domains": [
+      "ipapi.co",
+      "ip-api.com"
+    ],
+    "categories": [
+      "geo",
+      "developer"
+    ]
+  },
+  "maxmind": {
+    "name": "MaxMind",
+    "aliases": [
+      "GeoIP"
+    ],
+    "domains": [
+      "maxmind.com"
+    ],
+    "categories": [
+      "geo",
+      "developer"
+    ]
+  },
+  "flightradar24": {
+    "name": "Flightradar24",
+    "aliases": [],
+    "domains": [
+      "flightradar24.com"
+    ],
+    "categories": [
+      "geo"
+    ]
+  },
+  "opensky": {
+    "name": "OpenSky Network",
+    "aliases": [
+      "OpenSky"
+    ],
+    "domains": [
+      "opensky-network.org"
+    ],
+    "categories": [
+      "geo",
+      "data"
+    ]
+  },
+  "nasa": {
+    "name": "NASA",
+    "aliases": [
+      "NASA Open APIs"
+    ],
+    "domains": [
+      "nasa.gov",
+      "api.nasa.gov"
+    ],
+    "categories": [
+      "environment",
+      "research",
+      "public"
+    ]
+  },
+  "noaa": {
+    "name": "NOAA",
+    "aliases": [],
+    "domains": [
+      "noaa.gov"
+    ],
+    "categories": [
+      "environment",
+      "geo",
+      "public"
+    ]
+  },
+  "usgs": {
+    "name": "USGS",
+    "aliases": [
+      "United States Geological Survey"
+    ],
+    "domains": [
+      "usgs.gov"
+    ],
+    "categories": [
+      "environment",
+      "geo",
+      "public"
+    ]
+  },
+  "epa": {
+    "name": "EPA",
+    "aliases": [
+      "Environmental Protection Agency"
+    ],
+    "domains": [
+      "epa.gov"
+    ],
+    "categories": [
+      "environment",
+      "public"
+    ]
+  },
+  "airnow": {
+    "name": "AirNow",
+    "aliases": [],
+    "domains": [
+      "airnow.gov"
+    ],
+    "categories": [
+      "environment",
+      "geo"
+    ]
+  },
+  "carbon-intensity": {
+    "name": "Carbon Intensity API",
+    "aliases": [
+      "Carbon Intensity"
+    ],
+    "domains": [
+      "carbonintensity.org.uk"
+    ],
+    "categories": [
+      "environment"
+    ]
+  },
+  "climate-trace": {
+    "name": "Climate TRACE",
+    "aliases": [
+      "ClimateTRACE"
+    ],
+    "domains": [
+      "climatetrace.org"
+    ],
+    "categories": [
+      "environment"
+    ]
+  },
+  "ebird": {
+    "name": "eBird",
+    "aliases": [
+      "eBird API"
+    ],
+    "domains": [
+      "ebird.org"
+    ],
+    "categories": [
+      "environment",
+      "data"
+    ]
+  },
+  "gbif": {
+    "name": "GBIF",
+    "aliases": [
+      "Global Biodiversity Information Facility"
+    ],
+    "domains": [
+      "gbif.org"
+    ],
+    "categories": [
+      "environment",
+      "data",
+      "research"
+    ]
+  },
+  "inaturalist": {
+    "name": "iNaturalist",
+    "aliases": [],
+    "domains": [
+      "inaturalist.org"
+    ],
+    "categories": [
+      "environment",
+      "data"
+    ]
+  },
+  "iucn": {
+    "name": "IUCN",
+    "aliases": [
+      "IUCN Red List"
+    ],
+    "domains": [
+      "iucn.org",
+      "iucnredlist.org"
+    ],
+    "categories": [
+      "environment"
+    ]
+  },
+  "wwf": {
+    "name": "WWF",
+    "aliases": [
+      "World Wildlife Fund"
+    ],
+    "domains": [
+      "worldwildlife.org"
+    ],
+    "categories": [
+      "environment"
+    ]
+  },
+  "global-forest-watch": {
+    "name": "Global Forest Watch",
+    "aliases": [
+      "GFW"
+    ],
+    "domains": [
+      "globalforestwatch.org"
+    ],
+    "categories": [
+      "environment",
+      "data"
+    ]
+  },
+  "copernicus": {
+    "name": "Copernicus",
+    "aliases": [
+      "Copernicus Data Space",
+      "CDS"
+    ],
+    "domains": [
+      "copernicus.eu"
+    ],
+    "categories": [
+      "environment",
+      "geo"
+    ]
+  },
+  "emsc": {
+    "name": "EMSC",
+    "aliases": [
+      "European-Mediterranean Seismological Centre"
+    ],
+    "domains": [
+      "emsc-csem.org"
+    ],
+    "categories": [
+      "environment",
+      "geo"
+    ]
+  },
+  "data-gov": {
+    "name": "Data.gov",
+    "aliases": [
+      "DataGov"
+    ],
+    "domains": [
+      "data.gov"
+    ],
+    "categories": [
+      "public",
+      "data"
+    ]
+  },
+  "gov-uk": {
+    "name": "GOV.UK",
+    "aliases": [
+      "GOV UK"
+    ],
+    "domains": [
+      "gov.uk"
+    ],
+    "categories": [
+      "public"
+    ]
+  },
+  "europa": {
+    "name": "Europa",
+    "aliases": [
+      "European Union"
+    ],
+    "domains": [
+      "europa.eu"
+    ],
+    "categories": [
+      "public"
+    ]
+  },
+  "eurlex": {
+    "name": "EUR-Lex",
+    "aliases": [
+      "EUR Lex"
+    ],
+    "domains": [
+      "eur-lex.europa.eu"
+    ],
+    "categories": [
+      "public",
+      "news"
+    ]
+  },
+  "whitehouse": {
+    "name": "White House",
+    "aliases": [
+      "白宫"
+    ],
+    "domains": [
+      "whitehouse.gov"
+    ],
+    "categories": [
+      "public",
+      "news"
+    ]
+  },
+  "congress": {
+    "name": "US Congress",
+    "aliases": [
+      "Congress.gov"
+    ],
+    "domains": [
+      "congress.gov"
+    ],
+    "categories": [
+      "public"
+    ]
+  },
+  "usaspending": {
+    "name": "USAspending",
+    "aliases": [
+      "USA Spending"
+    ],
+    "domains": [
+      "usaspending.gov"
+    ],
+    "categories": [
+      "public",
+      "finance"
+    ]
+  },
+  "openstates": {
+    "name": "Open States",
+    "aliases": [
+      "OpenStates"
+    ],
+    "domains": [
+      "openstates.org"
+    ],
+    "categories": [
+      "public"
+    ]
+  },
+  "legiscan": {
+    "name": "LegiScan",
+    "aliases": [],
+    "domains": [
+      "legiscan.com"
+    ],
+    "categories": [
+      "public"
+    ]
+  },
+  "worldbank": {
+    "name": "World Bank",
+    "aliases": [
+      "世界银行",
+      "World Bank Open Data"
+    ],
+    "domains": [
+      "worldbank.org"
+    ],
+    "categories": [
+      "public",
+      "data",
+      "finance"
+    ]
+  },
+  "who": {
+    "name": "WHO",
+    "aliases": [
+      "World Health Organization",
+      "世界卫生组织"
+    ],
+    "domains": [
+      "who.int"
+    ],
+    "categories": [
+      "public",
+      "environment"
+    ]
+  },
+  "un": {
+    "name": "United Nations",
+    "aliases": [
+      "UN",
+      "联合国"
+    ],
+    "domains": [
+      "un.org"
+    ],
+    "categories": [
+      "public"
+    ]
+  },
+  "cdc": {
+    "name": "CDC",
+    "aliases": [
+      "Centers for Disease Control and Prevention"
+    ],
+    "domains": [
+      "cdc.gov"
+    ],
+    "categories": [
+      "public",
+      "research"
+    ]
+  },
+  "nih": {
+    "name": "NIH",
+    "aliases": [
+      "National Institutes of Health"
+    ],
+    "domains": [
+      "nih.gov"
+    ],
+    "categories": [
+      "public",
+      "research"
+    ]
+  },
+  "fda": {
+    "name": "FDA",
+    "aliases": [
+      "Food and Drug Administration"
+    ],
+    "domains": [
+      "fda.gov"
+    ],
+    "categories": [
+      "public",
+      "research"
+    ]
+  },
+  "govinfo": {
+    "name": "GovInfo",
+    "aliases": [],
+    "domains": [
+      "govinfo.gov"
+    ],
+    "categories": [
+      "public"
+    ]
+  },
+  "federal-register": {
+    "name": "Federal Register",
+    "aliases": [],
+    "domains": [
+      "federalregister.gov"
+    ],
+    "categories": [
+      "public"
+    ]
+  },
+  "notion": {
+    "name": "Notion",
+    "aliases": [],
+    "domains": [
+      "notion.so",
+      "notion.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "obsidian": {
+    "name": "Obsidian",
+    "aliases": [],
+    "domains": [
+      "obsidian.md"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "evernote": {
+    "name": "Evernote",
+    "aliases": [],
+    "domains": [
+      "evernote.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "onenote": {
+    "name": "Microsoft OneNote",
+    "aliases": [
+      "OneNote"
+    ],
+    "domains": [
+      "onenote.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "logseq": {
+    "name": "Logseq",
+    "aliases": [],
+    "domains": [
+      "logseq.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "roam": {
+    "name": "Roam Research",
+    "aliases": [
+      "Roam"
+    ],
+    "domains": [
+      "roamresearch.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "coda": {
+    "name": "Coda",
+    "aliases": [
+      "Coda.io"
+    ],
+    "domains": [
+      "coda.io"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "airtable": {
+    "name": "Airtable",
+    "aliases": [],
+    "domains": [
+      "airtable.com"
+    ],
+    "categories": [
+      "productivity",
+      "data"
+    ]
+  },
+  "baserow": {
+    "name": "Baserow",
+    "aliases": [],
+    "domains": [
+      "baserow.io"
+    ],
+    "categories": [
+      "productivity",
+      "data"
+    ]
+  },
+  "nocodb": {
+    "name": "NocoDB",
+    "aliases": [
+      "Noco DB"
+    ],
+    "domains": [
+      "nocodb.com"
+    ],
+    "categories": [
+      "productivity",
+      "data"
+    ]
+  },
+  "asana": {
+    "name": "Asana",
+    "aliases": [],
+    "domains": [
+      "asana.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "trello": {
+    "name": "Trello",
+    "aliases": [],
+    "domains": [
+      "trello.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "monday": {
+    "name": "monday.com",
+    "aliases": [
+      "Monday.com",
+      "monday dev"
+    ],
+    "domains": [
+      "monday.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "clickup": {
+    "name": "ClickUp",
+    "aliases": [],
+    "domains": [
+      "clickup.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "todoist": {
+    "name": "Todoist",
+    "aliases": [],
+    "domains": [
+      "todoist.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "ticktick": {
+    "name": "TickTick",
+    "aliases": [
+      "滴答清单"
+    ],
+    "domains": [
+      "ticktick.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "things": {
+    "name": "Things 3",
+    "aliases": [
+      "Things"
+    ],
+    "domains": [
+      "culturedcode.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "microsoft-365": {
+    "name": "Microsoft 365",
+    "aliases": [
+      "Office 365",
+      "Microsoft Office"
+    ],
+    "domains": [
+      "microsoft365.com",
+      "office.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "outlook": {
+    "name": "Microsoft Outlook",
+    "aliases": [
+      "Outlook"
+    ],
+    "domains": [
+      "outlook.com",
+      "outlook.office.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "onedrive": {
+    "name": "Microsoft OneDrive",
+    "aliases": [
+      "OneDrive"
+    ],
+    "domains": [
+      "onedrive.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "sharepoint": {
+    "name": "SharePoint",
+    "aliases": [
+      "Microsoft SharePoint"
+    ],
+    "domains": [
+      "sharepoint.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "dropbox": {
+    "name": "Dropbox",
+    "aliases": [],
+    "domains": [
+      "dropbox.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "box": {
+    "name": "Box",
+    "aliases": [
+      "Box.com"
+    ],
+    "domains": [
+      "box.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "zoom": {
+    "name": "Zoom",
+    "aliases": [],
+    "domains": [
+      "zoom.us"
+    ],
+    "categories": [
+      "productivity",
+      "social"
+    ]
+  },
+  "calendly": {
+    "name": "Calendly",
+    "aliases": [],
+    "domains": [
+      "calendly.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "readwise": {
+    "name": "Readwise",
+    "aliases": [
+      "Readwise Reader"
+    ],
+    "domains": [
+      "readwise.io"
+    ],
+    "categories": [
+      "productivity",
+      "research"
+    ]
+  },
+  "raindrop": {
+    "name": "Raindrop.io",
+    "aliases": [
+      "Raindrop"
+    ],
+    "domains": [
+      "raindrop.io"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "pocket": {
+    "name": "Pocket",
+    "aliases": [
+      "Mozilla Pocket"
+    ],
+    "domains": [
+      "getpocket.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "instapaper": {
+    "name": "Instapaper",
+    "aliases": [],
+    "domains": [
+      "instapaper.com"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "zotero": {
+    "name": "Zotero",
+    "aliases": [],
+    "domains": [
+      "zotero.org"
+    ],
+    "categories": [
+      "research",
+      "productivity"
+    ]
+  },
+  "mendeley": {
+    "name": "Mendeley",
+    "aliases": [],
+    "domains": [
+      "mendeley.com"
+    ],
+    "categories": [
+      "research",
+      "productivity"
+    ]
+  },
+  "endnote": {
+    "name": "EndNote",
+    "aliases": [
+      "Clarivate EndNote"
+    ],
+    "domains": [
+      "endnote.com"
+    ],
+    "categories": [
+      "research",
+      "productivity"
+    ]
+  },
+  "excel": {
+    "name": "Microsoft Excel",
+    "aliases": [
+      "Excel"
+    ],
+    "domains": [
+      "excel.com"
+    ],
+    "categories": [
+      "productivity",
+      "data"
+    ]
+  },
+  "telegram-bot": {
+    "name": "Telegram Bot API",
+    "aliases": [
+      "Telegram Bot",
+      "Telegram Bots"
+    ],
+    "domains": [
+      "core.telegram.org"
+    ],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "whatsapp-business": {
+    "name": "WhatsApp Business",
+    "aliases": [
+      "WhatsApp Business API"
+    ],
+    "domains": [
+      "business.whatsapp.com"
+    ],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "google-business": {
+    "name": "Google Business Profile",
+    "aliases": [
+      "Google My Business",
+      "GMB"
+    ],
+    "domains": [
+      "business.google.com"
+    ],
+    "categories": [
+      "commerce",
+      "productivity"
+    ]
+  },
+  "notion-api": {
+    "name": "Notion API",
+    "aliases": [
+      "Notion API"
+    ],
+    "domains": [
+      "developers.notion.com"
+    ],
+    "categories": [
+      "developer",
+      "productivity"
+    ]
+  },
+  "slack-api": {
+    "name": "Slack API",
+    "aliases": [
+      "Slack API"
+    ],
+    "domains": [
+      "api.slack.com"
+    ],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "discord-api": {
+    "name": "Discord API",
+    "aliases": [
+      "Discord API"
+    ],
+    "domains": [],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "google-ads": {
+    "name": "Google Ads",
+    "aliases": [
+      "Google AdWords"
+    ],
+    "domains": [
+      "ads.google.com"
+    ],
+    "categories": [
+      "commerce"
+    ]
+  },
+  "facebook-ads": {
+    "name": "Meta Ads",
+    "aliases": [
+      "Facebook Ads",
+      "Meta Advertising"
+    ],
+    "domains": [],
+    "categories": [
+      "commerce",
+      "social"
+    ]
+  },
+  "linkedin-ads": {
+    "name": "LinkedIn Ads",
+    "aliases": [],
+    "domains": [],
+    "categories": [
+      "commerce",
+      "social"
+    ]
+  },
+  "tiktok-ads": {
+    "name": "TikTok Ads",
+    "aliases": [
+      "TikTok For Business"
+    ],
+    "domains": [
+      "ads.tiktok.com"
+    ],
+    "categories": [
+      "commerce",
+      "social"
+    ]
+  },
+  "youtube-api": {
+    "name": "YouTube Data API",
+    "aliases": [
+      "YouTube API"
+    ],
+    "domains": [
+      "developers.google.com"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "spotify-api": {
+    "name": "Spotify API",
+    "aliases": [
+      "Spotify Web API"
+    ],
+    "domains": [
+      "developer.spotify.com"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "twitter-api": {
+    "name": "X API",
+    "aliases": [
+      "Twitter API",
+      "X API"
+    ],
+    "domains": [
+      "developer.x.com"
+    ],
+    "categories": [
+      "developer",
+      "social"
+    ]
+  },
+  "openai": {
+    "name": "OpenAI",
+    "aliases": [
+      "OpenAI API",
+      "ChatGPT"
+    ],
+    "domains": [
+      "openai.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "anthropic": {
+    "name": "Anthropic",
+    "aliases": [
+      "Anthropic API",
+      "Anthropic Claude"
+    ],
+    "domains": [
+      "anthropic.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "claude": {
+    "name": "Claude",
+    "aliases": [
+      "Claude AI",
+      "Claude Code"
+    ],
+    "domains": [
+      "claude.ai"
+    ],
+    "categories": [
+      "productivity"
+    ]
+  },
+  "openrouter": {
+    "name": "OpenRouter",
+    "aliases": [],
+    "domains": [
+      "openrouter.ai"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "ollama": {
+    "name": "Ollama",
+    "aliases": [],
+    "domains": [
+      "ollama.com"
+    ],
+    "categories": [
+      "developer"
+    ]
+  },
+  "replicate": {
+    "name": "Replicate",
+    "aliases": [],
+    "domains": [
+      "replicate.com"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "stability-ai": {
+    "name": "Stability AI",
+    "aliases": [
+      "Stability"
+    ],
+    "domains": [
+      "stability.ai"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "elevenlabs": {
+    "name": "ElevenLabs",
+    "aliases": [],
+    "domains": [
+      "elevenlabs.io"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "deepgram": {
+    "name": "Deepgram",
+    "aliases": [],
+    "domains": [
+      "deepgram.com"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "assemblyai": {
+    "name": "AssemblyAI",
+    "aliases": [
+      "Assembly AI"
+    ],
+    "domains": [
+      "assemblyai.com"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "cloudinary": {
+    "name": "Cloudinary",
+    "aliases": [],
+    "domains": [
+      "cloudinary.com"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "mux": {
+    "name": "Mux",
+    "aliases": [],
+    "domains": [
+      "mux.com"
+    ],
+    "categories": [
+      "developer",
+      "multimedia"
+    ]
+  },
+  "aliyun-oss": {
+    "name": "Alibaba Cloud OSS",
+    "aliases": [
+      "OSS",
+      "Aliyun OSS"
+    ],
+    "domains": [],
+    "categories": [
+      "developer",
+      "chinese"
+    ]
+  },
+  "tencent-cloud": {
+    "name": "Tencent Cloud",
+    "aliases": [
+      "腾讯云"
+    ],
+    "domains": [
+      "cloud.tencent.com"
+    ],
+    "categories": [
+      "developer",
+      "chinese"
+    ]
+  },
+  "huawei-cloud": {
+    "name": "Huawei Cloud",
+    "aliases": [
+      "华为云"
+    ],
+    "domains": [
+      "huaweicloud.com"
+    ],
+    "categories": [
+      "developer",
+      "chinese"
+    ]
+  },
+  "baidu-ai-cloud": {
+    "name": "Baidu AI Cloud",
+    "aliases": [
+      "百度智能云",
+      "百度云"
+    ],
+    "domains": [
+      "cloud.baidu.com"
+    ],
+    "categories": [
+      "developer",
+      "chinese"
+    ]
+  },
+  "volcengine": {
+    "name": "Volcengine",
+    "aliases": [
+      "火山引擎"
+    ],
+    "domains": [
+      "volcengine.com"
+    ],
+    "categories": [
+      "developer",
+      "chinese"
+    ]
+  },
+  "wechat-miniprogram": {
+    "name": "WeChat Mini Program",
+    "aliases": [
+      "微信小程序",
+      "小程序"
+    ],
+    "domains": [
+      "developers.weixin.qq.com"
+    ],
+    "categories": [
+      "developer",
+      "chinese"
+    ]
+  },
+  "alipay": {
+    "name": "Alipay",
+    "aliases": [
+      "支付宝"
+    ],
+    "domains": [
+      "alipay.com"
+    ],
+    "categories": [
+      "finance",
+      "chinese"
+    ]
+  },
+  "wechat-pay": {
+    "name": "WeChat Pay",
+    "aliases": [
+      "微信支付"
+    ],
+    "domains": [
+      "pay.weixin.qq.com"
+    ],
+    "categories": [
+      "finance",
+      "chinese"
+    ]
+  },
+  "unionpay": {
+    "name": "UnionPay",
+    "aliases": [
+      "银联",
+      "中国银联"
+    ],
+    "domains": [
+      "unionpay.com"
+    ],
+    "categories": [
+      "finance",
+      "chinese"
+    ]
+  }
+}
