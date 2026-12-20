@@ -27,6 +27,6 @@
       "geocoding",
       "weather_archive"
     ],
-    "status": "untested"
+    "status": "passed"
   }
 ]
