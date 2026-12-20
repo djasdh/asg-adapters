@@ -51,10 +51,14 @@ function summarize(progress,list,updates){
 const list=tasks();
 const progress=new Map(rows(`${batch}/progress.jsonl`).map(x=>[x.adapterId,x]));
 const updates=[];
+// download-artifact 在本轮只收到一个产物时，直接解压到目标目录。
+const single=optional('.out/generation.json')?.adapterId??optional('.out/verification.json')?.adapterId;
 for(const id of JSON.parse(process.env.TASKS??'[]')){
   const task=list.find(t=>t.adapterId===id);
+  const dir=single===id?'.out':`.out/${id}`;
   if(task && process.env.VERIFY_ONLY===id){
-    const report=json(`.out/${id}/verification.json`);
+    const report=json(`${dir}/verification.json`);
+    if(report.adapterId!==id) throw Error('验收报告与本轮目标不匹配');
     saveJson(`adapters/${id}/verification.json`,report);
     const result={...progress.get(id),adapterId:id,state:'generated',verification:report.status};
     progress.set(id,result);
@@ -62,7 +66,7 @@ for(const id of JSON.parse(process.env.TASKS??'[]')){
     continue;
   }
   if(!task||!plan([task],[...progress.values()],1).length) continue;
-  const result=collect(task,`.out/${id}`);
+  const result=collect(task,dir);
   progress.set(id,result);
   updates.push(result);
 }

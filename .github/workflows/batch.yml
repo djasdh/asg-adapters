@@ -57,7 +57,9 @@ jobs:
         with: {node-version: '24'}
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - if: inputs.verify_only != ''
-        run: cp -r "adapters/$TASK_ID" .out
+        run: |
+          cp -r "adapters/$TASK_ID" .out
+          rm -f .out/verification.json
       - if: inputs.verify_only == ''
         run: npm install -g @opencode/cli@2.6.6
       - if: inputs.verify_only == ''
