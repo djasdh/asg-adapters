@@ -26,4 +26,5 @@ jobs:
         with:
           name: open-meteo-cmer81
           path: .out/
+          include-hidden-files: true
           if-no-files-found: error
