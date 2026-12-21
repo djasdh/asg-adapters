@@ -1,0 +1,18 @@
+{
+  "adapterId": "ai-smithery-blbl147-xhs-6fb778ed",
+  "revision": "cf7560c4f83326a33663da0b0538cbeca5268e32",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3903,
+      "output": 3654,
+      "reasoning": 16721,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 70448
+}

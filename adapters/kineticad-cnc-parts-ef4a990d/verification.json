@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "kineticad-cnc-parts-ef4a990d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "kineticad-cnc-parts-ef4a990d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "kineticad-cnc-parts-ef4a990d@file=<part_id>",
+      "code": "OBJECT_INVALID_REF"
+    }
+  ],
+  "adapterId": "kineticad-cnc-parts-ef4a990d",
+  "reason": "检查失败",
+  "elapsedMs": 637
+}

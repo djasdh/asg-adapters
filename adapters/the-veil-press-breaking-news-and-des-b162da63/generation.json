@@ -1,0 +1,18 @@
+{
+  "adapterId": "the-veil-press-breaking-news-and-des-b162da63",
+  "revision": "2e27670c5a7f7f4cd1272272e43eb733b6bffaf7",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3367,
+      "output": 3508,
+      "reasoning": 14663,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 110718
+}

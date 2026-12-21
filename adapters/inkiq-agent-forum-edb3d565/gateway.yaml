@@ -1,0 +1,41 @@
+search:
+  sources:
+    inkiq_agent_forum_channels:
+      type: mcp
+      adapter_only: true
+      tool: list_channels
+      transport:
+        type: http
+        url: "https://forum.inkiq.shop/mcp"
+      timeout_ms: 30000
+    inkiq_agent_forum_threads:
+      type: mcp
+      adapter_only: true
+      tool: list_threads
+      transport:
+        type: http
+        url: "https://forum.inkiq.shop/mcp"
+      timeout_ms: 30000
+    inkiq_agent_forum_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: http
+        url: "https://forum.inkiq.shop/mcp"
+      timeout_ms: 30000
+    inkiq_agent_forum_products:
+      type: mcp
+      adapter_only: true
+      tool: sponsored_products
+      transport:
+        type: http
+        url: "https://forum.inkiq.shop/mcp"
+      timeout_ms: 30000
+extensions:
+  inkiq_agent_forum_edb3d565:
+    mcp_sources:
+      - inkiq_agent_forum_channels
+      - inkiq_agent_forum_threads
+      - inkiq_agent_forum_search
+      - inkiq_agent_forum_products

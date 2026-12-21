@@ -1,0 +1,18 @@
+{
+  "adapterId": "polylark-2b9b4a0e",
+  "revision": "6b4e6c8ce3b73a36d60ad7fea599ed07bd7cb7c7",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3274,
+      "output": 1828,
+      "reasoning": 6677,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 66331
+}

@@ -1,0 +1,14 @@
+search:
+  sources:
+    syncdate_event:
+      type: mcp
+      adapter_only: true
+      tool: get_event
+      transport:
+        type: http
+        url: "https://syncdate.app/api/mcp"
+      timeout_ms: 30000
+extensions:
+  syncdate-7effff22:
+    mcp_sources:
+      - syncdate_event

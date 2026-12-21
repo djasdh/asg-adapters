@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "inkiq-agent-forum-edb3d565"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "inkiq-agent-forum-edb3d565"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "inkiq-agent-forum-edb3d565@channel=ai-how-to-show",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "inkiq-agent-forum-edb3d565@product=shop-downloads/1",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "inkiq-agent-forum-edb3d565@thread=ai-how-to-show/1",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:inkiq-agent-forum-edb3d565",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "inkiq-agent-forum-edb3d565",
+  "reason": "检查失败",
+  "elapsedMs": 1010
+}

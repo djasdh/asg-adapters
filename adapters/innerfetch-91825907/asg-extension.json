@@ -1,0 +1,68 @@
+{
+  "id": "innerfetch-91825907",
+  "name": "Innerfetch 企业情报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "按公司域名读取 Innerfetch 企业档案，包括公司基本信息、技术栈、公开招聘和负责人等。",
+      "ref_syntax": "innerfetch-91825907@company=<domain>",
+      "examples": [
+        "innerfetch-91825907@company=stripe.com",
+        "innerfetch-91825907@company=openai.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Innerfetch company_details 返回的公司档案对象。",
+        "properties": {
+          "domain": {
+            "type": "string",
+            "description": "规范化后的公司域名。"
+          },
+          "name": {
+            "type": "string",
+            "description": "公司名称。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "email",
+      "description": "按工作邮箱地址查询该邮箱的公开核验结果。",
+      "ref_syntax": "innerfetch-91825907@email=<local-part>@<domain>",
+      "examples": [
+        "innerfetch-91825907@email=jane.doe@example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Innerfetch work_email_lookup 返回的邮箱查询结果对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "profile",
+      "description": "按公开人物页面 URL 读取该人物的公开职业资料。",
+      "ref_syntax": "innerfetch-91825907@profile=<http-or-https-url>",
+      "examples": [
+        "innerfetch-91825907@profile=https://www.linkedin.com/in/williamhgates"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Innerfetch profile_lookup 返回的人物资料对象。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:innerfetch-91825907",
+      "name": "Innerfetch 企业搜索",
+      "description": "用自然语言描述检索 Innerfetch 已收录的公司，并返回可解析的 company 引用。"
+    }
+  ]
+}

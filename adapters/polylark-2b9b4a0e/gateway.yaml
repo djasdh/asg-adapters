@@ -1,0 +1,23 @@
+search:
+  sources:
+    polylark_2b9b4a0e_catalog:
+      type: mcp
+      adapter_only: true
+      tool: polylark_catalog
+      transport:
+        type: http
+        url: "https://polylark.com/mcp"
+      timeout_ms: 30000
+    polylark_2b9b4a0e_balance:
+      type: mcp
+      adapter_only: true
+      tool: polylark_balance
+      transport:
+        type: http
+        url: "https://polylark.com/mcp"
+        headers:
+          Authorization: "env:POLYLARK_TOKEN"
+      timeout_ms: 30000
+extensions:
+  polylark-2b9b4a0e:
+    mcp_sources: [polylark_2b9b4a0e_catalog, polylark_2b9b4a0e_balance]

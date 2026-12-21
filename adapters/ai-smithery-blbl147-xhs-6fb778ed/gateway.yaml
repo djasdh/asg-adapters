@@ -1,0 +1,27 @@
+search:
+  sources:
+    blbl147_xhs_search_notes:
+      type: mcp
+      adapter_only: true
+      tool: search_notes
+      transport:
+        type: http
+        url: "https://server.smithery.ai/@blbl147/xhs-mcp/mcp"
+        headers:
+          Authorization: "env:SMITHERY_API_KEY"
+      timeout_ms: 30000
+    blbl147_xhs_get_note_content:
+      type: mcp
+      adapter_only: true
+      tool: get_note_content
+      transport:
+        type: http
+        url: "https://server.smithery.ai/@blbl147/xhs-mcp/mcp"
+        headers:
+          Authorization: "env:SMITHERY_API_KEY"
+      timeout_ms: 30000
+extensions:
+  ai_smithery_blbl147_xhs_6fb778ed:
+    mcp_sources:
+      - blbl147_xhs_search_notes
+      - blbl147_xhs_get_note_content

@@ -599,6 +599,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "syncdate-7effff22",
+    "platforms": [
+      "google",
+      "outlook"
+    ],
+    "domain": "web",
+    "repo": "syncdate/syncdate-plugins",
+    "url": "https://syncdate.app/api/mcp",
+    "objects": [
+      "event"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -873,6 +887,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "ai-smithery-blbl147-xhs-6fb778ed",
+    "platforms": [
+      "xiaohongshu"
+    ],
+    "domain": "chinese",
+    "repo": "blbl147/xhs-mcp",
+    "url": "https://server.smithery.ai/@blbl147/xhs-mcp/mcp",
+    "objects": [
+      "note"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1096,6 +1123,21 @@
       "transcript"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "inkiq-agent-forum-edb3d565",
+    "platforms": [
+      "threads"
+    ],
+    "domain": "social",
+    "repo": "panfurwarellc/inkiq-agent-forum",
+    "url": "https://forum.inkiq.shop/mcp",
+    "objects": [
+      "channel",
+      "product",
+      "thread"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -1492,6 +1534,18 @@
       "audio",
       "game",
       "subtitle"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "polylark-2b9b4a0e",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "lvyinchao/polylark-agents",
+    "url": "https://polylark.com/mcp",
+    "objects": [
+      "catalog",
+      "balance"
     ],
     "status": "failed"
   },
@@ -2673,6 +2727,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "innerfetch-91825907",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "innerfetch/innerfetch-mcp",
+    "url": "https://api.innerfetch.com/mcp",
+    "objects": [
+      "company",
+      "email",
+      "profile"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -3040,6 +3109,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "the-veil-press-breaking-news-and-des-b162da63",
+    "platforms": [],
+    "domain": "news",
+    "repo": "jackschu88/veilpress-mcp",
+    "url": "https://www.theveilpress.com/api/mcp",
+    "objects": [
+      "news",
+      "citation"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -3376,6 +3457,17 @@
       "store"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "kineticad-cnc-parts-ef4a990d",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "KinetiCAD/kineticad-mcp",
+    "url": "https://get.kineticad.ai/mcp",
+    "objects": [
+      "file"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "us-address-27b9bdbc",
