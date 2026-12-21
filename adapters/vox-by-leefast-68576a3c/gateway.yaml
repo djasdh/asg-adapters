@@ -1,0 +1,25 @@
+search:
+  sources:
+    vox_leefast_supported_locales:
+      type: mcp
+      adapter_only: true
+      tool: vox_supported_locales
+      transport:
+        type: http
+        url: https://vox.leefast.com/mcp
+      timeout_ms: 30000
+    vox_leefast_credits_balance:
+      type: mcp
+      adapter_only: true
+      tool: vox_credits_balance
+      transport:
+        type: http
+        url: https://vox.leefast.com/mcp
+        headers:
+          Authorization: "env:VOX_API_KEY"
+      timeout_ms: 30000
+extensions:
+  vox-by-leefast-68576a3c:
+    mcp_sources:
+      - vox_leefast_supported_locales
+      - vox_leefast_credits_balance

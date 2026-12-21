@@ -1,0 +1,32 @@
+search:
+  sources:
+    gidocs_vn_law_tim_van_ban:
+      type: mcp
+      adapter_only: true
+      tool: tim_van_ban
+      transport:
+        type: http
+        url: "https://gidocs.app/mcp"
+      timeout_ms: 30000
+    gidocs_vn_law_doc_van_ban:
+      type: mcp
+      adapter_only: true
+      tool: doc_van_ban
+      transport:
+        type: http
+        url: "https://gidocs.app/mcp"
+      timeout_ms: 30000
+    gidocs_vn_law_doc_dieu:
+      type: mcp
+      adapter_only: true
+      tool: doc_dieu
+      transport:
+        type: http
+        url: "https://gidocs.app/mcp"
+      timeout_ms: 30000
+extensions:
+  "gidocs-vietnamese-law-da04f5f8":
+    mcp_sources:
+      - gidocs_vn_law_tim_van_ban
+      - gidocs_vn_law_doc_van_ban
+      - gidocs_vn_law_doc_dieu

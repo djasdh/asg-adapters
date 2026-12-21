@@ -1,0 +1,18 @@
+{
+  "adapterId": "all-ai-llc-documents-pdfs-codes-and-ad660c54",
+  "revision": "4939934023e04a5e1ca0ebf60920924833b027f7",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4545,
+      "output": 2916,
+      "reasoning": 7063,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 72876
+}

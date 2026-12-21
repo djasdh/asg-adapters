@@ -1,0 +1,18 @@
+{
+  "adapterId": "beaconmfg-china-supplier-directory-b53534c5",
+  "revision": "09bab862fd3eb985c5fd0610ce5960e353a84127",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3126,
+      "output": 4035,
+      "reasoning": 15314,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 225071
+}

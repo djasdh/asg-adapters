@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "gidocs-vietnamese-law-da04f5f8"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "gidocs-vietnamese-law-da04f5f8"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "gidocs-vietnamese-law-da04f5f8@document=31/2024/QH15",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "gidocs-vietnamese-law-da04f5f8@article=31/2024/QH15#45",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:gidocs-vietnamese-law-da04f5f8",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "gidocs-vietnamese-law-da04f5f8",
+  "reason": "检查失败",
+  "elapsedMs": 761
+}

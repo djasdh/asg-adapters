@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "beaconmfg-china-supplier-directory-b53534c5"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "beaconmfg-china-supplier-directory-b53534c5"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "beaconmfg-china-supplier-directory-b53534c5@vendor=914403001922038216",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:beaconmfg-china-supplier-directory-b53534c5",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "beaconmfg-china-supplier-directory-b53534c5",
+  "reason": "检查失败",
+  "elapsedMs": 1362
+}

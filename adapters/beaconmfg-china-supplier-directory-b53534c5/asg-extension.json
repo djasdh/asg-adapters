@@ -1,0 +1,56 @@
+{
+  "id": "beaconmfg-china-supplier-directory-b53534c5",
+  "name": "BeaconMFG 中国供应商名录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "vendor",
+      "description": "中国经营主体（供应商、制造商、工厂、服务商）的公开记录，身份以统一社会信用代码等上游字段为准。",
+      "ref_syntax": "beaconmfg-china-supplier-directory-b53534c5@vendor=<供应商ID>",
+      "examples": [
+        "beaconmfg-china-supplier-directory-b53534c5@vendor=914403001922038216"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "上游供应商标识"
+          },
+          "name": {
+            "type": "string",
+            "description": "企业名称"
+          },
+          "uscc": {
+            "type": "string",
+            "description": "统一社会信用代码（上游返回时存在）"
+          },
+          "industry": {
+            "type": "string",
+            "description": "GB/T 4754 行业信息（上游返回时存在）"
+          },
+          "province": {
+            "type": "string",
+            "description": "省份（上游返回时存在）"
+          },
+          "city": {
+            "type": "string",
+            "description": "城市（上游返回时存在）"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:beaconmfg-china-supplier-directory-b53534c5",
+      "name": "BeaconMFG 供应商检索",
+      "description": "按产品、行业、地区等关键词检索中国供应商与制造商公开记录，返回可继续解析的供应商引用。"
+    }
+  ]
+}

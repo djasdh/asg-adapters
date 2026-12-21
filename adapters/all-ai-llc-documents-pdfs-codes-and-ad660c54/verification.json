@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "all-ai-llc-documents-pdfs-codes-and-ad660c54"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "all-ai-llc-documents-pdfs-codes-and-ad660c54"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "all-ai-llc-documents-pdfs-codes-and-ad660c54@api=markdown_to_pdf",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "all-ai-llc-documents-pdfs-codes-and-ad660c54@catalog=all",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:all-ai-llc-documents-pdfs-codes-and-ad660c54",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "all-ai-llc-documents-pdfs-codes-and-ad660c54",
+  "reason": "检查失败",
+  "elapsedMs": 2510
+}

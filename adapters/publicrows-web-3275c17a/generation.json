@@ -1,0 +1,18 @@
+{
+  "adapterId": "publicrows-web-3275c17a",
+  "revision": "472ca2444ad770565eba2fae4d893bfcd150f0b9",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3348,
+      "output": 5898,
+      "reasoning": 22454,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 174257
+}

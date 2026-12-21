@@ -804,6 +804,23 @@
     "status": "failed"
   },
   {
+    "adapterId": "publicrows-web-3275c17a",
+    "platforms": [
+      "apify",
+      "google"
+    ],
+    "domain": "web",
+    "repo": "publicrows/mcp",
+    "url": "https://mcp.apify.com/?tools=publicrows/web-search-api,publicrows/document-to-data,publicrows/website-contact-details,publicrows/domain-dns-whois,publicrows/google-maps-business-leads",
+    "objects": [
+      "search-result",
+      "pdf",
+      "contact",
+      "map"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1339,6 +1356,19 @@
     "url": "https://www.yilong.art/mcp",
     "objects": [
       "peak"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "beaconmfg-china-supplier-directory-b53534c5",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "eiry16/beacon-mfg",
+    "url": "https://beacon-mfg.cn/mcp",
+    "objects": [
+      "vendor"
     ],
     "status": "failed"
   },
@@ -2363,6 +2393,20 @@
     "objects": [
       "stock",
       "image"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "vox-by-leefast-68576a3c",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "leefast-ai/mcp-servers",
+    "url": "https://vox.leefast.com/mcp",
+    "objects": [
+      "locale_catalog",
+      "credit_balance"
     ],
     "status": "failed"
   },
@@ -3550,6 +3594,21 @@
     "url": "https://macgitarra--mcp-sprawdz-firme.apify.actor/mcp",
     "objects": [
       "company"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "tilla-market-data-on-one-clock-95b03d97",
+    "platforms": [
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "TillaCrypto/tilla",
+    "url": "https://mcp.tillacrypto.com/mcp",
+    "objects": [
+      "market",
+      "quote",
+      "series"
     ],
     "status": "failed"
   },
@@ -5875,6 +5934,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "all-ai-llc-documents-pdfs-codes-and-ad660c54",
+    "platforms": [],
+    "domain": "data",
+    "repo": "aifusionone/allai-mcp",
+    "url": "https://allai-api.allaihq.workers.dev/mcp",
+    "objects": [
+      "api",
+      "catalog"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -5942,6 +6013,20 @@
     "url": "https://corpuslaw.us/api/mcp",
     "objects": [
       "law"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "gidocs-vietnamese-law-da04f5f8",
+    "platforms": [
+      "github"
+    ],
+    "domain": "public",
+    "repo": "jerrytrans/gidocs-claude",
+    "url": "https://gidocs.app/mcp",
+    "objects": [
+      "document",
+      "article"
     ],
     "status": "failed"
   },
