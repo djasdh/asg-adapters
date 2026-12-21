@@ -1,0 +1,29 @@
+search:
+  sources:
+    cutpro_list_models:
+      type: mcp
+      adapter_only: true
+      tool: list_models
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@cutpro/mcp@3.10.1"]
+        env:
+          CUTPRO_API_KEY: "env:CUTPRO_API_KEY"
+          CUTPRO_MCP_AUTO_UPDATE: "0"
+      timeout_ms: 30000
+    cutpro_get_generation:
+      type: mcp
+      adapter_only: true
+      tool: get_generation
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@cutpro/mcp@3.10.1"]
+        env:
+          CUTPRO_API_KEY: "env:CUTPRO_API_KEY"
+          CUTPRO_MCP_AUTO_UPDATE: "0"
+      timeout_ms: 30000
+extensions:
+  cutpro-0e137b61:
+    mcp_sources: [cutpro_list_models, cutpro_get_generation]

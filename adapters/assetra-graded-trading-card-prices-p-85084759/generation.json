@@ -1,0 +1,18 @@
+{
+  "adapterId": "assetra-graded-trading-card-prices-p-85084759",
+  "revision": "118a3a03eb1029dfe675c565f965f9ff6bf5acb0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 29194,
+      "output": 4271,
+      "reasoning": 11581,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 65218
+}

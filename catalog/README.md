@@ -1,4 +1,4 @@
-# 已生成 518 个适配器
+# 已生成 524 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -41,6 +41,7 @@
 - [arxiv-blazickjp](../adapters/arxiv-blazickjp/) · research · untested · paper
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [ask-yi-a63f7612](../adapters/ask-yi-a63f7612/) · chinese · failed · hexagram、reading
+- [assetra-graded-trading-card-prices-p-85084759](../adapters/assetra-graded-trading-card-prices-p-85084759/) · finance · failed · price、portfolio
 - [astraeye-labs-c9a144d6](../adapters/astraeye-labs-c9a144d6/) · finance · untested · stock、crypto
 - [atlassian-browser-sso-1249daf7](../adapters/atlassian-browser-sso-1249daf7/) · web · untested · auth
 - [aureum-technology-website-7d631bc4](../adapters/aureum-technology-website-7d631bc4/) · web · untested · company、contact、price
@@ -124,6 +125,7 @@
 - [cryptomarkets-exchange-listings-and-a18c064a](../adapters/cryptomarkets-exchange-listings-and-a18c064a/) · finance · failed · crypto
 - [cryptonews-is-1bfb42b4](../adapters/cryptonews-is-1bfb42b4/) · news · untested · news、crypto
 - [currencykit-0886f27f](../adapters/currencykit-0886f27f/) · developer · untested · exchange-rate
+- [cutpro-0e137b61](../adapters/cutpro-0e137b61/) · multimedia · untested · model、generation
 - [czb-news-21e95d18](../adapters/czb-news-21e95d18/) · news · untested · briefs、topics、alerts、article
 - [dacrel-droit-fran-ais-ue-date-et-v-r-210433a6](../adapters/dacrel-droit-fran-ais-ue-date-et-v-r-210433a6/) · research · untested · citation、law
 - [dailymeteo-45d5dee6](../adapters/dailymeteo-45d5dee6/) · geo · failed · climate、location、weather
@@ -169,6 +171,7 @@
 - [finatic-portfolio-062cf498](../adapters/finatic-portfolio-062cf498/) · finance · passed · document
 - [firecrawl-official](../adapters/firecrawl-official/) · web · untested · web-page
 - [fishpond-company-intel-10c901d2](../adapters/fishpond-company-intel-10c901d2/) · finance · untested · company、profile、contact
+- [fitztoppicks-apis-calendars-recipes-231b9ce3](../adapters/fitztoppicks-apis-calendars-recipes-231b9ce3/) · geo · failed · recipe、place、location
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [fodda-earnings-intelligence-3e59b43d](../adapters/fodda-earnings-intelligence-3e59b43d/) · finance · untested · earnings、company、trend
 - [forgekit-website-contact-email-socia-858aa0c0](../adapters/forgekit-website-contact-email-socia-858aa0c0/) · web · untested · contact
@@ -259,6 +262,7 @@
 - [levelrail-973c2120](../adapters/levelrail-973c2120/) · developer · untested · database、databases、deployment、deployments
 - [lexapi-a6ef2851](../adapters/lexapi-a6ef2851/) · public · untested · law、citation、api
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
+- [link-in-bio-creator-contact-enricher-81e217db](../adapters/link-in-bio-creator-contact-enricher-81e217db/) · web · untested · profile
 - [lintelly-hr-deutschland-2aeef4f3](../adapters/lintelly-hr-deutschland-2aeef4f3/) · public · untested · contract、law
 - [lion-reader-10a9cac3](../adapters/lion-reader-10a9cac3/) · news · untested · article、feed、newsletter、rss-feed、collection
 - [liuwangcun-chinese-compliance-determ-8660f945](../adapters/liuwangcun-chinese-compliance-determ-8660f945/) · chinese · failed · api
@@ -316,6 +320,7 @@
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
 - [open-paddock-ai-a2cbd34e](../adapters/open-paddock-ai-a2cbd34e/) · geo · partial · venue、music-track、route
 - [openbox-china-futures-options-a-shar-50d330ed](../adapters/openbox-china-futures-options-a-shar-50d330ed/) · chinese · untested · price
+- [ophis-39091ce2](../adapters/ophis-39091ce2/) · commerce · passed · price、order、portfolio
 - [optimistfi-2115f945](../adapters/optimistfi-2115f945/) · research · failed · news、venue、stock
 - [orangescrum-62968cf5](../adapters/orangescrum-62968cf5/) · productivity · untested · project、release、task、user
 - [org-swapp1990-designforyou-designfor-54679483](../adapters/org-swapp1990-designforyou-designfor-54679483/) · social · untested · template
@@ -414,6 +419,7 @@
 - [skins-6e27ce31](../adapters/skins-6e27ce31/) · entertainment · untested · product、price、inventory
 - [slaiky-3c35f735](../adapters/slaiky-3c35f735/) · social · failed · chat、post、comment、poll、reminder
 - [sleep-with-the-earth-bf66e433](../adapters/sleep-with-the-earth-bf66e433/) · environment · untested · place、note
+- [slothflowlabs-duckle-d172012f](../adapters/slothflowlabs-duckle-d172012f/) · developer · untested · component
 - [sluicebox-youtube-threads-and-reddit-696b1cda](../adapters/sluicebox-youtube-threads-and-reddit-696b1cda/) · social · untested · actor
 - [soundcloud-and-by-cotlet-d49e10fa](../adapters/soundcloud-and-by-cotlet-d49e10fa/) · multimedia · untested · api
 - [source-foshan-furniture-4f1113e9](../adapters/source-foshan-furniture-4f1113e9/) · chinese · untested · hs_lookup、cbm_estimate、visa_entry_check

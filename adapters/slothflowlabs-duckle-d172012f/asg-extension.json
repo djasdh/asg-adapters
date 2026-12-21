@@ -1,0 +1,38 @@
+{
+  "id": "slothflowlabs-duckle-d172012f",
+  "name": "Duckle 组件目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "component",
+      "description": "Duckle 数据管道组件（源、转换、汇、控制、质量或自定义代码）的目录条目及其属性与端口 Schema。",
+      "ref_syntax": "slothflowlabs-duckle-d172012f@component=<componentId>",
+      "examples": [
+        "slothflowlabs-duckle-d172012f@component=src.csv"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_component_schema 返回的组件 Schema 对象；适配器在顶层缺少 id 时补入请求使用的组件 ID。",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "组件 ID，例如 src.csv、xf.map、snk.postgres"
+          }
+        },
+        "required": ["id"],
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:slothflowlabs-duckle-d172012f",
+      "name": "Duckle 组件目录",
+      "description": "按关键词搜索 Duckle 内置组件目录，返回可直接读取的组件引用。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "link-in-bio-creator-contact-enricher-81e217db",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTH"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "daefbc62ae13c4e00f121ebfd2a9cdff923ce13be29dc8fbb3697f0c9932a1b3",
+    "index.mjs": "1435049287c894ce01f1c4687e4954b78f84381e27178d91395288f38458ea9d",
+    "gateway.yaml": "babe3b7501c48dc267d6f4c3c1f300a08d3bdbbfc3f410c16138d0fbadb1f2a5"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "link-in-bio-creator-contact-enricher-81e217db"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTH",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:link_in_bio_enricher",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "link-in-bio-creator-contact-enricher-81e217db"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "link-in-bio-creator-contact-enricher-81e217db@profile=https%3A%2F%2Flinktr.ee%2Flinktree",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "link-in-bio-creator-contact-enricher-81e217db",
+  "version": "0.1.0",
+  "packageSha256": "a426863d78d8f12a375fcffe67c667759572697dfca09373c9d9d7f30b199f71",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 636
+}

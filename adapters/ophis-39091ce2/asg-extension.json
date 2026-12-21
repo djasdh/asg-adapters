@@ -1,0 +1,94 @@
+{
+  "id": "ophis-39091ce2",
+  "name": "Ophis 行情、订单与组合",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "price",
+      "description": "Ophis 订单簿针对指定 swap 的报价。代币可写链上 ERC-20 地址，也可写可信代币符号（内部调用 resolve_token 解析）；保留上游报价结构，并附带可解析的 order 链接。",
+      "ref_syntax": "ophis-39091ce2@price=chain=<chainId>&sell=<symbol|address>&buy=<symbol|address>&kind=<sell|buy>&amount=<uint256>&from=<address>[&validForSeconds=<n>][&isStablePair=<true|false>]",
+      "examples": [
+        "ophis-39091ce2@price=chain=1&sell=WETH&buy=COW&kind=sell&amount=10000000000000000&from=0x000000000000000000000000000000000000dEaD"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_quote 的原始订单簿报价响应。常见结构包含 quote（sellAmount、buyAmount、feeAmount、validTo 等）、from、expiration；不同链或订单簿可能附加字段，故以原样数据为准。",
+        "properties": {
+          "quote": {
+            "type": "object",
+            "description": "订单簿报价核心，通常含 sellAmount、buyAmount、feeAmount、validTo。",
+            "additionalProperties": true
+          },
+          "from": {
+            "type": "string",
+            "description": "报价所针对的交易账户。"
+          },
+          "expiration": {
+            "type": "string",
+            "description": "报价过期时间（上游原样字段）。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "order",
+      "description": "基于当前实时报价构造的有界、待签名订单。适配器只读取报价并调用 build_order 生成订单，不签名、不提交。",
+      "ref_syntax": "ophis-39091ce2@order=chain=<chainId>&owner=<address>&sell=<symbol|address>&buy=<symbol|address>&kind=<sell|buy>&amount=<uint256>[&slippageBps=<0-5000>][&validForSeconds=<n>][&isStablePair=<true|false>][&partiallyFillable=<true|false>][&referrerCode=<code>]",
+      "examples": [
+        "ophis-39091ce2@order=chain=1&owner=0x000000000000000000000000000000000000dEaD&sell=WETH&buy=COW&kind=sell&amount=10000000000000000&slippageBps=100"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 build_order 返回的待签名订单载荷。receiver 由上游固定为 owner；适配器不提交订单。",
+        "properties": {
+          "order": {
+            "type": "object",
+            "description": "待签名的 EIP-712 订单对象。",
+            "additionalProperties": true
+          },
+          "signing": {
+            "type": "object",
+            "description": "EIP-712 domain、types 与 primaryType。",
+            "additionalProperties": true
+          },
+          "fullAppData": {
+            "type": "string",
+            "description": "完整 appData 字符串。"
+          },
+          "appDataHash": {
+            "type": "string",
+            "description": "appData 的哈希。"
+          },
+          "partnerFee": {
+            "type": ["object", "array", "null"],
+            "description": "订单内嵌的合作方费用配置。"
+          },
+          "next": {
+            "type": "string",
+            "description": "上游返回的下一步提示。"
+          }
+        },
+        "required": ["order", "signing", "fullAppData"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "portfolio",
+      "description": "一个地址跨链的原生与 ERC-20 余额快照。可明确指定链，也可按 chainId 指定要读取的代币。",
+      "ref_syntax": "ophis-39091ce2@portfolio=owner=<address>[&chains=<chainId>[,<chainId>...]][&tokens=<chainId>:<address>[,<address>...]]",
+      "examples": [
+        "ophis-39091ce2@portfolio=owner=0x000000000000000000000000000000000000dEaD&chains=1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_portfolio 的原始跨链余额响应。各链余额或该链 RPC 错误按上游格式内联返回；字段名与错误结构以原样数据为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

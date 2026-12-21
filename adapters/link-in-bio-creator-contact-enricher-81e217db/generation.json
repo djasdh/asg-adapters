@@ -1,0 +1,18 @@
+{
+  "adapterId": "link-in-bio-creator-contact-enricher-81e217db",
+  "revision": "12313dcf563aa74639db5d5a1c759a43e3d84427",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 54971,
+      "output": 3529,
+      "reasoning": 16776,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 112296
+}

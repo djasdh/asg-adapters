@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "slothflowlabs-duckle-d172012f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "73fff6de0e089e8739c47792d6cb8ab6d550601a969db9eb2b2c3f68f1f02647",
+    "index.mjs": "543433b06570ee3bc3c19229bc22c6040ce9aa3249ab7d9ad38438d4777d8c5e",
+    "gateway.yaml": "73d0b0f77654140b667b8b2deaf7c9b30b29e1d8c80cc72d82cab63169124d7a"
+  }
+}

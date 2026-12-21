@@ -1,0 +1,41 @@
+search:
+  sources:
+    fitztoppicks_find_city:
+      type: mcp
+      adapter_only: true
+      tool: find_city
+      transport:
+        type: http
+        url: https://mcp.fitztoppicks.com/mcp
+      timeout_ms: 30000
+    fitztoppicks_parse_ingredients:
+      type: mcp
+      adapter_only: true
+      tool: parse_ingredients
+      transport:
+        type: http
+        url: https://mcp.fitztoppicks.com/mcp
+      timeout_ms: 30000
+    fitztoppicks_place_details:
+      type: mcp
+      adapter_only: true
+      tool: place_details
+      transport:
+        type: http
+        url: https://mcp.fitztoppicks.com/mcp
+      timeout_ms: 30000
+    fitztoppicks_convert_coordinates:
+      type: mcp
+      adapter_only: true
+      tool: convert_coordinates
+      transport:
+        type: http
+        url: https://mcp.fitztoppicks.com/mcp
+      timeout_ms: 30000
+extensions:
+  fitztoppicks-apis-calendars-recipes-231b9ce3:
+    mcp_sources:
+      - fitztoppicks_find_city
+      - fitztoppicks_parse_ingredients
+      - fitztoppicks_place_details
+      - fitztoppicks_convert_coordinates

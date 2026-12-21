@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "ophis-39091ce2",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "6eaaee60d74a6d8ecf2499bfe9ba33c5a388f8cd2c79c57f0e72cb9b214b56de",
+    "index.mjs": "ce2a6792befdae426e3273bb5a226a46d960b30e12a31c921eb4ebe7d7d36695",
+    "gateway.yaml": "26d4572b8dda848255bfcb7b14d5488f48db9c3eba9a837ef818d93cf1e750d1"
+  }
+}

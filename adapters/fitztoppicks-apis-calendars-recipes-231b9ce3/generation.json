@@ -1,0 +1,18 @@
+{
+  "adapterId": "fitztoppicks-apis-calendars-recipes-231b9ce3",
+  "revision": "c779308bc04654685f703566855d527be32e3d9b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 37512,
+      "output": 4514,
+      "reasoning": 13937,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 108942
+}

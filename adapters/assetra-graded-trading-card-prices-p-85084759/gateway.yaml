@@ -1,0 +1,34 @@
+search:
+  sources:
+    assetra_search_cards:
+      type: mcp
+      adapter_only: true
+      tool: search_cards
+      transport:
+        type: http
+        url: "https://assetra.co/mcp"
+      timeout_ms: 30000
+    assetra_get_card:
+      type: mcp
+      adapter_only: true
+      tool: get_card
+      transport:
+        type: http
+        url: "https://assetra.co/mcp"
+      timeout_ms: 30000
+    assetra_get_my_collection:
+      type: mcp
+      adapter_only: true
+      tool: get_my_collection
+      transport:
+        type: http
+        url: "https://assetra.co/mcp/account"
+        headers:
+          Authorization: "env:ASSETRA_ACCOUNT_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  assetra-graded-trading-card-prices-p-85084759:
+    mcp_sources:
+      - assetra_search_cards
+      - assetra_get_card
+      - assetra_get_my_collection

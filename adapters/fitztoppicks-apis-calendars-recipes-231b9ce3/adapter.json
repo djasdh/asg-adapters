@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "fitztoppicks-apis-calendars-recipes-231b9ce3",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "885d1503c4a0d3d4a46b196adde75cfc0c1ad341181a1c5ae0d3ffd52b0541ec",
+    "index.mjs": "3c0712a3a3016f8d0178da2bf93473dbf09d78686f407238f8ccb8d136703470",
+    "gateway.yaml": "fc1f43060d60f3632224c34884f49235e0466ca116305e40ce71c8418b099fd5"
+  }
+}

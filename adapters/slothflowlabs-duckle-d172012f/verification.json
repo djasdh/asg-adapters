@@ -1,0 +1,64 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "slothflowlabs-duckle-d172012f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:slothflowlabs_duckle_get_component_schema",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:slothflowlabs_duckle_list_components",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "slothflowlabs-duckle-d172012f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "slothflowlabs-duckle-d172012f@component=src.csv",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:slothflowlabs-duckle-d172012f"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:slothflowlabs-duckle-d172012f",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "slothflowlabs-duckle-d172012f",
+  "version": "0.1.0",
+  "packageSha256": "e7f55373342f40f9e45f2b6fa9a1f577e9204a2f1dde802e08e37d6c19be07a4",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 606
+}

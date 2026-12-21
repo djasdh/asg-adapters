@@ -1,0 +1,18 @@
+{
+  "adapterId": "cutpro-0e137b61",
+  "revision": "c3b5e926fe5e087b64730109b7c1aac4975aebe3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 46608,
+      "output": 6242,
+      "reasoning": 17546,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 131706
+}

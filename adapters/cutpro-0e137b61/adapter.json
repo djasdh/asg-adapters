@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "cutpro-0e137b61",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "CUTPRO_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f4c71c65119045560d222551f2de097dce3627e07c9feaa10dc2a938712f27e2",
+    "index.mjs": "18bbca248c2efc92b471137c9bb16b7f36832526506945ad1af8940f43325b94",
+    "gateway.yaml": "29e231710df06736c77144d08a82df76bd78f93411662c51599003883548f20c"
+  }
+}

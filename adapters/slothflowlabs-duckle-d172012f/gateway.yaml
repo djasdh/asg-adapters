@@ -1,0 +1,25 @@
+search:
+  sources:
+    slothflowlabs_duckle_list_components:
+      type: mcp
+      adapter_only: true
+      tool: list_components
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "duckle==0.9.2", "duckle", "mcp"]
+      timeout_ms: 30000
+    slothflowlabs_duckle_get_component_schema:
+      type: mcp
+      adapter_only: true
+      tool: get_component_schema
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "duckle==0.9.2", "duckle", "mcp"]
+      timeout_ms: 30000
+extensions:
+  slothflowlabs-duckle-d172012f:
+    mcp_sources:
+      - slothflowlabs_duckle_list_components
+      - slothflowlabs_duckle_get_component_schema

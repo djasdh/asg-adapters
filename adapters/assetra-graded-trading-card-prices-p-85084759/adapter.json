@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "assetra-graded-trading-card-prices-p-85084759",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ASSETRA_ACCOUNT_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "24cbe9049f88cf30ce9982705545a5c4d3476d846e2c5912607d06f60f1f68b1",
+    "index.mjs": "847396e9b0836fa54ccf498b6d8411c2af6025ec11a9ad73fca302c46284f227",
+    "gateway.yaml": "24fef7f698650a2058435cfaea8c484a0c53b533acc8d1b79441ac606e6b58b6"
+  }
+}
