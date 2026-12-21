@@ -1,0 +1,18 @@
+{
+  "adapterId": "clearsync-deterministic-csv-normaliz-a8924a55",
+  "revision": "045f796f95c17d24630c844059f41dcd4036e35d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6821,
+      "output": 3458,
+      "reasoning": 14243,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 210537
+}

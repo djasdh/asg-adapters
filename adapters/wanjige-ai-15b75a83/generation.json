@@ -1,0 +1,18 @@
+{
+  "adapterId": "wanjige-ai-15b75a83",
+  "revision": "f3c5f3c650c150b127e93cab07ec6a8e66ad8434",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4595,
+      "output": 1889,
+      "reasoning": 5519,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 98823
+}

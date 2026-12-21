@@ -1,0 +1,41 @@
+search:
+  sources:
+    mapexporter_search_places:
+      type: mcp
+      adapter_only: true
+      tool: search_places
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "google-maps-scraper-mcp@1.0.0"]
+        env:
+          MAPEXPORTER_API_KEY: "env:MAPEXPORTER_API_KEY"
+      timeout_ms: 60000
+    mapexporter_list_reviews:
+      type: mcp
+      adapter_only: true
+      tool: list_reviews
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "google-maps-scraper-mcp@1.0.0"]
+        env:
+          MAPEXPORTER_API_KEY: "env:MAPEXPORTER_API_KEY"
+      timeout_ms: 60000
+    mapexporter_list_photos:
+      type: mcp
+      adapter_only: true
+      tool: list_photos
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "google-maps-scraper-mcp@1.0.0"]
+        env:
+          MAPEXPORTER_API_KEY: "env:MAPEXPORTER_API_KEY"
+      timeout_ms: 60000
+extensions:
+  mapexporter-google-maps-b9a0225c:
+    mcp_sources:
+      - mapexporter_search_places
+      - mapexporter_list_reviews
+      - mapexporter_list_photos

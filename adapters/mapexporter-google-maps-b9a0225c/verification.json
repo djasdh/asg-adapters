@@ -1,0 +1,102 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "mapexporter-google-maps-b9a0225c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MAPEXPORTER_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:mapexporter_list_photos"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:mapexporter_list_reviews"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:mapexporter_search_places"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mapexporter_search_places",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mapexporter_list_reviews",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mapexporter_list_photos",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "mapexporter-google-maps-b9a0225c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mapexporter-google-maps-b9a0225c@map=pizza%20in%20Brooklyn|pg=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mapexporter-google-maps-b9a0225c@place=pizza%20in%20Brooklyn|i=0|pg=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mapexporter-google-maps-b9a0225c@review=pizza%20in%20Brooklyn|i=0|r=0|pg=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mapexporter-google-maps-b9a0225c@image=pizza%20in%20Brooklyn|i=0|r=0|pg=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:mapexporter-google-maps-b9a0225c",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "mapexporter-google-maps-b9a0225c",
+  "reason": "检查失败",
+  "elapsedMs": 737
+}

@@ -1,0 +1,55 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "adios-croatian-news-2f4d3bd4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "adios-croatian-news-2f4d3bd4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "adios-croatian-news-2f4d3bd4@news=latest"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "adios-croatian-news-2f4d3bd4@article=latest"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "adios-croatian-news-2f4d3bd4@place=Zadar",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:adios-croatian-news-2f4d3bd4",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "adios-croatian-news-2f4d3bd4",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 3855
+}

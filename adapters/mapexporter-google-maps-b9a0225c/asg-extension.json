@@ -1,0 +1,149 @@
+{
+  "id": "mapexporter-google-maps-b9a0225c",
+  "name": "MapExporter Google Maps",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:mapexporter-google-maps-b9a0225c",
+      "name": "MapExporter Google Maps 地点搜索",
+      "description": "按关键词检索 Google Maps 地点，返回可继续解析的地点引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "map",
+      "description": "一次 Google Maps 地点检索的结果快照；items 为按结果顺序排列的地点引用。pg 表示向上游收集的结果页数，不是页索引。",
+      "ref_syntax": "mapexporter-google-maps-b9a0225c@map=<URI编码查询>|pg=<1-10>",
+      "examples": [
+        "mapexporter-google-maps-b9a0225c@map=pizza%20in%20Brooklyn|pg=1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "pages": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "partial": {
+            "type": "boolean"
+          },
+          "warnings": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "items": {
+            "type": "array",
+            "description": "地点引用记录；每个 ref 都可通过 place 地址读取。",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": ["ref", "text"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["query", "pages", "items"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "place",
+      "description": "Google Maps 地点。地址中的查询与序号用于通过上游 search_places 重新定位该地点，序号从 0 开始，对应该查询和 pg 页数下的结果顺序。",
+      "ref_syntax": "mapexporter-google-maps-b9a0225c@place=<URI编码查询>|i=<地点序号>|pg=<1-10>",
+      "examples": [
+        "mapexporter-google-maps-b9a0225c@place=pizza%20in%20Brooklyn|i=0|pg=1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "fid": {
+            "type": "string",
+            "description": "Google Maps 地点标识，形如 0x…:0x…"
+          },
+          "place_id": {
+            "type": "string"
+          },
+          "full_address": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "website": {
+            "type": "string"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "average_rating": {
+            "type": "number"
+          },
+          "review_count": {
+            "type": "integer"
+          },
+          "opening_hours": {},
+          "latitude": {
+            "type": "number"
+          },
+          "longitude": {
+            "type": "number"
+          },
+          "google_maps_url": {
+            "type": "string"
+          }
+        },
+        "required": ["name", "fid"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "review",
+      "description": "某个地点的公开评价。地址先通过查询序号定位地点取得 fid，再读取 list_reviews 默认返回的第一页；r 为该页内的评价序号，从 0 开始。",
+      "ref_syntax": "mapexporter-google-maps-b9a0225c@review=<URI编码查询>|i=<地点序号>|r=<评价序号>|pg=<1-10>",
+      "examples": [
+        "mapexporter-google-maps-b9a0225c@review=pizza%20in%20Brooklyn|i=0|r=0|pg=1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "list_reviews 返回的单条评价，字段原样透传；完整字段以实际 tools/list 的 Schema 为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "image",
+      "description": "某个地点的公开照片。地址先通过查询序号定位地点取得 fid，再读取 list_photos 默认返回的照片；r 为该批照片内的序号，从 0 开始。",
+      "ref_syntax": "mapexporter-google-maps-b9a0225c@image=<URI编码查询>|i=<地点序号>|r=<照片序号>|pg=<1-10>",
+      "examples": [
+        "mapexporter-google-maps-b9a0225c@image=pizza%20in%20Brooklyn|i=0|r=0|pg=1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "list_photos 返回的单条照片记录，字段原样透传；完整字段以实际 tools/list 的 Schema 为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

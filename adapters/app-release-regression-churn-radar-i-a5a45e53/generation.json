@@ -1,0 +1,18 @@
+{
+  "adapterId": "app-release-regression-churn-radar-i-a5a45e53",
+  "revision": "4d59f17b2fd721fcbe2939013079905ddfe903cf",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6793,
+      "output": 2840,
+      "reasoning": 4061,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 83934
+}

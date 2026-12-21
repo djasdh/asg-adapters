@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "shawarma-capital-equity-research-754697ef"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "shawarma-capital-equity-research-754697ef"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shawarma-capital-equity-research-754697ef@stock=AAPL",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shawarma-capital-equity-research-754697ef@filing=0000320193-24-000123",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shawarma-capital-equity-research-754697ef@form=AAPL",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shawarma-capital-equity-research-754697ef@subtitle=1",
+      "code": "MCP_UPSTREAM"
+    }
+  ],
+  "adapterId": "shawarma-capital-equity-research-754697ef",
+  "reason": "检查失败",
+  "elapsedMs": 1057
+}

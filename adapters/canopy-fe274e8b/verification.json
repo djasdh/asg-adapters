@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "canopy-fe274e8b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CANOPY_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:canopy_product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:canopy_price",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "canopy-fe274e8b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "canopy-fe274e8b@product=B08N5WRWNW",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "canopy-fe274e8b@price=B08N5WRWNW",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "canopy-fe274e8b",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 933
+}

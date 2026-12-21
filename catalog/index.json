@@ -418,6 +418,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "app-release-regression-churn-radar-i-a5a45e53",
+    "platforms": [
+      "apify",
+      "google",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "tuan10208-prog/app-release-churn-radar-mcp",
+    "url": "https://mcp.apify.com?tools=aurelia-labs/app-release-churn-radar-mcp",
+    "objects": [
+      "store",
+      "release",
+      "review"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -528,6 +545,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "wanjige-ai-15b75a83",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "chenwengui23/wanjige-mcp",
+    "url": "https://qianjige.app.workbuddy.host/mcp?key={api_key}",
+    "objects": [
+      "weather",
+      "tax"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -605,6 +636,23 @@
       "trend"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "youtube-tiktok-creator-email-finder-71fbd533",
+    "platforms": [
+      "apify",
+      "tiktok",
+      "youtube",
+      "instagram",
+      "github"
+    ],
+    "domain": "social",
+    "repo": "ZAKRIAZ/youtube-channel-email-scraper",
+    "url": "https://mcp.apify.com?tools=flash_scraper/creator-leads-scraper",
+    "objects": [
+      "profile"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -827,6 +875,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "ai-picture-editor-261f8bf0",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "qxm1501649328/aipictureeditor-mcp-server",
+    "url": "https://aipictureeditor.net/api/mcp",
+    "objects": [
+      "task"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1028,6 +1089,22 @@
       "news"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "shawarma-capital-equity-research-754697ef",
+    "platforms": [
+      "sec-edgar"
+    ],
+    "domain": "research",
+    "repo": "shawarmacapital/shawarmacapital-net",
+    "url": "https://shawarmacapital.net/mcp",
+    "objects": [
+      "stock",
+      "filing",
+      "form",
+      "subtitle"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -1246,6 +1323,19 @@
     "objects": [
       "crypto"
     ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "sec-edgar-filings-xbrl-financials-8-13566317",
+    "platforms": [
+      "sec-edgar",
+      "apify",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "gyunduz/alba-ai-data-examples",
+    "url": "https://mcp.apify.com?tools=albamediagroup/alba-sec-edgar-radar",
+    "objects": [],
     "status": "untested"
   },
   {
@@ -1482,6 +1572,22 @@
       "transcript",
       "chapters",
       "summary"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "clearsync-deterministic-csv-normaliz-a8924a55",
+    "platforms": [
+      "monday",
+      "shopify",
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "nsangwan/clearsync-importer",
+    "url": "https://clearsync.pistacks.com/mcp",
+    "objects": [
+      "schema",
+      "product"
     ],
     "status": "untested"
   },
@@ -1740,6 +1846,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "adios-croatian-news-2f4d3bd4",
+    "platforms": [],
+    "domain": "news",
+    "repo": "Shame625/adios-mcp",
+    "url": "https://adios.hr/api/mcp",
+    "objects": [
+      "news",
+      "article",
+      "place"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -1904,6 +2023,20 @@
       "catalog"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "canopy-fe274e8b",
+    "platforms": [
+      "amazon"
+    ],
+    "domain": "commerce",
+    "repo": "canopy-api/canopy-api-mcp",
+    "url": "https://mcp.canopyapi.co/mcp",
+    "objects": [
+      "product",
+      "price"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "us-address-27b9bdbc",
@@ -2089,5 +2222,23 @@
     "url": "https://mcp.oceanir.ai",
     "objects": [],
     "status": "untested"
+  },
+  {
+    "adapterId": "mapexporter-google-maps-b9a0225c",
+    "platforms": [
+      "google",
+      "google-maps",
+      "npm"
+    ],
+    "domain": "geo",
+    "repo": "Elvarenti/google-maps-scraper-mcp",
+    "url": "https://mapexporter.app/mcp",
+    "objects": [
+      "map",
+      "place",
+      "review",
+      "image"
+    ],
+    "status": "failed"
   }
 ]

@@ -1,0 +1,18 @@
+{
+  "adapterId": "mapexporter-google-maps-b9a0225c",
+  "revision": "713865bccdb9d166dbf994387e4e14cfdca5766e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3948,
+      "output": 5702,
+      "reasoning": 17390,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 260193
+}

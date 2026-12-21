@@ -1,0 +1,18 @@
+{
+  "adapterId": "ai-picture-editor-261f8bf0",
+  "revision": "6ec30f68261e0273b4b94b8dc75d0c600840680f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3825,
+      "output": 1749,
+      "reasoning": 4739,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 80616
+}

@@ -1,0 +1,25 @@
+search:
+  sources:
+    clearsync_get_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_profile
+      transport:
+        type: http
+        url: "https://clearsync.pistacks.com/mcp"
+        headers:
+          X-Workspace-Id: "env:CLEARSYNC_WORKSPACE_ID"
+      timeout_ms: 30000
+    clearsync_get_snapshot:
+      type: mcp
+      adapter_only: true
+      tool: get_snapshot
+      transport:
+        type: http
+        url: "https://clearsync.pistacks.com/mcp"
+        headers:
+          X-Workspace-Id: "env:CLEARSYNC_WORKSPACE_ID"
+      timeout_ms: 30000
+extensions:
+  clearsync-deterministic-csv-normaliz-a8924a55:
+    mcp_sources: [clearsync_get_profile, clearsync_get_snapshot]

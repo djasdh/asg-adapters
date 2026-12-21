@@ -1,0 +1,41 @@
+search:
+  sources:
+    adios_croatian_news_latest:
+      type: mcp
+      adapter_only: true
+      tool: get_latest_news
+      transport:
+        type: http
+        url: "https://adios.hr/api/mcp"
+      timeout_ms: 30000
+    adios_croatian_news_article:
+      type: mcp
+      adapter_only: true
+      tool: get_article
+      transport:
+        type: http
+        url: "https://adios.hr/api/mcp"
+      timeout_ms: 30000
+    adios_croatian_news_search:
+      type: mcp
+      adapter_only: true
+      tool: search_news
+      transport:
+        type: http
+        url: "https://adios.hr/api/mcp"
+      timeout_ms: 30000
+    adios_croatian_news_place:
+      type: mcp
+      adapter_only: true
+      tool: resolve_place
+      transport:
+        type: http
+        url: "https://adios.hr/api/mcp"
+      timeout_ms: 30000
+extensions:
+  adios-croatian-news-2f4d3bd4:
+    mcp_sources:
+      - adios_croatian_news_latest
+      - adios_croatian_news_article
+      - adios_croatian_news_search
+      - adios_croatian_news_place

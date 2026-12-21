@@ -1,0 +1,50 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ai-picture-editor-261f8bf0"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:AIPICTUREEDITOR_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ai_picture_editor_get_task_status"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ai-picture-editor-261f8bf0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ai-picture-editor-261f8bf0@task=abc123",
+      "code": "OBJECT_RESOLVE_FAILED"
+    }
+  ],
+  "adapterId": "ai-picture-editor-261f8bf0",
+  "reason": "检查失败",
+  "elapsedMs": 594
+}

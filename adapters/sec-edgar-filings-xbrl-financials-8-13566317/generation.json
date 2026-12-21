@@ -1,0 +1,18 @@
+{
+  "adapterId": "sec-edgar-filings-xbrl-financials-8-13566317",
+  "revision": "de9741aae44caa9aaf763a2d295dd7f7bc30f038",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3791,
+      "output": 954,
+      "reasoning": 3577,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 64759
+}

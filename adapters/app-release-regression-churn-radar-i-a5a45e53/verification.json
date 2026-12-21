@@ -1,0 +1,69 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "app-release-regression-churn-radar-i-a5a45e53"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:app_release_churn_radar_metadata",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:app_release_churn_radar_extract",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "app-release-regression-churn-radar-i-a5a45e53"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "app-release-regression-churn-radar-i-a5a45e53@store=ios:324684580",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "app-release-regression-churn-radar-i-a5a45e53@release=ios:324684580",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "app-release-regression-churn-radar-i-a5a45e53@review=ios:324684580",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "app-release-regression-churn-radar-i-a5a45e53",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 736
+}

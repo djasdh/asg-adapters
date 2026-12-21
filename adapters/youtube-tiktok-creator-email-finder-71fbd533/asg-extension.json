@@ -1,0 +1,38 @@
+{
+  "id": "youtube-tiktok-creator-email-finder-71fbd533",
+  "name": "YouTube & TikTok 创作者邮箱查找",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "创作者资料行：频道 handle、公开邮箱及 MX 校验状态、粉丝数、邮箱来源、线索评分等。邮箱与粉丝数属于该行的字段，上游没有按邮箱或粉丝列表单独寻址的接口。",
+      "ref_syntax": "youtube-tiktok-creator-email-finder-71fbd533@profile=<频道handle>",
+      "examples": [
+        "youtube-tiktok-creator-email-finder-71fbd533@profile=LinusTechTips"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Apify actor flash_scraper/creator-leads-scraper 返回的单个创作者行，字段随上游输出保留。",
+        "properties": {
+          "handle": { "type": "string", "description": "频道 handle，通常不带 @。" },
+          "email": { "type": ["string", "null"], "description": "创作者公开的业务邮箱，未公开时可能为空。" },
+          "email_status": { "type": "string", "description": "邮箱校验状态，例如 deliverable。" },
+          "followers": { "type": "number", "description": "粉丝数。" },
+          "email_source": { "type": "string", "description": "邮箱来源。" },
+          "matched_keyword": { "type": "string", "description": "关键词搜索时命中该行的关键词。" }
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:youtube-tiktok-creator-email-finder-71fbd533",
+      "name": "YouTube & TikTok 创作者邮箱查找",
+      "description": "按关键词搜索创作者，返回单个创作者资料引用与摘要（handle、公开邮箱及状态、粉丝数）。需要 Apify API token，按 actor 用量计费。"
+    }
+  ]
+}
