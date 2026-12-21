@@ -1,0 +1,18 @@
+{
+  "adapterId": "com-stackscan-d1616921",
+  "revision": "9aa5e2c872a03c336fccb5eea40ac862d9a688d4",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5287,
+      "output": 2365,
+      "reasoning": 4717,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 84075
+}

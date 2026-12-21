@@ -1,0 +1,32 @@
+search:
+  sources:
+    wwai_bio_microscope_search:
+      type: mcp
+      adapter_only: true
+      tool: search_microscope_slides
+      transport:
+        type: http
+        url: "https://mcp.wwaibio.com/mcp"
+      timeout_ms: 30000
+    wwai_bio_microscope_inspect:
+      type: mcp
+      adapter_only: true
+      tool: inspect_microscope_slide
+      transport:
+        type: http
+        url: "https://mcp.wwaibio.com/mcp"
+      timeout_ms: 30000
+    wwai_bio_microscope_guide:
+      type: mcp
+      adapter_only: true
+      tool: get_biology_observation_guide
+      transport:
+        type: http
+        url: "https://mcp.wwaibio.com/mcp"
+      timeout_ms: 30000
+extensions:
+  wwai-bio-microscope-5eb07791:
+    mcp_sources:
+      - wwai_bio_microscope_search
+      - wwai_bio_microscope_inspect
+      - wwai_bio_microscope_guide

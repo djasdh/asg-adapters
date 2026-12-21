@@ -1,0 +1,32 @@
+search:
+  sources:
+    louvain_a73a82eb_search_sources:
+      type: mcp
+      adapter_only: true
+      tool: louvain_search_sources
+      transport:
+        type: http
+        url: https://louvain.ai/api/mcp
+      timeout_ms: 30000
+    louvain_a73a82eb_read_source:
+      type: mcp
+      adapter_only: true
+      tool: louvain_read_source
+      transport:
+        type: http
+        url: https://louvain.ai/api/mcp
+      timeout_ms: 30000
+    louvain_a73a82eb_entity:
+      type: mcp
+      adapter_only: true
+      tool: louvain_entity
+      transport:
+        type: http
+        url: https://louvain.ai/api/mcp
+      timeout_ms: 30000
+extensions:
+  louvain-a73a82eb:
+    mcp_sources:
+      - louvain_a73a82eb_search_sources
+      - louvain_a73a82eb_read_source
+      - louvain_a73a82eb_entity

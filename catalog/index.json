@@ -1801,6 +1801,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "louvain-a73a82eb",
+    "platforms": [],
+    "domain": "social",
+    "repo": "louvain-ai/louvain-mcp",
+    "url": "https://louvain.ai/api/mcp",
+    "objects": [
+      "document",
+      "chat",
+      "email",
+      "company"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -2436,6 +2450,17 @@
       "credit_balance"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "idea-grasp-aa6daa7c",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "ideagrasp/idea-grasp-marketplace",
+    "url": "https://app.ideagrasp.io/mcp",
+    "objects": [],
+    "status": "untested"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -6109,6 +6134,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "com-stackscan-d1616921",
+    "platforms": [
+      "who"
+    ],
+    "domain": "public",
+    "repo": "stackscan/stackscan-mcp",
+    "url": "https://mcp.stackscan.com/mcp",
+    "objects": [
+      "company",
+      "techstack"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6161,6 +6200,47 @@
     "url": "https://mcp.icos-cp.eu/mcp",
     "objects": [
       "carbon"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "berthtime-cfe1e58e",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "berthtime/berthtime-mcp",
+    "url": "https://berthtime.com/api/v1/mcp",
+    "objects": [
+      "shipment",
+      "shipments"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "tmdb-6dd07c34",
+    "platforms": [
+      "tmdb",
+      "imdb",
+      "omdb",
+      "rottentomatoes",
+      "github"
+    ],
+    "domain": "entertainment",
+    "repo": "Grinv/tmdb-mcp",
+    "objects": [
+      "movie"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "wwai-bio-microscope-5eb07791",
+    "platforms": [],
+    "domain": "other",
+    "repo": "stellarx-global/wwai-bio-microscope",
+    "url": "https://mcp.wwaibio.com/mcp",
+    "objects": [
+      "slide",
+      "observation",
+      "slides"
     ],
     "status": "failed"
   }

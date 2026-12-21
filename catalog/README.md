@@ -1,4 +1,4 @@
-# 已生成 425 个适配器
+# 已生成 431 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -126,6 +126,7 @@
 - [openany-dd813204](../adapters/openany-dd813204/) · social · failed · api、model、overview
 - [renderdeck-7467365d](../adapters/renderdeck-7467365d/) · social · untested · collection、theme
 - [weir-x-twitter-data-2b8d679a](../adapters/weir-x-twitter-data-2b8d679a/) · social · untested · post、profile、thread、api
+- [louvain-a73a82eb](../adapters/louvain-a73a82eb/) · social · failed · document、chat、email、company
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -170,6 +171,7 @@
 - [vietcodex-unified-credit-gateway-582a4e0a](../adapters/vietcodex-unified-credit-gateway-582a4e0a/) · multimedia · failed · api、audio、video、pdf
 - [stock-image-0ac51117](../adapters/stock-image-0ac51117/) · multimedia · failed · stock、image
 - [vox-by-leefast-68576a3c](../adapters/vox-by-leefast-68576a3c/) · multimedia · failed · locale_catalog、credit_balance
+- [idea-grasp-aa6daa7c](../adapters/idea-grasp-aa6daa7c/) · multimedia · untested · 
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -421,7 +423,11 @@
 - [corpus-us-law-search-down-to-the-cit-b7ab47f7](../adapters/corpus-us-law-search-down-to-the-cit-b7ab47f7/) · public · failed · law
 - [gidocs-vietnamese-law-da04f5f8](../adapters/gidocs-vietnamese-law-da04f5f8/) · public · failed · document、article
 - [docforge-ai-agent-suite-apify-0acb1589](../adapters/docforge-ai-agent-suite-apify-0acb1589/) · public · untested · filing、rss-feed、table
+- [com-stackscan-d1616921](../adapters/com-stackscan-d1616921/) · public · untested · company、techstack
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
 - [icos-carbon-and-greenhouse-gas-obser-98cb44e8](../adapters/icos-carbon-and-greenhouse-gas-obser-98cb44e8/) · environment · failed · carbon
+- [berthtime-cfe1e58e](../adapters/berthtime-cfe1e58e/) · environment · untested · shipment、shipments
+- [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
+- [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides

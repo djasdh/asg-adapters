@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "wwai-bio-microscope-5eb07791"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "wwai-bio-microscope-5eb07791"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "wwai-bio-microscope-5eb07791@slide=onion-epidermis",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "wwai-bio-microscope-5eb07791@observation=onion-epidermis",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "wwai-bio-microscope-5eb07791@slides=MS-LS1-2",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:wwai-bio-microscope-5eb07791",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "wwai-bio-microscope-5eb07791",
+  "reason": "检查失败",
+  "elapsedMs": 587
+}

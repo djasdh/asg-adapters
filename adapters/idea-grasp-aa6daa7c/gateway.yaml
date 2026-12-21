@@ -1,0 +1,15 @@
+search:
+  sources:
+    idea_grasp_search_assets:
+      type: mcp
+      adapter_only: true
+      tool: search_assets
+      transport:
+        type: http
+        url: "https://app.ideagrasp.io/mcp"
+        headers:
+          Authorization: "env:IDEA_GRASP_ACCESS_TOKEN"
+      timeout_ms: 30000
+extensions:
+  idea_grasp_aa6daa7c:
+    mcp_sources: [idea_grasp_search_assets]
