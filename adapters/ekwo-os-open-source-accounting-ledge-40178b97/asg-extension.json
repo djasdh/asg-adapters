@@ -1,0 +1,42 @@
+{
+  "id": "ekwo-os-open-source-accounting-ledge-40178b97",
+  "name": "Ekwo OS 账簿与当前用户",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:ekwo-books",
+      "name": "Ekwo OS 账簿",
+      "description": "按名称、国家、币种或角色检索当前凭据可见的 Ekwo OS 公司账簿，返回可读取的账簿引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "book",
+      "description": "Akwo OS 中的一套公司账簿，对应公司 ID；读取公司设置、会计年度、锁定日期、日记账和角色科目等账簿配置。",
+      "ref_syntax": "ekwo-os-open-source-accounting-ledge-40178b97@book=<company_uuid>",
+      "examples": [
+        "ekwo-os-open-source-accounting-ledge-40178b97@book=00000000-0000-0000-0000-000000000000"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_company 返回的公司账簿设置对象，字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "user",
+      "description": "当前 Ekwo OS 连接所代表的用户或执行身份，由 status 工具读取。",
+      "ref_syntax": "ekwo-os-open-source-accounting-ledge-40178b97@user=self",
+      "examples": [
+        "ekwo-os-open-source-accounting-ledge-40178b97@user=self"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "status 返回的当前身份信息对象，字段以上游实际响应为准。"
+      }
+    }
+  ]
+}

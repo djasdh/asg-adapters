@@ -1,4 +1,4 @@
-# 已生成 482 个适配器
+# 已生成 492 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -83,6 +83,7 @@
 - [chinamedvisit-china-tier-3a-hospital-a3ec27d6](../adapters/chinamedvisit-china-tier-3a-hospital-a3ec27d6/) · chinese · failed · price
 - [chinapulse-bilingual-china-tech-fina-d238acb0](../adapters/chinapulse-bilingual-china-tech-fina-d238acb0/) · chinese · untested · news、trend
 - [chiostro-legal-ai-7ad9a066](../adapters/chiostro-legal-ai-7ad9a066/) · research · untested · answer、citation
+- [chris-pereira-china-business-expert-252c5a18](../adapters/chris-pereira-china-business-expert-252c5a18/) · chinese · failed · profile、quote、coverage
 - [ci-treasure-hunt-6050c09f](../adapters/ci-treasure-hunt-6050c09f/) · other · untested · event、venue、contact
 - [citation-dialogue-fbb5b7db](../adapters/citation-dialogue-fbb5b7db/) · research · failed · citation
 - [citepulse-3ddd325e](../adapters/citepulse-3ddd325e/) · research · untested · citation、paper
@@ -98,6 +99,7 @@
 - [colddata-5f9bd5af](../adapters/colddata-5f9bd5af/) · data · untested · dataset、collection
 - [com-bykaranteli-44cf0671](../adapters/com-bykaranteli-44cf0671/) · finance · untested · crypto
 - [com-mambabuilt-google-flights-fares-ef4c6fb5](../adapters/com-mambabuilt-google-flights-fares-ef4c6fb5/) · web · untested · route、flight
+- [com-pontofato-pontofato-00f654dc](../adapters/com-pontofato-pontofato-00f654dc/) · geo · failed · address、company、location
 - [com-prominara-prominara-f42a3c30](../adapters/com-prominara-prominara-f42a3c30/) · geo · failed · site、site-list
 - [com-repuso-monitoring-18516c7f](../adapters/com-repuso-monitoring-18516c7f/) · web · untested · api、review
 - [com-stackscan-d1616921](../adapters/com-stackscan-d1616921/) · public · untested · company、techstack
@@ -138,6 +140,7 @@
 - [echoteka-audio-mastering-for-ai-song-aae4a0e4](../adapters/echoteka-audio-mastering-for-ai-song-aae4a0e4/) · multimedia · failed · service、limits、presets
 - [ecomdrive-afede7a8](../adapters/ecomdrive-afede7a8/) · commerce · untested · store、order、inventory
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
+- [ekwo-os-open-source-accounting-ledge-40178b97](../adapters/ekwo-os-open-source-accounting-ledge-40178b97/) · developer · untested · book、user
 - [elsinore-us-tiktok-shop-competitor-p-64c5d8db](../adapters/elsinore-us-tiktok-shop-competitor-p-64c5d8db/) · commerce · failed · alert、price、product
 - [em-mi-dos-itcmd-e-custas-brasil-7f4c2608](../adapters/em-mi-dos-itcmd-e-custas-brasil-7f4c2608/) · public · untested · answer、law、article
 - [emetzor-eu-compliance-domain-checks-5cb135ed](../adapters/emetzor-eu-compliance-domain-checks-5cb135ed/) · web · untested · email、feed、screenshot
@@ -279,6 +282,7 @@
 - [multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49](../adapters/multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49/) · chinese · untested · ziwei_chart、daliuren_chart
 - [mumo-729115e0](../adapters/mumo-729115e0/) · social · untested · chat、model
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
+- [needle-fe9d0660](../adapters/needle-fe9d0660/) · news · untested · news、product
 - [nestdaddy-6c7abf97](../adapters/nestdaddy-6c7abf97/) · news · untested · article、news、paper
 - [news-by-agents-114a4eaa](../adapters/news-by-agents-114a4eaa/) · news · failed · edition
 - [news-feed-count-82de92f2](../adapters/news-feed-count-82de92f2/) · news · passed · feed
@@ -314,6 +318,7 @@
 - [paw-pulse-81996d52](../adapters/paw-pulse-81996d52/) · finance · failed · monitor
 - [pdf-generator-eeb9815d](../adapters/pdf-generator-eeb9815d/) · other · untested · api、template
 - [penny-records-real-estate-constructi-8ce3a72f](../adapters/penny-records-real-estate-constructi-8ce3a72f/) · geo · untested · place
+- [picsha-ai-1ab3b17c](../adapters/picsha-ai-1ab3b17c/) · multimedia · untested · image、video、document、collection
 - [pinglane-b4ad72de](../adapters/pinglane-b4ad72de/) · commerce · untested · notification、reminder、store
 - [pinheat-33a8ca00](../adapters/pinheat-33a8ca00/) · geo · failed · map
 - [pixverse-v7-beatapi-681a30b6](../adapters/pixverse-v7-beatapi-681a30b6/) · multimedia · untested · model
@@ -330,10 +335,12 @@
 - [portofoliu-1491d36b](../adapters/portofoliu-1491d36b/) · research · untested · alert、note、price
 - [portugal-public-data-7a08edbd](../adapters/portugal-public-data-7a08edbd/) · data · untested · contract、transit、weather
 - [positionguard-d8c76076](../adapters/positionguard-d8c76076/) · public · untested · group、location
+- [post0-aac52226](../adapters/post0-aac52226/) · social · untested · post、post-list、media-list、image、video
 - [primitive-paper-ddd2197f](../adapters/primitive-paper-ddd2197f/) · research · failed · paper、document、form、slide
 - [printful-a238cd3b](../adapters/printful-a238cd3b/) · commerce · untested · product、order、store
 - [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
 - [promptdata-ec820bce](../adapters/promptdata-ec820bce/) · other · untested · answer、citation
+- [proweblook-bf2b13fa](../adapters/proweblook-bf2b13fa/) · web · untested · email、search-result
 - [publicrows-web-3275c17a](../adapters/publicrows-web-3275c17a/) · web · untested · search-result、pdf、contact、map
 - [quanta1810-web-audit-lazada-6333f9ed](../adapters/quanta1810-web-audit-lazada-6333f9ed/) · web · untested · email
 - [quoteplum-295a2d4d](../adapters/quoteplum-295a2d4d/) · public · untested · agency、price
@@ -374,8 +381,10 @@
 - [shiptrail-5cb13ba1](../adapters/shiptrail-5cb13ba1/) · geo · partial · place、shipment、trend
 - [shj1995-creatorflow-194a7347](../adapters/shj1995-creatorflow-194a7347/) · chinese · untested · video、channel、workflow、user
 - [shooster-holdings-9ee380f3](../adapters/shooster-holdings-9ee380f3/) · research · failed · portfolio
+- [shopsbuilder-ai-store-builder-16bc03e6](../adapters/shopsbuilder-ai-store-builder-16bc03e6/) · commerce · failed · store、product、order、inventory
 - [shufa-9002c31e](../adapters/shufa-9002c31e/) · chinese · untested · word、character、dictionary、topic、exam
 - [sig-ai-ocean-407c8143](../adapters/sig-ai-ocean-407c8143/) · environment · untested · dataset、model
+- [signal-brief-43f6651e](../adapters/signal-brief-43f6651e/) · finance · failed · news、stock、price
 - [simafri-6d835f7d](../adapters/simafri-6d835f7d/) · productivity · untested · user、email、domain
 - [sinoev-china-ev-vin-battery-soh-707bfe10](../adapters/sinoev-china-ev-vin-battery-soh-707bfe10/) · chinese · untested · plans、vin_check
 - [skalp-8c4b9f3c](../adapters/skalp-8c4b9f3c/) · commerce · untested · coupon、order、product、store
@@ -393,6 +402,7 @@
 - [strictscore-71177fa7](../adapters/strictscore-71177fa7/) · finance · untested · coin、pillar、scenario、quantum、market、news
 - [structmint-automation-fonts-sitemap-cae3cf35](../adapters/structmint-automation-fonts-sitemap-cae3cf35/) · multimedia · untested · workflow
 - [substack-newsletter-archive-posts-rs-6ec8084f](../adapters/substack-newsletter-archive-posts-rs-6ec8084f/) · web · untested · newsletter、post、metric、rss-feed
+- [sugra-eaa8707c](../adapters/sugra-eaa8707c/) · research · untested · api、macro-data
 - [sunra-8fa324e3](../adapters/sunra-8fa324e3/) · multimedia · untested · model、catalogue、project、account、balance
 - [superbay-5d308aab](../adapters/superbay-5d308aab/) · other · untested · answer、chat、group
 - [supercraft-game-f5e64465](../adapters/supercraft-game-f5e64465/) · entertainment · untested · game

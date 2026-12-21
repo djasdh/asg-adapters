@@ -1,0 +1,29 @@
+search:
+  sources:
+    chris_pereira_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_profile
+      transport:
+        type: http
+        url: "https://www.impact5r.com/agents/mcp"
+      timeout_ms: 30000
+    chris_pereira_quotes:
+      type: mcp
+      adapter_only: true
+      tool: search_quotes
+      transport:
+        type: http
+        url: "https://www.impact5r.com/agents/mcp"
+      timeout_ms: 30000
+    chris_pereira_coverage:
+      type: mcp
+      adapter_only: true
+      tool: search_coverage
+      transport:
+        type: http
+        url: "https://www.impact5r.com/agents/mcp"
+      timeout_ms: 30000
+extensions:
+  chris-pereira-china-business-expert-252c5a18:
+    mcp_sources: [chris_pereira_profile, chris_pereira_quotes, chris_pereira_coverage]

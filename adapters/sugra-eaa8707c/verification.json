@@ -1,0 +1,82 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "sugra-eaa8707c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SUGRA_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sugra_search_endpoints",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sugra_describe_endpoint",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sugra_call_endpoint",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "sugra-eaa8707c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "sugra-eaa8707c@api=macro_country_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "sugra-eaa8707c@macro-data=macro_country_profile?country=US",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:sugra-eaa8707c"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:sugra-eaa8707c",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "sugra-eaa8707c",
+  "version": "0.1.0",
+  "packageSha256": "4053f6033954c1857b6f40059467995bfe61372103ae06d5ac40cdc7d3eb8cf8",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 634
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "ekwo-os-open-source-accounting-ledge-40178b97",
+  "revision": "44f2c1263558c3a971db4a70a8389bbeea77b3c0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 49148,
+      "output": 4135,
+      "reasoning": 5530,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 61713
+}

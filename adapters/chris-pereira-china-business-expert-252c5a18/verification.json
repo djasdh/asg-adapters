@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "chris-pereira-china-business-expert-252c5a18"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "chris-pereira-china-business-expert-252c5a18"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "chris-pereira-china-business-expert-252c5a18@profile=chris-pereira",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "chris-pereira-china-business-expert-252c5a18@quote=trust:0",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "chris-pereira-china-business-expert-252c5a18@coverage=tariffs:0",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:chris-pereira-china-business-expert-252c5a18"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:chris-pereira-china-business-expert-252c5a18",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "chris-pereira-china-business-expert-252c5a18",
+  "version": "0.1.0",
+  "packageSha256": "b56b02874c04a0a0d42d48df93663a2542fa39683d3b5f64c6efac2032c8d3d4",
+  "reason": "检查失败",
+  "elapsedMs": 896
+}

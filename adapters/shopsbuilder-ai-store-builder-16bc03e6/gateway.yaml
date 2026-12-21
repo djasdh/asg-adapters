@@ -1,0 +1,50 @@
+search:
+  sources:
+    shopsbuilder_list_stores:
+      type: mcp
+      adapter_only: true
+      tool: list_stores
+      transport:
+        type: http
+        url: https://mcp.shopsbuilder.app/mcp
+      timeout_ms: 30000
+    shopsbuilder_current_store:
+      type: mcp
+      adapter_only: true
+      tool: current_store
+      transport:
+        type: http
+        url: https://mcp.shopsbuilder.app/mcp
+      timeout_ms: 30000
+    shopsbuilder_products:
+      type: mcp
+      adapter_only: true
+      tool: products
+      transport:
+        type: http
+        url: https://mcp.shopsbuilder.app/mcp
+      timeout_ms: 30000
+    shopsbuilder_orders:
+      type: mcp
+      adapter_only: true
+      tool: orders
+      transport:
+        type: http
+        url: https://mcp.shopsbuilder.app/mcp
+      timeout_ms: 30000
+    shopsbuilder_restock_assessment:
+      type: mcp
+      adapter_only: true
+      tool: restock_assessment
+      transport:
+        type: http
+        url: https://mcp.shopsbuilder.app/mcp
+      timeout_ms: 30000
+extensions:
+  shopsbuilder-ai-store-builder-16bc03e6:
+    mcp_sources:
+      - shopsbuilder_list_stores
+      - shopsbuilder_current_store
+      - shopsbuilder_products
+      - shopsbuilder_orders
+      - shopsbuilder_restock_assessment

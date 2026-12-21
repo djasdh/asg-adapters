@@ -1,0 +1,18 @@
+{
+  "adapterId": "chris-pereira-china-business-expert-252c5a18",
+  "revision": "19d8d6d70484993ae9675d43ecec649c2ff60a11",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 9314,
+      "output": 4113,
+      "reasoning": 12316,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 75902
+}

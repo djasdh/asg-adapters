@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "proweblook-bf2b13fa",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "PROWEBLOOK_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "601244e81debd62e8f445e6f091bbc9f15e06508cf4667a3e32b87da1617f6e5",
+    "index.mjs": "f5eb84a5ed16126fe458bfc75b77727cf030cf465da82fcb4c90f5d5a8c699f6",
+    "gateway.yaml": "1d74a1b96ca4d1038fc1cbc1724ab1e589f50eb14370dfd0844ad8511d973d5c"
+  }
+}

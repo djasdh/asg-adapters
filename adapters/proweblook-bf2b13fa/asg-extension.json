@@ -1,0 +1,67 @@
+{
+  "id": "proweblook-bf2b13fa",
+  "name": "ProWebLook 邮箱验证与 Google 搜索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "email",
+      "description": "单个邮箱地址的实时验证结果，包括语法、域名、MX、SMTP、一次性邮箱和 catch-all 等上游返回的验证信息。",
+      "ref_syntax": "proweblook-bf2b13fa@email=<邮箱地址>",
+      "examples": [
+        "proweblook-bf2b13fa@email=test@example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "ProWebLook verify_email 工具返回的结构化验证结果。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "search-result",
+      "description": "一次 Google SERP 查询返回的指定序号的单条搜索结果。引用中的序号从 1 开始；读取时会重新执行同一查询并按序号定位。",
+      "ref_syntax": "proweblook-bf2b13fa@search-result=<URL编码的查询>:<从1开始的结果序号>",
+      "examples": [
+        "proweblook-bf2b13fa@search-result=proweblook:1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "指定查询和序号对应的单条 SERP 结果。",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "解码后的 Google 查询词。"
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "结果在本次上游返回列表中的序号，从 1 开始。"
+          },
+          "result": {
+            "description": "上游返回的单条结构化 SERP 结果原始对象。"
+          }
+        },
+        "required": [
+          "query",
+          "position",
+          "result"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:proweblook-bf2b13fa",
+      "name": "ProWebLook Google SERP",
+      "description": "通过 ProWebLook google_serp 工具执行实时 Google 搜索，返回可继续读取的 search-result 候选引用。"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "post0-aac52226"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:POST0_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:post0_aac52226_posts_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:post0_aac52226_media_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "post0-aac52226"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "post0-aac52226@post=1:0",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "post0-aac52226@post-list=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "post0-aac52226@media-list=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "post0-aac52226@image=1:0",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "post0-aac52226@video=1:0",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "post0-aac52226",
+  "version": "0.1.0",
+  "packageSha256": "9da5744082057f4112da73c9cb82055682a0d260c78214080d3c0d2f176026b8",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1283
+}

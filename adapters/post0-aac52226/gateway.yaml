@@ -1,0 +1,27 @@
+search:
+  sources:
+    post0_aac52226_posts_list:
+      type: mcp
+      adapter_only: true
+      tool: posts-list
+      transport:
+        type: http
+        url: "https://post0.ai/api/mcp-oauth-dynamic"
+        headers:
+          Authorization: "env:POST0_AUTHORIZATION"
+      timeout_ms: 30000
+    post0_aac52226_media_list:
+      type: mcp
+      adapter_only: true
+      tool: media-list
+      transport:
+        type: http
+        url: "https://post0.ai/api/mcp-oauth-dynamic"
+        headers:
+          Authorization: "env:POST0_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  post0-aac52226:
+    mcp_sources:
+      - post0_aac52226_posts_list
+      - post0_aac52226_media_list

@@ -1,0 +1,27 @@
+search:
+  sources:
+    proweblook_verify_email:
+      type: mcp
+      adapter_only: true
+      tool: verify_email
+      transport:
+        type: http
+        url: "https://mcp.proweblook.com/mcp"
+        headers:
+          X-API-KEY: "env:PROWEBLOOK_API_KEY"
+      timeout_ms: 30000
+    proweblook_google_serp:
+      type: mcp
+      adapter_only: true
+      tool: google_serp
+      transport:
+        type: http
+        url: "https://mcp.proweblook.com/mcp"
+        headers:
+          X-API-KEY: "env:PROWEBLOOK_API_KEY"
+      timeout_ms: 30000
+extensions:
+  proweblook-bf2b13fa:
+    mcp_sources:
+      - proweblook_verify_email
+      - proweblook_google_serp

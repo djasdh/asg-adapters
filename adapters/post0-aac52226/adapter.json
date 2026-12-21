@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "post0-aac52226",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "POST0_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "5bea1d5c14285e62b3c227b58977639722af3e58b0063369f601a31770616636",
+    "index.mjs": "3aeff31367c5d397a6fd0b2cb16082ffd3a24718887658cd140f5eea424cde87",
+    "gateway.yaml": "16b606dd6fb9bf66013c7fddf390b757ec0c99e6dc9eab49575a238a186664c4"
+  }
+}

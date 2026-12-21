@@ -1,0 +1,115 @@
+{
+  "id": "needle-fe9d0660",
+  "name": "Needle 线索与品牌",
+  "description": "读取 Needle 账号中按条件筛选的社区线索页，以及账号跟踪的品牌列表或指定品牌。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "一页 Needle 线索，即 Hacker News、论坛和社区中与账号跟踪品牌相关的帖子或评论摘要。通过 since、limit 和可选筛选条件定位；每条线索直接内嵌在 data.leads 中。",
+      "ref_syntax": "needle-fe9d0660@news=since=<24h|7d|30d>&limit=<1-50>[&tier=all|hot_lead|worth_engaging][&status=all|replied][&intent_type=pain|question|switching][&platform=<network>]",
+      "examples": [
+        "needle-fe9d0660@news=since=24h&limit=30&tier=all&status=all",
+        "needle-fe9d0660@news=since=7d&limit=50&intent_type=pain",
+        "needle-fe9d0660@news=since=7d&limit=50&intent_type=question"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["view", "query", "leads", "returned"],
+        "properties": {
+          "view": {
+            "const": "leads"
+          },
+          "query": {
+            "type": "object",
+            "required": ["since", "limit"],
+            "additionalProperties": false,
+            "properties": {
+              "since": {
+                "type": "string",
+                "enum": ["24h", "7d", "30d"]
+              },
+              "limit": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 50
+              },
+              "tier": {
+                "type": "string",
+                "enum": ["all", "hot_lead", "worth_engaging"]
+              },
+              "status": {
+                "type": "string",
+                "enum": ["all", "replied"]
+              },
+              "intent_type": {
+                "type": "string",
+                "enum": ["pain", "question", "switching"]
+              },
+              "platform": {
+                "type": "string"
+              }
+            }
+          },
+          "leads": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "returned": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    {
+      "type": "product",
+      "description": "Needle 账号跟踪的品牌或产品。product=all 返回内嵌品牌列表；product=brand_id=<brand_id> 通过品牌 ID 精确返回一个品牌，不取首项。",
+      "ref_syntax": "needle-fe9d0660@product=all 或 needle-fe9d0660@product=brand_id=<brand_id>",
+      "examples": [
+        "needle-fe9d0660@product=all"
+      ],
+      "schema": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": ["view", "brands", "returned"],
+            "properties": {
+              "view": {
+                "const": "catalog"
+              },
+              "brands": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              },
+              "returned": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          },
+          {
+            "type": "object",
+            "required": ["view", "brand"],
+            "properties": {
+              "view": {
+                "const": "product"
+              },
+              "brand": {
+                "type": "object"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

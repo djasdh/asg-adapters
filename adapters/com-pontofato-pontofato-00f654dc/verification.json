@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "com-pontofato-pontofato-00f654dc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "com-pontofato-pontofato-00f654dc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-pontofato-pontofato-00f654dc@address=70040010",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-pontofato-pontofato-00f654dc@company=70040010",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-pontofato-pontofato-00f654dc@location=cep:70040010;radius=1000",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:pontofato"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:pontofato",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "com-pontofato-pontofato-00f654dc",
+  "version": "0.1.0",
+  "packageSha256": "e0b0764a4762462da79ffb7303dcf1ae0968a5a6159fc4b7ed315293c39657ad",
+  "reason": "检查失败",
+  "elapsedMs": 608
+}

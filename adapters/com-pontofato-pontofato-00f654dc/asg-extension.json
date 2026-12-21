@@ -1,0 +1,75 @@
+{
+  "id": "com-pontofato-pontofato-00f654dc",
+  "name": "PontoFato 巴西地址与周边公司",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:pontofato",
+      "name": "PontoFato 街道搜索",
+      "description": "按巴西街道名称搜索候选地址，也可直接输入 8 位 CEP 返回地址候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "address",
+      "description": "巴西 CEP 地址查询结果，包含摘要、地址点及可用的普查区上下文。带 ;view=unidades 的地址返回该 CEP 的门牌与单元明细页。",
+      "ref_syntax": "com-pontofato-pontofato-00f654dc@address=<8位CEP>[;view=unidades]",
+      "examples": [
+        "com-pontofato-pontofato-00f654dc@address=70040010"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 cep 工具返回的地址对象；units 视图返回 view、cep、payload。"
+      }
+    },
+    {
+      "type": "company",
+      "description": "指定 CEP 的公司登记页。公司行内嵌在 data 中，上游未提供按 CNPJ 单独读取的工具，因此公司行不是独立地址。",
+      "ref_syntax": "com-pontofato-pontofato-00f654dc@company=<8位CEP>",
+      "examples": [
+        "com-pontofato-pontofato-00f654dc@company=70040010"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 empresas 工具返回的公司页对象，包含首屏公司记录和来源元数据。"
+      }
+    },
+    {
+      "type": "location",
+      "description": "以某个 CEP 的中心点为圆心、指定半径（米，最大 2000）内的 CEP 集合。data.items 的每一项是指向 address 的引用记录。",
+      "ref_syntax": "com-pontofato-pontofato-00f654dc@location=cep:<8位CEP>;radius=<米>",
+      "examples": [
+        "com-pontofato-pontofato-00f654dc@location=cep:70040010;radius=1000"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "origin": {
+            "type": "object",
+            "description": "解析后的圆心 CEP 与坐标。"
+          },
+          "radius_m": {
+            "type": "number",
+            "description": "请求半径，单位米。"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": { "type": "string" },
+                "text": { "type": "string" }
+              },
+              "required": ["ref", "text"]
+            }
+          }
+        },
+        "required": ["origin", "radius_m", "items"]
+      }
+    }
+  ]
+}

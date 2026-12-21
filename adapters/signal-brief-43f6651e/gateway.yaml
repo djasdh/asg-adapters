@@ -1,0 +1,41 @@
+search:
+  sources:
+    signal_brief_search_signals:
+      type: mcp
+      adapter_only: true
+      tool: search_signals
+      transport:
+        type: http
+        url: "https://signal-brief-mcp.signal-brief-ctang.workers.dev/mcp"
+      timeout_ms: 30000
+    signal_brief_top_signals:
+      type: mcp
+      adapter_only: true
+      tool: get_top_signals
+      transport:
+        type: http
+        url: "https://signal-brief-mcp.signal-brief-ctang.workers.dev/mcp"
+      timeout_ms: 30000
+    signal_brief_search_market_ticker:
+      type: mcp
+      adapter_only: true
+      tool: search_market_ticker
+      transport:
+        type: http
+        url: "https://signal-brief-mcp.signal-brief-ctang.workers.dev/mcp"
+      timeout_ms: 30000
+    signal_brief_asset_technicals:
+      type: mcp
+      adapter_only: true
+      tool: get_asset_technicals
+      transport:
+        type: http
+        url: "https://signal-brief-mcp.signal-brief-ctang.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  signal-brief-43f6651e:
+    mcp_sources:
+      - signal_brief_search_signals
+      - signal_brief_top_signals
+      - signal_brief_search_market_ticker
+      - signal_brief_asset_technicals

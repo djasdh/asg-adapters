@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "com-pontofato-pontofato-00f654dc",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "9e2904e70522ff490f69b1be1736bf2f7cc4c5d3cc0f12e5561bf1a137a6d51f",
+    "index.mjs": "f5008fbefa106264bf7c5ed2f484f2e7fb523e30b115fd7bd5e592305dccc0b8",
+    "gateway.yaml": "b9754cb3b83b669d09a9974982c92620ddba4f5678e09f3a03962eb3035c5859"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "shopsbuilder-ai-store-builder-16bc03e6"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "shopsbuilder-ai-store-builder-16bc03e6"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shopsbuilder-ai-store-builder-16bc03e6@store=list",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shopsbuilder-ai-store-builder-16bc03e6@product=page",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shopsbuilder-ai-store-builder-16bc03e6@order=page",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shopsbuilder-ai-store-builder-16bc03e6@inventory=current",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "shopsbuilder-ai-store-builder-16bc03e6",
+  "version": "0.1.0",
+  "packageSha256": "a01659b75f82e1beb824276b597ad64f0d826d8a0db99673ef512946f6b8ae18",
+  "reason": "检查失败",
+  "elapsedMs": 641
+}

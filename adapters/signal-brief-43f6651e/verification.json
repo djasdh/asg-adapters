@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "signal-brief-43f6651e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "signal-brief-43f6651e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "signal-brief-43f6651e@news=query=英伟达",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "signal-brief-43f6651e@stock=NVDA",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "signal-brief-43f6651e@price=NVDA",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:signal-brief-43f6651e"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:signal-brief-43f6651e",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "signal-brief-43f6651e",
+  "version": "0.1.0",
+  "packageSha256": "258bd65f420d5c6ad43eca72df3d973d99f02a9a99ca0aabd95a756028a51a07",
+  "reason": "检查失败",
+  "elapsedMs": 972
+}

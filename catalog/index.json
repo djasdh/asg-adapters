@@ -5128,6 +5128,83 @@
     ]
   },
   {
+    "adapterId": "chris-pereira-china-business-expert-252c5a18",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "chrispereirawip/chris-pereira-agent-desk",
+    "url": "https://www.impact5r.com/agents/mcp",
+    "objects": [
+      "profile",
+      "quote",
+      "coverage"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Chris Pereira 中国商业专家资料",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b56b02874c04a0a0d42d48df93663a2542fa39683d3b5f64c6efac2032c8d3d4",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "chris-pereira-china-business-expert-252c5a18",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "Chris Pereira 的公开人物资料：简介、头衔、署名方式、书籍、可评论话题、语言、演讲话题与形式、媒体照片和联系途径。",
+          "refSyntax": "chris-pereira-china-business-expert-252c5a18@profile=chris-pereira",
+          "examples": [
+            "chris-pereira-china-business-expert-252c5a18@profile=chris-pereira"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "chris-pereira-china-business-expert-252c5a18",
+        "capability": {
+          "type": "quote",
+          "searchable": false,
+          "description": "Chris Pereira 的一条公开引语记录，包含引语正文、日期、媒体来源和原链接，并附带可再次定位的 ref。",
+          "refSyntax": "chris-pereira-china-business-expert-252c5a18@quote=<URL编码查询词或空>:<0-49>",
+          "examples": [
+            "chris-pereira-china-business-expert-252c5a18@quote=trust:0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "chris-pereira-china-business-expert-252c5a18",
+        "capability": {
+          "type": "coverage",
+          "searchable": false,
+          "description": "Chris Pereira 的一条媒体报道记录，包含媒体、标题、日期、摘要、其中引用的原话及原文链接，并附带可再次定位的 ref。",
+          "refSyntax": "chris-pereira-china-business-expert-252c5a18@coverage=<URL编码查询词或空>:<0-49>",
+          "examples": [
+            "chris-pereira-china-business-expert-252c5a18@coverage=tariffs:0"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:chris-pereira-china-business-expert-252c5a18",
+        "capability": {
+          "category": "general",
+          "requiresQuery": false,
+          "description": "通用网页搜索",
+          "examples": [
+            "trust",
+            "tariffs",
+            "Shenzhen",
+            "Financial Times"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ci-treasure-hunt-6050c09f",
     "platforms": [],
     "domain": "other",
@@ -5912,6 +5989,82 @@
           "refSyntax": "com-mambabuilt-google-flights-fares-ef4c6fb5@flight=<出发机场三字码>-<到达机场三字码>:<YYYY-MM-DD>:<从 0 开始的选项序号>",
           "examples": [
             "com-mambabuilt-google-flights-fares-ef4c6fb5@flight=BOS-LIS:2027-03-03:0"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "com-pontofato-pontofato-00f654dc",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "wrpbr/pontofato",
+    "url": "https://pontofato.com/mcp",
+    "objects": [
+      "address",
+      "company",
+      "location"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "PontoFato 巴西地址与周边公司",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e0b0764a4762462da79ffb7303dcf1ae0968a5a6159fc4b7ed315293c39657ad",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "com-pontofato-pontofato-00f654dc",
+        "capability": {
+          "type": "address",
+          "searchable": false,
+          "description": "巴西 CEP 地址查询结果，包含摘要、地址点及可用的普查区上下文。带 ;view=unidades 的地址返回该 CEP 的门牌与单元明细页。",
+          "refSyntax": "com-pontofato-pontofato-00f654dc@address=<8位CEP>[;view=unidades]",
+          "examples": [
+            "com-pontofato-pontofato-00f654dc@address=70040010"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "com-pontofato-pontofato-00f654dc",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "指定 CEP 的公司登记页。公司行内嵌在 data 中，上游未提供按 CNPJ 单独读取的工具，因此公司行不是独立地址。",
+          "refSyntax": "com-pontofato-pontofato-00f654dc@company=<8位CEP>",
+          "examples": [
+            "com-pontofato-pontofato-00f654dc@company=70040010"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "com-pontofato-pontofato-00f654dc",
+        "capability": {
+          "type": "location",
+          "searchable": false,
+          "description": "以某个 CEP 的中心点为圆心、指定半径（米，最大 2000）内的 CEP 集合。data.items 的每一项是指向 address 的引用记录。",
+          "refSyntax": "com-pontofato-pontofato-00f654dc@location=cep:<8位CEP>;radius=<米>",
+          "examples": [
+            "com-pontofato-pontofato-00f654dc@location=cep:70040010;radius=1000"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:pontofato",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Avenida Paulista",
+            "Praça da Sé",
+            "70040010"
           ]
         }
       }
@@ -8273,6 +8426,78 @@
             "Amazon 按 ASIN 查询商品详情",
             "YouTube 视频字幕接口",
             "按关键词搜索 Amazon 商品"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "ekwo-os-open-source-accounting-ledge-40178b97",
+    "platforms": [
+      "postgresql",
+      "supabase"
+    ],
+    "domain": "developer",
+    "repo": "Ekwo-ai/ekwo-os",
+    "url": "https://mcp.ekwo.ai/mcp",
+    "objects": [
+      "book",
+      "user"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Ekwo OS 账簿与当前用户",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "27e5ef92e76a4343085981a0d95adbca7f15de359725c66bdd24a4a6f8441a38",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "EKWO_EMAIL",
+        "EKWO_PASSWORD",
+        "EKWO_SUPABASE_ANON_KEY",
+        "EKWO_SUPABASE_URL"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ekwo-os-open-source-accounting-ledge-40178b97",
+        "capability": {
+          "type": "book",
+          "searchable": false,
+          "description": "Akwo OS 中的一套公司账簿，对应公司 ID；读取公司设置、会计年度、锁定日期、日记账和角色科目等账簿配置。",
+          "refSyntax": "ekwo-os-open-source-accounting-ledge-40178b97@book=<company_uuid>",
+          "examples": [
+            "ekwo-os-open-source-accounting-ledge-40178b97@book=00000000-0000-0000-0000-000000000000"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ekwo-os-open-source-accounting-ledge-40178b97",
+        "capability": {
+          "type": "user",
+          "searchable": false,
+          "description": "当前 Ekwo OS 连接所代表的用户或执行身份，由 status 工具读取。",
+          "refSyntax": "ekwo-os-open-source-accounting-ledge-40178b97@user=self",
+          "examples": [
+            "ekwo-os-open-source-accounting-ledge-40178b97@user=self"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ekwo-books",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Acme",
+            "Belgium EUR",
+            "accountant"
           ]
         }
       }
@@ -16872,6 +17097,61 @@
     ]
   },
   {
+    "adapterId": "needle-fe9d0660",
+    "platforms": [
+      "hackernews"
+    ],
+    "domain": "news",
+    "repo": "useneedle-net/needle-mcp",
+    "url": "https://api.useneedle.net/mcp",
+    "objects": [
+      "news",
+      "product"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Needle 线索与品牌",
+    "description": "读取 Needle 账号中按条件筛选的社区线索页，以及账号跟踪的品牌列表或指定品牌。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "8566bbbaa854877370126a5362d828e9f0dd873f63577e8cc9bd1b569dc923d3",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "NEEDLE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "needle-fe9d0660",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "一页 Needle 线索，即 Hacker News、论坛和社区中与账号跟踪品牌相关的帖子或评论摘要。通过 since、limit 和可选筛选条件定位；每条线索直接内嵌在 data.leads 中。",
+          "refSyntax": "needle-fe9d0660@news=since=<24h|7d|30d>&limit=<1-50>[&tier=all|hot_lead|worth_engaging][&status=all|replied][&intent_type=pain|question|switching][&platform=<network>]",
+          "examples": [
+            "needle-fe9d0660@news=since=24h&limit=30&tier=all&status=all",
+            "needle-fe9d0660@news=since=7d&limit=50&intent_type=pain",
+            "needle-fe9d0660@news=since=7d&limit=50&intent_type=question"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "needle-fe9d0660",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "Needle 账号跟踪的品牌或产品。product=all 返回内嵌品牌列表；product=brand_id=<brand_id> 通过品牌 ID 精确返回一个品牌，不取首项。",
+          "refSyntax": "needle-fe9d0660@product=all 或 needle-fe9d0660@product=brand_id=<brand_id>",
+          "examples": [
+            "needle-fe9d0660@product=all"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "nestdaddy-6c7abf97",
     "platforms": [],
     "domain": "news",
@@ -18905,6 +19185,100 @@
     ]
   },
   {
+    "adapterId": "picsha-ai-1ab3b17c",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "picsha-ai/mcp-server",
+    "url": "https://api.picsha.ai/v1/mcp",
+    "objects": [
+      "image",
+      "video",
+      "document",
+      "collection"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Picsha AI 媒体库",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "8316bbb01de1e1bf0cc51a416b5f53206383d95a26470cd380a08baa7cf88bfa",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "PICSHA_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "picsha-ai-1ab3b17c",
+        "capability": {
+          "type": "image",
+          "searchable": false,
+          "description": "Picsha 媒体库中的图片资产，按 mimeType 为 image/* 识别。",
+          "refSyntax": "picsha-ai-1ab3b17c@image=<资产ID>",
+          "examples": [
+            "picsha-ai-1ab3b17c@image=REPLACE_WITH_ASSET_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "picsha-ai-1ab3b17c",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "Picsha 媒体库中的视频资产，按 mimeType 为 video/* 识别。",
+          "refSyntax": "picsha-ai-1ab3b17c@video=<资产ID>",
+          "examples": [
+            "picsha-ai-1ab3b17c@video=REPLACE_WITH_ASSET_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "picsha-ai-1ab3b17c",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "Picsha 媒体库中的文档资产，按文本类或常见文档 mimeType 识别。",
+          "refSyntax": "picsha-ai-1ab3b17c@document=<资产ID>",
+          "examples": [
+            "picsha-ai-1ab3b17c@document=REPLACE_WITH_ASSET_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "picsha-ai-1ab3b17c",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "Picsha DAM 收藏集合，返回集合字段以及一页资产引用记录；支持通过 links.next/prev 翻页。",
+          "refSyntax": "picsha-ai-1ab3b17c@collection=<集合ID>[&page=<页码>]",
+          "examples": [
+            "picsha-ai-1ab3b17c@collection=REPLACE_WITH_COLLECTION_ID"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:picsha-ai-1ab3b17c",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "日落 海报",
+            "product launch video",
+            "年度报告 PDF"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "pinglane-b4ad72de",
     "platforms": [
       "shopify"
@@ -19934,6 +20308,103 @@
     ]
   },
   {
+    "adapterId": "post0-aac52226",
+    "platforms": [
+      "instagram",
+      "pinterest",
+      "tiktok",
+      "youtube"
+    ],
+    "domain": "social",
+    "repo": "KittichoteKamalapirat/post0",
+    "url": "https://post0.ai/api/mcp-oauth-dynamic",
+    "objects": [
+      "post",
+      "post-list",
+      "media-list",
+      "image",
+      "video"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Post0",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9da5744082057f4112da73c9cb82055682a0d260c78214080d3c0d2f176026b8",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "POST0_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "post0-aac52226",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "Post0 账号中的单条帖子，由帖子列表页的位置地址读取。",
+          "refSyntax": "post0-aac52226@post=<page>:<index>",
+          "examples": [
+            "post0-aac52226@post=1:0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "post0-aac52226",
+        "capability": {
+          "type": "post-list",
+          "searchable": false,
+          "description": "Post0 帖子集合的一页，items 中的 ref 指向可读取的 post 对象。",
+          "refSyntax": "post0-aac52226@post-list=<page>",
+          "examples": [
+            "post0-aac52226@post-list=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "post0-aac52226",
+        "capability": {
+          "type": "media-list",
+          "searchable": false,
+          "description": "Post0 媒体库的一页，items 中的 ref 按媒体类型指向 image 或 video 对象。",
+          "refSyntax": "post0-aac52226@media-list=<page>",
+          "examples": [
+            "post0-aac52226@media-list=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "post0-aac52226",
+        "capability": {
+          "type": "image",
+          "searchable": false,
+          "description": "Post0 媒体库中的单个图片媒体，由媒体列表页内图片序号读取。",
+          "refSyntax": "post0-aac52226@image=<page>:<imageIndex>",
+          "examples": [
+            "post0-aac52226@image=1:0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "post0-aac52226",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "Post0 媒体库中的单个视频媒体，由媒体列表页内视频序号读取。",
+          "refSyntax": "post0-aac52226@video=<page>:<videoIndex>",
+          "examples": [
+            "post0-aac52226@video=1:0"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "primitive-paper-ddd2197f",
     "platforms": [],
     "domain": "research",
@@ -20196,6 +20667,72 @@
           "refSyntax": "promptdata-ec820bce@citation=<answer_id>~<position>",
           "examples": [
             "promptdata-ec820bce@citation=ans_01JABCDEF~0"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "proweblook-bf2b13fa",
+    "platforms": [
+      "whatsapp",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "dubeychandan996/proweblook-mcp",
+    "url": "https://mcp.proweblook.com/mcp",
+    "objects": [
+      "email",
+      "search-result"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "ProWebLook 邮箱验证与 Google 搜索",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c02e1190993887c554eb0ea6ca3d3d17045da95f8ec9098048ec10389d1cdd83",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "PROWEBLOOK_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "proweblook-bf2b13fa",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "单个邮箱地址的实时验证结果，包括语法、域名、MX、SMTP、一次性邮箱和 catch-all 等上游返回的验证信息。",
+          "refSyntax": "proweblook-bf2b13fa@email=<邮箱地址>",
+          "examples": [
+            "proweblook-bf2b13fa@email=test@example.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "proweblook-bf2b13fa",
+        "capability": {
+          "type": "search-result",
+          "searchable": false,
+          "description": "一次 Google SERP 查询返回的指定序号的单条搜索结果。引用中的序号从 1 开始；读取时会重新执行同一查询并按序号定位。",
+          "refSyntax": "proweblook-bf2b13fa@search-result=<URL编码的查询>:<从1开始的结果序号>",
+          "examples": [
+            "proweblook-bf2b13fa@search-result=proweblook:1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:proweblook-bf2b13fa",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "ProWebLook MCP",
+            "OpenAI"
           ]
         }
       }
@@ -22817,6 +23354,82 @@
     ]
   },
   {
+    "adapterId": "shopsbuilder-ai-store-builder-16bc03e6",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "ShopsBuilder/mcp",
+    "url": "https://mcp.shopsbuilder.app/mcp",
+    "objects": [
+      "store",
+      "product",
+      "order",
+      "inventory"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "ShopsBuilder 商店读取",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a01659b75f82e1beb824276b597ad64f0d826d8a0db99673ef512946f6b8ae18",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "shopsbuilder-ai-store-builder-16bc03e6",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "ShopsBuilder 中可由当前账号访问的商店；支持列出商店、读取当前选中的商店或按数字商店 ID 读取。",
+          "refSyntax": "shopsbuilder-ai-store-builder-16bc03e6@store=<id|current|list>",
+          "examples": [
+            "shopsbuilder-ai-store-builder-16bc03e6@store=list"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shopsbuilder-ai-store-builder-16bc03e6",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "当前商店的商品；支持读取一页商品引用或按商品 ID 读取单个商品。",
+          "refSyntax": "shopsbuilder-ai-store-builder-16bc03e6@product=<id|page>",
+          "examples": [
+            "shopsbuilder-ai-store-builder-16bc03e6@product=page"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shopsbuilder-ai-store-builder-16bc03e6",
+        "capability": {
+          "type": "order",
+          "searchable": false,
+          "description": "当前商店的最近订单；支持读取一页订单引用或按订单 ID 读取单个订单。",
+          "refSyntax": "shopsbuilder-ai-store-builder-16bc03e6@order=<id|page>",
+          "examples": [
+            "shopsbuilder-ai-store-builder-16bc03e6@order=page"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shopsbuilder-ai-store-builder-16bc03e6",
+        "capability": {
+          "type": "inventory",
+          "searchable": false,
+          "description": "当前商店的库存与补货评估，包含低库存、缺货建议和证据强度信息。",
+          "refSyntax": "shopsbuilder-ai-store-builder-16bc03e6@inventory=current",
+          "examples": [
+            "shopsbuilder-ai-store-builder-16bc03e6@inventory=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "shufa-9002c31e",
     "platforms": [],
     "domain": "chinese",
@@ -22983,6 +23596,90 @@
           "examples": [
             "IFCB 浮游生物成像数据集",
             "GLONET 海洋物理模型"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "signal-brief-43f6651e",
+    "platforms": [
+      "signal",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "ChengTang1205/signal-brief",
+    "url": "https://signal-brief-mcp.signal-brief-ctang.workers.dev/mcp",
+    "objects": [
+      "news",
+      "stock",
+      "price"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "信号早报",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "258bd65f420d5c6ad43eca72df3d973d99f02a9a99ca0aabd95a756028a51a07",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "signal-brief-43f6651e",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "按关键词或分类读取的一页新闻信号快照，新闻条目内嵌在 data.signals 中。",
+          "refSyntax": "signal-brief-43f6651e@news=query=<关键词>[&sentiment=<all|bullish|bearish|risk|neutral>][&limit=<1-20>] 或 signal-brief-43f6651e@news=top[&category=<分类>][&multi_source_only=true][&limit=<1-25>]",
+          "examples": [
+            "signal-brief-43f6651e@news=query=英伟达",
+            "signal-brief-43f6651e@news=top&category=ai_tech"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "signal-brief-43f6651e",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "可检索到的标的档案，包含代码、名称、交易所、类型及内置标记。",
+          "refSyntax": "signal-brief-43f6651e@stock=<代码>",
+          "examples": [
+            "signal-brief-43f6651e@stock=NVDA",
+            "signal-brief-43f6651e@stock=0700.HK",
+            "signal-brief-43f6651e@stock=BTC-USD"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "signal-brief-43f6651e",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "指定标的的实时报价、区间收益与技术指标快照，不预取关联新闻。",
+          "refSyntax": "signal-brief-43f6651e@price=<代码>",
+          "examples": [
+            "signal-brief-43f6651e@price=NVDA",
+            "signal-brief-43f6651e@price=BTC-USD",
+            "signal-brief-43f6651e@price=0700.HK"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:signal-brief-43f6651e",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "英伟达",
+            "AMD",
+            "腾讯控股"
           ]
         }
       }
@@ -24159,6 +24856,72 @@
           "refSyntax": "substack-newsletter-archive-posts-rs-6ec8084f@rss-feed=<publication>",
           "examples": [
             "substack-newsletter-archive-posts-rs-6ec8084f@rss-feed=newsletter.pragmaticengineer.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "sugra-eaa8707c",
+    "platforms": [],
+    "domain": "research",
+    "repo": "Sugra-Systems/sugra-api-mcp",
+    "url": "https://mcp.sugra.ai/mcp",
+    "objects": [
+      "api",
+      "macro-data"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Sugra 数据目录与宏观数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "4053f6033954c1857b6f40059467995bfe61372103ae06d5ac40cdc7d3eb8cf8",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SUGRA_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "sugra-eaa8707c",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "Sugra 上游目录中的一个 API 操作说明，按 operation_id 读取其用途、参数与约束。",
+          "refSyntax": "sugra-eaa8707c@api=<operation_id>",
+          "examples": [
+            "sugra-eaa8707c@api=macro_country_profile",
+            "sugra-eaa8707c@api=macro_multi"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sugra-eaa8707c",
+        "capability": {
+          "type": "macro-data",
+          "searchable": false,
+          "description": "按指定上游操作和查询参数读取的一份宏观/目录数据结果；读取时把 ref 中的查询串转换为上游 params 对象，并附上该操作的 api 说明链接。",
+          "refSyntax": "sugra-eaa8707c@macro-data=<operation_id>?<param>=<value>&...",
+          "examples": [
+            "sugra-eaa8707c@macro-data=macro_country_profile?country=US",
+            "sugra-eaa8707c@macro-data=macro_multi?series=us%2Fcpi%2Cus%2Fcore-cpi&transform=yoy_pct&last_n=13"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:sugra-eaa8707c",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "latest news",
+            "macro country profile",
+            "US GDP"
           ]
         }
       }

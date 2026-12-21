@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "signal-brief-43f6651e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "86e6ab7833d7545140afb1f0d57a8109f7f7c0a901e7f23f95000618fcf792b7",
+    "index.mjs": "06bafa8e8813b34898175fac19497bbf208dbc088cbe9ea30820cb75692d46f1",
+    "gateway.yaml": "9fb69375fd361830697db1cbd21cd0b3a7d6e2abc93621485a9e5eaeee0ef41e"
+  }
+}

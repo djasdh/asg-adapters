@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "picsha-ai-1ab3b17c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "PICSHA_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "46304cb6d683b59da2a2082d9bc00641c0363a9e9cbf10d4805961b69c552f1c",
+    "index.mjs": "75c6ff696628ff47be123d9bf912b0fb60a6aa538ac153fcff9f94d69fd618f1",
+    "gateway.yaml": "9534ccb92daec64ba68f73bf46b512ad8646d5900d8d424cc4256b8dee901e30"
+  }
+}

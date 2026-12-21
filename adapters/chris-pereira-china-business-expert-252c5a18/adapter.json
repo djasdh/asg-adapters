@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "chris-pereira-china-business-expert-252c5a18",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "53c4ec404e31319535507ece799c343933e7346ec74d9e2df763ce221111968e",
+    "index.mjs": "ee2eae374c56d8c30cd23ca8ee0b5aa265bbf39c5f37465cefe41b36009e2e94",
+    "gateway.yaml": "d170cb144a4874d4ef3a26ab1e8caf4e2b84c39b0e142edaad0a7c94ffd11ecc"
+  }
+}

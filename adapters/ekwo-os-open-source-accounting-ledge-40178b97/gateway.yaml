@@ -1,0 +1,50 @@
+search:
+  sources:
+    ekwo_os_list_companies:
+      type: mcp
+      adapter_only: true
+      tool: list_companies
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@ekwo-ai/mcp@0.29.0"]
+        env:
+          SUPABASE_URL: "env:EKWO_SUPABASE_URL"
+          SUPABASE_ANON_KEY: "env:EKWO_SUPABASE_ANON_KEY"
+          EKWO_EMAIL: "env:EKWO_EMAIL"
+          EKWO_PASSWORD: "env:EKWO_PASSWORD"
+      timeout_ms: 30000
+    ekwo_os_get_company:
+      type: mcp
+      adapter_only: true
+      tool: get_company
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@ekwo-ai/mcp@0.29.0"]
+        env:
+          SUPABASE_URL: "env:EKWO_SUPABASE_URL"
+          SUPABASE_ANON_KEY: "env:EKWO_SUPABASE_ANON_KEY"
+          EKWO_EMAIL: "env:EKWO_EMAIL"
+          EKWO_PASSWORD: "env:EKWO_PASSWORD"
+      timeout_ms: 30000
+    ekwo_os_status:
+      type: mcp
+      adapter_only: true
+      tool: status
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@ekwo-ai/mcp@0.29.0"]
+        env:
+          SUPABASE_URL: "env:EKWO_SUPABASE_URL"
+          SUPABASE_ANON_KEY: "env:EKWO_SUPABASE_ANON_KEY"
+          EKWO_EMAIL: "env:EKWO_EMAIL"
+          EKWO_PASSWORD: "env:EKWO_PASSWORD"
+      timeout_ms: 30000
+extensions:
+  ekwo-os-open-source-accounting-ledge-40178b97:
+    mcp_sources:
+      - ekwo_os_list_companies
+      - ekwo_os_get_company
+      - ekwo_os_status

@@ -1,0 +1,97 @@
+{
+  "id": "signal-brief-43f6651e",
+  "name": "信号早报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:signal-brief-43f6651e",
+      "name": "Signal Brief 标的搜索",
+      "description": "按中英文名称或代码检索全球股票、ETF、指数、期货、外汇与加密货币，返回可直接读取的 stock 引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "news",
+      "description": "按关键词或分类读取的一页新闻信号快照，新闻条目内嵌在 data.signals 中。",
+      "ref_syntax": "signal-brief-43f6651e@news=query=<关键词>[&sentiment=<all|bullish|bearish|risk|neutral>][&limit=<1-20>] 或 signal-brief-43f6651e@news=top[&category=<分类>][&multi_source_only=true][&limit=<1-25>]",
+      "examples": [
+        "signal-brief-43f6651e@news=query=英伟达",
+        "signal-brief-43f6651e@news=top&category=ai_tech"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "generated_at": { "type": "string" },
+          "query": { "type": "string" },
+          "expanded_terms": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "matched": { "type": "integer" },
+          "category": { "type": "string" },
+          "count": { "type": "integer" },
+          "signals": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        },
+        "required": ["signals"]
+      }
+    },
+    {
+      "type": "stock",
+      "description": "可检索到的标的档案，包含代码、名称、交易所、类型及内置标记。",
+      "ref_syntax": "signal-brief-43f6651e@stock=<代码>",
+      "examples": [
+        "signal-brief-43f6651e@stock=NVDA",
+        "signal-brief-43f6651e@stock=0700.HK",
+        "signal-brief-43f6651e@stock=BTC-USD"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "symbol": { "type": "string" },
+          "label": { "type": "string" },
+          "long_name": { "type": "string" },
+          "exchange": { "type": "string" },
+          "type": { "type": "string" },
+          "builtin": { "type": "boolean" },
+          "interactive_chart_url": { "type": "string" }
+        },
+        "required": ["symbol"]
+      }
+    },
+    {
+      "type": "price",
+      "description": "指定标的的实时报价、区间收益与技术指标快照，不预取关联新闻。",
+      "ref_syntax": "signal-brief-43f6651e@price=<代码>",
+      "examples": [
+        "signal-brief-43f6651e@price=NVDA",
+        "signal-brief-43f6651e@price=BTC-USD",
+        "signal-brief-43f6651e@price=0700.HK"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "symbol": { "type": "string" },
+          "label": { "type": "string" },
+          "currency": { "type": "string" },
+          "exchange": { "type": "string" },
+          "price": { "type": "number" },
+          "pct": { "type": "number" },
+          "high_52w": { "type": "number" },
+          "low_52w": { "type": "number" },
+          "pos_52w": { "type": "number" },
+          "returns": { "type": "object" },
+          "technicals": { "type": "object" },
+          "history_points_1y": { "type": "integer" }
+        },
+        "required": ["symbol", "price"]
+      }
+    }
+  ]
+}

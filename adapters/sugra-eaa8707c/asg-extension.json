@@ -1,0 +1,42 @@
+{
+  "id": "sugra-eaa8707c",
+  "name": "Sugra 数据目录与宏观数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "Sugra 上游目录中的一个 API 操作说明，按 operation_id 读取其用途、参数与约束。",
+      "ref_syntax": "sugra-eaa8707c@api=<operation_id>",
+      "examples": [
+        "sugra-eaa8707c@api=macro_country_profile",
+        "sugra-eaa8707c@api=macro_multi"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "macro-data",
+      "description": "按指定上游操作和查询参数读取的一份宏观/目录数据结果；读取时把 ref 中的查询串转换为上游 params 对象，并附上该操作的 api 说明链接。",
+      "ref_syntax": "sugra-eaa8707c@macro-data=<operation_id>?<param>=<value>&...",
+      "examples": [
+        "sugra-eaa8707c@macro-data=macro_country_profile?country=US",
+        "sugra-eaa8707c@macro-data=macro_multi?series=us%2Fcpi%2Cus%2Fcore-cpi&transform=yoy_pct&last_n=13"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:sugra-eaa8707c",
+      "name": "Sugra 数据目录",
+      "description": "在 Sugra 上游操作目录中按查询词搜索，返回可继续读取操作说明的 api 候选。"
+    }
+  ]
+}
