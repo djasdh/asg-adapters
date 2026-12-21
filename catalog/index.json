@@ -1353,6 +1353,86 @@
     ]
   },
   {
+    "adapterId": "amber-finance-f175b804",
+    "platforms": [
+      "sec-edgar"
+    ],
+    "domain": "finance",
+    "repo": "Talyen/amber",
+    "url": "https://amberstocks.com/api/mcp",
+    "objects": [
+      "company",
+      "filing",
+      "stock"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Amber Finance",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ea262c76293fa7ad7adf2ce589de5a67fa0353fc45262dd4e29f9677bfcb21da",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "amber-finance-f175b804",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "单只美股公司的 Amber Finance 公司研究记录；上游以 Markdown 返回，本适配器保留原始 Markdown 内容",
+          "refSyntax": "amber-finance-f175b804@company=<TICKER>",
+          "examples": [
+            "amber-finance-f175b804@company=NVDA",
+            "amber-finance-f175b804@company=AAPL"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "amber-finance-f175b804",
+        "capability": {
+          "type": "filing",
+          "searchable": false,
+          "description": "市场或指定公司的近期 SEC 10-K/10-Q 文件正文差异页；单项文件内嵌在 filings 数组中，上游没有按文件 ID 直读的接口",
+          "refSyntax": "amber-finance-f175b804@filing=market|<TICKER>",
+          "examples": [
+            "amber-finance-f175b804@filing=market",
+            "amber-finance-f175b804@filing=NVDA"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "amber-finance-f175b804",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "2–5 只美股按 True FCF、SBC、稀释和隐含增长等指标并排比较的股票组合记录",
+          "refSyntax": "amber-finance-f175b804@stock=<TICKER1>,<TICKER2>[,<TICKER3>...]",
+          "examples": [
+            "amber-finance-f175b804@stock=NVDA,AAPL"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:amber-finance",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "lens:cash-machines",
+            "sector:semiconductors",
+            "ticker:NVDA"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "amit-automations-for-apify-cac4863b",
     "platforms": [
       "apify",
@@ -4993,6 +5073,66 @@
     ]
   },
   {
+    "adapterId": "com-prominara-prominara-f42a3c30",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "nseara/prominara-mcp",
+    "url": "https://mcp.prominara.com",
+    "objects": [
+      "site",
+      "site-list"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Prominara GEO 站点",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "420d05d40252e8517c60ea921dfaf2c5bf541229b7d4380924b6b96d5800d982",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "com-prominara-prominara-f42a3c30",
+        "capability": {
+          "type": "site",
+          "searchable": false,
+          "description": "Prominara 工作区中的一个品牌站点。地址键可以是上游响应中的 id、site_id、siteId、domain 或 slug。",
+          "refSyntax": "com-prominara-prominara-f42a3c30@site=<id-or-domain-or-slug>",
+          "examples": [
+            "com-prominara-prominara-f42a3c30@site=prominara.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "com-prominara-prominara-f42a3c30",
+        "capability": {
+          "type": "site-list",
+          "searchable": false,
+          "description": "工作区站点引用记录的一页集合，每行只包含可解析的站点引用和标题。",
+          "refSyntax": "com-prominara-prominara-f42a3c30@sites=all",
+          "examples": [
+            "com-prominara-prominara-f42a3c30@sites=all"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:prominara",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "prominara"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "com-repuso-monitoring-18516c7f",
     "platforms": [
       "google",
@@ -6635,6 +6775,73 @@
     ]
   },
   {
+    "adapterId": "drawever-4ac9abce",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "Drawever/drawever-cli",
+    "url": "https://www.drawever.com/api/mcp",
+    "objects": [
+      "voice",
+      "account"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Drawever 音色与账户",
+    "description": "只读访问 Drawever 的公开文本转语音音色目录，以及需要 API Key 的账户剩余点数；不暴露会消耗点数或写入本地文件的生成工具。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "59ae93ca047c4a508b7498e6b58bdbbc426615fbc1cba83ab0ff8108c509115c",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "DRAWEVER_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "drawever-4ac9abce",
+        "capability": {
+          "type": "voice",
+          "searchable": false,
+          "description": "Drawever 文本转语音（text_to_speech）可用的一个音色 ID。音色目录公开，无需凭据。",
+          "refSyntax": "drawever-4ac9abce@voice=<voice_id>",
+          "examples": [
+            "drawever-4ac9abce@voice=English_expressive_narrator"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "drawever-4ac9abce",
+        "capability": {
+          "type": "account",
+          "searchable": false,
+          "description": "Drawever 当前 API Key 对应账户的剩余点数。需要有效的 DRAWEVER_API_KEY，且该 Key 所属账户已购买点数。",
+          "refSyntax": "drawever-4ac9abce@account=me",
+          "examples": [
+            "drawever-4ac9abce@account=me"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:drawever-4ac9abce",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Chinese",
+            "female",
+            "narrator"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "dronebundle-36979948",
     "platforms": [],
     "domain": "social",
@@ -7682,6 +7889,87 @@
           "refSyntax": "expiryregister-a777c4ec@items=all",
           "examples": [
             "expiryregister-a777c4ec@items=all"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "feedkeeper-cloud-news-podcasts-youtu-627f11a1",
+    "platforms": [
+      "youtube",
+      "rss",
+      "github"
+    ],
+    "domain": "news",
+    "repo": "visualfusion/feedkeeper",
+    "url": "https://feedkeeper.cloud/mcp",
+    "objects": [
+      "rss-feed",
+      "news",
+      "podcast"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "FeedKeeper Cloud 新闻、播客与 RSS 源",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b886fcda0e487f7d13f0813a450e719d6562a86487949db7a2665074d006cc81",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "FEEDKEEPER_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "feedkeeper-cloud-news-podcasts-youtu-627f11a1",
+        "capability": {
+          "type": "rss-feed",
+          "searchable": false,
+          "description": "FeedKeeper 账户中的一个订阅源，包含标题、地址、站点信息、未读数和轮询健康状态。",
+          "refSyntax": "feedkeeper-cloud-news-podcasts-youtu-627f11a1@rss-feed=<feedId>",
+          "examples": [
+            "feedkeeper-cloud-news-podcasts-youtu-627f11a1@rss-feed=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "feedkeeper-cloud-news-podcasts-youtu-627f11a1",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "FeedKeeper 中的非音频条目，例如新闻、博客文章或视频；数据来自 get_item，并在存在订阅源 ID 时附带 links.feed。",
+          "refSyntax": "feedkeeper-cloud-news-podcasts-youtu-627f11a1@news=<itemId>",
+          "examples": [
+            "feedkeeper-cloud-news-podcasts-youtu-627f11a1@news=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "feedkeeper-cloud-news-podcasts-youtu-627f11a1",
+        "capability": {
+          "type": "podcast",
+          "searchable": false,
+          "description": "FeedKeeper 中的音频播客单集；由 get_item 返回且带有音频媒体信息，并在存在订阅源 ID 时附带 links.feed。",
+          "refSyntax": "feedkeeper-cloud-news-podcasts-youtu-627f11a1@podcast=<itemId>",
+          "examples": [
+            "feedkeeper-cloud-news-podcasts-youtu-627f11a1@podcast=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:feedkeeper",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "人工智能",
+            "podcast"
           ]
         }
       }
@@ -17354,6 +17642,70 @@
     ]
   },
   {
+    "adapterId": "portofoliu-1491d36b",
+    "platforms": [],
+    "domain": "research",
+    "repo": "kronstadtsoft/portofoliu",
+    "url": "https://mcp.portofoliu.app/mcp",
+    "objects": [
+      "alert",
+      "note",
+      "price"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Portofoliu 投研记录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7f38abd81dc88999bfca47e32937bb64cfc4c4bff2f38f14d0484c13d1dcd4bd",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "PORTOFOLIU_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "portofoliu-1491d36b",
+        "capability": {
+          "type": "alert",
+          "searchable": false,
+          "description": "价格预警中心：list_alerts 返回的一页预警规则与最近预警事件，规则和事件行内嵌在 data 中，不生成单条预警 ref。",
+          "refSyntax": "portofoliu-1491d36b@alert=inbox",
+          "examples": [
+            "portofoliu-1491d36b@alert=inbox"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "portofoliu-1491d36b",
+        "capability": {
+          "type": "note",
+          "searchable": false,
+          "description": "单条研究笔记：get_research_note 返回的完整笔记，含 memberText 中的 thesis、bullCase、bearCase。",
+          "refSyntax": "portofoliu-1491d36b@note=<id>",
+          "examples": [
+            "portofoliu-1491d36b@note=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "portofoliu-1491d36b",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "价格刷新记录页：list_price_log 返回的一页刷新尝试记录，不是实时行情报价；记录行内嵌在 data.rows。",
+          "refSyntax": "portofoliu-1491d36b@price=log",
+          "examples": [
+            "portofoliu-1491d36b@price=log"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "portugal-public-data-7a08edbd",
     "platforms": [
       "github"
@@ -17466,6 +17818,85 @@
           "refSyntax": "positionguard-d8c76076@location=<area_id>",
           "examples": [
             "positionguard-d8c76076@location=8a1d4e6f-2c3b-4f5a-9e7d-6b0c1d2e3f40"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "printful-a238cd3b",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "shipofficial/printful-mcp",
+    "url": "https://mcp.shipofficial.dev/printful/mcp",
+    "objects": [
+      "product",
+      "order",
+      "store"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Printful",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f9721207b9b645d903a9a46d648b9935aa3aae6fd6867ffdde36f5e49a425d54",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "PRINTFUL_API_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "printful-a238cd3b",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "Printful 目录商品及其变体、价格、印刷区域与库存信息。",
+          "refSyntax": "printful-a238cd3b@product=<id>",
+          "examples": [
+            "printful-a238cd3b@product=71"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "printful-a238cd3b",
+        "capability": {
+          "type": "order",
+          "searchable": false,
+          "description": "Printful 订单详情，包含订单行、费用与物流信息。可用门店参数解决账户级令牌的门店范围问题。",
+          "refSyntax": "printful-a238cd3b@order=<id>[?store=<store_id>]",
+          "examples": [
+            "printful-a238cd3b@order=@my-order-123"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "printful-a238cd3b",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "连接到 Printful 账户的门店。",
+          "refSyntax": "printful-a238cd3b@store=<id>",
+          "examples": [
+            "printful-a238cd3b@store=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:printful-a238cd3b",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "t-shirt",
+            "hoodie",
+            "poster",
+            "mug"
           ]
         }
       }
@@ -20312,6 +20743,72 @@
           "refSyntax": "sleep-with-the-earth-bf66e433@note=<URL 编码的问题>",
           "examples": [
             "sleep-with-the-earth-bf66e433@note=What%20is%20brown%20noise%3F"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "sluicebox-youtube-threads-and-reddit-696b1cda",
+    "platforms": [
+      "apify",
+      "reddit",
+      "threads",
+      "youtube",
+      "github",
+      "linkedin",
+      "aliexpress",
+      "amazon",
+      "google",
+      "google-maps"
+    ],
+    "domain": "social",
+    "repo": "apify/apify-mcp-server",
+    "url": "https://mcp.apify.com?tools=actorforgehq/youtube-transcript-scraper,actorforgehq/youtube-comments-scraper,actorforgehq/youtube-channel-scraper,actorforgehq/threads-scraper,actorforgehq/reddit-data-scraper,actorforgehq/reddit-subreddit-finder",
+    "objects": [
+      "actor"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Sluicebox YouTube、Threads 与 Reddit Actor 目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "92e756850ec023992c84f511ecbc21603f93c7e82e04936d545a391c51217561",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "sluicebox-youtube-threads-and-reddit-696b1cda",
+        "capability": {
+          "type": "actor",
+          "searchable": false,
+          "description": "Apify Store 中 Actor 的公开定义，包含输入 Schema、说明文档与运行默认值；可在无前置搜索的情况下按 Actor 名称或 ID 直接读取",
+          "refSyntax": "sluicebox-youtube-threads-and-reddit-696b1cda@actor=<username/name 或 actorId>",
+          "examples": [
+            "sluicebox-youtube-threads-and-reddit-696b1cda@actor=actorforgehq/youtube-transcript-scraper",
+            "sluicebox-youtube-threads-and-reddit-696b1cda@actor=actorforgehq/youtube-comments-scraper",
+            "sluicebox-youtube-threads-and-reddit-696b1cda@actor=actorforgehq/youtube-channel-scraper",
+            "sluicebox-youtube-threads-and-reddit-696b1cda@actor=actorforgehq/threads-scraper",
+            "sluicebox-youtube-threads-and-reddit-696b1cda@actor=actorforgehq/reddit-data-scraper",
+            "sluicebox-youtube-threads-and-reddit-696b1cda@actor=actorforgehq/reddit-subreddit-finder"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:sluicebox-youtube-threads-and-reddit-696b1cda",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "youtube transcript scraper",
+            "threads scraper",
+            "reddit data scraper"
           ]
         }
       }

@@ -1,0 +1,67 @@
+{
+  "id": "com-prominara-prominara-f42a3c30",
+  "name": "Prominara GEO 站点",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "site",
+      "description": "Prominara 工作区中的一个品牌站点。地址键可以是上游响应中的 id、site_id、siteId、domain 或 slug。",
+      "ref_syntax": "com-prominara-prominara-f42a3c30@site=<id-or-domain-or-slug>",
+      "examples": [
+        "com-prominara-prominara-f42a3c30@site=prominara.com"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "site-list",
+      "description": "工作区站点引用记录的一页集合，每行只包含可解析的站点引用和标题。",
+      "ref_syntax": "com-prominara-prominara-f42a3c30@sites=all",
+      "examples": [
+        "com-prominara-prominara-f42a3c30@sites=all"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "ref"
+              ]
+            }
+          }
+        },
+        "required": [
+          "items"
+        ]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:prominara",
+      "name": "Prominara 站点搜索",
+      "description": "按名称、域名或站点字段在当前 Prominara 工作区中搜索品牌站点，返回可冷启动读取的 site 引用。"
+    }
+  ]
+}

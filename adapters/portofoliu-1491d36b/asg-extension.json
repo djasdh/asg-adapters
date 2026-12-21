@@ -1,0 +1,126 @@
+{
+  "id": "portofoliu-1491d36b",
+  "name": "Portofoliu 投研记录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "alert",
+      "description": "价格预警中心：list_alerts 返回的一页预警规则与最近预警事件，规则和事件行内嵌在 data 中，不生成单条预警 ref。",
+      "ref_syntax": "portofoliu-1491d36b@alert=inbox",
+      "examples": ["portofoliu-1491d36b@alert=inbox"],
+      "schema": {
+        "type": "object",
+        "required": ["alerts", "recentEvents"],
+        "properties": {
+          "alerts": {
+            "type": "object",
+            "required": ["rows", "returned", "total", "truncated"],
+            "properties": {
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["id"],
+                  "properties": {
+                    "id": { "type": "integer" }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "returned": { "type": "integer" },
+              "total": { "type": "integer" },
+              "truncated": { "type": "boolean" },
+              "note": { "type": "string" }
+            },
+            "additionalProperties": true
+          },
+          "recentEvents": {
+            "type": "object",
+            "required": ["rows", "returned", "total", "truncated"],
+            "properties": {
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["id"],
+                  "properties": {
+                    "id": { "type": "integer" }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "returned": { "type": "integer" },
+              "total": { "type": "integer" },
+              "truncated": { "type": "boolean" },
+              "note": { "type": "string" }
+            },
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "note",
+      "description": "单条研究笔记：get_research_note 返回的完整笔记，含 memberText 中的 thesis、bullCase、bearCase。",
+      "ref_syntax": "portofoliu-1491d36b@note=<id>",
+      "examples": ["portofoliu-1491d36b@note=1"],
+      "schema": {
+        "type": "object",
+        "required": ["id", "company", "memberText"],
+        "properties": {
+          "id": { "type": "integer" },
+          "company": { "type": "string" },
+          "memberText": {
+            "type": "object",
+            "required": ["thesis", "bullCase", "bearCase"],
+            "properties": {
+              "thesis": { "type": ["string", "null"] },
+              "bullCase": { "type": ["string", "null"] },
+              "bearCase": { "type": ["string", "null"] }
+            },
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "price",
+      "description": "价格刷新记录页：list_price_log 返回的一页刷新尝试记录，不是实时行情报价；记录行内嵌在 data.rows。",
+      "ref_syntax": "portofoliu-1491d36b@price=log",
+      "examples": ["portofoliu-1491d36b@price=log"],
+      "schema": {
+        "type": "object",
+        "required": ["rows", "returned", "total", "truncated"],
+        "properties": {
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id"],
+              "properties": {
+                "id": { "type": "integer" },
+                "symbol": { "type": ["string", "null"] },
+                "source": { "type": ["string", "null"] },
+                "ok": { "type": "boolean" },
+                "message": { "type": ["string", "null"] },
+                "at": { "type": ["string", "null"] }
+              },
+              "additionalProperties": true
+            }
+          },
+          "returned": { "type": "integer" },
+          "total": { "type": "integer" },
+          "truncated": { "type": "boolean" },
+          "note": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

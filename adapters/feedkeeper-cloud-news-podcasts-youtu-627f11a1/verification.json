@@ -1,0 +1,94 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "feedkeeper-cloud-news-podcasts-youtu-627f11a1"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:FEEDKEEPER_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:feedkeeper_list_feeds",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:feedkeeper_get_feed",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:feedkeeper_get_item",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:feedkeeper_get_new_items",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "feedkeeper-cloud-news-podcasts-youtu-627f11a1"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "feedkeeper-cloud-news-podcasts-youtu-627f11a1@rss-feed=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "feedkeeper-cloud-news-podcasts-youtu-627f11a1@news=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "feedkeeper-cloud-news-podcasts-youtu-627f11a1@podcast=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:feedkeeper"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:feedkeeper",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "feedkeeper-cloud-news-podcasts-youtu-627f11a1",
+  "version": "0.1.0",
+  "packageSha256": "b886fcda0e487f7d13f0813a450e719d6562a86487949db7a2665074d006cc81",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 943
+}

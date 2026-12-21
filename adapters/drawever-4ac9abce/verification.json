@@ -1,0 +1,94 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "drawever-4ac9abce"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:DRAWEVER_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:drawever_get_credits"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:drawever_list_voices"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:drawever_get_credits",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "drawever-4ac9abce"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "drawever-4ac9abce@voice=English_expressive_narrator"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "drawever-4ac9abce@account=me",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:drawever-4ac9abce"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:drawever-4ac9abce"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "drawever-4ac9abce@voice=Chinese%20(Mandarin)_Reliable_Executive"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "drawever-4ac9abce@voice=Chinese%20(Mandarin)_News_Anchor"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "drawever-4ac9abce@voice=Chinese%20(Mandarin)_Unrestrained_Young_Man",
+      "code": "CANDIDATE_LIMIT"
+    }
+  ],
+  "adapterId": "drawever-4ac9abce",
+  "version": "0.1.0",
+  "packageSha256": "59ae93ca047c4a508b7498e6b58bdbbc426615fbc1cba83ab0ff8108c509115c",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 3115
+}

@@ -1,0 +1,94 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "printful-a238cd3b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:PRINTFUL_API_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:printful_a238cd3b_get_stores",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:printful_a238cd3b_list_catalog_products",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:printful_a238cd3b_get_catalog_product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:printful_a238cd3b_get_order",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "printful-a238cd3b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "printful-a238cd3b@product=71",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "printful-a238cd3b@order=@my-order-123",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "printful-a238cd3b@store=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:printful-a238cd3b"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:printful-a238cd3b",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "printful-a238cd3b",
+  "version": "0.1.0",
+  "packageSha256": "f9721207b9b645d903a9a46d648b9935aa3aae6fd6867ffdde36f5e49a425d54",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1100
+}

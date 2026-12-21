@@ -1,0 +1,41 @@
+search:
+  sources:
+    amber_get_company:
+      type: mcp
+      adapter_only: true
+      tool: amber_get_company
+      transport:
+        type: http
+        url: "https://amberstocks.com/api/mcp"
+      timeout_ms: 30000
+    amber_screen_companies:
+      type: mcp
+      adapter_only: true
+      tool: amber_screen_companies
+      transport:
+        type: http
+        url: "https://amberstocks.com/api/mcp"
+      timeout_ms: 30000
+    amber_get_recent_signals:
+      type: mcp
+      adapter_only: true
+      tool: amber_get_recent_signals
+      transport:
+        type: http
+        url: "https://amberstocks.com/api/mcp"
+      timeout_ms: 30000
+    amber_compare_companies:
+      type: mcp
+      adapter_only: true
+      tool: amber_compare_companies
+      transport:
+        type: http
+        url: "https://amberstocks.com/api/mcp"
+      timeout_ms: 30000
+extensions:
+  amber-finance-f175b804:
+    mcp_sources:
+      - amber_get_company
+      - amber_screen_companies
+      - amber_get_recent_signals
+      - amber_compare_companies

@@ -1,0 +1,38 @@
+search:
+  sources:
+    portofoliu_get_research_note:
+      type: mcp
+      adapter_only: true
+      tool: get_research_note
+      transport:
+        type: http
+        url: "https://mcp.portofoliu.app/mcp"
+        headers:
+          Authorization: "env:PORTOFOLIU_AUTHORIZATION"
+      timeout_ms: 30000
+    portofoliu_list_alerts:
+      type: mcp
+      adapter_only: true
+      tool: list_alerts
+      transport:
+        type: http
+        url: "https://mcp.portofoliu.app/mcp"
+        headers:
+          Authorization: "env:PORTOFOLIU_AUTHORIZATION"
+      timeout_ms: 30000
+    portofoliu_list_price_log:
+      type: mcp
+      adapter_only: true
+      tool: list_price_log
+      transport:
+        type: http
+        url: "https://mcp.portofoliu.app/mcp"
+        headers:
+          Authorization: "env:PORTOFOLIU_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  portofoliu-1491d36b:
+    mcp_sources:
+      - portofoliu_get_research_note
+      - portofoliu_list_alerts
+      - portofoliu_list_price_log

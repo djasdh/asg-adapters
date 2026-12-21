@@ -1,0 +1,70 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "sluicebox-youtube-threads-and-reddit-696b1cda"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:apify_actor_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:apify_actor_details",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "sluicebox-youtube-threads-and-reddit-696b1cda"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "sluicebox-youtube-threads-and-reddit-696b1cda@actor=actorforgehq/youtube-transcript-scraper",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:sluicebox-youtube-threads-and-reddit-696b1cda"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:sluicebox-youtube-threads-and-reddit-696b1cda",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "sluicebox-youtube-threads-and-reddit-696b1cda",
+  "version": "0.1.0",
+  "packageSha256": "92e756850ec023992c84f511ecbc21603f93c7e82e04936d545a391c51217561",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 612
+}
