@@ -844,6 +844,34 @@
     "status": "failed"
   },
   {
+    "adapterId": "website-contact-decision-maker-email-a62933cf",
+    "platforms": [
+      "apify",
+      "linkedin",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "deepakshe/website-contact-extractor-mcp-api",
+    "url": "https://mcp.apify.com/?tools=deepaksheoran172/website-contact-extractor",
+    "objects": [
+      "contact"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "kind-reply-32df81dc",
+    "platforms": [
+      "google"
+    ],
+    "domain": "web",
+    "repo": "rowhousesoftware/kind-reply",
+    "url": "https://replies.rowhousesoftware.com/mcp",
+    "objects": [
+      "plan"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1433,6 +1461,21 @@
       "daliuren_chart"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "lkj1998/cardmove-bazi-mcp",
+    "url": "https://nextmove.im/mcp",
+    "objects": [
+      "iching_hexagram",
+      "almanac",
+      "bazi_benchmark"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -5996,6 +6039,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "nuntly-34baf9a2",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "nuntly/nuntly-mcp",
+    "url": "https://mcp.nuntly.com/mcp",
+    "objects": [
+      "email",
+      "api"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6310,6 +6365,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "em-mi-dos-itcmd-e-custas-brasil-7f4c2608",
+    "platforms": [],
+    "domain": "public",
+    "repo": "emmiudos/mcp-itcmd-custas",
+    "url": "https://api.emmiudos.com.br/mcp",
+    "objects": [
+      "answer",
+      "law",
+      "article"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6398,6 +6466,20 @@
     "status": "partial"
   },
   {
+    "adapterId": "scorelook-us-real-leather-makeup-0c6b3ed9",
+    "platforms": [
+      "noaa"
+    ],
+    "domain": "environment",
+    "repo": "drakkB/scorelook-style-mcp",
+    "url": "https://scorelook.style/mcp",
+    "objects": [
+      "climate",
+      "price"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -6453,6 +6535,22 @@
     "status": "failed"
   },
   {
+    "adapterId": "korea-filings-radar-verified-event-d-d9dbdccc",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "entertainment",
+    "repo": "classic2424/korea-filings-radar",
+    "url": "https://mcp.apify.com/?tools=kr-data-labs/korea-stock-market-filings-scraper-kospi-kosdaq-opendart",
+    "objects": [
+      "filing",
+      "event",
+      "contract"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "wwai-bio-microscope-5eb07791",
     "platforms": [],
     "domain": "other",
@@ -6474,6 +6572,17 @@
     "objects": [
       "account",
       "items"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "routeanyday-travel-search-34d79e2e",
+    "platforms": [],
+    "domain": "other",
+    "repo": "routeanyday/travel",
+    "url": "https://routeanyday.com/mcp",
+    "objects": [
+      "flight"
     ],
     "status": "failed"
   }

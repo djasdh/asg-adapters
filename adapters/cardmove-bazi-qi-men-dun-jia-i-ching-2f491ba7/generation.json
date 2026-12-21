@@ -1,0 +1,18 @@
+{
+  "adapterId": "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7",
+  "revision": "9829fc3d5a2529390273f318f2de1b98aa164b0a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4293,
+      "output": 3254,
+      "reasoning": 16373,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 127229
+}

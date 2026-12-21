@@ -1,0 +1,18 @@
+{
+  "adapterId": "kind-reply-32df81dc",
+  "revision": "4c48d8d4f09541ee16b6c00a28d5626aa5e2811d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 1931,
+      "output": 1348,
+      "reasoning": 8228,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 70961
+}

@@ -1,0 +1,50 @@
+search:
+  sources:
+    emmiudos_itcmd_cobertura:
+      type: mcp
+      adapter_only: true
+      tool: cobertura
+      transport:
+        type: http
+        url: "https://api.emmiudos.com.br/mcp"
+      timeout_ms: 30000
+    emmiudos_itcmd_aliquotas:
+      type: mcp
+      adapter_only: true
+      tool: aliquotas_itcmd
+      transport:
+        type: http
+        url: "https://api.emmiudos.com.br/mcp"
+      timeout_ms: 30000
+    emmiudos_itcmd_calcular:
+      type: mcp
+      adapter_only: true
+      tool: calcular_itcmd
+      transport:
+        type: http
+        url: "https://api.emmiudos.com.br/mcp"
+      timeout_ms: 30000
+    emmiudos_itcmd_custas:
+      type: mcp
+      adapter_only: true
+      tool: calcular_custas
+      transport:
+        type: http
+        url: "https://api.emmiudos.com.br/mcp"
+      timeout_ms: 30000
+    emmiudos_itcmd_inventario:
+      type: mcp
+      adapter_only: true
+      tool: custo_inventario
+      transport:
+        type: http
+        url: "https://api.emmiudos.com.br/mcp"
+      timeout_ms: 30000
+extensions:
+  em-mi-dos-itcmd-e-custas-brasil-7f4c2608:
+    mcp_sources:
+      - emmiudos_itcmd_cobertura
+      - emmiudos_itcmd_aliquotas
+      - emmiudos_itcmd_calcular
+      - emmiudos_itcmd_custas
+      - emmiudos_itcmd_inventario

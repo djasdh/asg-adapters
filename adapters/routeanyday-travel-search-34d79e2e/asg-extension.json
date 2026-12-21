@@ -1,0 +1,30 @@
+{
+  "id": "routeanyday-travel-search-34d79e2e",
+  "name": "RouteAnyDay 航班搜索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "flight",
+      "description": "按出发地、目的地和日期实时查询的航班结果。地址本身代表一次可冷启动的航班查询，data 保留上游返回的航班报价数据。",
+      "ref_syntax": "routeanyday-travel-search-34d79e2e@flight=<出发IATA>:<到达IATA>:<出发日期>[:<返程日期>][:<成人数>]",
+      "examples": [
+        "routeanyday-travel-search-34d79e2e@flight=JFK:LHR:2027-03-15",
+        "routeanyday-travel-search-34d79e2e@flight=JFK:LHR:2027-03-15:2027-03-22:2"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:routeanyday-travel-search-34d79e2e",
+      "name": "RouteAnyDay 航班搜索",
+      "description": "输入两个大写 IATA 代码与 YYYY-MM-DD 日期，实时查询航班报价。"
+    }
+  ]
+}

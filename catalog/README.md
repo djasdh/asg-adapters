@@ -1,4 +1,4 @@
-# 已生成 448 个适配器
+# 已生成 456 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -56,6 +56,8 @@
 - [publicrows-web-3275c17a](../adapters/publicrows-web-3275c17a/) · web · untested · search-result、pdf、contact、map
 - [webshot-404073bb](../adapters/webshot-404073bb/) · web · passed · screenshot、pdf
 - [restaurantdoctorai-d428ced9](../adapters/restaurantdoctorai-d428ced9/) · web · failed · recipe
+- [website-contact-decision-maker-email-a62933cf](../adapters/website-contact-decision-maker-email-a62933cf/) · web · untested · contact
+- [kind-reply-32df81dc](../adapters/kind-reply-32df81dc/) · web · failed · plan
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -100,6 +102,7 @@
 - [shufa-9002c31e](../adapters/shufa-9002c31e/) · chinese · partial · word、character、dictionary、topic、exam
 - [sinoev-china-ev-vin-battery-soh-707bfe10](../adapters/sinoev-china-ev-vin-battery-soh-707bfe10/) · chinese · failed · plans、vin_check
 - [multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49](../adapters/multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49/) · chinese · failed · ziwei_chart、daliuren_chart
+- [cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7](../adapters/cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7/) · chinese · passed · iching_hexagram、almanac、bazi_benchmark
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -415,6 +418,7 @@
 - [officeevals-c12403b5](../adapters/officeevals-c12403b5/) · productivity · passed · jobs
 - [gemmein-06faecde](../adapters/gemmein-06faecde/) · productivity · failed · document
 - [clearly-workspace-0f3150cd](../adapters/clearly-workspace-0f3150cd/) · productivity · untested · workspace、task、music-track
+- [nuntly-34baf9a2](../adapters/nuntly-34baf9a2/) · productivity · untested · email、api
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document
@@ -436,15 +440,19 @@
 - [lawdiver-f7d256c5](../adapters/lawdiver-f7d256c5/) · public · failed · citation、law、regulation
 - [sfw-64964615](../adapters/sfw-64964615/) · public · untested · image、gif、video、account
 - [yangsik-law-9d5553df](../adapters/yangsik-law-9d5553df/) · public · failed · document
+- [em-mi-dos-itcmd-e-custas-brasil-7f4c2608](../adapters/em-mi-dos-itcmd-e-custas-brasil-7f4c2608/) · public · partial · answer、law、article
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
 - [icos-carbon-and-greenhouse-gas-obser-98cb44e8](../adapters/icos-carbon-and-greenhouse-gas-obser-98cb44e8/) · environment · failed · carbon
 - [berthtime-cfe1e58e](../adapters/berthtime-cfe1e58e/) · environment · untested · shipment、shipments
 - [pondlog-inaturalist-eba24cb5](../adapters/pondlog-inaturalist-eba24cb5/) · environment · partial · observation、species、place、observation_list
+- [scorelook-us-real-leather-makeup-0c6b3ed9](../adapters/scorelook-us-real-leather-makeup-0c6b3ed9/) · environment · failed · climate、price
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
 - [movie-scene-map-18e33504](../adapters/movie-scene-map-18e33504/) · entertainment · failed · production、location
+- [korea-filings-radar-verified-event-d-d9dbdccc](../adapters/korea-filings-radar-verified-event-d-d9dbdccc/) · entertainment · untested · filing、event、contract
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items
+- [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · failed · flight

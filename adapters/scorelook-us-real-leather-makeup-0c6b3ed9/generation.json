@@ -1,0 +1,18 @@
+{
+  "adapterId": "scorelook-us-real-leather-makeup-0c6b3ed9",
+  "revision": "1d1457cffc4c9e1179daef705f656ca04111aa43",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2901,
+      "output": 4459,
+      "reasoning": 16535,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 224163
+}

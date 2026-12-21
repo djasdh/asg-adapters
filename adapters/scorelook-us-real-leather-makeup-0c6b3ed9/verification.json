@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "scorelook-us-real-leather-makeup-0c6b3ed9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "scorelook-us-real-leather-makeup-0c6b3ed9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "scorelook-us-real-leather-makeup-0c6b3ed9@climate=CA",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "scorelook-us-real-leather-makeup-0c6b3ed9@price=0",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:scorelook-us-real-leather-makeup-0c6b3ed9",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "scorelook-us-real-leather-makeup-0c6b3ed9",
+  "reason": "检查失败",
+  "elapsedMs": 880
+}

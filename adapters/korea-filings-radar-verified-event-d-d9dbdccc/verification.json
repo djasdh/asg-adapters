@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "korea-filings-radar-verified-event-d-d9dbdccc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:korea_filings_radar_actor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "korea-filings-radar-verified-event-d-d9dbdccc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "korea-filings-radar-verified-event-d-d9dbdccc@filing=20260312000123",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "korea-filings-radar-verified-event-d-d9dbdccc@event=20260312000123",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "korea-filings-radar-verified-event-d-d9dbdccc@contract=20260312000123",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "korea-filings-radar-verified-event-d-d9dbdccc",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 594
+}

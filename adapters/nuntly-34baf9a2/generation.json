@@ -1,0 +1,18 @@
+{
+  "adapterId": "nuntly-34baf9a2",
+  "revision": "9c04c7489e89e1b31726f680c9359df14ce44bbf",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4876,
+      "output": 2007,
+      "reasoning": 6925,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 59618
+}

@@ -1,0 +1,44 @@
+{
+  "id": "scorelook-us-real-leather-makeup-0c6b3ed9",
+  "name": "ScoreLook 美国真皮气候与价格",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "climate",
+      "description": "美国某一州的 NOAA 1991–2020 真皮与绒面革穿着气候日历及服装销售税规则。",
+      "ref_syntax": "scorelook-us-real-leather-makeup-0c6b3ed9@climate=<两位州代码>",
+      "examples": [
+        "scorelook-us-real-leather-makeup-0c6b3ed9@climate=CA"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "price",
+      "description": "ScoreLook 记录到的美国真皮商品公开降价条目，按上游列表顺序使用零基索引定位。",
+      "ref_syntax": "scorelook-us-real-leather-makeup-0c6b3ed9@price=<零基索引>",
+      "examples": [
+        "scorelook-us-real-leather-makeup-0c6b3ed9@price=0"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:scorelook-us-real-leather-makeup-0c6b3ed9",
+      "name": "ScoreLook 气候与真皮价格",
+      "description": "按美国州名或州代码查询州气候与服装销售税，或按关键词检索公开真皮降价条目。"
+    }
+  ]
+}

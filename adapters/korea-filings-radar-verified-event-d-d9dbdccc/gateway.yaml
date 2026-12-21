@@ -1,0 +1,17 @@
+search:
+  sources:
+    korea_filings_radar_actor:
+      type: mcp
+      adapter_only: true
+      tool: kr-data-labs/korea-stock-market-filings-scraper-kospi-kosdaq-opendart
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=kr-data-labs/korea-stock-market-filings-scraper-kospi-kosdaq-opendart"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+
+extensions:
+  korea-filings-radar-verified-event-d-d9dbdccc:
+    mcp_sources:
+      - korea_filings_radar_actor

@@ -1,0 +1,21 @@
+{
+  "id": "kind-reply-32df81dc",
+  "name": "Kind Reply",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "plan",
+      "description": "Kind Reply 的付费方案与功能状态，只读单例，来自无参数工具 pro_status。",
+      "ref_syntax": "kind-reply-32df81dc@plan=status",
+      "examples": ["kind-reply-32df81dc@plan=status"],
+      "schema": {
+        "type": "object",
+        "description": "上游 pro_status 返回的方案信息；结构化对象按原样返回，纯文本返回为 text 字段。"
+      }
+    }
+  ]
+}

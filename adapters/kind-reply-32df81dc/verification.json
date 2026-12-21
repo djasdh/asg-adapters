@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "kind-reply-32df81dc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "kind-reply-32df81dc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "kind-reply-32df81dc@plan=status",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "kind-reply-32df81dc",
+  "reason": "检查失败",
+  "elapsedMs": 685
+}

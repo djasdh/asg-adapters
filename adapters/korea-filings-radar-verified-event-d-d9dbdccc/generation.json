@@ -1,0 +1,18 @@
+{
+  "adapterId": "korea-filings-radar-verified-event-d-d9dbdccc",
+  "revision": "7ca8c5b449b81a6963b71f1b68362fe58c84c4c5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3497,
+      "output": 3760,
+      "reasoning": 15638,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 135223
+}
