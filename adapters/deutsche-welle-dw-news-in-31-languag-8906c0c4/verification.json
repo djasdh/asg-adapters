@@ -1,0 +1,69 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "deutsche-welle-dw-news-in-31-languag-8906c0c4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:dw_get_article",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:dw_headlines",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:dw_search_news",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "deutsche-welle-dw-news-in-31-languag-8906c0c4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "deutsche-welle-dw-news-in-31-languag-8906c0c4@article=https%3A%2F%2Fwww.dw.com%2Fen%2Ftop-stories%2Fs-9097",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "deutsche-welle-dw-news-in-31-languag-8906c0c4@news=en",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:deutsche-welle-dw-news-in-31-languag-8906c0c4",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "deutsche-welle-dw-news-in-31-languag-8906c0c4",
+  "reason": "检查失败",
+  "elapsedMs": 832
+}

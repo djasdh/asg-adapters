@@ -1,0 +1,18 @@
+{
+  "adapterId": "pocketsflow-b3d3c292",
+  "revision": "9abb46acf39ba00a6e87fb2b736c6065fc2d5cb4",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3394,
+      "output": 3783,
+      "reasoning": 18682,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 262542
+}

@@ -1,0 +1,18 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "varrd-statistically-validated-tradin-fb19a6bc"
+    },
+    {
+      "kind": "extension-load",
+      "status": "untested",
+      "code": "NO_OBJECT_OR_SEARCH"
+    }
+  ],
+  "adapterId": "varrd-statistically-validated-tradin-fb19a6bc",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1
+}

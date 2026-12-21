@@ -1105,6 +1105,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "chinacarapi-chinese-used-cars-75b31bd0",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "ThatMojo/encarapi-mcp",
+    "url": "https://mcp.chinacarapi.com/mcp",
+    "objects": [
+      "listing"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -2943,6 +2956,17 @@
     "status": "failed"
   },
   {
+    "adapterId": "varrd-statistically-validated-tradin-fb19a6bc",
+    "platforms": [
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "varrdinc/varrd",
+    "url": "https://app.varrd.com/mcp",
+    "objects": [],
+    "status": "untested"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3988,6 +4012,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "deutsche-welle-dw-news-in-31-languag-8906c0c4",
+    "platforms": [
+      "dw",
+      "github"
+    ],
+    "domain": "news",
+    "repo": "mohammad-abbasi-sh/dw-mcp",
+    "objects": [
+      "article",
+      "news"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -4463,6 +4501,21 @@
       "product"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "pocketsflow-b3d3c292",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "Pocketsflow/pocketsflow-mcp",
+    "url": "https://www.pocketsflow.com/mcp",
+    "objects": [
+      "order",
+      "product",
+      "collection"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "us-address-27b9bdbc",

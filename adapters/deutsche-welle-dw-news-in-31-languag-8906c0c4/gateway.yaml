@@ -1,0 +1,32 @@
+search:
+  sources:
+    dw_headlines:
+      type: mcp
+      adapter_only: true
+      tool: dw_headlines
+      transport:
+        type: stdio
+        command: uvx
+        args: ["dw-mcp==0.1.0"]
+      timeout_ms: 30000
+    dw_search_news:
+      type: mcp
+      adapter_only: true
+      tool: dw_search_news
+      transport:
+        type: stdio
+        command: uvx
+        args: ["dw-mcp==0.1.0"]
+      timeout_ms: 30000
+    dw_get_article:
+      type: mcp
+      adapter_only: true
+      tool: dw_get_article
+      transport:
+        type: stdio
+        command: uvx
+        args: ["dw-mcp==0.1.0"]
+      timeout_ms: 30000
+extensions:
+  deutsche-welle-dw-news-in-31-languag-8906c0c4:
+    mcp_sources: [dw_headlines, dw_search_news, dw_get_article]

@@ -1,4 +1,4 @@
-# 已生成 341 个适配器
+# 已生成 345 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -76,6 +76,7 @@
 - [pandawed-chinese-flashcards-hsk-9de0c37f](../adapters/pandawed-chinese-flashcards-hsk-9de0c37f/) · chinese · failed · article、collection
 - [china-company-registry-uscc-lookup-d8b9e119](../adapters/china-company-registry-uscc-lookup-d8b9e119/) · chinese · untested · company
 - [foodcalorie-china-bd9ff859](../adapters/foodcalorie-china-bd9ff859/) · chinese · failed · food
+- [chinacarapi-chinese-used-cars-75b31bd0](../adapters/chinacarapi-chinese-used-cars-75b31bd0/) · chinese · untested · listing
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -204,6 +205,7 @@
 - [startup-funding-tracker-8fd604ba](../adapters/startup-funding-tracker-8fd604ba/) · finance · failed · company、daily_filings
 - [crowdwisdom-trading-f2962d63](../adapters/crowdwisdom-trading-f2962d63/) · finance · failed · sentiment
 - [beliefstate-24020e09](../adapters/beliefstate-24020e09/) · finance · failed · company、filing
+- [varrd-statistically-validated-tradin-fb19a6bc](../adapters/varrd-statistically-validated-tradin-fb19a6bc/) · finance · untested · 
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -271,6 +273,7 @@
 - [cryptonews-is-1bfb42b4](../adapters/cryptonews-is-1bfb42b4/) · news · untested · news、crypto
 - [gta6-times-cb04f7ed](../adapters/gta6-times-cb04f7ed/) · news · partial · news、news_feed、price
 - [agingresearch-news-8668f5be](../adapters/agingresearch-news-8668f5be/) · news · untested · 
+- [deutsche-welle-dw-news-in-31-languag-8906c0c4](../adapters/deutsche-welle-dw-news-in-31-languag-8906c0c4/) · news · failed · article、news
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -305,6 +308,7 @@
 - [e-commerce-store-leads-tech-enricher-a847a4a4](../adapters/e-commerce-store-leads-tech-enricher-a847a4a4/) · commerce · failed · store
 - [hamro-san-restaurant-retail-a2807706](../adapters/hamro-san-restaurant-retail-a2807706/) · commerce · failed · stock、store
 - [elsinore-us-tiktok-shop-competitor-p-64c5d8db](../adapters/elsinore-us-tiktok-shop-competitor-p-64c5d8db/) · commerce · failed · alert、price、product
+- [pocketsflow-b3d3c292](../adapters/pocketsflow-b3d3c292/) · commerce · untested · order、product、collection
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

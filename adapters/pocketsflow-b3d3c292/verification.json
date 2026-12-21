@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "pocketsflow-b3d3c292"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:POCKETSFLOW_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pocketsflow_b3d3c292_list_orders",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pocketsflow_b3d3c292_get_order",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pocketsflow_b3d3c292_list_products",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "pocketsflow-b3d3c292"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pocketsflow-b3d3c292@order=00000000-0000-4000-8000-000000000001",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pocketsflow-b3d3c292@product=00000000-0000-4000-8000-000000000002",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pocketsflow-b3d3c292@collection=orders",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "pocketsflow-b3d3c292",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 625
+}

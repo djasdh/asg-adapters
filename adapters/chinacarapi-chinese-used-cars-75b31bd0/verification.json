@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "chinacarapi-chinese-used-cars-75b31bd0"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CHINACARAPI_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:chinacar_chinese_car",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "chinacarapi-chinese-used-cars-75b31bd0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "chinacarapi-chinese-used-cars-75b31bd0@listing=12345678;source=che168",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "chinacarapi-chinese-used-cars-75b31bd0",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 949
+}
