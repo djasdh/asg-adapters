@@ -1,0 +1,55 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "overlayqa-69f4638f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:overlayqa_69f4638f_get_issue"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:overlayqa_69f4638f_get_review_result"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "overlayqa-69f4638f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "overlayqa-69f4638f@issue=OQ-12",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "overlayqa-69f4638f@review=0f8fad5b-d9cb-469f-a165-70867728950e",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "overlayqa-69f4638f",
+  "reason": "检查失败",
+  "elapsedMs": 636
+}

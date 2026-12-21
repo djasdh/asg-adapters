@@ -1,0 +1,23 @@
+search:
+  sources:
+    colddata_5f9bd5af_list_datasets:
+      type: mcp
+      adapter_only: true
+      tool: list_datasets
+      transport:
+        type: http
+        url: https://data.coldstack.dev/mcp
+      timeout_ms: 30000
+    colddata_5f9bd5af_preview_dataset:
+      type: mcp
+      adapter_only: true
+      tool: preview_dataset
+      transport:
+        type: http
+        url: https://data.coldstack.dev/mcp
+      timeout_ms: 30000
+extensions:
+  colddata-5f9bd5af:
+    mcp_sources:
+      - colddata_5f9bd5af_list_datasets
+      - colddata_5f9bd5af_preview_dataset

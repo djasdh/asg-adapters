@@ -1,0 +1,44 @@
+{
+  "id": "website-rag-markdown-crawler-contact-7b5d4374",
+  "name": "网站 RAG 与 B2B 联系人线索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "contact",
+      "description": "按域名生成的 B2B 联系人线索报告，包含邮箱、电话、社交链接、MX 信息、技术栈及上游原始记录。",
+      "ref_syntax": "website-rag-markdown-crawler-contact-7b5d4374@contact=<domain>",
+      "examples": [
+        "website-rag-markdown-crawler-contact-7b5d4374@contact=example.com"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "email",
+      "description": "从指定域名的联系人线索中提取到的企业邮箱，按域名和 URL 编码后的邮箱地址定位。",
+      "ref_syntax": "website-rag-markdown-crawler-contact-7b5d4374@email=<domain>/<urlencoded-email>",
+      "examples": [
+        "website-rag-markdown-crawler-contact-7b5d4374@email=example.com/info%40example.com"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "model",
+      "description": "从指定域名网站识别出的技术栈条目（技术栈模型），按域名和 URL 编码后的技术名称定位。",
+      "ref_syntax": "website-rag-markdown-crawler-contact-7b5d4374@model=<domain>/<urlencoded-name>",
+      "examples": [
+        "website-rag-markdown-crawler-contact-7b5d4374@model=example.com/Shopify"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

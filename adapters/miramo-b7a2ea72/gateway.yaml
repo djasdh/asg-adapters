@@ -1,0 +1,23 @@
+search:
+  sources:
+    miramo_lookup_reference_rent:
+      type: mcp
+      adapter_only: true
+      tool: lookup_reference_rent
+      transport:
+        type: http
+        url: https://mcp.miramo.fr/mcp
+      timeout_ms: 30000
+    miramo_check_rent_control_perimeter:
+      type: mcp
+      adapter_only: true
+      tool: check_rent_control_perimeter
+      transport:
+        type: http
+        url: https://mcp.miramo.fr/mcp
+      timeout_ms: 30000
+extensions:
+  miramo_b7a2ea72:
+    mcp_sources:
+      - miramo_lookup_reference_rent
+      - miramo_check_rent_control_perimeter

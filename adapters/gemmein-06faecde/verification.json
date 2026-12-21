@@ -1,0 +1,54 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "gemmein-06faecde"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:gemmein_guide"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:gemmein_reaffirm_template"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:gemmein_reference"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "gemmein-06faecde"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "gemmein-06faecde@document=guide",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "gemmein-06faecde",
+  "reason": "检查失败",
+  "elapsedMs": 985
+}

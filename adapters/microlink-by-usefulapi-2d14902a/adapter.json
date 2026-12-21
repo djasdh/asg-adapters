@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "microlink-by-usefulapi-2d14902a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "2fd158ea9b5669bdeb4f9131cc1b58e7aa77120f1d2c38c9401e21f102e5f698",
+    "index.mjs": "f922d4239cb7daa51441fdc5a4cfeab94225077fd616c6553086bf802be24f3f",
+    "gateway.yaml": "d741a13c4b2d1fed53beca694e4bdea930d556ea1de73fb7f956531e81bd6a7c"
+  }
+}

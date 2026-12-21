@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "lintelly-hr-deutschland-2aeef4f3",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "358d2ffd4cce0d39c46f2b325c4bd7aa534d6ba59e67d7e6f677cf3a4cfba0d8",
+    "index.mjs": "f41281f0f1ea1bc774ddfdc4fe156601998edcf41448f95829cfe6a4a97797bc",
+    "gateway.yaml": "11f95e8df99feaa7f0becb91b2a257bff81780540f2e2ab68a8c41c92e7b4eb8"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ci-treasure-hunt-6050c09f",
+  "name": "CI Treasure Hunt",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "event",
+      "description": "Contact Improvisation 活动，包括节庆、工作坊、课程与即兴舞会",
+      "ref_syntax": "ci-treasure-hunt-6050c09f@event=<id>",
+      "examples": ["ci-treasure-hunt-6050c09f@event=1"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "venue",
+      "description": "举办 Contact Improvisation 活动的场地",
+      "ref_syntax": "ci-treasure-hunt-6050c09f@venue=<id>",
+      "examples": ["ci-treasure-hunt-6050c09f@venue=1"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "contact",
+      "description": "Contact Improvisation 教师、组织者或社区联系人",
+      "ref_syntax": "ci-treasure-hunt-6050c09f@contact=<id>",
+      "examples": ["ci-treasure-hunt-6050c09f@contact=1"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

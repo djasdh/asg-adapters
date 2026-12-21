@@ -1,0 +1,21 @@
+search:
+  sources:
+    civic_check_eligibility:
+      type: mcp
+      adapter_only: true
+      tool: check_citizen_benefit_eligibility
+      transport:
+        type: http
+        url: "https://a2a.civicpolicydesk.xyz/mcp"
+      timeout_ms: 30000
+    civic_stack_combos:
+      type: mcp
+      adapter_only: true
+      tool: get_benefit_stacking_combos
+      transport:
+        type: http
+        url: "https://a2a.civicpolicydesk.xyz/mcp"
+      timeout_ms: 30000
+extensions:
+  io-github-yl124915300-dot-civic-poli-99fd0746:
+    mcp_sources: [civic_check_eligibility, civic_stack_combos]

@@ -1,0 +1,41 @@
+search:
+  sources:
+    source_foshan_hs_code:
+      type: mcp
+      adapter_only: true
+      tool: find_furniture_hs_code
+      transport:
+        type: http
+        url: "https://tools.sourcefoshan.com/mcp"
+      timeout_ms: 30000
+    source_foshan_shipping_cbm:
+      type: mcp
+      adapter_only: true
+      tool: calculate_shipping_cbm
+      transport:
+        type: http
+        url: "https://tools.sourcefoshan.com/mcp"
+      timeout_ms: 30000
+    source_foshan_visit_check:
+      type: mcp
+      adapter_only: true
+      tool: check_foshan_visit
+      transport:
+        type: http
+        url: "https://tools.sourcefoshan.com/mcp"
+      timeout_ms: 30000
+    source_foshan_china_visa_free:
+      type: mcp
+      adapter_only: true
+      tool: check_china_visa_free
+      transport:
+        type: http
+        url: "https://tools.sourcefoshan.com/mcp"
+      timeout_ms: 30000
+extensions:
+  source-foshan-furniture-4f1113e9:
+    mcp_sources:
+      - source_foshan_hs_code
+      - source_foshan_shipping_cbm
+      - source_foshan_visit_check
+      - source_foshan_china_visa_free

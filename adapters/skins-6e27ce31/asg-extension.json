@@ -1,0 +1,63 @@
+{
+  "id": "skins-6e27ce31",
+  "name": "API Skins CS2 饰品市场",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "product",
+      "description": "CS2 饰品资料，按 Steam 精确 market_hash_name 定位，数据来自上游 get_items。",
+      "ref_syntax": "skins-6e27ce31@product=<URL 编码的 market_hash_name>",
+      "examples": [
+        "skins-6e27ce31@product=AK-47%20%7C%20Redline%20(Field-Tested)"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回并匹配到该名称的饰品记录，字段结构以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "price",
+      "description": "单个 CS2 饰品的价格视图，汇总最低卖单、最高求购与近 7/15/30/90 天成交摘要。一次读取会调用三个上游工具。",
+      "ref_syntax": "skins-6e27ce31@price=<URL 编码的 market_hash_name>",
+      "examples": [
+        "skins-6e27ce31@price=AK-47%20%7C%20Redline%20(Field-Tested)"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "market_hash_name": { "type": "string" },
+          "offers": { "description": "get_offers 的原始返回" },
+          "buy_orders": { "description": "get_buy_orders 的原始返回" },
+          "sales_summary": { "description": "get_sales_summary 的原始返回" }
+        },
+        "required": ["market_hash_name", "offers", "buy_orders", "sales_summary"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "inventory",
+      "description": "Steam 库存中的 CS2 饰品。公开库存可用 SteamID64；私密库存需使用带 partner 与 token 的 Steam 交易链接。",
+      "ref_syntax": "skins-6e27ce31@inventory=steamid:<SteamID64> 或 skins-6e27ce31@inventory=tradeurl:<URL 编码的 Steam 交易链接>",
+      "examples": [
+        "skins-6e27ce31@inventory=steamid:76561197960287930"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_inventory 的原始库存返回，结构以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:skins-6e27ce31",
+      "name": "CS2 饰品名称搜索",
+      "description": "按关键词查找 CS2 饰品的精确 market_hash_name，返回可继续读取产品与价格的对象引用。"
+    }
+  ]
+}

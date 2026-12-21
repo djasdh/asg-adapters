@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "ortho-earth-3ff2db9c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "4b602d2bde72c948d28cf7d0c0c0b6adf678dd244671db774278cd44911d7de9",
+    "index.mjs": "bb38724f688ac45fc508926e4772356fd3048de3700431b8793f54d947cc4c63",
+    "gateway.yaml": "b59c7d96258259825888200c03217d5bdd7180054ae5d442fb1add08c201ec6a"
+  }
+}

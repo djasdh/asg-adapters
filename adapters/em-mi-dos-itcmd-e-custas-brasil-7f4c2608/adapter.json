@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "em-mi-dos-itcmd-e-custas-brasil-7f4c2608",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "154e0ebda00575d9eb81552c6102bf4a33da2f081a8753e1e187c946365d8f00",
+    "index.mjs": "b7ecfc16ad4fac9811b5a3ec3461c3c687bf932470bd55f66d3c298bdf1732bf",
+    "gateway.yaml": "267250dca7a00fb54744ef28b0a64c26ba645360482ec7c8d839f0e4d86f5d34"
+  }
+}

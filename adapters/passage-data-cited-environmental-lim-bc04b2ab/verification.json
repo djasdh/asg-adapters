@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "passage-data-cited-environmental-lim-bc04b2ab"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "passage-data-cited-environmental-lim-bc04b2ab"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "passage-data-cited-environmental-lim-bc04b2ab@species=Myotis%20lucifugus"
+    }
+  ],
+  "adapterId": "passage-data-cited-environmental-lim-bc04b2ab",
+  "elapsedMs": 1597
+}

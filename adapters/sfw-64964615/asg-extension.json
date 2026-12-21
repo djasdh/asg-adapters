@@ -1,0 +1,226 @@
+{
+  "id": "sfw-64964615",
+  "name": "SFW API 媒体内容检测",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "image",
+      "description": "对公开 HTTP(S) 图片 URL 进行内容分级检测，返回 0-3 内容级别、各档评分、绘制内容与成人物品标记及额度用量。结果按输入 URL 即时生成，不是上游持久化资源。",
+      "ref_syntax": "sfw-64964615@image=<未编码的公开图片 URL>",
+      "examples": [
+        "sfw-64964615@image=https://sfwapi.dev/icons/192.png"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["media", "nudity", "flags", "usage"],
+        "properties": {
+          "media": {
+            "type": "object",
+            "required": ["kind"],
+            "properties": {
+              "kind": {"const": "image"}
+            }
+          },
+          "nudity": {
+            "type": "object",
+            "required": ["level", "scores"],
+            "properties": {
+              "level": {"type": "integer", "minimum": 0, "maximum": 3},
+              "scores": {
+                "type": "object",
+                "required": ["revealing", "implied_nudity", "explicit"],
+                "properties": {
+                  "revealing": {"type": "number", "minimum": 0, "maximum": 100},
+                  "implied_nudity": {"type": "number", "minimum": 0, "maximum": 100},
+                  "explicit": {"type": "number", "minimum": 0, "maximum": 100}
+                }
+              }
+            }
+          },
+          "flags": {
+            "type": "object",
+            "required": ["art", "sex_object"],
+            "properties": {
+              "art": {
+                "type": "object",
+                "required": ["detected"],
+                "properties": {"detected": {"type": "boolean"}}
+              },
+              "sex_object": {
+                "type": "object",
+                "required": ["detected"],
+                "properties": {"detected": {"type": "boolean"}}
+              }
+            }
+          },
+          "usage": {
+            "type": "object",
+            "required": ["credits", "balance"],
+            "properties": {
+              "credits": {"type": "integer", "minimum": 0},
+              "balance": {"type": "integer", "minimum": 0}
+            }
+          },
+          "policy": {"type": "object"}
+        }
+      }
+    },
+    {
+      "type": "gif",
+      "description": "对公开 HTTP(S) GIF URL 抽样帧进行内容分级检测，返回整体分级、评分、标记、分析帧数及额度用量。结果按输入 URL 即时生成，不是上游持久化资源。",
+      "ref_syntax": "sfw-64964615@gif=<未编码的公开 GIF URL>",
+      "examples": [
+        "sfw-64964615@gif=https://upload.wikimedia.org/wikipedia/commons/2/2c/Rotating_earth_%28large%29.gif"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["media", "nudity", "flags", "usage"],
+        "properties": {
+          "media": {
+            "type": "object",
+            "required": ["kind", "frames_analyzed"],
+            "properties": {
+              "kind": {"const": "gif"},
+              "frames_analyzed": {"type": "integer", "minimum": 1}
+            }
+          },
+          "nudity": {
+            "type": "object",
+            "required": ["level", "scores"],
+            "properties": {
+              "level": {"type": "integer", "minimum": 0, "maximum": 3},
+              "scores": {
+                "type": "object",
+                "required": ["revealing", "implied_nudity", "explicit"],
+                "properties": {
+                  "revealing": {"type": "number", "minimum": 0, "maximum": 100},
+                  "implied_nudity": {"type": "number", "minimum": 0, "maximum": 100},
+                  "explicit": {"type": "number", "minimum": 0, "maximum": 100}
+                }
+              }
+            }
+          },
+          "flags": {
+            "type": "object",
+            "required": ["art", "sex_object"],
+            "properties": {
+              "art": {
+                "type": "object",
+                "required": ["detected"],
+                "properties": {"detected": {"type": "boolean"}}
+              },
+              "sex_object": {
+                "type": "object",
+                "required": ["detected"],
+                "properties": {"detected": {"type": "boolean"}}
+              }
+            }
+          },
+          "usage": {
+            "type": "object",
+            "required": ["credits", "balance"],
+            "properties": {
+              "credits": {"type": "integer", "minimum": 0},
+              "balance": {"type": "integer", "minimum": 0}
+            }
+          },
+          "policy": {"type": "object"}
+        }
+      }
+    },
+    {
+      "type": "video",
+      "description": "对公开 HTTP(S) 视频 URL 抽样帧进行内容分级检测，返回整体分级、评分、标记、分析帧数及额度用量。结果按输入 URL 即时生成，不是上游持久化资源。",
+      "ref_syntax": "sfw-64964615@video=<未编码的公开视频 URL>",
+      "examples": [
+        "sfw-64964615@video=https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["media", "nudity", "flags", "usage"],
+        "properties": {
+          "media": {
+            "type": "object",
+            "required": ["kind", "frames_analyzed"],
+            "properties": {
+              "kind": {"const": "video"},
+              "frames_analyzed": {"type": "integer", "minimum": 1}
+            }
+          },
+          "nudity": {
+            "type": "object",
+            "required": ["level", "scores"],
+            "properties": {
+              "level": {"type": "integer", "minimum": 0, "maximum": 3},
+              "scores": {
+                "type": "object",
+                "required": ["revealing", "implied_nudity", "explicit"],
+                "properties": {
+                  "revealing": {"type": "number", "minimum": 0, "maximum": 100},
+                  "implied_nudity": {"type": "number", "minimum": 0, "maximum": 100},
+                  "explicit": {"type": "number", "minimum": 0, "maximum": 100}
+                }
+              }
+            }
+          },
+          "flags": {
+            "type": "object",
+            "required": ["art", "sex_object"],
+            "properties": {
+              "art": {
+                "type": "object",
+                "required": ["detected"],
+                "properties": {"detected": {"type": "boolean"}}
+              },
+              "sex_object": {
+                "type": "object",
+                "required": ["detected"],
+                "properties": {"detected": {"type": "boolean"}}
+              }
+            }
+          },
+          "usage": {
+            "type": "object",
+            "required": ["credits", "balance"],
+            "properties": {
+              "credits": {"type": "integer", "minimum": 0},
+              "balance": {"type": "integer", "minimum": 0}
+            }
+          },
+          "policy": {"type": "object"}
+        }
+      }
+    },
+    {
+      "type": "account",
+      "description": "当前 SFW API 账户的套餐、限额、余额与当月用量。需要有效 API 密钥。",
+      "ref_syntax": "sfw-64964615@account=me",
+      "examples": [
+        "sfw-64964615@account=me"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["tier", "limits", "balance", "month"],
+        "properties": {
+          "tier": {"type": "object"},
+          "limits": {"type": "object"},
+          "balance": {"type": "object"},
+          "month": {
+            "type": "object",
+            "required": ["from", "requests", "credits", "bytes_in"],
+            "properties": {
+              "from": {"type": "string"},
+              "requests": {"type": "integer", "minimum": 0},
+              "credits": {"type": "integer", "minimum": 0},
+              "bytes_in": {"type": "integer", "minimum": 0}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "jackal-alpha-data-05b8e601",
+  "name": "Jackal Alpha 数据工具",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "email",
+      "description": "单个邮箱地址的格式、DNS 与已知风险模式验证结果。",
+      "ref_syntax": "jackal-alpha-data-05b8e601@email=<email>",
+      "examples": [
+        "jackal-alpha-data-05b8e601@email=hello@example.com"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "公开文档链接经转换后得到的 Markdown 文档记录，支持 PDF、DOCX、XLSX、CSV、PPTX 与 HTML。",
+      "ref_syntax": "jackal-alpha-data-05b8e601@pdf=<urlencoded-document-url>",
+      "examples": [
+        "jackal-alpha-data-05b8e601@pdf=https%3A%2F%2Fwww.w3.org%2FWAI%2FER%2Ftests%2Fxhtml%2Ftestfiles%2Fresources%2Fpdf%2Fdummy.pdf"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "post",
+      "description": "从公开招聘页抓取到的职位记录。可使用具体职位 URL；传入职位列表页时返回抓取结果中的首条职位。",
+      "ref_syntax": "jackal-alpha-data-05b8e601@post=<urlencoded-career-site-or-job-url>",
+      "examples": [
+        "jackal-alpha-data-05b8e601@post=https%3A%2F%2Fjobs.ashbyhq.com%2Fapify"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

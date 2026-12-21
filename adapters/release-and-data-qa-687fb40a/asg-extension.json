@@ -1,0 +1,37 @@
+{
+  "id": "release-and-data-qa-687fb40a",
+  "name": "Release and Data QA",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "answer",
+      "description": "Release and Data QA 的免费 QA 示例答案：指定检查工具的成功比较示例请求、示例结果与 JSON Schema。",
+      "ref_syntax": "release-and-data-qa-687fb40a@answer=<tool>",
+      "examples": [
+        "release-and-data-qa-687fb40a@answer=reconcile_junit",
+        "release-and-data-qa-687fb40a@answer=compare_container_indexes",
+        "release-and-data-qa-687fb40a@answer=reconcile_base_usdc",
+        "release-and-data-qa-687fb40a@answer=compare_tender_notices",
+        "release-and-data-qa-687fb40a@answer=compare_musicxml"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "review",
+      "description": "免费 get_example 响应中的团队评审报价信息，包含直接 CAD 报价与匹配的 WURK 托管列表。",
+      "ref_syntax": "release-and-data-qa-687fb40a@review=team",
+      "examples": [
+        "release-and-data-qa-687fb40a@review=team"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

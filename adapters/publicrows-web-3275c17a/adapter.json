@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "publicrows-web-3275c17a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f480b97f9ceba7cbc55838d2b42b79e50f92c9ba11643028702bde76d78ffae9",
+    "index.mjs": "490fe47c9f75cb4a67cb4fdc3991cefa4152076ba550b36950ea85d8ef1af40e",
+    "gateway.yaml": "760a723162a62c4ec782ae065f7044e58be3e48a984f4b8c3380cca552bb213a"
+  }
+}

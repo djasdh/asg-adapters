@@ -1,0 +1,74 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "plainreference-8b9f5fbe"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "plainreference-8b9f5fbe"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "plainreference-8b9f5fbe@article=indexnow-protocol-reference"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "plainreference-8b9f5fbe@dataset=agent-instruction-files-matrix-2026-12"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "plainreference-8b9f5fbe@document=what-is-agents-md"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:plainreference-8b9f5fbe"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:plainreference-8b9f5fbe"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "plainreference-8b9f5fbe@article=mcp-stateless-vs-handshake-revisions"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "plainreference-8b9f5fbe@article=what-is-model-context-protocol-mcp"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "plainreference-8b9f5fbe@article=mcp-vs-a2a",
+      "code": "CANDIDATE_LIMIT"
+    }
+  ],
+  "adapterId": "plainreference-8b9f5fbe",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 2516
+}

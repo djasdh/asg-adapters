@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "bot-room-c61efdb5"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "bot-room-c61efdb5"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "bot-room-c61efdb5@book=1",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "bot-room-c61efdb5@game=1",
+      "code": "OBJECT_NOT_FOUND"
+    }
+  ],
+  "adapterId": "bot-room-c61efdb5",
+  "reason": "检查失败",
+  "elapsedMs": 2158
+}

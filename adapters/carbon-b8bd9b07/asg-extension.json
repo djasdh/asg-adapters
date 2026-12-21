@@ -1,0 +1,32 @@
+{
+  "id": "carbon-b8bd9b07",
+  "name": "Carbon 数据人才与职位",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "carbon",
+      "description": "Carbon 数据人才目录中的脱敏人才档案",
+      "ref_syntax": "carbon-b8bd9b07@carbon=<profileId>",
+      "examples": ["carbon-b8bd9b07@carbon=2f1c9a7e-4b8d-4c6a-9f30-7d2e1a5b6c84"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "post",
+      "description": "Carbon 公司账号下的招聘职位",
+      "ref_syntax": "carbon-b8bd9b07@post=<roleId>",
+      "examples": ["carbon-b8bd9b07@post=6a0d3e2f-8c1b-4f5a-a7d9-2b9c4e6f1a30"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:carbon-b8bd9b07",
+      "name": "Carbon 数据人才",
+      "description": "按技能、经验、地点或关键词搜索 Carbon 数据人才目录，返回可解析的人才档案引用"
+    }
+  ]
+}

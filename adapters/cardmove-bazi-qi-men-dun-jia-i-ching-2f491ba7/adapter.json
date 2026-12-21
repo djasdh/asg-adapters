@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "64f3d8a73dee67d13f47cede9a46c53498092177f80d07f05adf69b833b236f6",
+    "index.mjs": "3f62bfcfd8d5ebc2163d2cee14838aec8da9ee4467c876f6cb2b99946c94408b",
+    "gateway.yaml": "6b3facefcfae9abe0ca1f82e59a526a268d8f0fcf9a793340985c8958c306da3"
+  }
+}

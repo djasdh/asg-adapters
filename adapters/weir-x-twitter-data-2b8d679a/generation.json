@@ -1,0 +1,18 @@
+{
+  "adapterId": "weir-x-twitter-data-2b8d679a",
+  "revision": "5448b8637ed6b19a228a6c8bce54c5e0c41dd53d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3283,
+      "output": 4320,
+      "reasoning": 26743,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 217065
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "colddata-5f9bd5af",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "302d9f7d85ae96dec4d231989d9caafa14c18cefed360589aca83fe525876141",
+    "index.mjs": "35ceca7134d4d32dd6a859b77ed135fe46a0175eec59bc9092d00c100a5d0aea",
+    "gateway.yaml": "f2820db7f5f60ac3d8bbf82704a18ab4e3304ade47dd87d19189931ab81a3b50"
+  }
+}

@@ -1,0 +1,32 @@
+search:
+  sources:
+    flowleap_patent_summary:
+      type: mcp
+      adapter_only: true
+      tool: get_patent_summary
+      transport:
+        type: http
+        url: https://api.flowleap.co/mcp
+      timeout_ms: 30000
+    flowleap_citations:
+      type: mcp
+      adapter_only: true
+      tool: get_citations
+      transport:
+        type: http
+        url: https://api.flowleap.co/mcp
+      timeout_ms: 30000
+    flowleap_portfolio:
+      type: mcp
+      adapter_only: true
+      tool: patstat_portfolio
+      transport:
+        type: http
+        url: https://api.flowleap.co/mcp
+      timeout_ms: 60000
+extensions:
+  flowleap-patent-ai-d77a4652:
+    mcp_sources:
+      - flowleap_patent_summary
+      - flowleap_citations
+      - flowleap_portfolio

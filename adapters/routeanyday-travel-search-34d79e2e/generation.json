@@ -1,0 +1,18 @@
+{
+  "adapterId": "routeanyday-travel-search-34d79e2e",
+  "revision": "603c262d055868d2b841e2cde9f03a43fdb8ae34",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3480,
+      "output": 2782,
+      "reasoning": 10532,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 155623
+}

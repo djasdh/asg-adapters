@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "zillow-property-data-zillodata-95ad8d42",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "db9f9975de191315bc922fc56ab5641ee9fdc72c472d65a966bf0d83e927b4e8",
+    "index.mjs": "40b74b5a016c8163d1a6129082747f500eec4e9bd6407079a5b3ffa86be7862e",
+    "gateway.yaml": "10ec42d3719204a571e7395445f916b55ea83900502bf2878359edd22c047e87"
+  }
+}

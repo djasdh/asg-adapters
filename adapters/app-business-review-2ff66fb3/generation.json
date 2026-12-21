@@ -1,0 +1,18 @@
+{
+  "adapterId": "app-business-review-2ff66fb3",
+  "revision": "ca1f4de684f25425e6fe1c3b109ebd74aba1ad7d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3166,
+      "output": 2264,
+      "reasoning": 13043,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 118985
+}

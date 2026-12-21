@@ -1,0 +1,33 @@
+search:
+  sources:
+    eph_planet_positions:
+      type: mcp
+      adapter_only: true
+      tool: get_planet_positions
+      transport: {type: stdio, command: npx, args: ['-y', '@cosmosos/mcp-ephemeris@0.4.3']}
+      timeout_ms: 45000
+    eph_moon_phase:
+      type: mcp
+      adapter_only: true
+      tool: get_moon_phase
+      transport: {type: stdio, command: npx, args: ['-y', '@cosmosos/mcp-ephemeris@0.4.3']}
+      timeout_ms: 45000
+    eph_aspects:
+      type: mcp
+      adapter_only: true
+      tool: get_aspects
+      transport: {type: stdio, command: npx, args: ['-y', '@cosmosos/mcp-ephemeris@0.4.3']}
+      timeout_ms: 45000
+    eph_current_sky:
+      type: mcp
+      adapter_only: true
+      tool: get_current_sky
+      transport: {type: stdio, command: npx, args: ['-y', '@cosmosos/mcp-ephemeris@0.4.3']}
+      timeout_ms: 45000
+extensions:
+  com_ludivin_ephemeris_3090a24e:
+    mcp_sources:
+      - eph_planet_positions
+      - eph_moon_phase
+      - eph_aspects
+      - eph_current_sky

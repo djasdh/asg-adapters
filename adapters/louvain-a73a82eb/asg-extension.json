@@ -1,0 +1,46 @@
+{
+  "id": "louvain-a73a82eb",
+  "name": "Louvain 企业记忆",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:louvain-a73a82eb",
+      "name": "Louvain 企业记忆",
+      "description": "按关键词搜索当前账号有权查看的邮件、聊天和文档，返回可继续读取的来源引用。需要先在 Louvain 完成 OAuth 授权。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "document",
+      "description": "Louvain 中的文档或文件来源",
+      "ref_syntax": "louvain-a73a82eb@document=<URL 编码的来源 id>",
+      "examples": ["louvain-a73a82eb@document=source-123"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "chat",
+      "description": "Louvain 中的聊天或会话来源",
+      "ref_syntax": "louvain-a73a82eb@chat=<URL 编码的来源 id>",
+      "examples": ["louvain-a73a82eb@chat=source-456"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "email",
+      "description": "Louvain 中的邮件来源",
+      "ref_syntax": "louvain-a73a82eb@email=<URL 编码的来源 id>",
+      "examples": ["louvain-a73a82eb@email=source-789"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "company",
+      "description": "Louvain 知识图谱中的公司或组织实体",
+      "ref_syntax": "louvain-a73a82eb@company=<URL 编码的实体 id>",
+      "examples": ["louvain-a73a82eb@company=entity-123"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

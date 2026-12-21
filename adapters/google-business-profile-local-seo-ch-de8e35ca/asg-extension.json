@@ -1,0 +1,50 @@
+{
+  "id": "google-business-profile-local-seo-ch-de8e35ca",
+  "name": "Google Business Profile 与本地 SEO 检查",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "从商家网站发现的 Google Business Profile 资料链接，包含上游识别出的 Place ID 或 CID 等结果。上游无状态，网站地址直接编码在引用中。",
+      "ref_syntax": "google-business-profile-local-seo-ch-de8e35ca@profile=website=<URL编码的网站地址>",
+      "examples": [
+        "google-business-profile-local-seo-ch-de8e35ca@profile=website=https%3A%2F%2Fkangaroogrowth.com.au%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 find_google_profile 的实时结构化结果；字段以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "post",
+      "description": "一条待发布的 Google Business Profile 帖子草稿及其只读预检结果。帖子文本编码在引用中，不保存到上游。",
+      "ref_syntax": "google-business-profile-local-seo-ch-de8e35ca@post=text=<URL编码的帖子文本>",
+      "examples": [
+        "google-business-profile-local-seo-ch-de8e35ca@post=text=Call%20us%20on%200400%20000%20000%20for%2020%25%20off!"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 check_gbp_post 的结构化预检结果；字段以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "review",
+      "description": "商家网站通过 schema.org 标记公开的评分、评论数量和评论数据。上游无状态，网站地址直接编码在引用中。",
+      "ref_syntax": "google-business-profile-local-seo-ch-de8e35ca@review=website=<URL编码的网站地址>",
+      "examples": [
+        "google-business-profile-local-seo-ch-de8e35ca@review=website=https%3A%2F%2Fkangaroogrowth.com.au%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 read_site_reviews 的实时结构化结果；字段以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+search:
+  sources:
+    tmdb_6dd07c34_get_movie:
+      type: mcp
+      adapter_only: true
+      tool: get_movie
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "tmdb-mcp@0.15.0"]
+        env:
+          TMDB_API_TOKEN: "env:TMDB_API_TOKEN"
+      timeout_ms: 60000
+    tmdb_6dd07c34_search_movies:
+      type: mcp
+      adapter_only: true
+      tool: search_movies
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "tmdb-mcp@0.15.0"]
+        env:
+          TMDB_API_TOKEN: "env:TMDB_API_TOKEN"
+      timeout_ms: 60000
+extensions:
+  tmdb-6dd07c34:
+    mcp_sources:
+      - tmdb_6dd07c34_get_movie
+      - tmdb_6dd07c34_search_movies

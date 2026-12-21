@@ -1,0 +1,81 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "igdataapi-public-instagram-data-f97c1f3c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:IGDATAAPI_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:igdataapi_public_get_user",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:igdataapi_public_get_post",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:igdataapi_public_get_post_comments",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "igdataapi-public-instagram-data-f97c1f3c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "igdataapi-public-instagram-data-f97c1f3c@profile=natgeo",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "igdataapi-public-instagram-data-f97c1f3c@post=BsOGulcndj-",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "igdataapi-public-instagram-data-f97c1f3c@short-video=C6x7y8z9a0b",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "igdataapi-public-instagram-data-f97c1f3c@comment=BsOGulcndj-/17890000000000001",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "igdataapi-public-instagram-data-f97c1f3c",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 968
+}

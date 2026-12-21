@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "orangescrum-62968cf5",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ORANGESCRUM_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "334346f6c001f7a26228ee292349a1a0798c51db1de27dc3f26eb67e014ca340",
+    "index.mjs": "9cb907f043dcbb8c3ab19e267eb5cc83d329ac0e51d0379c3f4c249a8f2ca42b",
+    "gateway.yaml": "c5acab6a423ab62c08e2f899df06f23589e7e68c73858b7fa4903ae311689af8"
+  }
+}

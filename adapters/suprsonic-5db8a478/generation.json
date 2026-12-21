@@ -1,0 +1,18 @@
+{
+  "adapterId": "suprsonic-5db8a478",
+  "revision": "8c79a30790a9d8800e5c451e0ae7dee2490003c0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5411,
+      "output": 3525,
+      "reasoning": 16709,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 129411
+}

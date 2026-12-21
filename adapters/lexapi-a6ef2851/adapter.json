@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "lexapi-a6ef2851",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "LEXAPI_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "0fe3d09efa7aa602f39ca3912f731ce414a0c4f34cae852196e33b081ac371e5",
+    "index.mjs": "a79ad1b742d2870061d2ebcc0c5cd7ac9e7206a6952b7ae50ab2f334b24bf119",
+    "gateway.yaml": "8e0bafeb177942496ab8e697a35d05b77c81e2c38ccfe9fb957c05e888e7dcc9"
+  }
+}

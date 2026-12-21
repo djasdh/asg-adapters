@@ -1,0 +1,25 @@
+{
+  "id": "debitura-cross-border-debt-collectio-d0371f2d",
+  "name": "Debitura 跨境债务催收",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "coverage",
+      "description": "Debitura 在指定国家/地区的催收覆盖情况，包括是否可催收、最低索赔金额和一般费率范围。该对象无需登录即可读取。",
+      "ref_syntax": "debitura-cross-border-debt-collectio-d0371f2d@coverage=<ISO 3166-1 alpha-2 国家代码>",
+      "examples": [
+        "debitura-cross-border-debt-collectio-d0371f2d@coverage=US",
+        "debitura-cross-border-debt-collectio-d0371f2d@coverage=DE"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 check_coverage 返回的覆盖信息对象，字段以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

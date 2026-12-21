@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "suprsend-a9d85c48"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SUPERSEND_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:suprsend_user",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:suprsend_workflow",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:suprsend_notification_log",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "suprsend-a9d85c48"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "suprsend-a9d85c48@user=user_12345",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "suprsend-a9d85c48@workflow=welcome-email",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "suprsend-a9d85c48@notification=ntf_12345",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "suprsend-a9d85c48",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 722
+}

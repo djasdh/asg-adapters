@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "kurokit-1e0250bd",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "KUROKIT_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "5d168c2f639c9007553449eefa0d9ab4f2092224384eb5c525b0c7fd0b587999",
+    "index.mjs": "643e47fc86e07e1ff73ccfcf3a54615740eff5c8a8358b8ede2c355bd5697222",
+    "gateway.yaml": "62bcdf5431b70f0c594a566a69ca1257cc7029426130118d4d75d024c07091a3"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "emetzor-eu-compliance-domain-checks-5cb135ed",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "6a193f1e32904ecde9123f72cffd9ac49264256b26d203dd05daeb92fdef66b8",
+    "index.mjs": "588944adbefd7c9bcd6a78771b3b11fd9bee02edfaf1a12c140c694ea18e7cbc",
+    "gateway.yaml": "60d01a5ff5f6576543814ad20291029117f4294d6e0f1dd9a1e5a17a381b3a1f"
+  }
+}

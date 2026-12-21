@@ -1,0 +1,18 @@
+{
+  "adapterId": "bazi-13e44c4b",
+  "revision": "8fec751b2655e5e8c323a1f454eff2e660bf1de8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5454,
+      "output": 5805,
+      "reasoning": 26548,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 220973
+}

@@ -1,0 +1,156 @@
+{
+  "id": "tilla-market-data-on-one-clock-95b03d97",
+  "name": "TILLA 市场数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "market",
+      "description": "TILLA 公开市场目录中的单个市场（加密货币、股票、ETF、外汇、指数、商品等）及其分类和关联市场。无需 API Key 即可读取。",
+      "ref_syntax": "tilla-market-data-on-one-clock-95b03d97@market=<id>",
+      "examples": [
+        "tilla-market-data-on-one-clock-95b03d97@market=btc",
+        "tilla-market-data-on-one-clock-95b03d97@market=NVDA"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "TILLA 市场标识"
+          },
+          "name": {
+            "type": "string",
+            "description": "市场名称；上游未提供时回退为 id"
+          },
+          "category": {
+            "type": "string",
+            "description": "市场分类；上游未提供时为空字符串"
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "关联市场的 id 列表"
+          },
+          "raw": {
+            "type": "object",
+            "description": "上游市场记录原文"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "category",
+          "related",
+          "raw"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "quote",
+      "description": "指定市场的最新 bar。需要 TILLA API Key；缺少或无效密钥时返回 OBJECT_AUTH_REQUIRED。",
+      "ref_syntax": "tilla-market-data-on-one-clock-95b03d97@quote=<kind>:<symbol>",
+      "examples": [
+        "tilla-market-data-on-one-clock-95b03d97@quote=coins:btc",
+        "tilla-market-data-on-one-clock-95b03d97@quote=stocks:NVDA"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "market": {
+            "type": "string",
+            "description": "市场符号"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "coins",
+              "stocks",
+              "futures"
+            ],
+            "description": "市场类别"
+          },
+          "bar": {
+            "type": [
+              "object",
+              "array",
+              "number",
+              "string"
+            ],
+            "description": "上游返回的最新 bar"
+          },
+          "raw": {
+            "type": [
+              "object",
+              "array"
+            ],
+            "description": "上游最新报价响应原文"
+          }
+        },
+        "required": [
+          "market",
+          "kind",
+          "bar",
+          "raw"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "series",
+      "description": "TILLA 命名序列（如 ETF 资金流、宏观或链上序列）的最新值。需要 TILLA API Key；缺少或无效密钥时返回 OBJECT_AUTH_REQUIRED。",
+      "ref_syntax": "tilla-market-data-on-one-clock-95b03d97@series=<series_id>",
+      "examples": [
+        "tilla-market-data-on-one-clock-95b03d97@series=btc_etf_flow"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "series": {
+            "type": "string",
+            "description": "TILLA 命名序列标识"
+          },
+          "bar": {
+            "type": [
+              "object",
+              "array",
+              "number",
+              "string"
+            ],
+            "description": "上游返回的最新值或 bar"
+          },
+          "raw": {
+            "type": [
+              "object",
+              "array"
+            ],
+            "description": "上游序列响应原文"
+          }
+        },
+        "required": [
+          "series",
+          "bar",
+          "raw"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:tilla-market-data-on-one-clock-95b03d97",
+      "name": "TILLA 市场目录",
+      "description": "搜索 TILLA 公开市场目录，按市场 id、名称、分类和关联市场匹配；不搜索历史行情或命名序列。"
+    }
+  ]
+}

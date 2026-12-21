@@ -1,0 +1,32 @@
+{
+  "id": "the-profound-agency-2d42cf7d",
+  "name": "The Profound Agency 媒体刊例",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "agency",
+      "description": "The Profound Agency 刊例网络中的新闻媒体或发布渠道（press publication），数据来自只读工具 search_placements。",
+      "ref_syntax": "the-profound-agency-2d42cf7d@agency=<媒体名称、上游 ID 或 slug>",
+      "examples": [
+        "the-profound-agency-2d42cf7d@agency=Mid-Day",
+        "the-profound-agency-2d42cf7d@agency=The%20Detroit%20Journal",
+        "the-profound-agency-2d42cf7d@agency=The%20American%20Reporter"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 search_placements 返回的媒体记录，字段原样保留。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:the-profound-agency-2d42cf7d",
+      "name": "The Profound Agency 媒体搜索",
+      "description": "调用 search_placements 获取媒体列表，并在返回结果中按名称、类别、地区等文本字段进行关键词筛选与排序。"
+    }
+  ]
+}

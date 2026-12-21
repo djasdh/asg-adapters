@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "io-github-uxjulie-climate-sustainabi-3d42131d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CLIMATEUX_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a07c21ff5c40063734a06b10a46d7af3bed34afb5e8ad92d04ec4462c884f93b",
+    "index.mjs": "bb63a1c6f20900dce1b82e0a1820077c03d3793312979c3b0bee4aa1dbc62ab7",
+    "gateway.yaml": "ec969bac9041d05773205c1cd4df581bde22593c1578fd5b0b90e37c48e50094"
+  }
+}

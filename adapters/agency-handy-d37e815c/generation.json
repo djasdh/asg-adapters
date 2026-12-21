@@ -1,0 +1,18 @@
+{
+  "adapterId": "agency-handy-d37e815c",
+  "revision": "3d9f1ab5fbfd8738d235ca751cb7cf70aed4bfe2",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3130,
+      "output": 2218,
+      "reasoning": 7634,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 75037
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mangagen-script-to-manga-comics-and-f4df1edd",
+  "name": "MangaGen 只读账户信息",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "credit",
+      "description": "MangaGen 当前账户的积分余额；需要有效的 MangaGen 授权。",
+      "ref_syntax": "mangagen-script-to-manga-comics-and-f4df1edd@credit=me",
+      "examples": [
+        "mangagen-script-to-manga-comics-and-f4df1edd@credit=me"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_credit_balance 返回的账户余额对象，具体字段以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "pricing",
+      "description": "MangaGen 媒体生成价格；属于平台目录数据，仍按上游要求授权读取。",
+      "ref_syntax": "mangagen-script-to-manga-comics-and-f4df1edd@pricing=default",
+      "examples": [
+        "mangagen-script-to-manga-comics-and-f4df1edd@pricing=default"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_media_pricing 返回的价格对象，具体字段以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

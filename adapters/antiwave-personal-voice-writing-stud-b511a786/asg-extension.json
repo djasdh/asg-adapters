@@ -1,0 +1,31 @@
+{
+  "id": "antiwave-personal-voice-writing-stud-b511a786",
+  "name": "AntiWave 个人文风创作工作室",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "account",
+      "description": "AntiWave 当前登录账号的套餐、剩余积分、输入长度上限及可用文风配置概览。读取需要个人 API 令牌。",
+      "ref_syntax": "antiwave-personal-voice-writing-stud-b511a786@account=me",
+      "examples": ["antiwave-personal-voice-writing-stud-b511a786@account=me"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "recent",
+      "description": "AntiWave Studio 最近的内容条目列表，条目由上游以内嵌数据返回，不生成无法保证可解析的独立引用。读取需要个人 API 令牌。",
+      "ref_syntax": "antiwave-personal-voice-writing-stud-b511a786@recent=studio",
+      "examples": ["antiwave-personal-voice-writing-stud-b511a786@recent=studio"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

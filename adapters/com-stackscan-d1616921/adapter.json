@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "com-stackscan-d1616921",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "STACKSCAN_API_TOKEN",
+      "STACKSCAN_TENANT_ID"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "94da32a5deaad8bcef480beac779e6b8e5a000d02b8a16fb8355fbfdd16db2dc",
+    "index.mjs": "3c5c2112e5e6d22bcfa03a6d5d75954387ee8c0f461ca9a934da0c59bd6f5ee8",
+    "gateway.yaml": "ea0542367f6b7ae4a507bcc8463f85a675c63469077851ca2c4181310ce47f2f"
+  }
+}

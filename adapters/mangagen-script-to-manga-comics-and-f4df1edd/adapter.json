@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "mangagen-script-to-manga-comics-and-f4df1edd",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MANGAGEN_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "c3e0e4b8860899ea7e5bd5927e7980f555e899518618f35ab3c5fc6552ba5a6a",
+    "index.mjs": "09ec497f9cbc69150eee80e7ad970dea5470705642891fe4288108b08e207e06",
+    "gateway.yaml": "c0592a130ab0097855cc0b985bbaa7d9b31654e3a11990c601e842920267e74a"
+  }
+}

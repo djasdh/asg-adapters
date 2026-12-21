@@ -1,0 +1,88 @@
+{
+  "id": "mos-systems-7a543536",
+  "name": "MOS Systems",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "contact",
+      "description": "MOS 联系人。需要 MOS.API 模块及 contacts:read 权限。",
+      "ref_syntax": "mos-systems-7a543536@contact=<id>",
+      "examples": ["mos-systems-7a543536@contact=123"],
+      "schema": {
+        "type": "object",
+        "description": "上游 mos_contact_get 返回的联系人记录",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "document",
+      "description": "公开的 MOS 文档文章。通过 docs 配置读取，无需凭据。",
+      "ref_syntax": "mos-systems-7a543536@document=<URL 编码后的文档 ID>",
+      "examples": ["mos-systems-7a543536@document=mos_module%2Fmcp%2Fmodul_mcp.md"],
+      "schema": {
+        "type": "object",
+        "description": "上游文档读取工具返回的文章内容",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "project",
+      "description": "MOS 项目。需要 MOS.API 模块及 projects:read 权限。",
+      "ref_syntax": "mos-systems-7a543536@project=<id>",
+      "examples": ["mos-systems-7a543536@project=123"],
+      "schema": {
+        "type": "object",
+        "description": "上游 mos_project_get 返回的项目记录",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "contacts",
+      "description": "分页联系人集合，可按关键词搜索。需要 contacts:read 权限。",
+      "ref_syntax": "mos-systems-7a543536@contacts[?q=<关键词>&limit=<1-100>&offset=<从0开始>]",
+      "examples": [
+        "mos-systems-7a543536@contacts",
+        "mos-systems-7a543536@contacts?q=Muster&limit=20"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": ["items"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "projects",
+      "description": "分页项目集合，可按 status 过滤。需要 projects:read 权限。",
+      "ref_syntax": "mos-systems-7a543536@projects[?status=<状态>&limit=<1-100>&offset=<从0开始>]",
+      "examples": [
+        "mos-systems-7a543536@projects",
+        "mos-systems-7a543536@projects?status=in_progress"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": ["items"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

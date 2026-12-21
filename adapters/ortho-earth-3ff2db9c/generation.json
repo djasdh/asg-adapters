@@ -1,0 +1,18 @@
+{
+  "adapterId": "ortho-earth-3ff2db9c",
+  "revision": "93633b3867dae56b61ab38e27375871d5c77e4b1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6752,
+      "output": 3118,
+      "reasoning": 9564,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 58514
+}

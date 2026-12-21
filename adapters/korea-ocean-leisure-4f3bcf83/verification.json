@@ -1,0 +1,18 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "korea-ocean-leisure-4f3bcf83"
+    },
+    {
+      "kind": "extension-load",
+      "status": "untested",
+      "code": "NO_OBJECT_OR_SEARCH"
+    }
+  ],
+  "adapterId": "korea-ocean-leisure-4f3bcf83",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 0
+}

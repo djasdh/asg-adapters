@@ -1,0 +1,37 @@
+{
+  "id": "app-sallim-contract-compass-a9345c4e",
+  "name": "계약나침반 Contract Compass",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "contract",
+      "description": "韩国公共采购合同的确定性合同方式判定，包括候选合同方式、法令依据与资格审查参数。",
+      "ref_syntax": "app-sallim-contract-compass-a9345c4e@contract?contract_type=<계약유형>&estimated_price=<추정가격>&agency_type=<기관유형>",
+      "examples": [
+        "app-sallim-contract-compass-a9345c4e@contract?contract_type=물품&estimated_price=20000000&agency_type=국가기관"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 decide_contract_method 返回的判定结果。"
+      }
+    },
+    {
+      "type": "law",
+      "description": "韩国公共采购相关法令现行条文全文。",
+      "ref_syntax": "app-sallim-contract-compass-a9345c4e@law?law_name=<법령명>&article_no=<조문번호>",
+      "examples": [
+        "app-sallim-contract-compass-a9345c4e@law?law_name=국가를+당사자로+하는+계약에+관한+법률+시행령&article_no=제26조"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_law_article 返回的现行条文及必要警告。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+search:
+  sources:
+    fermat360_vraag_fermat:
+      type: mcp
+      adapter_only: true
+      tool: vraag_fermat
+      transport:
+        type: http
+        url: https://fermat360.nl/mcp
+        headers:
+          Authorization: "env:FERMAT360_AUTHORIZATION"
+      timeout_ms: 65000
+    fermat360_haal_antwoord:
+      type: mcp
+      adapter_only: true
+      tool: haal_antwoord
+      transport:
+        type: http
+        url: https://fermat360.nl/mcp
+        headers:
+          Authorization: "env:FERMAT360_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  fermat_360_d41af59f:
+    mcp_sources:
+      - fermat360_vraag_fermat
+      - fermat360_haal_antwoord

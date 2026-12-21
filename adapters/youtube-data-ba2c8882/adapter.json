@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "youtube-data-ba2c8882",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_API_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4cf0e8b3083d95863a23d79faf3bed1366d69de9da5e60ce316ddcbb07847015",
+    "index.mjs": "a3a0eb5a2415525410b150438957c61b50d1d8f5050ec49c3110e24703d5adcc",
+    "gateway.yaml": "a62fa676763ba0567bef8f1f1fd05d93cfb9477db0701729f8905ce66e80dcfc"
+  }
+}

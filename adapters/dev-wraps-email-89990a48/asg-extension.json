@@ -1,0 +1,54 @@
+{
+  "id": "dev-wraps-email-89990a48",
+  "name": "Wraps 联系人与发信域",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:dev-wraps-email-89990a48",
+      "name": "wraps-email",
+      "description": "按关键词搜索 Wraps 联系人和 SES 发信身份（域名或邮箱地址）"
+    }
+  ],
+  "objects": [
+    {
+      "type": "contact",
+      "description": "Wraps 组织中的一个联系人，通过邮箱地址定位",
+      "ref_syntax": "dev-wraps-email-89990a48@contact=<url-encoded-email>",
+      "examples": [
+        "dev-wraps-email-89990a48@contact=user%40example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的联系人记录，至少包含 email 字段。"
+      }
+    },
+    {
+      "type": "domain",
+      "description": "连接到 Wraps 组织的 SES 发信身份，可为域名或邮箱地址",
+      "ref_syntax": "dev-wraps-email-89990a48@domain=<url-encoded-identity>",
+      "examples": [
+        "dev-wraps-email-89990a48@domain=example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的发信身份记录，包含 identity、domain、domainName 或 name 之一。"
+      }
+    },
+    {
+      "type": "account",
+      "description": "连接到 Wraps 组织的 AWS 账户，通过 Wraps 账户 id 定位",
+      "ref_syntax": "dev-wraps-email-89990a48@account=<url-encoded-id>",
+      "examples": [
+        "dev-wraps-email-89990a48@account=acc_example"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的 AWS 账户记录，包含 id 或 accountId 字段。"
+      }
+    }
+  ]
+}

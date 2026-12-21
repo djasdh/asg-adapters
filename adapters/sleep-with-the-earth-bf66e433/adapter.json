@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "sleep-with-the-earth-bf66e433",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "96394312c0d38e561cea509e13ba8d0497ffd21689fa9463afa4a91c8d17e308",
+    "index.mjs": "6ce99c73f52f68ad4abe710c348c5a45e048ca32b9ab58571741064e8c85a426",
+    "gateway.yaml": "27f49246a3e70c1f4bc95a6fdb304aa184009ae70a686245d3617450b30eb941"
+  }
+}

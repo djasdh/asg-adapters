@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "portugal-public-data-7a08edbd",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "536e535b49008231d37df79e3d635bedfd54a78c018994375dcb0a4ff2bf9a89",
+    "index.mjs": "63ca37b5bc5c7908ba6fc2b6cd50099ba488b95b62a92e59370c1f365adb9267",
+    "gateway.yaml": "0374d6fcb678bac2757d35215b9350baecc1f0ea83d4e53f3bf17c598193c958"
+  }
+}

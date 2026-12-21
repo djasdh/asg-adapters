@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "rdx-data-network-ae4e7364",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "RDX_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7ff75eeb0975a34ee5067af9eeec04386c04618e0368a52e730dd096a9158df2",
+    "index.mjs": "43eb3953f778488a9ea3da09420a6f7f2bc583923a67781f7450965010e6fdeb",
+    "gateway.yaml": "5ff65541e2c8703d138d521d4d7953c387827244f8e1e62a4a5fe9257605f320"
+  }
+}

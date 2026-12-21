@@ -1,0 +1,18 @@
+{
+  "adapterId": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb",
+  "revision": "9650cdaa10117470de34488468f877c8ed783adc",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3481,
+      "output": 3683,
+      "reasoning": 8959,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 141998
+}

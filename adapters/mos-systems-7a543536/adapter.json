@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "mos-systems-7a543536",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MOS_SYSTEMS_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "5135a553572f2c74e8d7eacc683679157c424782ecaf9dd5ba10ed8fbfbbfbcf",
+    "index.mjs": "9578907b76c4c6dee790ff358d898a19ce1230610848e6c1e9d87287a2792c98",
+    "gateway.yaml": "1af6e8890b370a62a39a4222f03105bc814420ac3378308b913c21d09683f153"
+  }
+}

@@ -1,0 +1,21 @@
+search:
+  sources:
+    cozu_search_assets:
+      type: mcp
+      adapter_only: true
+      tool: search_assets
+      transport:
+        type: http
+        url: "https://cozu.xyz/mcp"
+      timeout_ms: 30000
+    cozu_get_asset:
+      type: mcp
+      adapter_only: true
+      tool: get_asset
+      transport:
+        type: http
+        url: "https://cozu.xyz/mcp"
+      timeout_ms: 30000
+extensions:
+  cozu-free-3d-models-2f717dde:
+    mcp_sources: [cozu_search_assets, cozu_get_asset]

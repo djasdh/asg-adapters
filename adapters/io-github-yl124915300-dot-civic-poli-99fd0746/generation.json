@@ -1,0 +1,18 @@
+{
+  "adapterId": "io-github-yl124915300-dot-civic-poli-99fd0746",
+  "revision": "ecb0bd2a12ac4bbfbda321490a5b7f3ecf507e4d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6938,
+      "output": 3879,
+      "reasoning": 9106,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 84751
+}

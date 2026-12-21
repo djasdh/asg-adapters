@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "alerthub-ffe90a7e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "docker"
+    ],
+    "credentials": [
+      "ALERTHUB_API_KEY",
+      "ALERTHUB_USER_ID"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f375731b7fab6c00f45f742e8dd007ae272ceaa3d7598f31bfcd40c7eefe37f1",
+    "index.mjs": "4bd0e0cc85a49071dd7c2a68213788e4869e6865d941cead5afcbf6b23dde77b",
+    "gateway.yaml": "388d692d356dce991e6b0cc16b09962bf88e1272f64da2608111b39791e1f595"
+  }
+}

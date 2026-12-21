@@ -1,0 +1,77 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "com-ludivin-ephemeris-3090a24e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:eph_aspects"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:eph_current_sky"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:eph_moon_phase"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:eph_planet_positions"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "com-ludivin-ephemeris-3090a24e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-ludivin-ephemeris-3090a24e@sky=2026-12-21T00:00:00Z",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-ludivin-ephemeris-3090a24e@moon_phase=2026-12-21T00:00:00Z",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-ludivin-ephemeris-3090a24e@aspects=2026-12-21T00:00:00Z",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-ludivin-ephemeris-3090a24e@current_sky=48.8566,2.3522",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "com-ludivin-ephemeris-3090a24e",
+  "reason": "检查失败",
+  "elapsedMs": 742
+}

@@ -1,0 +1,70 @@
+search:
+  sources:
+    china_law_50ca84c0_search_statutes:
+      type: mcp
+      adapter_only: true
+      tool: search_statutes
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - --from
+          - china-law-mcp==0.1.1
+          - china-law-mcp
+      timeout_ms: 60000
+    china_law_50ca84c0_get_article:
+      type: mcp
+      adapter_only: true
+      tool: get_article
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - --from
+          - china-law-mcp==0.1.1
+          - china-law-mcp
+      timeout_ms: 60000
+    china_law_50ca84c0_list_laws:
+      type: mcp
+      adapter_only: true
+      tool: list_laws
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - --from
+          - china-law-mcp==0.1.1
+          - china-law-mcp
+      timeout_ms: 60000
+    china_law_50ca84c0_verify_citation:
+      type: mcp
+      adapter_only: true
+      tool: verify_citation
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - --from
+          - china-law-mcp==0.1.1
+          - china-law-mcp
+      timeout_ms: 60000
+    china_law_50ca84c0_check_citations_in_text:
+      type: mcp
+      adapter_only: true
+      tool: check_citations_in_text
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - --from
+          - china-law-mcp==0.1.1
+          - china-law-mcp
+      timeout_ms: 60000
+extensions:
+  china-law-50ca84c0:
+    mcp_sources:
+      - china_law_50ca84c0_search_statutes
+      - china_law_50ca84c0_get_article
+      - china_law_50ca84c0_list_laws
+      - china_law_50ca84c0_verify_citation
+      - china_law_50ca84c0_check_citations_in_text

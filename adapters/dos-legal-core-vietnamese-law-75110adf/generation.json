@@ -1,0 +1,18 @@
+{
+  "adapterId": "dos-legal-core-vietnamese-law-75110adf",
+  "revision": "f87818e60519472a8704ee17a52ac42868df3a3f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6155,
+      "output": 3504,
+      "reasoning": 16092,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 208354
+}

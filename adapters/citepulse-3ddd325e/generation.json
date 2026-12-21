@@ -1,0 +1,18 @@
+{
+  "adapterId": "citepulse-3ddd325e",
+  "revision": "bf46b91ddf53b8e422f76c2ace7e9445399cf7d4",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3463,
+      "output": 3425,
+      "reasoning": 9818,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 87034
+}

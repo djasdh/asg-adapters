@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "igdataapi-public-instagram-data-f97c1f3c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "IGDATAAPI_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "0d611331e8bef51c5fc6d2668ffdc1079f62e465c88fb6197fb4e2e1fb4674b7",
+    "index.mjs": "3c58e6a4fe2a8f7e8bda073aa3f8a7c78115bdb43c0238189192550af49df124",
+    "gateway.yaml": "4449e05c132af515573e8df2c4d1368c31b3a979dc9e7c9f060a156a87cf006a"
+  }
+}

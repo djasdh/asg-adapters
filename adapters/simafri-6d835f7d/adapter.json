@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "simafri-6d835f7d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SIMAFRI_MCP_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "d6aa42608008e0b0cadea09a17b5e83304ed390d2dd067ff111154fdf70df7a0",
+    "index.mjs": "f5837bd467659866ab0a66608bc5a07077e5467a6494c7e98bfca1abe6d5f747",
+    "gateway.yaml": "90953c384da8d431e8a7776225f79a343937fad64234c5a6ebbfc4b1eef700f5"
+  }
+}

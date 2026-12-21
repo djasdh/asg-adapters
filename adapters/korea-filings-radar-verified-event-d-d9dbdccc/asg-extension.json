@@ -1,0 +1,127 @@
+{
+  "id": "korea-filings-radar-verified-event-d-d9dbdccc",
+  "name": "Korea Filings Radar（韩国 DART 披露事件）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "filing",
+      "description": "按 DART 受理编号定位的披露记录，包含股票代码、披露时间、修订信息、质量标记以及上游从该披露中核验出的字段。",
+      "ref_syntax": "korea-filings-radar-verified-event-d-d9dbdccc@filing=<rcept_no>",
+      "examples": [
+        "korea-filings-radar-verified-event-d-d9dbdccc@filing=20260312000123"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "rcept_no": {
+            "type": "string",
+            "pattern": "^[0-9]{14}$",
+            "description": "DART 受理编号"
+          },
+          "stock_code": {
+            "type": "string",
+            "description": "6 位 KRX 股票代码"
+          },
+          "disclosure_time_kst": {
+            "type": "string",
+            "description": "披露受理时间，KST"
+          },
+          "event_type": {
+            "type": "string",
+            "enum": [
+              "SUPPLY_CONTRACT",
+              "SUPPLY_CONTRACT_TERMINATION",
+              "CB_REFIXING",
+              "CB_CONVERSION",
+              "CB_EARLY_REDEMPTION"
+            ]
+          },
+          "amendment_details": {},
+          "quality_flags": {}
+        },
+        "required": ["rcept_no"]
+      }
+    },
+    {
+      "type": "event",
+      "description": "从披露中核验出的事件对象，按受理编号定位；事件字段随 event_type 变化，覆盖供货合同、合同解约及可转债重定价、转股、提前赎回。",
+      "ref_syntax": "korea-filings-radar-verified-event-d-d9dbdccc@event=<rcept_no>",
+      "examples": [
+        "korea-filings-radar-verified-event-d-d9dbdccc@event=20260312000123"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "rcept_no": {
+            "type": "string",
+            "pattern": "^[0-9]{14}$",
+            "description": "DART 受理编号"
+          },
+          "event_type": {
+            "type": "string",
+            "enum": [
+              "SUPPLY_CONTRACT",
+              "SUPPLY_CONTRACT_TERMINATION",
+              "CB_REFIXING",
+              "CB_CONVERSION",
+              "CB_EARLY_REDEMPTION"
+            ]
+          },
+          "stock_code": {
+            "type": "string",
+            "description": "6 位 KRX 股票代码"
+          },
+          "disclosure_time_kst": {
+            "type": "string",
+            "description": "披露受理时间，KST"
+          },
+          "amendment_details": {},
+          "quality_flags": {}
+        },
+        "required": ["rcept_no", "event_type"]
+      }
+    },
+    {
+      "type": "contract",
+      "description": "供货合同业务对象，仅对应 event_type 为 SUPPLY_CONTRACT 的披露，包含合同金额、收入占比及交易对方等已知字段。",
+      "ref_syntax": "korea-filings-radar-verified-event-d-d9dbdccc@contract=<rcept_no>",
+      "examples": [
+        "korea-filings-radar-verified-event-d-d9dbdccc@contract=20260312000123"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "rcept_no": {
+            "type": "string",
+            "pattern": "^[0-9]{14}$",
+            "description": "DART 受理编号"
+          },
+          "event_type": {
+            "const": "SUPPLY_CONTRACT"
+          },
+          "stock_code": {
+            "type": "string",
+            "description": "6 位 KRX 股票代码"
+          },
+          "contract_amount_krw": {
+            "type": "number",
+            "description": "合同金额，韩元"
+          },
+          "revenue_ratio_pct": {
+            "type": "number",
+            "description": "合同金额占最近营收比例"
+          },
+          "recent_revenue_krw": {
+            "type": "number",
+            "description": "最近营收，韩元"
+          }
+        },
+        "required": ["rcept_no", "event_type"]
+      }
+    }
+  ]
+}

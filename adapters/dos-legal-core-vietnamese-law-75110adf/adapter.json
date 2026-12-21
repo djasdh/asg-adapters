@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "dos-legal-core-vietnamese-law-75110adf",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "DOS_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "94582fee9a1357c2add81c7a1e19b68de0104e04f7b82c2a770b5a85c57fd136",
+    "index.mjs": "1bd72edb8be4266f96099056ff3807491c1a1c4d03d950b2490db34545d19abc",
+    "gateway.yaml": "fb0bd70c0d3e0e30628a80e44c4644b9ffe78fc3c48ed7d50ad3a921e9c03761"
+  }
+}

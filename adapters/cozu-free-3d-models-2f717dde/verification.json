@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "cozu-free-3d-models-2f717dde"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "cozu-free-3d-models-2f717dde"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "cozu-free-3d-models-2f717dde@model=ravenhall-tractor",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:cozu-free-3d-models-2f717dde",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "cozu-free-3d-models-2f717dde",
+  "reason": "检查失败",
+  "elapsedMs": 1198
+}

@@ -1,0 +1,56 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lintelly-hr-deutschland-2aeef4f3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lintelly-hr-deutschland-2aeef4f3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "lintelly-hr-deutschland-2aeef4f3@contract=urlaub",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "lintelly-hr-deutschland-2aeef4f3@law=mindestlohn",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:lintelly-hr-deutschland-2aeef4f3"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:lintelly-hr-deutschland-2aeef4f3",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "lintelly-hr-deutschland-2aeef4f3",
+  "reason": "检查失败",
+  "elapsedMs": 755
+}

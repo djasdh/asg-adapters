@@ -1,0 +1,18 @@
+{
+  "adapterId": "multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49",
+  "revision": "9b6b810a8bc6eaff4beffab23fb90041b0bbc6b0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6795,
+      "output": 3600,
+      "reasoning": 7687,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 37206
+}

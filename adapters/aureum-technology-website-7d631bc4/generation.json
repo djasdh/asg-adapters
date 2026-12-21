@@ -1,0 +1,18 @@
+{
+  "adapterId": "aureum-technology-website-7d631bc4",
+  "revision": "05b2824275e5ca6eadea691d95048a830eaaf790",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3371,
+      "output": 2040,
+      "reasoning": 3965,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 25564
+}

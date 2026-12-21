@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "transcriptmagic-92325f96",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "TRANSCRIPTMAGIC_ACCESS_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "2d2d94b7be7777adbd5240eb8ec7a86d315f97f1163a4a6d274e4a23f4211d5b",
+    "index.mjs": "51f0d1a65429c3439254474e68ae0c4cd06e017fcc5a91e777565ac60fd41184",
+    "gateway.yaml": "d6afba0264c29250ee0bb1ce72ce1471073f09b08105fae97280eedd985ce89e"
+  }
+}

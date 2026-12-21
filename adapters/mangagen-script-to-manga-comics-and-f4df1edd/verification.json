@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "mangagen-script-to-manga-comics-and-f4df1edd"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MANGAGEN_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mangagen_get_credit_balance",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mangagen_get_media_pricing",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "mangagen-script-to-manga-comics-and-f4df1edd"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mangagen-script-to-manga-comics-and-f4df1edd@credit=me",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mangagen-script-to-manga-comics-and-f4df1edd@pricing=default",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "mangagen-script-to-manga-comics-and-f4df1edd",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 854
+}

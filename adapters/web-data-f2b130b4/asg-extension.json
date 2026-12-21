@@ -1,0 +1,116 @@
+{
+  "id": "web-data-f2b130b4",
+  "name": "Web Data Tools（Apify）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "公司招聘职位板（Greenhouse、Lever、Ashby）上的公开职位。地址中的 <ats>:<board> 对应上游 search_company_jobs 的 companies 参数。",
+      "ref_syntax": "web-data-f2b130b4@company=<ats>:<board>",
+      "examples": [
+        "web-data-f2b130b4@company=greenhouse:stripe",
+        "web-data-f2b130b4@company=lever:netflix",
+        "web-data-f2b130b4@company=ashby:ramp"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string",
+            "description": "<ats>:<board>"
+          },
+          "ats": {
+            "type": "string",
+            "enum": ["greenhouse", "lever", "ashby"]
+          },
+          "board": {
+            "type": "string",
+            "description": "招聘板标识，例如 stripe"
+          },
+          "jobs": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "上游返回的职位条目，字段以工具实际返回为准"
+          },
+          "text": {
+            "type": "string",
+            "description": "上游未返回可解析 JSON 时保留的原始文本"
+          }
+        },
+        "required": ["company", "ats", "board"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "price",
+      "description": "公开 Shopify 或 WooCommerce 店铺的商品变体价格、划线价、SKU 与库存。地址为店铺域名或首页 URL，对应上游 check_shop_prices 的 shops 参数。",
+      "ref_syntax": "web-data-f2b130b4@price=<店铺域名或首页URL>",
+      "examples": [
+        "web-data-f2b130b4@price=allbirds.com",
+        "web-data-f2b130b4@price=gymshark.com"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "shop": {
+            "type": "string",
+            "description": "规范化后的店铺首页 URL"
+          },
+          "domain": {
+            "type": "string",
+            "description": "店铺域名"
+          },
+          "products": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "上游返回的商品变体条目，字段以工具实际返回为准"
+          },
+          "text": {
+            "type": "string",
+            "description": "上游未返回可解析 JSON 时保留的原始文本"
+          }
+        },
+        "required": ["shop", "domain"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "rss-feed",
+      "description": "读取单个 RSS 或 Atom 源的最新文章，由上游合并重复报道。地址为公开的 RSS 或 Atom 源 URL，对应上游 read_news_feeds 的 feeds 参数。",
+      "ref_syntax": "web-data-f2b130b4@rss-feed=<RSS或Atom源URL>",
+      "examples": [
+        "web-data-f2b130b4@rss-feed=https://hnrss.org/frontpage"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "feed": {
+            "type": "string",
+            "description": "规范化后的 RSS 或 Atom 源 URL"
+          },
+          "articles": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "上游返回的文章条目，字段以工具实际返回为准"
+          },
+          "text": {
+            "type": "string",
+            "description": "上游未返回可解析 JSON 时保留的原始文本"
+          }
+        },
+        "required": ["feed"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "simafri-6d835f7d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SIMAFRI_MCP_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:simafri_suite_account",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:simafri_suite_domains",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "simafri-6d835f7d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "simafri-6d835f7d@user=me",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "simafri-6d835f7d@email=contact@example.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "simafri-6d835f7d@domain=example.com",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "simafri-6d835f7d",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 613
+}

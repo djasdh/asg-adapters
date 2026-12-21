@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "cleanparse-a2a-document-table-extrac-89e14acb"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CLEANPARSE_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "cleanparse-a2a-document-table-extrac-89e14acb"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "cleanparse-a2a-document-table-extrac-89e14acb@document=url=https://example.com",
+      "code": "OBJECT_UNAVAILABLE"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "cleanparse-a2a-document-table-extrac-89e14acb@table=url=https%3A%2F%2Fwww.w3schools.com%2Fhtml%2Fhtml_tables.asp&index=0",
+      "code": "OBJECT_UNAVAILABLE"
+    }
+  ],
+  "adapterId": "cleanparse-a2a-document-table-extrac-89e14acb",
+  "reason": "检查失败",
+  "elapsedMs": 642
+}

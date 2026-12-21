@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "rixl-media-cloud-5a8524d6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "RIXL_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "551749a25b027302636a363431215a6b01888964a2a1d2fe4c6b613b837bca66",
+    "index.mjs": "9271bca1c9791b3b2b6c7394f279ebc8a76a8e259e12e5731be4f29e9ff3dc85",
+    "gateway.yaml": "2d3db99abeb00749f49b26e0cc694bc9b5898cb2e28bfe67da40867d2e903198"
+  }
+}

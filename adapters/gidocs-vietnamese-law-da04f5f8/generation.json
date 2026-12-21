@@ -1,0 +1,18 @@
+{
+  "adapterId": "gidocs-vietnamese-law-da04f5f8",
+  "revision": "81d3a7b6c730e10d7f966a2fdd2b1d7e060a810c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4311,
+      "output": 3427,
+      "reasoning": 12951,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 156623
+}

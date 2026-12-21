@@ -1,0 +1,23 @@
+search:
+  sources:
+    rdx_catalog_free:
+      type: mcp
+      adapter_only: true
+      tool: list_rdx_catalog
+      transport:
+        type: http
+        url: "https://mcp.rdxdata.xyz/mcp"
+      timeout_ms: 30000
+    rdx_crypto_pulse:
+      type: mcp
+      adapter_only: true
+      tool: get_crypto_market_pulse
+      transport:
+        type: http
+        url: "https://mcp.rdxdata.xyz/mcp"
+        headers:
+          X-API-Key: "env:RDX_API_KEY"
+      timeout_ms: 30000
+extensions:
+  rdx-data-network-ae4e7364:
+    mcp_sources: [rdx_catalog_free, rdx_crypto_pulse]

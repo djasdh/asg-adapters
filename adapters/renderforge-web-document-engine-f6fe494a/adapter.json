@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "renderforge-web-document-engine-f6fe494a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "RENDERFORGE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "36e7e063a4dc0a5e5de0765702830207d1f970ae841fb86991d02e88ed7e1fb4",
+    "index.mjs": "4499e97fc5d795d3698ab961505598f9eccf1f9c17c9644d7bdcde8b677f3c54",
+    "gateway.yaml": "96fe68d5b33f736e0d97336e39c78fe7e4f930046a05dd8a96ed9adffb9b81a8"
+  }
+}

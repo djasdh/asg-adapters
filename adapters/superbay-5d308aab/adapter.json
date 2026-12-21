@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "superbay-5d308aab",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "f6946483d43858fc3ae4302a8ee5684365b13ed5cc2dd67ebf26267402f30858",
+    "index.mjs": "dea7c82e4ebff9a338e35f32fb283ebc79739991df123a96f3d7bfe40afbdaa2",
+    "gateway.yaml": "2f653917692af7548929835ed48327fb489a4184812eedd6d3db07322e3ebfdf"
+  }
+}

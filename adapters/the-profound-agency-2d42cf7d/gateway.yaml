@@ -1,0 +1,13 @@
+search:
+  sources:
+    profound_agency_search_placements:
+      type: mcp
+      adapter_only: true
+      tool: search_placements
+      transport:
+        type: http
+        url: "https://theprofound.agency/api/mcp/"
+      timeout_ms: 30000
+extensions:
+  the_profound_agency_2d42cf7d:
+    mcp_sources: [profound_agency_search_placements]

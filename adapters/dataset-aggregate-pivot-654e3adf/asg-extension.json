@@ -1,0 +1,10 @@
+{
+  "id": "dataset-aggregate-pivot-654e3adf",
+  "name": "Dataset Aggregate & Pivot",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": []
+}

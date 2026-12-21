@@ -1,0 +1,56 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "rag-city-korean-law-4c559acf"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "rag-city-korean-law-4c559acf"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "rag-city-korean-law-4c559acf@law=민법",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "rag-city-korean-law-4c559acf@article=근로기준법/제60조",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:rag-city-korean-law-4c559acf"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:rag-city-korean-law-4c559acf",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "rag-city-korean-law-4c559acf",
+  "reason": "检查失败",
+  "elapsedMs": 623
+}

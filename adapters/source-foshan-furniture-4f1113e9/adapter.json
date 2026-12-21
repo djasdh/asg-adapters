@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "source-foshan-furniture-4f1113e9",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "970c2c3bfccc4f8eda733f2fff8e472cd681585e61cbd80e151d652a92ae67da",
+    "index.mjs": "0d5a8059727a833ad359e3e74d5689508c773828c423a1611650c3df61ad3d15",
+    "gateway.yaml": "43496a6386a5ac071681956c85fcf9600089c114b8050f1b08006b80cd1b2bb3"
+  }
+}

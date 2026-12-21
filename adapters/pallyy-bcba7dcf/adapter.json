@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "pallyy-bcba7dcf",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "d2c577441ddc0406a533d811ae8056fa21add1db6cc96d802511095d0bc727f5",
+    "index.mjs": "052f80526d4d22cc7cdcfed389dd234063ddfadd1509fb6f442a1045778eae8a",
+    "gateway.yaml": "f5daef54372f61d82ee1e857cbfb0cdee7680640710fdb4d81bb5c1920a39c53"
+  }
+}

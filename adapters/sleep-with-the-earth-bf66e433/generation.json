@@ -1,0 +1,18 @@
+{
+  "adapterId": "sleep-with-the-earth-bf66e433",
+  "revision": "29e07b5d440d712180d90f06e7e5c577289ac07d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5926,
+      "output": 2158,
+      "reasoning": 7928,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 73202
+}

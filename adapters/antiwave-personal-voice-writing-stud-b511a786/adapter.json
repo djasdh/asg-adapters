@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "antiwave-personal-voice-writing-stud-b511a786",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ANTIWAVE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "e138dc214d65dcc04d2711c3de2fde673f03018c90b6ced8c865c0b04a799a33",
+    "index.mjs": "4659c3a0f6897a3417bd3f273f42a36e8ba80aa0c7bef9dfb3fb8b52c71df0bf",
+    "gateway.yaml": "851b9e106507407d9b317b204e82ebc292d712c8e5305c5fc137f7a476496671"
+  }
+}

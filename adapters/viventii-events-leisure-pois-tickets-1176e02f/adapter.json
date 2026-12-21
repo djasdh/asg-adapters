@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "viventii-events-leisure-pois-tickets-1176e02f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a880f6ce23a9aac43f884824e18ba874124a1534463705cb922afee0d65cbecb",
+    "index.mjs": "30a026783a4fa9bd9b4d2e22ee74b71d117ff6d1486435c5fd9cf81a1d791449",
+    "gateway.yaml": "a11b82a58cbe1ffb5b6b823122a31beb97b904def05681675552d61a3bf237d4"
+  }
+}

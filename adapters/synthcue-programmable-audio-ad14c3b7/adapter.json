@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "synthcue-programmable-audio-ad14c3b7",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SYNTHCUE_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "bdc07a61d650fc01a0d148ee40f018cfa4e761b39823891ae023cb69f55e235c",
+    "index.mjs": "607114fc141253b1ed32c63fff986db21d17ecb669f23d9e741f114d2a345434",
+    "gateway.yaml": "31551bdf00759b179bceed706e4eaec0bf7983811b27c290e4f102bd0e9781b6"
+  }
+}

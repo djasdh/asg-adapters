@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "japanese-law-diet-records-e-gov-c85e82bc",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "7ac8ed7c479d7edc73855c2505204b182a01ce5902dd4dc58bb6bf4240c7375a",
+    "index.mjs": "a67fe0cf1ff9f1163b6174653050eedf0144ffaf5c35be9dc740c00a04c3ebe3",
+    "gateway.yaml": "6a99600aac88a7b082e51a71adbcd7be3869b23245559c287e80a6f9cbe88a96"
+  }
+}

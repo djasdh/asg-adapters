@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "release-and-data-qa-687fb40a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "b4b219ea842f16224e76e32fa26ad5cd0d9343d84e242bebbf2ed3f8bf97a64b",
+    "index.mjs": "2a89f29a7fbf826318194ac31db03e62db0a32e7e8d980a5b2d2c92c17bfed27",
+    "gateway.yaml": "e09542bc8941d670c617bc4555ed2c9ec014bab5d87882e478567c321d90dd4d"
+  }
+}

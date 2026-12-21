@@ -1,0 +1,23 @@
+search:
+  sources:
+    conduit_law_check_state_injury_laws:
+      type: mcp
+      adapter_only: true
+      tool: check_state_injury_laws
+      transport:
+        type: http
+        url: https://conduit.law/api/mcp
+      timeout_ms: 30000
+    conduit_law_assess_injury_case_eligibility:
+      type: mcp
+      adapter_only: true
+      tool: assess_injury_case_eligibility
+      transport:
+        type: http
+        url: https://conduit.law/api/mcp
+      timeout_ms: 30000
+extensions:
+  conduit-law-injury-settlement-calcul-a05ca786:
+    mcp_sources:
+      - conduit_law_check_state_injury_laws
+      - conduit_law_assess_injury_case_eligibility

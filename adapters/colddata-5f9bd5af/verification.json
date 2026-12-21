@@ -1,0 +1,90 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "colddata-5f9bd5af"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "colddata-5f9bd5af"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "colddata-5f9bd5af@dataset=pricing",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "colddata-5f9bd5af@datasets=all"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:colddata-5f9bd5af"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:colddata-5f9bd5af"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "failed",
+      "ref": "colddata-5f9bd5af@dataset=pricing",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "failed",
+      "ref": "colddata-5f9bd5af@dataset=llm",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "failed",
+      "ref": "colddata-5f9bd5af@dataset=pricing",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "failed",
+      "ref": "colddata-5f9bd5af@dataset=llm",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "failed",
+      "ref": "colddata-5f9bd5af@dataset=scraping",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "failed",
+      "ref": "colddata-5f9bd5af@dataset=database",
+      "code": "MCP_UPSTREAM"
+    }
+  ],
+  "adapterId": "colddata-5f9bd5af",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 1530
+}

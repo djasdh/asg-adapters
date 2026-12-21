@@ -1,0 +1,50 @@
+search:
+  sources:
+    shufa_9002c31e_lookup_word:
+      type: mcp
+      adapter_only: true
+      tool: lookup_word
+      transport:
+        type: http
+        url: "https://api.shufa.study/mcp"
+      timeout_ms: 30000
+    shufa_9002c31e_lookup_character:
+      type: mcp
+      adapter_only: true
+      tool: lookup_character
+      transport:
+        type: http
+        url: "https://api.shufa.study/mcp"
+      timeout_ms: 30000
+    shufa_9002c31e_search_dictionary:
+      type: mcp
+      adapter_only: true
+      tool: search_dictionary
+      transport:
+        type: http
+        url: "https://api.shufa.study/mcp"
+      timeout_ms: 30000
+    shufa_9002c31e_search_vocabulary:
+      type: mcp
+      adapter_only: true
+      tool: search_vocabulary
+      transport:
+        type: http
+        url: "https://api.shufa.study/mcp"
+      timeout_ms: 30000
+    shufa_9002c31e_get_exam_vocabulary:
+      type: mcp
+      adapter_only: true
+      tool: get_exam_vocabulary
+      transport:
+        type: http
+        url: "https://api.shufa.study/mcp"
+      timeout_ms: 30000
+extensions:
+  shufa-9002c31e:
+    mcp_sources:
+      - shufa_9002c31e_lookup_word
+      - shufa_9002c31e_lookup_character
+      - shufa_9002c31e_search_dictionary
+      - shufa_9002c31e_search_vocabulary
+      - shufa_9002c31e_get_exam_vocabulary

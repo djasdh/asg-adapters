@@ -1,0 +1,18 @@
+{
+  "adapterId": "orangescrum-62968cf5",
+  "revision": "de2df56a3be8824c85c345428ea27ebcb567f2d7",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3483,
+      "output": 2802,
+      "reasoning": 13914,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 126594
+}

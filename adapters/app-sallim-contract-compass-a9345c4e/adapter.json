@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "app-sallim-contract-compass-a9345c4e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "d4cc465154366a027d9c1e92d507e10774b32dc3443ce659c706efaaab998372",
+    "index.mjs": "ae6d9401be0877fb2d9cecd94ee96b1cf46cc87fd89d69a486b1c3a66e86475a",
+    "gateway.yaml": "8c47866fce0a74dc8d917f45a8d63976085379f33132519ac171862678b68b72"
+  }
+}

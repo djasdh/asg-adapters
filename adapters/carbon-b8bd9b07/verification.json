@@ -1,0 +1,75 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "carbon-b8bd9b07"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CARBON_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:carbon_b8bd9b07_get_talent_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:carbon_b8bd9b07_get_role",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:carbon_b8bd9b07_search_talent",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "carbon-b8bd9b07"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "carbon-b8bd9b07@carbon=2f1c9a7e-4b8d-4c6a-9f30-7d2e1a5b6c84",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "carbon-b8bd9b07@post=6a0d3e2f-8c1b-4f5a-a7d9-2b9c4e6f1a30",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:carbon-b8bd9b07",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "carbon-b8bd9b07",
+  "reason": "检查失败",
+  "elapsedMs": 980
+}

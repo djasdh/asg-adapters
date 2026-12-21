@@ -1,0 +1,45 @@
+{
+  "id": "invos-03ea40c1",
+  "name": "發票存摺發票期別",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "period",
+      "description": "台灣電子發票期別及其發票清單。period=current 先讀取目前期別，再讀取該期別發票；period=11506 直接讀取指定期別發票。資料僅來自發票存摺唯讀 MCP，發票列內嵌於 data 中。",
+      "ref_syntax": "invos-03ea40c1@period=<current|民國年期別>",
+      "examples": [
+        "invos-03ea40c1@period=current",
+        "invos-03ea40c1@period=11506"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "period": {
+            "type": "string",
+            "description": "實際查詢的民國年發票期別，月份為偶數月，例如 11506 代表民國 115 年 5–6 月。"
+          },
+          "current_period": {
+            "description": "get_current_invoice_period 的原始回應；僅 period=current 時提供。"
+          },
+          "invoices": {
+            "type": "array",
+            "description": "由 list_invoices 回應中辨識出的發票清單陣列（若上游回應含可辨識的陣列欄位）。"
+          },
+          "list_meta": {
+            "type": "object",
+            "description": "發票清單以外的上游中繼資料，例如分頁或期別摘要（若存在）。"
+          },
+          "invoice_result": {
+            "description": "無法辨識固定清單欄位時保留的 list_invoices 原始回應。"
+          }
+        },
+        "required": ["period"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

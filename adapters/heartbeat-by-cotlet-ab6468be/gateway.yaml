@@ -1,0 +1,15 @@
+search:
+  sources:
+    heartbeat_status_cotlet:
+      type: mcp
+      adapter_only: true
+      tool: heartbeat_status
+      transport:
+        type: http
+        url: "https://cotlet.dev/mcp/v1"
+        headers:
+          Authorization: "env:COTLET_API_KEY"
+      timeout_ms: 30000
+extensions:
+  heartbeat-by-cotlet-ab6468be:
+    mcp_sources: [heartbeat_status_cotlet]

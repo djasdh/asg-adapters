@@ -1,0 +1,18 @@
+{
+  "adapterId": "every-law-firm-agent-72ac49f4",
+  "revision": "32213128f562c6c3a0b9378fa5a9ef1c6cbfc20f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5309,
+      "output": 2977,
+      "reasoning": 12344,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 174595
+}

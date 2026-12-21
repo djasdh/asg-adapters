@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "aureum-technology-website-7d631bc4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "aureum-technology-website-7d631bc4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "aureum-technology-website-7d631bc4@company=aureum",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "aureum-technology-website-7d631bc4@contact=aureum",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "aureum-technology-website-7d631bc4@price=firma",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "aureum-technology-website-7d631bc4",
+  "reason": "检查失败",
+  "elapsedMs": 640
+}

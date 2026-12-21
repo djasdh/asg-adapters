@@ -1,0 +1,27 @@
+search:
+  sources:
+    nuntly_retrieve_email:
+      type: mcp
+      adapter_only: true
+      tool: retrieve-email
+      transport:
+        type: http
+        url: https://mcp.nuntly.com/mcp
+        headers:
+          Authorization: "env:NUNTLY_AUTHORIZATION"
+      timeout_ms: 30000
+    nuntly_retrieve_api_key:
+      type: mcp
+      adapter_only: true
+      tool: retrieve-api-key
+      transport:
+        type: http
+        url: https://mcp.nuntly.com/mcp
+        headers:
+          Authorization: "env:NUNTLY_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  nuntly-34baf9a2:
+    mcp_sources:
+      - nuntly_retrieve_email
+      - nuntly_retrieve_api_key

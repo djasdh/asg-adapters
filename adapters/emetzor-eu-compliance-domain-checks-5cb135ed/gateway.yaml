@@ -1,0 +1,38 @@
+search:
+  sources:
+    emetzor_email_security:
+      type: mcp
+      adapter_only: true
+      tool: signalone-emetzor/bulk-email-security-checker
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=signalone-emetzor/eu-safety-gate-recall-check,signalone-emetzor/google-shopping-feed-validator,signalone-emetzor/bulk-email-security-checker,signalone-emetzor/website-security-checker,signalone-emetzor/gtin-ean-upc-validator,signalone-emetzor/bulk-pagespeed-lighthouse-audit,signalone-emetzor/website-technology-detector,signalone-emetzor/website-screenshot-pdf"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+    emetzor_feed_validator:
+      type: mcp
+      adapter_only: true
+      tool: signalone-emetzor/google-shopping-feed-validator
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=signalone-emetzor/eu-safety-gate-recall-check,signalone-emetzor/google-shopping-feed-validator,signalone-emetzor/bulk-email-security-checker,signalone-emetzor/website-security-checker,signalone-emetzor/gtin-ean-upc-validator,signalone-emetzor/bulk-pagespeed-lighthouse-audit,signalone-emetzor/website-technology-detector,signalone-emetzor/website-screenshot-pdf"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+    emetzor_page_screenshot:
+      type: mcp
+      adapter_only: true
+      tool: signalone-emetzor/website-screenshot-pdf
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=signalone-emetzor/eu-safety-gate-recall-check,signalone-emetzor/google-shopping-feed-validator,signalone-emetzor/bulk-email-security-checker,signalone-emetzor/website-security-checker,signalone-emetzor/gtin-ean-upc-validator,signalone-emetzor/bulk-pagespeed-lighthouse-audit,signalone-emetzor/website-technology-detector,signalone-emetzor/website-screenshot-pdf"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+extensions:
+  emetzor-eu-compliance-domain-checks-5cb135ed:
+    mcp_sources:
+      - emetzor_email_security
+      - emetzor_feed_validator
+      - emetzor_page_screenshot

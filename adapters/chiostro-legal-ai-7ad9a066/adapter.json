@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "chiostro-legal-ai-7ad9a066",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CHIOSTRO_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "8b981ada52a0a22ae79d8fa10f4e82e8fdcfed21117f824ea54857e0e62973cf",
+    "index.mjs": "297a799f244c905d3efd9e20f48f6e6a80fba3ae6e8014cdabff554bdf3f1700",
+    "gateway.yaml": "351354c9b3914957107716ac896619b095504de3d91c557db2b4863e87e5d540"
+  }
+}

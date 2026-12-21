@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "supercraft-game-f5e64465"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "supercraft-game-f5e64465"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "supercraft-game-f5e64465@game=palworld"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:supercraft-game-f5e64465"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:supercraft-game-f5e64465"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "supercraft-game-f5e64465@game=palworld"
+    }
+  ],
+  "adapterId": "supercraft-game-f5e64465",
+  "elapsedMs": 2686
+}

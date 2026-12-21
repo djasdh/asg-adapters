@@ -1,0 +1,46 @@
+{
+  "id": "ultranaut-b1fd3868",
+  "name": "UltraNaut 工作记忆",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:ultranaut-b1fd3868",
+      "name": "UltraNaut 工作记忆",
+      "description": "在已索引的邮件、扫描 PDF、图片和云文件中进行混合关键词与语义检索。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "email",
+      "description": "已索引的邮件或邮件线程，包含上游返回的完整正文与来源元数据。",
+      "ref_syntax": "ultranaut-b1fd3868@email=<上游对象ID>",
+      "examples": ["ultranaut-b1fd3868@email=msg_123"],
+      "schema": { "type": "object" }
+    },
+    {
+      "type": "file",
+      "description": "已索引的云盘文件或附件文档，包含上游返回的文档正文与来源元数据。",
+      "ref_syntax": "ultranaut-b1fd3868@file=<上游对象ID>",
+      "examples": ["ultranaut-b1fd3868@file=file_123"],
+      "schema": { "type": "object" }
+    },
+    {
+      "type": "image",
+      "description": "已建立视觉索引的照片或图片。",
+      "ref_syntax": "ultranaut-b1fd3868@image=<上游对象ID>",
+      "examples": ["ultranaut-b1fd3868@image=img_123"],
+      "schema": { "type": "object" }
+    },
+    {
+      "type": "pdf",
+      "description": "已索引的 PDF 或扫描 PDF，包含 OCR 页面及来源元数据。",
+      "ref_syntax": "ultranaut-b1fd3868@pdf=<上游对象ID>",
+      "examples": ["ultranaut-b1fd3868@pdf=pdf_123"],
+      "schema": { "type": "object" }
+    }
+  ]
+}

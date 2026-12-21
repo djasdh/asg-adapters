@@ -1,0 +1,14 @@
+search:
+  sources:
+    voxell_forge_query_docs_c8c0dca4:
+      type: mcp
+      adapter_only: true
+      tool: query_verified_docs
+      transport:
+        type: http
+        url: "https://api.voxell.ai/mcp"
+      timeout_ms: 30000
+extensions:
+  voxell_forge_filings_c8c0dca4:
+    mcp_sources:
+      - voxell_forge_query_docs_c8c0dca4

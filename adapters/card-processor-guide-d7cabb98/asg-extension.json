@@ -1,0 +1,63 @@
+{
+  "id": "card-processor-guide-d7cabb98",
+  "name": "Card Processor Guide 公开目录与匹配资料",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "collection",
+      "description": "公开发布的收单处理器档案与合作伙伴费率卡目录；数据来自 list_published_options，无需登录。",
+      "ref_syntax": "card-processor-guide-d7cabb98@collection=published",
+      "examples": [
+        "card-processor-guide-d7cabb98@collection=published"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array"
+          },
+          "total": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    {
+      "type": "offer",
+      "description": "目录中的一条公开处理器或费率卡记录。locator 为 first，或由记录内容生成的 h-<哈希> 定位符。",
+      "ref_syntax": "card-processor-guide-d7cabb98@offer=<locator>",
+      "examples": [
+        "card-processor-guide-d7cabb98@offer=first"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "profile",
+      "description": "公开的匹配资料字段定义、枚举及敏感字段限制，来自 application_schema；不是已提交的商户资料。",
+      "ref_syntax": "card-processor-guide-d7cabb98@profile=schema",
+      "examples": [
+        "card-processor-guide-d7cabb98@profile=schema"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:card-processor-guide-d7cabb98",
+      "name": "Card Processor Guide 公开目录",
+      "description": "按关键词检索已发布的收单处理器档案与合作伙伴费率卡；读取完整公开目录后在适配器内过滤，无需凭据。"
+    }
+  ]
+}

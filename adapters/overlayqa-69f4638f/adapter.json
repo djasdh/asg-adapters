@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "overlayqa-69f4638f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "150d86346ab15474ce2f86db9fc6d596fbcfd02185b0e1754f544b3ee7a7acbc",
+    "index.mjs": "a0316e72b9d7ce2961ad16b797446aa6c646957a845c2d2cf15518aa0926af40",
+    "gateway.yaml": "7b2263fed6d15ea1408393c43eeda1c386844a570ef63cf08ea795e835a865d0"
+  }
+}

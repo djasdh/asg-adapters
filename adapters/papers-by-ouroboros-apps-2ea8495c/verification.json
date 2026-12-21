@@ -1,0 +1,81 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "papers-by-ouroboros-apps-2ea8495c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:PAPERS_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:papers_by_ouroboros_search_papers",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:papers_by_ouroboros_get_paper",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:papers_by_ouroboros_find_related_papers",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:papers_by_ouroboros_format_citation",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "papers-by-ouroboros-apps-2ea8495c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "papers-by-ouroboros-apps-2ea8495c@paper=10.1038/nature14539",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "papers-by-ouroboros-apps-2ea8495c@citation=apa:10.1038/nature14539",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:papers-by-ouroboros-apps-2ea8495c",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "papers-by-ouroboros-apps-2ea8495c",
+  "reason": "检查失败",
+  "elapsedMs": 821
+}

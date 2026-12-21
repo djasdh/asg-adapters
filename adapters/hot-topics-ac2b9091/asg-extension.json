@@ -1,0 +1,43 @@
+{
+  "id": "hot-topics-ac2b9091",
+  "name": "实时热点",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "trend",
+      "description": "来自微博、百度、知乎或 Google Trends 的实时热门话题。以“数据源:榜单位次”寻址，位次对应上游 get_trending 返回列表中的顺序（从 1 开始），热点内容会随榜单更新。",
+      "ref_syntax": "hot-topics-ac2b9091@trend=<source>:<position>",
+      "examples": [
+        "hot-topics-ac2b9091@trend=weibo:1",
+        "hot-topics-ac2b9091@trend=baidu:1",
+        "hot-topics-ac2b9091@trend=zhihu:1",
+        "hot-topics-ac2b9091@trend=google_trends:1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "enum": ["weibo", "baidu", "zhihu", "google_trends"],
+            "description": "热点来源"
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "在上游返回榜单中的顺序位次，从 1 开始"
+          },
+          "title": {
+            "type": "string",
+            "description": "热点标题"
+          }
+        },
+        "required": ["source", "position", "title"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

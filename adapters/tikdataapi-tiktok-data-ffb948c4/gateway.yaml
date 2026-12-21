@@ -1,0 +1,60 @@
+search:
+  sources:
+    tikdataapi_get_user:
+      type: mcp
+      adapter_only: true
+      tool: get_user
+      transport:
+        type: http
+        url: https://api.tikdataapi.com/mcp
+        headers:
+          x-api-key: "env:TIKDATAAPI_KEY"
+      timeout_ms: 30000
+    tikdataapi_get_video:
+      type: mcp
+      adapter_only: true
+      tool: get_video
+      transport:
+        type: http
+        url: https://api.tikdataapi.com/mcp
+        headers:
+          x-api-key: "env:TIKDATAAPI_KEY"
+      timeout_ms: 30000
+    tikdataapi_get_hashtag:
+      type: mcp
+      adapter_only: true
+      tool: get_hashtag
+      transport:
+        type: http
+        url: https://api.tikdataapi.com/mcp
+        headers:
+          x-api-key: "env:TIKDATAAPI_KEY"
+      timeout_ms: 30000
+    tikdataapi_get_comments:
+      type: mcp
+      adapter_only: true
+      tool: get_comments
+      transport:
+        type: http
+        url: https://api.tikdataapi.com/mcp
+        headers:
+          x-api-key: "env:TIKDATAAPI_KEY"
+      timeout_ms: 30000
+    tikdataapi_search_videos:
+      type: mcp
+      adapter_only: true
+      tool: search_videos
+      transport:
+        type: http
+        url: https://api.tikdataapi.com/mcp
+        headers:
+          x-api-key: "env:TIKDATAAPI_KEY"
+      timeout_ms: 30000
+extensions:
+  tikdataapi-tiktok-data-ffb948c4:
+    mcp_sources:
+      - tikdataapi_get_user
+      - tikdataapi_get_video
+      - tikdataapi_get_hashtag
+      - tikdataapi_get_comments
+      - tikdataapi_search_videos

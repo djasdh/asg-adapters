@@ -1,0 +1,14 @@
+search:
+  sources:
+    japan_gov_egov_law_search:
+      type: mcp
+      adapter_only: true
+      tool: search_japan_laws_egov
+      transport:
+        type: http
+        url: "https://fortune-linebot-rrwjs5trvq-an.a.run.app/mcp"
+      timeout_ms: 30000
+extensions:
+  japan-gov-subsidies-e-gov-law-v2-202-a5fb15da:
+    mcp_sources:
+      - japan_gov_egov_law_search

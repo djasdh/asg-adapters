@@ -1,0 +1,18 @@
+{
+  "adapterId": "em-mi-dos-itcmd-e-custas-brasil-7f4c2608",
+  "revision": "bf622223b9591d76b9694cc17a59621d327dd8bb",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5084,
+      "output": 4286,
+      "reasoning": 11572,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 106556
+}

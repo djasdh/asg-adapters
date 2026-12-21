@@ -1,0 +1,29 @@
+{
+  "id": "cozu-free-3d-models-2f717dde",
+  "name": "Cozu 免费 3D 模型",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "model",
+      "description": "Cozu 上免费、可用于游戏的 3D 模型记录，包含文件下载地址、统计信息、许可证与署名文本。",
+      "ref_syntax": "cozu-free-3d-models-2f717dde@model=<id>",
+      "examples": [
+        "cozu-free-3d-models-2f717dde@model=ravenhall-tractor"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:cozu-free-3d-models-2f717dde",
+      "name": "Cozu 免费 3D 模型",
+      "description": "按关键词搜索 Cozu 的免费 3D 模型，返回可直接解析的 model 引用。"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "green-jobs-hq-db53c0a7",
+  "name": "Green Jobs HQ",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "overview",
+      "description": "Green Jobs HQ 全球气候招聘实时概览：职位总数、24 小时新增、招聘雇主、国家、行业、远程比例及可用筛选值。",
+      "ref_syntax": "green-jobs-hq-db53c0a7@overview",
+      "examples": ["green-jobs-hq-db53c0a7@overview"],
+      "schema": {
+        "type": "object",
+        "description": "上游 green_jobs_overview 的实时快照对象；上游只返回文本时包装为 {text}。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "job",
+      "description": "一条公开的气候、可再生能源或可持续发展职位及其详情。稳定引用由搜索动态生成；也可用 find:关键词 冷启动定位首条匹配职位。",
+      "ref_syntax": "green-jobs-hq-db53c0a7@job=<搜索返回的令牌|find:关键词>",
+      "examples": ["green-jobs-hq-db53c0a7@job=find:wind"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_green_job 的详情响应；通常为对象，无法解析 JSON 时为 {text}。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "company",
+      "description": "一个气候招聘雇主的公开档案及其在招职位。稳定引用由搜索动态生成；也可用 find:关键词 冷启动定位首条匹配职位所属公司。",
+      "ref_syntax": "green-jobs-hq-db53c0a7@company=<搜索返回的令牌|find:关键词>",
+      "examples": ["green-jobs-hq-db53c0a7@company=find:wind"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_green_company 的响应；通常为对象，无法解析 JSON 时为 {text}。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:green-jobs-hq-db53c0a7",
+      "name": "Green Jobs HQ",
+      "description": "搜索全球气候、可再生能源与可持续发展职位，返回可寻址的职位引用；每次最多读取 20 条上游结果。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "arcade-fun-ce8e5eba"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "arcade-fun-ce8e5eba"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "arcade-fun-ce8e5eba@element=1",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "arcade-fun-ce8e5eba",
+  "reason": "检查失败",
+  "elapsedMs": 561
+}

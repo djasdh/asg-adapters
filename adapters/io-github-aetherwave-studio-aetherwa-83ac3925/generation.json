@@ -1,0 +1,18 @@
+{
+  "adapterId": "io-github-aetherwave-studio-aetherwa-83ac3925",
+  "revision": "65b72eeef6ec6b6d4bbdb9eaa1e3029296946da0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5755,
+      "output": 2714,
+      "reasoning": 7702,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 81514
+}

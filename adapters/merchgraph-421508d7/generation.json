@@ -1,0 +1,18 @@
+{
+  "adapterId": "merchgraph-421508d7",
+  "revision": "fc29e6d8f795ed0b91069d52d83b6d7faa583db1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4209,
+      "output": 2210,
+      "reasoning": 5120,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 76321
+}

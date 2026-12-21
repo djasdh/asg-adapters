@@ -1,0 +1,73 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "dos-legal-core-vietnamese-law-75110adf"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:DOS_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:dos_legal_core_search"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:dos_legal_core_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "dos-legal-core-vietnamese-law-75110adf"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "dos-legal-core-vietnamese-law-75110adf@law=45/2019/QH14",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "dos-legal-core-vietnamese-law-75110adf@citation=45/2019/QH14",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:dos-legal-core-vietnamese-law-75110adf"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:dos-legal-core-vietnamese-law-75110adf",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "dos-legal-core-vietnamese-law-75110adf",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 962
+}

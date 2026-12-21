@@ -1,0 +1,23 @@
+search:
+  sources:
+    contract_compass_decide_contract_method:
+      type: mcp
+      adapter_only: true
+      tool: decide_contract_method
+      transport:
+        type: http
+        url: "https://contract.sallim.app/mcp?via=official"
+      timeout_ms: 30000
+    contract_compass_get_law_article:
+      type: mcp
+      adapter_only: true
+      tool: get_law_article
+      transport:
+        type: http
+        url: "https://contract.sallim.app/mcp?via=official"
+      timeout_ms: 30000
+extensions:
+  app-sallim-contract-compass-a9345c4e:
+    mcp_sources:
+      - contract_compass_decide_contract_method
+      - contract_compass_get_law_article

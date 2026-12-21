@@ -1,0 +1,18 @@
+{
+  "adapterId": "com-ludivin-ephemeris-3090a24e",
+  "revision": "e72574f446b0e1ecb1461ad042bebfdb50068ff6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5859,
+      "output": 3302,
+      "reasoning": 4709,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 92427
+}

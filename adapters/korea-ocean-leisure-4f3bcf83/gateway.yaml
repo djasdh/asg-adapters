@@ -1,0 +1,77 @@
+search:
+  sources:
+    korea_ocean_tide_times:
+      type: mcp
+      adapter_only: true
+      tool: korea_tide_times
+      transport:
+        type: http
+        url: "https://korea-ocean-mcp.picks-site.workers.dev/mcp"
+      timeout_ms: 30000
+    korea_ocean_tide_stations:
+      type: mcp
+      adapter_only: true
+      tool: korea_tide_stations
+      transport:
+        type: http
+        url: "https://korea-ocean-mcp.picks-site.workers.dev/mcp"
+      timeout_ms: 30000
+    korea_ocean_fishing_index:
+      type: mcp
+      adapter_only: true
+      tool: korea_fishing_index
+      transport:
+        type: http
+        url: "https://korea-ocean-mcp.picks-site.workers.dev/mcp"
+      timeout_ms: 30000
+    korea_ocean_mudflat_index:
+      type: mcp
+      adapter_only: true
+      tool: korea_mudflat_index
+      transport:
+        type: http
+        url: "https://korea-ocean-mcp.picks-site.workers.dev/mcp"
+      timeout_ms: 30000
+    korea_ocean_beach_index:
+      type: mcp
+      adapter_only: true
+      tool: korea_beach_index
+      transport:
+        type: http
+        url: "https://korea-ocean-mcp.picks-site.workers.dev/mcp"
+      timeout_ms: 30000
+    korea_ocean_surfing_index:
+      type: mcp
+      adapter_only: true
+      tool: korea_surfing_index
+      transport:
+        type: http
+        url: "https://korea-ocean-mcp.picks-site.workers.dev/mcp"
+      timeout_ms: 30000
+    korea_ocean_scuba_index:
+      type: mcp
+      adapter_only: true
+      tool: korea_scuba_index
+      transport:
+        type: http
+        url: "https://korea-ocean-mcp.picks-site.workers.dev/mcp"
+      timeout_ms: 30000
+    korea_ocean_seaparting_index:
+      type: mcp
+      adapter_only: true
+      tool: korea_seaparting_index
+      transport:
+        type: http
+        url: "https://korea-ocean-mcp.picks-site.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  korea-ocean-leisure-4f3bcf83:
+    mcp_sources:
+      - korea_ocean_tide_times
+      - korea_ocean_tide_stations
+      - korea_ocean_fishing_index
+      - korea_ocean_mudflat_index
+      - korea_ocean_beach_index
+      - korea_ocean_surfing_index
+      - korea_ocean_scuba_index
+      - korea_ocean_seaparting_index

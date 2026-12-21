@@ -1,0 +1,59 @@
+{
+  "id": "em-mi-dos-itcmd-e-custas-brasil-7f4c2608",
+  "name": "Em miúdos: ITCMD e custas (Brasil)",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "answer",
+      "description": "巴西各州 ITCMD（遗产与赠与税）、州法院初审诉讼费及庭外遗产清点成本的查询与计算回答，包含上游返回的税额或费用、法律来源、核对日期和适用限制。也可读取各州与法院的数据覆盖情况。",
+      "ref_syntax": "em-mi-dos-itcmd-e-custas-brasil-7f4c2608@answer=<操作>?<参数>",
+      "examples": [
+        "em-mi-dos-itcmd-e-custas-brasil-7f4c2608@answer=itcmd?uf=SP&tipo=causa_mortis&valor=500000",
+        "em-mi-dos-itcmd-e-custas-brasil-7f4c2608@answer=aliquota?uf=SP",
+        "em-mi-dos-itcmd-e-custas-brasil-7f4c2608@answer=cobertura"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "law",
+      "description": "某项计算回答所引用的法律来源元数据，包括法律名称、官方链接和核对日期；不是法律全文。",
+      "ref_syntax": "em-mi-dos-itcmd-e-custas-brasil-7f4c2608@law=<与回答相同的操作和参数>",
+      "examples": [
+        "em-mi-dos-itcmd-e-custas-brasil-7f4c2608@law=itcmd?uf=SP&tipo=causa_mortis&valor=500000"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "lei": { "type": "string" },
+          "url": { "type": "string" },
+          "data_conferencia": { "type": "string" }
+        },
+        "required": ["lei"]
+      }
+    },
+    {
+      "type": "article",
+      "description": "某项计算回答所引用的法律条款来源元数据，包括条款、法律名称、官方链接和核对日期；不是条款全文。",
+      "ref_syntax": "em-mi-dos-itcmd-e-custas-brasil-7f4c2608@article=<与回答相同的操作和参数>",
+      "examples": [
+        "em-mi-dos-itcmd-e-custas-brasil-7f4c2608@article=itcmd?uf=SP&tipo=causa_mortis&valor=500000"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "artigo": { "type": "string" },
+          "lei": { "type": "string" },
+          "url": { "type": "string" },
+          "data_conferencia": { "type": "string" }
+        },
+        "required": ["artigo"]
+      }
+    }
+  ]
+}

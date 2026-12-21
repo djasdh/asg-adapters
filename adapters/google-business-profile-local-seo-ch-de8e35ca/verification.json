@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "google-business-profile-local-seo-ch-de8e35ca"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "google-business-profile-local-seo-ch-de8e35ca"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "google-business-profile-local-seo-ch-de8e35ca@profile=website=https%3A%2F%2Fkangaroogrowth.com.au%2F",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "google-business-profile-local-seo-ch-de8e35ca@post=text=Call%20us%20on%200400%20000%20000%20for%2020%25%20off!",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "google-business-profile-local-seo-ch-de8e35ca@review=website=https%3A%2F%2Fkangaroogrowth.com.au%2F",
+      "code": "OBJECT_RESOLVE_FAILED"
+    }
+  ],
+  "adapterId": "google-business-profile-local-seo-ch-de8e35ca",
+  "reason": "检查失败",
+  "elapsedMs": 1668
+}

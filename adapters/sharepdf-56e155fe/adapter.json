@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "sharepdf-56e155fe",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SHAREPDF_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "5a247d2f5c5e7d0da26defbb392df7cb485fc7a886f9dcc0eb47cbf47120a1a8",
+    "index.mjs": "3239dde72056a2ca2edfb67053666b352b76cde6351371b72ab164cd112d7058",
+    "gateway.yaml": "f1ccb2ef79141cedf706a717d8dca2b41b29f4ceee9c8672753e496a756c7288"
+  }
+}

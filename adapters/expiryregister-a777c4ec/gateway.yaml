@@ -1,0 +1,23 @@
+search:
+  sources:
+    expiryregister_get_account_status:
+      type: mcp
+      adapter_only: true
+      tool: get_account_status
+      transport:
+        type: http
+        url: "https://mcp.expiryregister.com/mcp"
+      timeout_ms: 30000
+    expiryregister_list_items:
+      type: mcp
+      adapter_only: true
+      tool: list_items
+      transport:
+        type: http
+        url: "https://mcp.expiryregister.com/mcp"
+      timeout_ms: 30000
+extensions:
+  expiryregister-a777c4ec:
+    mcp_sources:
+      - expiryregister_get_account_status
+      - expiryregister_list_items

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "emission-factors-abdf1b80",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "4bcc9541f57686fba35754adb67f5233dd5ab084dee48463df18de4034013b46",
+    "index.mjs": "25387751c07aaeb1d80a231a8bfc23ce75a8a830850ef1bf7a5e6e374ac67e99",
+    "gateway.yaml": "d80fdbf4b6f768821198efca2a95194b33f2de3e6fa4588cb53f7e65b9aea3ea"
+  }
+}

@@ -1,0 +1,32 @@
+search:
+  sources:
+    mycelium_emissions_search_entities:
+      type: mcp
+      adapter_only: true
+      tool: search-entities
+      transport:
+        type: http
+        url: https://mycelium.global/mcp/server
+      timeout_ms: 30000
+    mycelium_emissions_get_entity_profile:
+      type: mcp
+      adapter_only: true
+      tool: get-entity-profile
+      transport:
+        type: http
+        url: https://mycelium.global/mcp/server
+      timeout_ms: 30000
+    mycelium_emissions_get_emission_figures:
+      type: mcp
+      adapter_only: true
+      tool: get-emission-figures
+      transport:
+        type: http
+        url: https://mycelium.global/mcp/server
+      timeout_ms: 30000
+extensions:
+  mycelium-emissions-database-3a6f5ada:
+    mcp_sources:
+      - mycelium_emissions_search_entities
+      - mycelium_emissions_get_entity_profile
+      - mycelium_emissions_get_emission_figures

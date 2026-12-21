@@ -1,0 +1,25 @@
+search:
+  sources:
+    sfw_analyze_url:
+      type: mcp
+      adapter_only: true
+      tool: analyze_url
+      transport:
+        type: http
+        url: https://api.sfwapi.dev/mcp
+        headers:
+          Authorization: "env:SFWAPI_AUTHORIZATION"
+      timeout_ms: 60000
+    sfw_get_account:
+      type: mcp
+      adapter_only: true
+      tool: get_account
+      transport:
+        type: http
+        url: https://api.sfwapi.dev/mcp
+        headers:
+          Authorization: "env:SFWAPI_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  sfw-64964615:
+    mcp_sources: [sfw_analyze_url, sfw_get_account]

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "meirra-27afcc7e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MEIRRA_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "48e3238cda25f2a8d1d6bf8814482d3935589a363677e5f9b0df471be11b81db",
+    "index.mjs": "c4348025be9c97b3a0cb8f6bbcd2b44c04a9370a359b561a5efe81adf2735c8b",
+    "gateway.yaml": "5878282efded246aecf997cd0aa6d59da5d7dcf2f90b374aaf14f23235b2d199"
+  }
+}

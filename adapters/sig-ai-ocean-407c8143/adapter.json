@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "sig-ai-ocean-407c8143",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "40be2aa531256b08865d5170d4251812d0e8e125f3e1af4fcfd8157630fb0dd4",
+    "index.mjs": "fef332d019319bafae72a2e5a79cd5172338fd623aac04d57127daa702925350",
+    "gateway.yaml": "9a0ade08f43eb3eae45d48223a34a0443a3cb9629ca0c96b16e6ae3ee2b7874f"
+  }
+}

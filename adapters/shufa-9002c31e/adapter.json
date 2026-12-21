@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "shufa-9002c31e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "0f8f8608b242b72eed4f5849a243dd145340d313c6ca272b4f7e887254d13903",
+    "index.mjs": "fc853d76ad0df97182d76029f1c3b8e2dcddad572fbd6a3c8daebdd4875f35a7",
+    "gateway.yaml": "bf98db46a90aab372db5ebcb17cd75359d089c29febc32a7bee2a71c8fc9c3c2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "vietcodex-unified-credit-gateway-582a4e0a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "VIETCODEX_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "c3726665b72fd64de770ced5ce2b94e2a380f0a79196454973df4d88b04d7ee9",
+    "index.mjs": "3a65c2298e1d2753a09c88fdf78d3045c39dfefa6386ebb725b4b2805cd2b54e",
+    "gateway.yaml": "be9cc5d5b493adde0dcede5e4e28bf598fd38252c89d3e43bcd6c8a40eceb348"
+  }
+}

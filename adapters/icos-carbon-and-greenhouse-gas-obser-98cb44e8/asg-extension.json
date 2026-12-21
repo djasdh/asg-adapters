@@ -1,0 +1,23 @@
+{
+  "id": "icos-carbon-and-greenhouse-gas-obser-98cb44e8",
+  "name": "ICOS 温室气体变量检索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "carbon",
+      "description": "ICOS 公开数据中的温室气体观测变量；标识采用上游 search_variables 返回的变量 ID。",
+      "ref_syntax": "icos-carbon-and-greenhouse-gas-obser-98cb44e8@carbon=<encoded-variable-id>",
+      "examples": [
+        "icos-carbon-and-greenhouse-gas-obser-98cb44e8@carbon=ch4"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 search_variables 返回的变量记录；上游未提供完整输出 Schema，故保留原始对象结构。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+search:
+  sources:
+    zillow_property_data_get_home_by_zpid:
+      type: mcp
+      adapter_only: true
+      tool: get_home_by_zpid
+      transport:
+        type: http
+        url: "https://api.zillodata.com/mcp"
+      timeout_ms: 30000
+    zillow_property_data_get_home_by_address:
+      type: mcp
+      adapter_only: true
+      tool: get_home_by_address
+      transport:
+        type: http
+        url: "https://api.zillodata.com/mcp"
+      timeout_ms: 30000
+extensions:
+  zillow-property-data-zillodata-95ad8d42:
+    mcp_sources:
+      - zillow_property_data_get_home_by_zpid
+      - zillow_property_data_get_home_by_address

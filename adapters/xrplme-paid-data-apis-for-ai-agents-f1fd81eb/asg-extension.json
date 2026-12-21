@@ -1,0 +1,76 @@
+{
+  "id": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb",
+  "name": "XRPLME 数据接口",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "country",
+      "description": "通过 XRPLME 免费接口读取单个国家 slug 的实时状态探测结果。",
+      "ref_syntax": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@country=<slug>",
+      "examples": [
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@country=thailand",
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@country=vietnam"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "country_list",
+      "description": "XRPLME 免费国家列表集合，返回可解析的 country 引用。",
+      "ref_syntax": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@country_list=all",
+      "examples": [
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@country_list=all"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "pricing",
+      "description": "读取 XRPLME 各支付通道的当前价格；使用 all 获取全部价格，或使用国家 slug 获取该范围价格。免费接口。",
+      "ref_syntax": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@pricing=<all|slug>",
+      "examples": [
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@pricing=all",
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@pricing=thailand"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "weather",
+      "description": "读取单个国家的天气与空气质量。上游按次付费，需要 x402 支付；未完成支付时解析为 OBJECT_AUTH_REQUIRED。",
+      "ref_syntax": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@weather=<slug>",
+      "examples": [
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@weather=thailand",
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@weather=japan"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "company",
+      "description": "按查询词读取公司登记信息，包括法定名称、状态、司法辖区和实体编号。上游按次付费，需要 x402 支付；未完成支付时解析为 OBJECT_AUTH_REQUIRED。",
+      "ref_syntax": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@company=<query>",
+      "examples": [
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@company=OpenAI",
+        "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@company=Toyota"
+      ],
+      "schema": {"type": "object"}
+    }
+  ]
+}

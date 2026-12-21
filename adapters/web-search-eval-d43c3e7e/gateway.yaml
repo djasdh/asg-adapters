@@ -1,0 +1,33 @@
+search:
+  sources:
+    web_search_eval_scorecard:
+      type: mcp
+      adapter_only: true
+      tool: get_scorecard
+      transport:
+        type: http
+        url: https://websearch-api-eval.psberkeleymba.workers.dev/mcp
+      timeout_ms: 30000
+    web_search_eval_overall_results:
+      type: mcp
+      adapter_only: true
+      tool: get_overall_results
+      transport:
+        type: http
+        url: https://websearch-api-eval.psberkeleymba.workers.dev/mcp
+      timeout_ms: 30000
+    web_search_eval_methodology:
+      type: mcp
+      adapter_only: true
+      tool: get_methodology
+      transport:
+        type: http
+        url: https://websearch-api-eval.psberkeleymba.workers.dev/mcp
+      timeout_ms: 30000
+
+extensions:
+  web-search-eval-d43c3e7e:
+    mcp_sources:
+      - web_search_eval_scorecard
+      - web_search_eval_overall_results
+      - web_search_eval_methodology

@@ -1,0 +1,18 @@
+{
+  "adapterId": "sec-form-d-crypto-etf-intelligence-73430655",
+  "revision": "5e13975154a177f2e51dbc9b130f1fcde065f9a2",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5532,
+      "output": 7368,
+      "reasoning": 35406,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 262719
+}

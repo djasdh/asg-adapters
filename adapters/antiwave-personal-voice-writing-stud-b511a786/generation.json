@@ -1,0 +1,18 @@
+{
+  "adapterId": "antiwave-personal-voice-writing-stud-b511a786",
+  "revision": "457648c252804594e5aa6a9f157d7f6a80403d76",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3606,
+      "output": 1716,
+      "reasoning": 4121,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 46550
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "google-business-profile-local-seo-ch-de8e35ca",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "9a1b4f9674a75f6ee42061f823aea3db30aec6af55c550ff9118e27bc81c769b",
+    "index.mjs": "7c2e4a4a7dfe1a76befa40a56962f747850e1b5d14602523396765ffecd37930",
+    "gateway.yaml": "345d4c25c05846f2eba698484d1300015255c41d77c2841125ba99457f4c0681"
+  }
+}

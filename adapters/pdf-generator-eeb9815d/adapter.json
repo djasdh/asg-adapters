@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "pdf-generator-eeb9815d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "380de2a3bd94c6d87b331227f5280ccd9643b0f7ada6bd778f794fe6db4be7e7",
+    "index.mjs": "4b457593cb5e3a8f51a4887d1d88ae181e65212aab62b0f3411b693f629734cc",
+    "gateway.yaml": "1f12bf7278d09c3b918d12868f938eba74f2b67d11e16be3ff720232606a217d"
+  }
+}

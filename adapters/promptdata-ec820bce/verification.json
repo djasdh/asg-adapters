@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "promptdata-ec820bce"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "promptdata-ec820bce"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "promptdata-ec820bce@answer=ans_01JABCDEF",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "promptdata-ec820bce@citation=ans_01JABCDEF~0",
+      "code": "MCP_UPSTREAM"
+    }
+  ],
+  "adapterId": "promptdata-ec820bce",
+  "reason": "检查失败",
+  "elapsedMs": 1060
+}

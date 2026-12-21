@@ -1,0 +1,23 @@
+{
+  "id": "modelrunner-36aab17a",
+  "name": "ModelRunner 模型目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "model",
+      "description": "ModelRunner 模型目录中的单个模型，可通过模型 ID 读取其说明与输入信息。",
+      "ref_syntax": "modelrunner-36aab17a@model=<model_id>",
+      "examples": [
+        "modelrunner-36aab17a@model=kling"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_model 返回的模型对象；具体字段以上游实际响应为准。"
+      }
+    }
+  ]
+}

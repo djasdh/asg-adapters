@@ -1,0 +1,16 @@
+search:
+  sources:
+    climateux_sustainability_audit:
+      type: mcp
+      adapter_only: true
+      tool: audit_website
+      transport:
+        type: http
+        url: "https://mcp.climateux.net/mcp"
+        headers:
+          X-API-Key: "env:CLIMATEUX_API_KEY"
+      timeout_ms: 30000
+extensions:
+  io-github-uxjulie-climate-sustainabi-3d42131d:
+    mcp_sources:
+      - climateux_sustainability_audit

@@ -1,0 +1,23 @@
+search:
+  sources:
+    merchgraph_resolve_listing:
+      type: mcp
+      adapter_only: true
+      tool: resolve_listing
+      transport:
+        type: http
+        url: "https://mcp.merchgraph.app/mcp"
+      timeout_ms: 30000
+    merchgraph_estimate_landed_cost:
+      type: mcp
+      adapter_only: true
+      tool: estimate_landed_cost
+      transport:
+        type: http
+        url: "https://mcp.merchgraph.app/mcp"
+      timeout_ms: 30000
+extensions:
+  merchgraph-421508d7:
+    mcp_sources:
+      - merchgraph_resolve_listing
+      - merchgraph_estimate_landed_cost

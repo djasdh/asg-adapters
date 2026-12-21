@@ -1,0 +1,18 @@
+{
+  "adapterId": "miramo-b7a2ea72",
+  "revision": "20ddc730aaa1d9f1feabf164c5a9d499f21cdbf2",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3186,
+      "output": 2168,
+      "reasoning": 4903,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 48502
+}

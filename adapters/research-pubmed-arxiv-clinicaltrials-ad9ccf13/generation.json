@@ -1,0 +1,18 @@
+{
+  "adapterId": "research-pubmed-arxiv-clinicaltrials-ad9ccf13",
+  "revision": "f948fb21588552b0e8f349ece3fd27644c779d7e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 8950,
+      "output": 3755,
+      "reasoning": 7972,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 98368
+}

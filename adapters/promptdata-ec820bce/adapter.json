@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "promptdata-ec820bce",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "4bca3294ed9cfa9248dba21a2ca7e2f20918e371b1806cbc4e46208c2bf7eadb",
+    "index.mjs": "790eb32e2967fa05a1bed780f6618363e3956835307b45982839af795ea3f5eb",
+    "gateway.yaml": "67e728dcf5858f5bd14249189779c505d465b245182279c82f5081bf98b46e48"
+  }
+}

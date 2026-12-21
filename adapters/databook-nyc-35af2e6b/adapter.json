@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "databook-nyc-35af2e6b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "401602980ad704debe1c8076be23cf7ad8fb4c09b0c030bdcc76d2ab39a8dc25",
+    "index.mjs": "8a5b0a8aef0bfa7f6d24d6c079598e264b7c92ff64de93bb3e829a8976fc09a4",
+    "gateway.yaml": "613333241ae10a6641e3320353df6cdcd06476422aaa593a34ea12cf2c3eebfe"
+  }
+}

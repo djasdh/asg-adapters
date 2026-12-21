@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "patent-fda-orange-book-breakout-orac-15c95bc9",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "67e7b50e2a843ddcff0368aa09fa0cf682667aec3b3809da216a29fda9019e31",
+    "index.mjs": "888cb914de87aebebc0422c4444c8b08c2867a9b19f08237764ae300b026a282",
+    "gateway.yaml": "6227fb4f17d3ff242ae9e358bcd5e534bef1f8bc80ab1dc132ff8b6afb82fe40"
+  }
+}

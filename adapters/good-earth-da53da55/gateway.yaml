@@ -1,0 +1,14 @@
+search:
+  sources:
+    good_earth_service_status:
+      type: mcp
+      adapter_only: true
+      tool: goodearth_service_status
+      transport:
+        type: http
+        url: https://goodearth-mcp.fastmcp.app/mcp
+      timeout_ms: 30000
+extensions:
+  good-earth-da53da55:
+    mcp_sources:
+      - good_earth_service_status

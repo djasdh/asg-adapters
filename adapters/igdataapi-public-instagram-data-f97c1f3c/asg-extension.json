@@ -1,0 +1,39 @@
+{
+  "id": "igdataapi-public-instagram-data-f97c1f3c",
+  "name": "igdataapi：Instagram 公开数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "Instagram 公开账号资料；以用户名定位，仅读取未登录访客可见内容",
+      "ref_syntax": "igdataapi-public-instagram-data-f97c1f3c@profile=<username>",
+      "examples": ["igdataapi-public-instagram-data-f97c1f3c@profile=natgeo"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "post",
+      "description": "Instagram 公开非短视频帖子（图片或轮播）；以帖子 shortcode 定位",
+      "ref_syntax": "igdataapi-public-instagram-data-f97c1f3c@post=<shortcode>",
+      "examples": ["igdataapi-public-instagram-data-f97c1f3c@post=BsOGulcndj-"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "short-video",
+      "description": "Instagram 公开短视频或 Reel；由帖子接口返回且具视频特征，以帖子 shortcode 定位",
+      "ref_syntax": "igdataapi-public-instagram-data-f97c1f3c@short-video=<shortcode>",
+      "examples": ["igdataapi-public-instagram-data-f97c1f3c@short-video=C6x7y8z9a0b"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "comment",
+      "description": "某条公开帖子下的评论；以父帖 shortcode 和评论 ID 共同定位",
+      "ref_syntax": "igdataapi-public-instagram-data-f97c1f3c@comment=<shortcode>/<comment_id>",
+      "examples": ["igdataapi-public-instagram-data-f97c1f3c@comment=BsOGulcndj-/17890000000000001"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

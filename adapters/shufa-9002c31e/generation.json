@@ -1,0 +1,18 @@
+{
+  "adapterId": "shufa-9002c31e",
+  "revision": "8bd344c2a2521e059a3a3d7d709903853ea94a9e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2816,
+      "output": 5963,
+      "reasoning": 16245,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 223462
+}

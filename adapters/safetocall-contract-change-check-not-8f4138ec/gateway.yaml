@@ -1,0 +1,14 @@
+search:
+  sources:
+    safetocall_contract_check:
+      type: mcp
+      adapter_only: true
+      tool: check_contract_before_send
+      transport:
+        type: http
+        url: "https://safetocall.xyz/mcp"
+      timeout_ms: 30000
+extensions:
+  safetocall-contract-change-check-not-8f4138ec:
+    mcp_sources:
+      - safetocall_contract_check

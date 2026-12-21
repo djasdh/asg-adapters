@@ -1,0 +1,14 @@
+search:
+  sources:
+    webshot_404073bb_capture:
+      type: mcp
+      adapter_only: true
+      tool: capture_sandbox_webshot
+      transport:
+        type: http
+        url: https://webshot.site/mcp
+      timeout_ms: 90000
+extensions:
+  webshot-404073bb:
+    mcp_sources:
+      - webshot_404073bb_capture

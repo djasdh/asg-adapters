@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "zhouchunyuan-cn-dailyhot-8be06290"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:zhouchunyuan_dailyhot_get_hot_list",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "zhouchunyuan-cn-dailyhot-8be06290"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "zhouchunyuan-cn-dailyhot-8be06290@trend=zhihu",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "zhouchunyuan-cn-dailyhot-8be06290@news=wallstreetcn",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "zhouchunyuan-cn-dailyhot-8be06290",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 737
+}

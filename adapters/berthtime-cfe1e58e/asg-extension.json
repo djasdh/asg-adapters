@@ -1,0 +1,43 @@
+{
+  "id": "berthtime-cfe1e58e",
+  "name": "BerthTime 海运运单",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "shipment",
+      "description": "BerthTime 中的单条海运运单，包含其当前状态、预计到达时间及上游返回的事件等明细。",
+      "ref_syntax": "berthtime-cfe1e58e@shipment=<运单ID>",
+      "examples": [
+        "berthtime-cfe1e58e@shipment=00000000-0000-4000-8000-000000000000"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "shipments",
+      "description": "当前账号可见的运单集合，可按全部、即将到达、延误或共享视图读取；集合项为可独立解析的运单引用。",
+      "ref_syntax": "berthtime-cfe1e58e@shipments=<all|arriving|delayed|shared>",
+      "examples": [
+        "berthtime-cfe1e58e@shipments=all",
+        "berthtime-cfe1e58e@shipments=delayed"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "view": {
+            "type": "string"
+          },
+          "items": {
+            "type": "array"
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ]
+}

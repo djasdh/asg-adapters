@@ -1,0 +1,33 @@
+{
+  "id": "sinoev-china-ev-vin-battery-soh-707bfe10",
+  "name": "SinoEV 中国车辆 VIN 与电池 SOH",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "plans",
+      "description": "SinoEV 实时套餐目录，包含 Basic、Plus、Pro 的币种报价、覆盖范围和 L/H 前缀 VIN 资格边界。",
+      "ref_syntax": "sinoev-china-ev-vin-battery-soh-707bfe10@plans=current",
+      "examples": [
+        "sinoev-china-ev-vin-battery-soh-707bfe10@plans=current"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "vin_check",
+      "description": "按 17 位中国 L 前缀 VIN 执行免费预检，返回工厂车型、年款、动力类型、电池容量、电芯化学体系、标称续航及中国大陆档案可查资格等上游原始结果。",
+      "ref_syntax": "sinoev-china-ev-vin-battery-soh-707bfe10@vin_check=<17位L前缀VIN>",
+      "examples": [
+        "sinoev-china-ev-vin-battery-soh-707bfe10@vin_check=LFVVB9E60M5123456"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

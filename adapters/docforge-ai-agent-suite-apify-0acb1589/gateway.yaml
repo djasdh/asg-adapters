@@ -1,0 +1,38 @@
+search:
+  sources:
+    docforge_sec_edgar_filings:
+      type: mcp
+      adapter_only: true
+      tool: docforge1/sec-edgar-filings-mcp
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=docforge1/sec-edgar-filings-mcp"
+        headers:
+          Authorization: "env:APIFY_MCP_AUTHORIZATION"
+      timeout_ms: 60000
+    docforge_rss_sitemap_monitor:
+      type: mcp
+      adapter_only: true
+      tool: docforge1/rss-sitemap-markdown-monitor
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=docforge1/rss-sitemap-markdown-monitor"
+        headers:
+          Authorization: "env:APIFY_MCP_AUTHORIZATION"
+      timeout_ms: 45000
+    docforge_document_table_extractor:
+      type: mcp
+      adapter_only: true
+      tool: docforge1/document-table-markdown-extractor
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=docforge1/document-table-markdown-extractor"
+        headers:
+          Authorization: "env:APIFY_MCP_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  docforge-ai-agent-suite-apify-0acb1589:
+    mcp_sources:
+      - docforge_sec_edgar_filings
+      - docforge_rss_sitemap_monitor
+      - docforge_document_table_extractor

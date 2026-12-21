@@ -1,0 +1,31 @@
+{
+  "id": "alerthub-ffe90a7e",
+  "name": "AlertHub",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "alert",
+      "description": "AlertHub 最近事件中的一条告警/通知事件，按最近事件列表位置寻址（1 为最新，最多 20）。该位置随新事件变化，不是永久事件 ID。",
+      "ref_syntax": "alerthub-ffe90a7e@alert=<1-20>",
+      "examples": ["alerthub-ffe90a7e@alert=1"],
+      "schema": {
+        "type": "object",
+        "description": "上游 list_recent_events 返回的原始事件对象，字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "channel",
+      "description": "AlertHub 通知 profile，可作为 send_alert/schedule_alert 的 profile 参数目标；按 profile 名称寻址。",
+      "ref_syntax": "alerthub-ffe90a7e@channel=<URL 编码的 profile 名称>",
+      "examples": ["alerthub-ffe90a7e@channel=default"],
+      "schema": {
+        "type": "object",
+        "description": "上游 list_profiles 返回的原始 profile 对象；名称字段为 profile.name。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "outbound-system-unlimited-b2b-data-f53dc1ea",
+  "revision": "e5e2b6d92a2341810ed738e6ff2188da62e7ac42",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3386,
+      "output": 6378,
+      "reasoning": 23572,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 215078
+}

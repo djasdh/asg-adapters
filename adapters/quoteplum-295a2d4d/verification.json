@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "quoteplum-295a2d4d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:QUOTEPLUM_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:quoteplum_get_agency",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:quoteplum_get_price",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "quoteplum-295a2d4d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "quoteplum-295a2d4d@agency=me",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "quoteplum-295a2d4d@price=pro",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "quoteplum-295a2d4d",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 928
+}

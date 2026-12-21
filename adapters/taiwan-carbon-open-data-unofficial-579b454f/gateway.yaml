@@ -1,0 +1,41 @@
+search:
+  sources:
+    tco_get_emission_factor:
+      type: mcp
+      adapter_only: true
+      tool: get_emission_factor
+      transport:
+        type: http
+        url: "https://carbon.taux.io/mcp"
+      timeout_ms: 30000
+    tco_calculate_emissions:
+      type: mcp
+      adapter_only: true
+      tool: calculate_emissions
+      transport:
+        type: http
+        url: "https://carbon.taux.io/mcp"
+      timeout_ms: 30000
+    tco_build_inventory:
+      type: mcp
+      adapter_only: true
+      tool: build_inventory
+      transport:
+        type: http
+        url: "https://carbon.taux.io/mcp"
+      timeout_ms: 30000
+    tco_search_emission_factors:
+      type: mcp
+      adapter_only: true
+      tool: search_emission_factors
+      transport:
+        type: http
+        url: "https://carbon.taux.io/mcp"
+      timeout_ms: 30000
+extensions:
+  taiwan-carbon-open-data-unofficial-579b454f:
+    mcp_sources:
+      - tco_get_emission_factor
+      - tco_calculate_emissions
+      - tco_build_inventory
+      - tco_search_emission_factors

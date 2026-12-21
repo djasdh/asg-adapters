@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "messagio-ef7004fa",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "MESSAGIO_CUSTOMER_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ac416b57eb763d0ed9f8415bdafa6ddcfc69e48247060b59b7cdf034c03a36f9",
+    "index.mjs": "e945c544d45d6b2e62868b664b2f90b279a546b56659af7b16137d2bdab34166",
+    "gateway.yaml": "bae52ff953806ed8c6dbadefb907241c501709c3d564e66c769fa0429156c2c4"
+  }
+}

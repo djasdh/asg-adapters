@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "aureum-technology-website-7d631bc4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "18eb5f8fb8dcecfb5fa355cd218705187b2b9ad48728eb2d733e69eaad1eeac4",
+    "index.mjs": "3ad8c4f145c5fc7aca43be7a83281ae29e2727c470fd5dcb8e827208117e1cb5",
+    "gateway.yaml": "c0e40d698e4d40336f3696192913fc81204c67279a3dfbc1bc50e1471063e373"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "off-nadir-delta-2e7a58e0",
+  "revision": "8a7c19f9364409d16b499a54389ca5965ccab7c8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5001,
+      "output": 1949,
+      "reasoning": 9425,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 91875
+}

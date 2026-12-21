@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "webshot-404073bb"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "webshot-404073bb"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "webshot-404073bb@screenshot?url=https%3A%2F%2Fexample.com"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "webshot-404073bb@pdf?url=https%3A%2F%2Fexample.com"
+    }
+  ],
+  "adapterId": "webshot-404073bb",
+  "elapsedMs": 5902
+}

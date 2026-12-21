@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "supercraft-game-f5e64465",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "b4f5180c18a5542da3f0727b9903859d9973c3622202cfd0c9621e18216c6d74",
+    "index.mjs": "ca1f4078dd77cf264c9c63046addb4651d2e6a915c6ea86afaea96c15db5b953",
+    "gateway.yaml": "1e8ea871f6c5a1138da20f47463953a7626cfa9f2a19ed652b7885df013d00e6"
+  }
+}

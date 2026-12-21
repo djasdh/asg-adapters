@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "invos-03ea40c1",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "INVOS_MCP_AUTH"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "37aaa4984c7b0245aa7dae10f921df1a03227c58dfa38d113e9cb9d864e18ba7",
+    "index.mjs": "e44e750d1843119488c4a43b589067aad3f4fd27e9f6bcd282eec3552fce0f9f",
+    "gateway.yaml": "17dae07ab57507b124312cb1e4983058d95527736ab060d48cef57799cbb08f0"
+  }
+}

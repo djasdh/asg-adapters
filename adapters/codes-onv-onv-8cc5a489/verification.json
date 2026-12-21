@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "codes-onv-onv-8cc5a489"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:ONV_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:codes_onv_trade_history",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "codes-onv-onv-8cc5a489"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "codes-onv-onv-8cc5a489@transaction=history",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "codes-onv-onv-8cc5a489",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 956
+}

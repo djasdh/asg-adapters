@@ -1,0 +1,18 @@
+{
+  "adapterId": "suprsend-a9d85c48",
+  "revision": "22eb48ce230f1223ca3a018ce3ec88f7b831081b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2508,
+      "output": 2626,
+      "reasoning": 6750,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 65458
+}

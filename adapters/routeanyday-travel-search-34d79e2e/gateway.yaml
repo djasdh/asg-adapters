@@ -1,0 +1,15 @@
+search:
+  sources:
+    routeanyday_travel_search_34d79e2e_search_flights:
+      type: mcp
+      adapter_only: true
+      tool: search_flights
+      transport:
+        type: http
+        url: "https://routeanyday.com/mcp"
+      timeout_ms: 30000
+
+extensions:
+  routeanyday-travel-search-34d79e2e:
+    mcp_sources:
+      - routeanyday_travel_search_34d79e2e_search_flights

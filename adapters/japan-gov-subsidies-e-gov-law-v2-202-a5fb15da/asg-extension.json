@@ -1,0 +1,29 @@
+{
+  "id": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da",
+  "name": "日本政府补贴与 e-Gov 法令查询",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "law",
+      "description": "日本 e-Gov 法令 API v2 检索到的单部法令记录。通过标题关键词定位；当 ref 含 id 时，在检索结果中精确匹配该法令 ID。",
+      "ref_syntax": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da@law=<关键词>[&id=<法令ID>]",
+      "examples": [
+        "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da@law=労働安全衛生法"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:japan-gov-subsidies-e-gov-law-v2-202-a5fb15da",
+      "name": "日本 e-Gov 法令标题检索",
+      "description": "按标题关键词检索日本 e-Gov 法令，返回可在本适配器内解析的法令引用与单行摘要。"
+    }
+  ]
+}

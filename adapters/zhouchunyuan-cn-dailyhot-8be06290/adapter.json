@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "zhouchunyuan-cn-dailyhot-8be06290",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "6319d374c0fc5136013172c0206fd8e7acb7c18c675939fe8a0976bb3c1513cd",
+    "index.mjs": "a4d51df3799bdd3d7ab33f0dac03ca6a9e0e19b43945ae60f236957e80bc62e3",
+    "gateway.yaml": "fa138bb72b02a440240fe3a1915f30d106cb3407210d2dc2d7db1f4310a80379"
+  }
+}

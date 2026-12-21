@@ -1,0 +1,72 @@
+search:
+  sources:
+    rixl_get_video:
+      type: mcp
+      adapter_only: true
+      tool: get_video
+      transport:
+        type: http
+        url: "https://api.rixl.com/mcp"
+        headers:
+          X-API-Key: "env:RIXL_API_KEY"
+      timeout_ms: 30000
+    rixl_get_image:
+      type: mcp
+      adapter_only: true
+      tool: get_image
+      transport:
+        type: http
+        url: "https://api.rixl.com/mcp"
+        headers:
+          X-API-Key: "env:RIXL_API_KEY"
+      timeout_ms: 30000
+    rixl_get_feed:
+      type: mcp
+      adapter_only: true
+      tool: get_feed
+      transport:
+        type: http
+        url: "https://api.rixl.com/mcp"
+        headers:
+          X-API-Key: "env:RIXL_API_KEY"
+      timeout_ms: 30000
+    rixl_get_subtitle:
+      type: mcp
+      adapter_only: true
+      tool: get_subtitle
+      transport:
+        type: http
+        url: "https://api.rixl.com/mcp"
+        headers:
+          X-API-Key: "env:RIXL_API_KEY"
+      timeout_ms: 30000
+    rixl_get_audio:
+      type: mcp
+      adapter_only: true
+      tool: get_audio
+      transport:
+        type: http
+        url: "https://api.rixl.com/mcp"
+        headers:
+          X-API-Key: "env:RIXL_API_KEY"
+      timeout_ms: 30000
+    rixl_get_music_track:
+      type: mcp
+      adapter_only: true
+      tool: get_music_track
+      transport:
+        type: http
+        url: "https://api.rixl.com/mcp"
+        headers:
+          X-API-Key: "env:RIXL_API_KEY"
+      timeout_ms: 30000
+
+extensions:
+  rixl-media-cloud-5a8524d6:
+    mcp_sources:
+      - rixl_get_video
+      - rixl_get_image
+      - rixl_get_feed
+      - rixl_get_subtitle
+      - rixl_get_audio
+      - rixl_get_music_track

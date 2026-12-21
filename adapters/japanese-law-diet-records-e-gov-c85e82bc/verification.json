@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "japanese-law-diet-records-e-gov-c85e82bc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "japanese-law-diet-records-e-gov-c85e82bc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "japanese-law-diet-records-e-gov-c85e82bc@law=行政手続法",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "japanese-law-diet-records-e-gov-c85e82bc@article=行政手続法:8",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "japanese-law-diet-records-e-gov-c85e82bc@citation=行政手続法第8条",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "japanese-law-diet-records-e-gov-c85e82bc",
+  "reason": "检查失败",
+  "elapsedMs": 785
+}

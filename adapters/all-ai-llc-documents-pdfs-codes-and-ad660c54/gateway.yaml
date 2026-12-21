@@ -1,0 +1,13 @@
+search:
+  sources:
+    allai_list_paid_tools:
+      type: mcp
+      adapter_only: true
+      tool: list_paid_tools
+      transport:
+        type: http
+        url: "https://allai-api.allaihq.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  all-ai-llc-documents-pdfs-codes-and-ad660c54:
+    mcp_sources: [allai_list_paid_tools]

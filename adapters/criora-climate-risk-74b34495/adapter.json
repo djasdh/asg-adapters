@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "criora-climate-risk-74b34495",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "ca6ce78b9c2f227d2f413715d21f4f2490fa6ed03e23053ce436ee40435651af",
+    "index.mjs": "922dd9226dd207ff79a7deb96e72629d2e17c64cc92d054513104e0a5ab45a07",
+    "gateway.yaml": "3537a7aaa24a64eb7504a1ac550ae8ec9c8e272f4349ded5a05fec102b689e38"
+  }
+}

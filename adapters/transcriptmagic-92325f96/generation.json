@@ -1,0 +1,18 @@
+{
+  "adapterId": "transcriptmagic-92325f96",
+  "revision": "6d559868b0c5576f1e8c464d69614091fa1055b2",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3289,
+      "output": 3324,
+      "reasoning": 11814,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 49135
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "earth-and-hound-c69ce841",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a9898c16a0478b9259cf0ba4fdf2826cefc5ac64a32f982d5f1854f6a714af3d",
+    "index.mjs": "beb56f2469ba12e630ed56cf8cbe4211abb8a3f90f1480a666ecae744774d093",
+    "gateway.yaml": "21eaea5d8a58f0978ca39063cce5b4dd684fdc938e04feab534853e765f813c7"
+  }
+}

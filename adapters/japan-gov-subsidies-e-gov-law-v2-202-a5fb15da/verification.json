@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da@law=労働安全衛生法",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:japan-gov-subsidies-e-gov-law-v2-202-a5fb15da",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da",
+  "reason": "检查失败",
+  "elapsedMs": 624
+}

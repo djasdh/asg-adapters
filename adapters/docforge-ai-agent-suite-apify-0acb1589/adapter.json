@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "docforge-ai-agent-suite-apify-0acb1589",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "1009343826b054008a417a528c353f44b8ff699de7a56e705ac9f19d02975de9",
+    "index.mjs": "e7055d951e9fe1cfc96b2735afe39bab88c730310a9d0e7b06c3882512923be2",
+    "gateway.yaml": "c4ca9f83cd71e2b0a14466d1dd7d46d82cc80b4ad645fbb8ef10f66d7072ea52"
+  }
+}

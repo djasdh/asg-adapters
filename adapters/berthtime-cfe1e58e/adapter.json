@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "berthtime-cfe1e58e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "BERTHTIME_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "5e177375b51a9cd43654f5a79ba8805f6a3f2a6b42b655d3a60ee03f44164231",
+    "index.mjs": "59601292a96a3f0ae951d0c3c8fe289f4a42babac2913df91b9918708b72562a",
+    "gateway.yaml": "7e4eda99efc1e306132663d463e7adb4c7b322a029931b3b06413a0c4b10f3a6"
+  }
+}

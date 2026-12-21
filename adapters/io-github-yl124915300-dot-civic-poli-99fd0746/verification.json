@@ -1,0 +1,44 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-yl124915300-dot-civic-poli-99fd0746"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-yl124915300-dot-civic-poli-99fd0746"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "io-github-yl124915300-dot-civic-poli-99fd0746@alert=us-irs-dec31"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-yl124915300-dot-civic-poli-99fd0746@form=US-5695",
+      "code": "OBJECT_NOT_FOUND"
+    }
+  ],
+  "adapterId": "io-github-yl124915300-dot-civic-poli-99fd0746",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 991
+}

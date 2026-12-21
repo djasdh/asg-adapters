@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "viventii-events-leisure-pois-tickets-1176e02f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "viventii-events-leisure-pois-tickets-1176e02f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "viventii-events-leisure-pois-tickets-1176e02f@event=7d3f9a2c-4b1e-4c8a-9f6d-2e5b8c1a0d47",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "viventii-events-leisure-pois-tickets-1176e02f@place=c2a6e8f0-1b3d-4f5a-8e7c-9d0b2a4c6e81",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "viventii-events-leisure-pois-tickets-1176e02f@ticket=7d3f9a2c-4b1e-4c8a-9f6d-2e5b8c1a0d47",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:viventii-events-leisure-pois-tickets-1176e02f"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:viventii-events-leisure-pois-tickets-1176e02f",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "viventii-events-leisure-pois-tickets-1176e02f",
+  "reason": "检查失败",
+  "elapsedMs": 4456
+}

@@ -1,0 +1,38 @@
+search:
+  sources:
+    carbon_b8bd9b07_get_talent_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_talent_profile
+      transport:
+        type: http
+        url: https://mcp.carbondatasolutions.com/mcp
+        headers:
+          Authorization: env:CARBON_AUTHORIZATION
+      timeout_ms: 30000
+    carbon_b8bd9b07_get_role:
+      type: mcp
+      adapter_only: true
+      tool: get_role
+      transport:
+        type: http
+        url: https://mcp.carbondatasolutions.com/mcp
+        headers:
+          Authorization: env:CARBON_AUTHORIZATION
+      timeout_ms: 30000
+    carbon_b8bd9b07_search_talent:
+      type: mcp
+      adapter_only: true
+      tool: search_talent
+      transport:
+        type: http
+        url: https://mcp.carbondatasolutions.com/mcp
+        headers:
+          Authorization: env:CARBON_AUTHORIZATION
+      timeout_ms: 30000
+extensions:
+  carbon-b8bd9b07:
+    mcp_sources:
+      - carbon_b8bd9b07_get_talent_profile
+      - carbon_b8bd9b07_get_role
+      - carbon_b8bd9b07_search_talent

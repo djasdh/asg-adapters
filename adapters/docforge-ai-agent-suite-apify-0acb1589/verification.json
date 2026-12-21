@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "docforge-ai-agent-suite-apify-0acb1589"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:docforge_sec_edgar_filings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:docforge_rss_sitemap_monitor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:docforge_document_table_extractor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "docforge-ai-agent-suite-apify-0acb1589"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "docforge-ai-agent-suite-apify-0acb1589@filing=NVDA",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "docforge-ai-agent-suite-apify-0acb1589@rss-feed=https%3A%2F%2Fnews.ycombinator.com%2Frss",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "docforge-ai-agent-suite-apify-0acb1589@table=https%3A%2F%2Fwww.irs.gov%2Fpub%2Firs-pdf%2Ffw4.pdf",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "docforge-ai-agent-suite-apify-0acb1589",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 932
+}

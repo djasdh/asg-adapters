@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "fea29dd0724f9323c09cc0bb0fc9e68ba7a4726eacf1f2d4f32543e3ec3cbdf4",
+    "index.mjs": "3b5bcf4692610af79cd8e5abcff35159d7b2ead3338465cbffb76fe881073aee",
+    "gateway.yaml": "d2b96f6488891b748b05ef6be9f67d8b4dc3b0d56662800ce903264f7c75033f"
+  }
+}

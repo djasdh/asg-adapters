@@ -1,0 +1,60 @@
+{
+  "id": "vietcodex-unified-credit-gateway-582a4e0a",
+  "name": "VietCodex 媒体与文档处理",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "VietCodex 作业费用估算结果。地址中携带传给 estimate_job_cost 的 JSON 参数对象，该工具按上游文档可免凭据调用。",
+      "ref_syntax": "vietcodex-unified-credit-gateway-582a4e0a@api=<百分号编码的 JSON 参数对象>",
+      "examples": [
+        "vietcodex-unified-credit-gateway-582a4e0a@api=%7B%22tool%22%3A%22transcribe_audio%22%2C%22quantity%22%3A10%7D"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "audio",
+      "description": "音频处理结果。transcribe 调用 transcribe_audio 生成转写文本或字幕；stems 调用 separate_audio_stems 分离音轨。付费工具需要 VietCodex API 密钥。",
+      "ref_syntax": "vietcodex-unified-credit-gateway-582a4e0a@audio=<transcribe|stems>:<百分号编码的 JSON 参数对象>",
+      "examples": [
+        "vietcodex-unified-credit-gateway-582a4e0a@audio=transcribe:%7B%22audio_url%22%3A%22https%3A%2F%2Fexample.com%2Faudio.mp3%22%7D",
+        "vietcodex-unified-credit-gateway-582a4e0a@audio=stems:%7B%22audio_url%22%3A%22https%3A%2F%2Fexample.com%2Faudio.mp3%22%7D"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "video",
+      "description": "视频硬字幕及语音字幕提取结果，调用 extract_video_hardsub_srt。付费工具需要 VietCodex API 密钥。",
+      "ref_syntax": "vietcodex-unified-credit-gateway-582a4e0a@video=<百分号编码的 JSON 参数对象>",
+      "examples": [
+        "vietcodex-unified-credit-gateway-582a4e0a@video=%7B%22video_url%22%3A%22https%3A%2F%2Fexample.com%2Fvideo.mp4%22%7D"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "PDF 表格提取结果，调用 extract_pdf_tables。表格为 PDF 结果的组成部分，没有单独的上游查询工具，因此不另设 table 对象。付费工具需要 VietCodex API 密钥。",
+      "ref_syntax": "vietcodex-unified-credit-gateway-582a4e0a@pdf=<百分号编码的 JSON 参数对象>",
+      "examples": [
+        "vietcodex-unified-credit-gateway-582a4e0a@pdf=%7B%22pdf_url%22%3A%22https%3A%2F%2Fexample.com%2Fdocument.pdf%22%7D"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

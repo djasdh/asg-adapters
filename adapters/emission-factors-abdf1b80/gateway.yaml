@@ -1,0 +1,23 @@
+search:
+  sources:
+    emission_factors_lookup_emission_factor:
+      type: mcp
+      adapter_only: true
+      tool: lookup_emission_factor
+      transport:
+        type: http
+        url: "https://emission-factors.com/mcp"
+      timeout_ms: 30000
+    emission_factors_calculate_emissions:
+      type: mcp
+      adapter_only: true
+      tool: calculate_emissions
+      transport:
+        type: http
+        url: "https://emission-factors.com/mcp"
+      timeout_ms: 30000
+extensions:
+  emission-factors-abdf1b80:
+    mcp_sources:
+      - emission_factors_lookup_emission_factor
+      - emission_factors_calculate_emissions

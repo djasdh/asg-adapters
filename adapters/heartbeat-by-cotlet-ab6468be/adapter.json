@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "heartbeat-by-cotlet-ab6468be",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "COTLET_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "1a7653530f39f50022c8a8878ad2c5e892874b5105a7aae8a11c39a3d4240906",
+    "index.mjs": "6ebad7877a6e3984faa2c0fdce68821358abe0033cc233471131b8dbdd0d80fc",
+    "gateway.yaml": "34300753e744449a1ea788007caf3496ee8af2a85d1447b4c717101fd92bdc83"
+  }
+}

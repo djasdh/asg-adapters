@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "corenexis-25830f68",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CORENEXIS_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "74a0b6f339a54295abae75bc73e2e79725545b975dd43b22b65a07d08009f1b2",
+    "index.mjs": "4d692449e65ef44442a6316e3583d701d59c3aa40a9ca615047de90e2a71c353",
+    "gateway.yaml": "9e27f53deca8855ab67d10e38ac1c3d8a6d53311f4147c80f1599271a7fb8301"
+  }
+}

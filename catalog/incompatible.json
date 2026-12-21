@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total": 365,
-  "published": 245,
-  "excluded": 120,
+  "total": 565,
+  "published": 385,
+  "excluded": 180,
   "reasons": {
-    "CAPABILITIES_EMPTY": 6,
-    "GATEWAY_CONFIG_INVALID": 23,
-    "LOAD_FAILED": 91
+    "CAPABILITIES_EMPTY": 9,
+    "GATEWAY_CONFIG_INVALID": 41,
+    "LOAD_FAILED": 130
   },
   "packages": [
     {
@@ -111,6 +111,15 @@
       ]
     },
     {
+      "adapterId": "all-ai-llc-documents-pdfs-codes-and-ad660c54",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "all-ai-llc-documents-pdfs-codes-and-ad660c54: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:allai）：gateway.search:all-ai-llc-documents-pdfs-codes-and-ad660c54"
+        }
+      ]
+    },
+    {
       "adapterId": "allooloo-research-c2cd744c",
       "reasons": [
         {
@@ -151,6 +160,24 @@
       ]
     },
     {
+      "adapterId": "bazi-13e44c4b",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "bazi-13e44c4b: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:bazi）：gateway.search:bazi-13e44c4b"
+        }
+      ]
+    },
+    {
+      "adapterId": "beaconmfg-china-supplier-directory-b53534c5",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "beaconmfg-china-supplier-directory-b53534c5: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:beaconmfg）：gateway.search:beaconmfg-china-supplier-directory-b53534c5"
+        }
+      ]
+    },
+    {
       "adapterId": "beliefstate-24020e09",
       "reasons": [
         {
@@ -174,6 +201,37 @@
         {
           "code": "LOAD_FAILED",
           "message": "bullrun-global-stock-ucits-etf-resea-7e2b0b0d: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:bullrun）：gateway.search:bullrun-global-stock-ucits-etf-resea-7e2b0b0d"
+        }
+      ]
+    },
+    {
+      "adapterId": "byefine-a03aaa0f",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 byefine-a03aaa0f"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.byefine-a03aaa0f 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "carbon-b8bd9b07",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "carbon-b8bd9b07: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:carbon）：gateway.search:carbon-b8bd9b07"
+        }
+      ]
+    },
+    {
+      "adapterId": "card-processor-guide-d7cabb98",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "card-processor-guide-d7cabb98: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:card-processor-guide）：gateway.search:card-processor-guide-d7cabb98"
         }
       ]
     },
@@ -236,6 +294,28 @@
       ]
     },
     {
+      "adapterId": "cleanparse-a2a-document-table-extrac-89e14acb",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 cleanparse-a2a-document-table-extrac-89e14acb"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.cleanparse-a2a-document-table-extrac-89e14acb 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "cleanscrape-google-data-1a662aad",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "cleanscrape-google-data-1a662aad: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:cleanscrape-google-news）：gateway.search:cleanscrape-google-data-1a662aad"
+        }
+      ]
+    },
+    {
       "adapterId": "cmssy-ec43a59a",
       "reasons": [
         {
@@ -249,6 +329,41 @@
       ]
     },
     {
+      "adapterId": "com-hyperping-hyperping-5df2cda4",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 com-hyperping-hyperping-5df2cda4"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.com-hyperping-hyperping-5df2cda4 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "com-ludivin-ephemeris-3090a24e",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 com-ludivin-ephemeris-3090a24e"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.com-ludivin-ephemeris-3090a24e 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "com-mambabuilt-ticketmaster-event-pr-182b2725",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "com-mambabuilt-ticketmaster-event-pr-182b2725: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:ticketmaster-event-prices）：gateway.search:com-mambabuilt-ticketmaster-event-pr-182b2725"
+        }
+      ]
+    },
+    {
       "adapterId": "common-paper-a3d2715f",
       "reasons": [
         {
@@ -258,11 +373,47 @@
       ]
     },
     {
+      "adapterId": "corpus-us-law-search-down-to-the-cit-b7ab47f7",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "corpus-us-law-search-down-to-the-cit-b7ab47f7: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:corpus_law）：gateway.search:corpus_law_us"
+        }
+      ]
+    },
+    {
+      "adapterId": "cozu-free-3d-models-2f717dde",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "cozu-free-3d-models-2f717dde: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:cozu）：gateway.search:cozu-free-3d-models-2f717dde"
+        }
+      ]
+    },
+    {
       "adapterId": "crazyrouter-unified-ai-gateway-ce6a1cd6",
       "reasons": [
         {
           "code": "LOAD_FAILED",
           "message": "crazyrouter-unified-ai-gateway-ce6a1cd6: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:crazyrouter）：gateway.search:crazyrouter-unified-ai-gateway-ce6a1cd6"
+        }
+      ]
+    },
+    {
+      "adapterId": "crp-6eb4b14f",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "crp-6eb4b14f: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:crp）：gateway.search:crp-6eb4b14f"
+        }
+      ]
+    },
+    {
+      "adapterId": "dataset-aggregate-pivot-654e3adf",
+      "reasons": [
+        {
+          "code": "CAPABILITIES_EMPTY",
+          "message": "capabilities 不能为空"
         }
       ]
     },
@@ -289,11 +440,51 @@
       ]
     },
     {
+      "adapterId": "dev-wraps-email-89990a48",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "dev-wraps-email-89990a48: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:wraps-email）：gateway.search:dev-wraps-email-89990a48"
+        }
+      ]
+    },
+    {
+      "adapterId": "directiq-abea4ccd",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 directiq-abea4ccd"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.directiq-abea4ccd 配置"
+        }
+      ]
+    },
+    {
       "adapterId": "does-it-work-in-97ad9a4a",
       "reasons": [
         {
           "code": "LOAD_FAILED",
           "message": "does-it-work-in-97ad9a4a: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:does-it-work-in）：gateway.search:does-it-work-in-97ad9a4a"
+        }
+      ]
+    },
+    {
+      "adapterId": "dreamboard-studio-board-game-card-ga-42802684",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "dreamboard-studio-board-game-card-ga-42802684: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:dreamboard-studio-templates）：gateway.search:dreamboard-studio-board-game-card-ga-42802684"
+        }
+      ]
+    },
+    {
+      "adapterId": "dubbly-e240d9a6",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "dubbly-e240d9a6: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:dubbly）：gateway.search:dubbly-e240d9a6"
         }
       ]
     },
@@ -343,6 +534,19 @@
       ]
     },
     {
+      "adapterId": "fermat-360-d41af59f",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 fermat-360-d41af59f"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.fermat-360-d41af59f 配置"
+        }
+      ]
+    },
+    {
       "adapterId": "finquest-korea-stock-kospi-kosdaq-da-1041f964",
       "reasons": [
         {
@@ -370,6 +574,24 @@
       ]
     },
     {
+      "adapterId": "gbif-biodiversity-esg-species-868a1c6e",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "gbif-biodiversity-esg-species-868a1c6e: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:gbif）：gateway.search:gbif-biodiversity-esg-species-868a1c6e"
+        }
+      ]
+    },
+    {
+      "adapterId": "gidocs-vietnamese-law-da04f5f8",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "gidocs-vietnamese-law-da04f5f8: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:gidocs-vietnamese-law）：gateway.search:gidocs-vietnamese-law-da04f5f8"
+        }
+      ]
+    },
+    {
       "adapterId": "global-news-with-sentiment-gdelt-04725777",
       "reasons": [
         {
@@ -393,6 +615,15 @@
         {
           "code": "LOAD_FAILED",
           "message": "google-flights-search-real-time-fare-75e27b43: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:google_flights_real_time_fares）：gateway.search:google-flights-search-real-time-fare-75e27b43"
+        }
+      ]
+    },
+    {
+      "adapterId": "green-jobs-hq-db53c0a7",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "green-jobs-hq-db53c0a7: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:green-jobs-hq）：gateway.search:green-jobs-hq-db53c0a7"
         }
       ]
     },
@@ -446,6 +677,28 @@
       ]
     },
     {
+      "adapterId": "icos-carbon-and-greenhouse-gas-obser-98cb44e8",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "icos-carbon-and-greenhouse-gas-obser-98cb44e8: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:icos-carbon-variables）：gateway.search:icos-carbon-and-greenhouse-gas-obser-98cb44e8"
+        }
+      ]
+    },
+    {
+      "adapterId": "idea-grasp-aa6daa7c",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 idea-grasp-aa6daa7c"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.idea-grasp-aa6daa7c 配置"
+        }
+      ]
+    },
+    {
       "adapterId": "inboxy-b30c61a1",
       "reasons": [
         {
@@ -482,6 +735,19 @@
         {
           "code": "LOAD_FAILED",
           "message": "innerfetch-91825907: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:innerfetch）：gateway.search:innerfetch-91825907"
+        }
+      ]
+    },
+    {
+      "adapterId": "io-github-aetherwave-studio-aetherwa-83ac3925",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 io-github-aetherwave-studio-aetherwa-83ac3925"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.io-github-aetherwave-studio-aetherwa-83ac3925 配置"
         }
       ]
     },
@@ -540,6 +806,24 @@
       ]
     },
     {
+      "adapterId": "iran-earthquakes-599016b0",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "iran-earthquakes-599016b0: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:iran-earthquakes）：gateway.search:iran-earthquakes-599016b0"
+        }
+      ]
+    },
+    {
+      "adapterId": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:japan-gov-law）：gateway.search:japan-gov-subsidies-e-gov-law-v2-202-a5fb15da"
+        }
+      ]
+    },
+    {
       "adapterId": "jawad-khan-portfolio-066354bc",
       "reasons": [
         {
@@ -554,6 +838,15 @@
         {
           "code": "LOAD_FAILED",
           "message": "jobs-events-companies-google-sheets-40bab7bd: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:extractly-space）：gateway.search:jobs-events-companies-google-sheets-40bab7bd"
+        }
+      ]
+    },
+    {
+      "adapterId": "kanxueshan-b4cfcdb4",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "kanxueshan-b4cfcdb4: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:kanxueshan）：gateway.search:kanxueshan-b4cfcdb4"
         }
       ]
     },
@@ -576,11 +869,51 @@
       ]
     },
     {
+      "adapterId": "korea-ocean-leisure-4f3bcf83",
+      "reasons": [
+        {
+          "code": "CAPABILITIES_EMPTY",
+          "message": "capabilities 不能为空"
+        }
+      ]
+    },
+    {
       "adapterId": "lacuna-research-1ba75bc0",
       "reasons": [
         {
           "code": "LOAD_FAILED",
           "message": "lacuna-research-1ba75bc0: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:lacuna-research）：gateway.search:lacuna-research-1ba75bc0"
+        }
+      ]
+    },
+    {
+      "adapterId": "lawdiver-f7d256c5",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 lawdiver-f7d256c5"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.lawdiver-f7d256c5 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "llmtomd-d7a6abfe",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "llmtomd-d7a6abfe: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:llmtomd）：gateway.search:llmtomd-d7a6abfe"
+        }
+      ]
+    },
+    {
+      "adapterId": "louvain-a73a82eb",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "louvain-a73a82eb: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:louvain）：gateway.search:louvain-a73a82eb"
         }
       ]
     },
@@ -599,6 +932,15 @@
         {
           "code": "LOAD_FAILED",
           "message": "mapexporter-google-maps-b9a0225c: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:mapexporter）：gateway.search:mapexporter-google-maps-b9a0225c"
+        }
+      ]
+    },
+    {
+      "adapterId": "mappex-game-design-steam-research-df78d703",
+      "reasons": [
+        {
+          "code": "CAPABILITIES_EMPTY",
+          "message": "capabilities 不能为空"
         }
       ]
     },
@@ -652,11 +994,46 @@
       ]
     },
     {
+      "adapterId": "miramo-b7a2ea72",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 miramo-b7a2ea72"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.miramo-b7a2ea72 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "movie-scene-map-18e33504",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 movie-scene-map-18e33504"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.movie-scene-map-18e33504 配置"
+        }
+      ]
+    },
+    {
       "adapterId": "muart-0eda4612",
       "reasons": [
         {
           "code": "LOAD_FAILED",
           "message": "muart-0eda4612: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:muart）：gateway.search:muart-0eda4612"
+        }
+      ]
+    },
+    {
+      "adapterId": "mycelium-emissions-database-3a6f5ada",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "mycelium-emissions-database-3a6f5ada: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:mycelium_companies）：gateway.search:mycelium-emissions-database-3a6f5ada"
         }
       ]
     },
@@ -710,6 +1087,15 @@
       ]
     },
     {
+      "adapterId": "ocean-of-jobs-32bc55ed",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "ocean-of-jobs-32bc55ed: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:ocean-of-jobs）：gateway.search:ocean-of-jobs-32bc55ed"
+        }
+      ]
+    },
+    {
       "adapterId": "oceanir-1235e8c5",
       "reasons": [
         {
@@ -751,6 +1137,28 @@
       ]
     },
     {
+      "adapterId": "openany-dd813204",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "openany-dd813204: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:openany）：gateway.search:openany-dd813204"
+        }
+      ]
+    },
+    {
+      "adapterId": "orbel-7c48373c",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 orbel-7c48373c"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.orbel-7c48373c 配置"
+        }
+      ]
+    },
+    {
       "adapterId": "packages-01035bb5",
       "reasons": [
         {
@@ -778,6 +1186,24 @@
         {
           "code": "LOAD_FAILED",
           "message": "pangolinfo-e-commerce-amazon-data-ed5bcc89: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:pangolinfo-amazon）：gateway.search:pangolinfo-e-commerce-amazon-data-ed5bcc89"
+        }
+      ]
+    },
+    {
+      "adapterId": "papers-by-ouroboros-apps-2ea8495c",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "papers-by-ouroboros-apps-2ea8495c: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:papers）：gateway.search:papers-by-ouroboros-apps-2ea8495c"
+        }
+      ]
+    },
+    {
+      "adapterId": "pasal-id-indonesian-law-a81d94a5",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "pasal-id-indonesian-law-a81d94a5: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:pasal_id）：gateway.search:pasal-id-indonesian-law-a81d94a5"
         }
       ]
     },
@@ -836,11 +1262,51 @@
       ]
     },
     {
+      "adapterId": "rag-city-korean-law-4c559acf",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 rag-city-korean-law-4c559acf"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.rag-city-korean-law-4c559acf 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "regai-legal-taiwan-c6b686ed",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "regai-legal-taiwan-c6b686ed: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:regai_legal_taiwan）：gateway.search:regai-legal-taiwan-c6b686ed"
+        }
+      ]
+    },
+    {
+      "adapterId": "rektlabs-token-risk-94fc2dd3",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "rektlabs-token-risk-94fc2dd3: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:rektlabs_token_search）：gateway.search:rektlabs-token-risk-94fc2dd3"
+        }
+      ]
+    },
+    {
       "adapterId": "relayshield-firewall-98b79f22",
       "reasons": [
         {
           "code": "LOAD_FAILED",
           "message": "relayshield-firewall-98b79f22: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:relayshield-firewall）：gateway.search:relayshield-firewall-98b79f22"
+        }
+      ]
+    },
+    {
+      "adapterId": "research-pubmed-arxiv-clinicaltrials-ad9ccf13",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "research-pubmed-arxiv-clinicaltrials-ad9ccf13: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:research-pubmed-arxiv）：gateway.search:research-pubmed-arxiv-clinicaltrials-ad9ccf13"
         }
       ]
     },
@@ -859,6 +1325,15 @@
         {
           "code": "LOAD_FAILED",
           "message": "rss-and-news-feeds-for-agents-32a52a2b: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:rss-news）：gateway.search:rss-and-news-feeds-for-agents-32a52a2b"
+        }
+      ]
+    },
+    {
+      "adapterId": "saltcrate-oracle-web-search-extracti-badd02a6",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "saltcrate-oracle-web-search-extracti-badd02a6: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:saltcrate-oracle-cve）：gateway.search:saltcrate-oracle-web-search-extracti-badd02a6"
         }
       ]
     },
@@ -899,6 +1374,15 @@
       ]
     },
     {
+      "adapterId": "scorelook-us-real-leather-makeup-0c6b3ed9",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "scorelook-us-real-leather-makeup-0c6b3ed9: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:scorelook）：gateway.search:scorelook-us-real-leather-makeup-0c6b3ed9"
+        }
+      ]
+    },
+    {
       "adapterId": "search-for-and-paid-x402-apis-13927d32",
       "reasons": [
         {
@@ -922,6 +1406,15 @@
         {
           "code": "CAPABILITIES_EMPTY",
           "message": "capabilities 不能为空"
+        }
+      ]
+    },
+    {
+      "adapterId": "sec-form-d-crypto-etf-intelligence-73430655",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "sec-form-d-crypto-etf-intelligence-73430655: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:sec-form-d-crypto-etf）：gateway.search:sec-form-d-crypto-etf-intelligence-73430655"
         }
       ]
     },
@@ -975,6 +1468,28 @@
       ]
     },
     {
+      "adapterId": "sprawd-firm-polish-company-data-f6347629",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 sprawd-firm-polish-company-data-f6347629"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.sprawd-firm-polish-company-data-f6347629 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "star-wars-swapi-build-13f2ac56",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "star-wars-swapi-build-13f2ac56: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:star-wars）：gateway.search:star-wars-swapi-build-13f2ac56"
+        }
+      ]
+    },
+    {
       "adapterId": "startup-funding-tracker-8fd604ba",
       "reasons": [
         {
@@ -989,6 +1504,19 @@
         {
           "code": "LOAD_FAILED",
           "message": "startups-espa-olas-press-desk-3c58e586: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:startups-espanolas-press）：gateway.search:startups-espa-olas-press-desk-3c58e586"
+        }
+      ]
+    },
+    {
+      "adapterId": "stock-image-0ac51117",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 stock-image-0ac51117"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.stock-image-0ac51117 配置"
         }
       ]
     },
@@ -1015,11 +1543,42 @@
       ]
     },
     {
+      "adapterId": "suprsonic-5db8a478",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "suprsonic-5db8a478: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:suprsonic）：gateway.search:suprsonic-5db8a478"
+        }
+      ]
+    },
+    {
+      "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "taiwan-carbon-open-data-unofficial-579b454f: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:taiwan-carbon-open-data）：gateway.search:taiwan-carbon-open-data-unofficial-579b454f"
+        }
+      ]
+    },
+    {
       "adapterId": "terminal-tax-8c0645a2",
       "reasons": [
         {
           "code": "CAPABILITIES_EMPTY",
           "message": "capabilities 不能为空"
+        }
+      ]
+    },
+    {
+      "adapterId": "the-profound-agency-2d42cf7d",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 the-profound-agency-2d42cf7d"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.the-profound-agency-2d42cf7d 配置"
         }
       ]
     },
@@ -1059,6 +1618,15 @@
       ]
     },
     {
+      "adapterId": "tmdb-6dd07c34",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "tmdb-6dd07c34: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:tmdb）：gateway.search:tmdb-6dd07c34"
+        }
+      ]
+    },
+    {
       "adapterId": "tracepass-dpp-compliance-assistant-c457c1c5",
       "reasons": [
         {
@@ -1068,6 +1636,28 @@
         {
           "code": "GATEWAY_CONFIG_INVALID",
           "message": "缺少 extensions.tracepass-dpp-compliance-assistant-c457c1c5 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "transcriptfetch-7c6fd964",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 transcriptfetch-7c6fd964"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.transcriptfetch-7c6fd964 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "ultranaut-b1fd3868",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "ultranaut-b1fd3868: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:ultranaut）：gateway.search:ultranaut-b1fd3868"
         }
       ]
     },
@@ -1134,6 +1724,19 @@
       ]
     },
     {
+      "adapterId": "voxell-forge-primary-source-filings-c8c0dca4",
+      "reasons": [
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "extensions 只允许键 voxell-forge-primary-source-filings-c8c0dca4"
+        },
+        {
+          "code": "GATEWAY_CONFIG_INVALID",
+          "message": "缺少 extensions.voxell-forge-primary-source-filings-c8c0dca4 配置"
+        }
+      ]
+    },
+    {
       "adapterId": "vpn-scouting-vpn-prices-renewals-14-99c0ac87",
       "reasons": [
         {
@@ -1188,6 +1791,15 @@
         {
           "code": "GATEWAY_CONFIG_INVALID",
           "message": "缺少 extensions.webextract-9416a94a 配置"
+        }
+      ]
+    },
+    {
+      "adapterId": "wwai-bio-microscope-5eb07791",
+      "reasons": [
+        {
+          "code": "LOAD_FAILED",
+          "message": "wwai-bio-microscope-5eb07791: provides 含 search，但 engine.id 必须等于 group:name（gateway.search:wwai-bio-microscope）：gateway.search:wwai-bio-microscope-5eb07791"
         }
       ]
     },

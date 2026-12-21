@@ -1,0 +1,14 @@
+search:
+  sources:
+    truvana_card_surcharge_rules:
+      type: mcp
+      adapter_only: true
+      tool: card_surcharge_rules
+      transport:
+        type: http
+        url: "https://truvanatech.com/mcp"
+      timeout_ms: 30000
+extensions:
+  truvana-tech-card-processing-and-pos-b4be506c:
+    mcp_sources:
+      - truvana_card_surcharge_rules

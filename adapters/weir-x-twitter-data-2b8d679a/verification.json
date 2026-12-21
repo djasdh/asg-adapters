@@ -1,0 +1,110 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "weir-x-twitter-data-2b8d679a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:WEIR_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:weir_x_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:weir_x_get_post",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:weir_x_get_thread",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:weir_x_get_user",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:weir_x_get_usage",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:weir_x_get_limits",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "weir-x-twitter-data-2b8d679a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "weir-x-twitter-data-2b8d679a@post=20",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "weir-x-twitter-data-2b8d679a@profile=OpenAI",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "weir-x-twitter-data-2b8d679a@thread=20",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "weir-x-twitter-data-2b8d679a@api=usage",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:weir-x-twitter-data-2b8d679a"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:weir-x-twitter-data-2b8d679a",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "weir-x-twitter-data-2b8d679a",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 789
+}

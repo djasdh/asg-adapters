@@ -1,0 +1,47 @@
+search:
+  sources:
+    pondlog_inat_get_observation:
+      type: mcp
+      adapter_only: true
+      tool: get_observation
+      transport: {type: stdio, command: npx, args: ['-y', '@pondlog/mcp-inaturalist@0.1.3']}
+      timeout_ms: 30000
+    pondlog_inat_get_taxon:
+      type: mcp
+      adapter_only: true
+      tool: get_taxon
+      transport: {type: stdio, command: npx, args: ['-y', '@pondlog/mcp-inaturalist@0.1.3']}
+      timeout_ms: 30000
+    pondlog_inat_get_place:
+      type: mcp
+      adapter_only: true
+      tool: get_place
+      transport: {type: stdio, command: npx, args: ['-y', '@pondlog/mcp-inaturalist@0.1.3']}
+      timeout_ms: 30000
+    pondlog_inat_search_observations:
+      type: mcp
+      adapter_only: true
+      tool: search_observations
+      transport: {type: stdio, command: npx, args: ['-y', '@pondlog/mcp-inaturalist@0.1.3']}
+      timeout_ms: 30000
+    pondlog_inat_search_taxa:
+      type: mcp
+      adapter_only: true
+      tool: search_taxa
+      transport: {type: stdio, command: npx, args: ['-y', '@pondlog/mcp-inaturalist@0.1.3']}
+      timeout_ms: 30000
+    pondlog_inat_search_places:
+      type: mcp
+      adapter_only: true
+      tool: search_places
+      transport: {type: stdio, command: npx, args: ['-y', '@pondlog/mcp-inaturalist@0.1.3']}
+      timeout_ms: 30000
+extensions:
+  pondlog-inaturalist-eba24cb5:
+    mcp_sources:
+      - pondlog_inat_get_observation
+      - pondlog_inat_get_taxon
+      - pondlog_inat_get_place
+      - pondlog_inat_search_observations
+      - pondlog_inat_search_taxa
+      - pondlog_inat_search_places

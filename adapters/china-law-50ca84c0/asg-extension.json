@@ -1,0 +1,41 @@
+{
+  "id": "china-law-50ca84c0",
+  "name": "中国法律条文与引用核验",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "law",
+      "description": "中国现行法律的具体条文，以法律名称和条号定位；通过上游 get_article 读取条文文本或结构化记录。",
+      "ref_syntax": "china-law-50ca84c0@law=<法律名>#<条号>",
+      "examples": [
+        "china-law-50ca84c0@law=民法典#1254",
+        "china-law-50ca84c0@law=食品安全法#148"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "citation",
+      "description": "对某部法律某个条号的引用核验结果，verified 表示该引用是否真实存在。",
+      "ref_syntax": "china-law-50ca84c0@citation=<法律名>#<条号>",
+      "examples": [
+        "china-law-50ca84c0@citation=民法典#1254"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:china-law-50ca84c0",
+      "name": "中国法律条文检索",
+      "description": "使用自然语言问题检索中国现行法律条文，返回可继续读取的法条引用。"
+    }
+  ]
+}

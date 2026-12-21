@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "good-earth-da53da55",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "2945730014a0d536c822a7b34f94f05f6cf2ae91be73aa71efa6596203d4ea22",
+    "index.mjs": "12437eeed823a398aed92ab3360c92b8a1dd958184eda094b892cfd45d1c837b",
+    "gateway.yaml": "6b9ce3bb4def8ce181adb9e4e382b73ef5889744fb46c9371a19902721177fab"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "scrapely-x-data-e8e07086",
+  "revision": "872ce7e5b840da80a4ce5b9beb45633508617db1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3896,
+      "output": 2057,
+      "reasoning": 6038,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 30041
+}

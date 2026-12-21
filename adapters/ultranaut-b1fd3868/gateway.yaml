@@ -1,0 +1,23 @@
+search:
+  sources:
+    ultranaut_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: http
+        url: "https://app.ultranaut.ai/api/mcp"
+      timeout_ms: 30000
+    ultranaut_fetch:
+      type: mcp
+      adapter_only: true
+      tool: fetch
+      transport:
+        type: http
+        url: "https://app.ultranaut.ai/api/mcp"
+      timeout_ms: 60000
+extensions:
+  ultranaut-b1fd3868:
+    mcp_sources:
+      - ultranaut_search
+      - ultranaut_fetch

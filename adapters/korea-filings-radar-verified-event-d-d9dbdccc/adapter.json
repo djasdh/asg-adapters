@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "korea-filings-radar-verified-event-d-d9dbdccc",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4073938380bf5cc912b64006689ab0b538bf1e08d48a69f78d944856e04bf100",
+    "index.mjs": "be4eb15a133106a4f267d5c6e3f87b0c3fda3634c61122fd7508447fa01ad777",
+    "gateway.yaml": "34a95ef64b9346e300cfc78e3e79d4e9bd8a92f1b5c0232a7bd7abe40b54a61d"
+  }
+}

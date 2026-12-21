@@ -1,0 +1,13 @@
+search:
+  sources:
+    hot_topics_get_trending:
+      type: mcp
+      adapter_only: true
+      tool: get_trending
+      transport:
+        type: http
+        url: "https://hot.mcp.goaimoat.com/mcp"
+      timeout_ms: 30000
+extensions:
+  hot-topics-ac2b9091:
+    mcp_sources: [hot_topics_get_trending]

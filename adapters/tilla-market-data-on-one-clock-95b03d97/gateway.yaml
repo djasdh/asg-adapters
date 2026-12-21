@@ -1,0 +1,25 @@
+search:
+  sources:
+    tilla_market_data_markets:
+      type: mcp
+      adapter_only: true
+      tool: tilla_markets
+      transport:
+        type: http
+        url: "https://mcp.tillacrypto.com/mcp"
+      timeout_ms: 30000
+    tilla_market_data_latest:
+      type: mcp
+      adapter_only: true
+      tool: tilla_latest
+      transport:
+        type: http
+        url: "https://mcp.tillacrypto.com/mcp"
+        headers:
+          X-API-Key: "env:TILLA_API_KEY"
+      timeout_ms: 30000
+extensions:
+  tilla-market-data-on-one-clock-95b03d97:
+    mcp_sources:
+      - tilla_market_data_markets
+      - tilla_market_data_latest

@@ -1,0 +1,18 @@
+{
+  "adapterId": "gemmein-06faecde",
+  "revision": "bf6161682ac8dfbc126974829d00b1d99530d4a5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2969,
+      "output": 1375,
+      "reasoning": 1651,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 25998
+}

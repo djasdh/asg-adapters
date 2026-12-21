@@ -1,0 +1,18 @@
+{
+  "adapterId": "expiryregister-a777c4ec",
+  "revision": "f81db541c121a6529bbee4e0d3910e622fd6707c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3321,
+      "output": 2067,
+      "reasoning": 3103,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 22655
+}

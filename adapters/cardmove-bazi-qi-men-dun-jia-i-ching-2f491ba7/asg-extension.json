@@ -1,0 +1,49 @@
+{
+  "id": "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7",
+  "name": "CardMove 易经六十四卦·黄历·八字基准",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "iching_hexagram",
+      "description": "《易经》六十四卦之一，按文王卦序编号 1–64 查询卦名、卦象、上下卦及关联资料。",
+      "ref_syntax": "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@hexagram=<1-64>",
+      "examples": [
+        "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@hexagram=1",
+        "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@hexagram=2",
+        "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@hexagram=64"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "almanac",
+      "description": "指定公历日期的中国农历与黄历信息，包括农历日期、闰月标记、干支、二十四节气及宜忌。",
+      "ref_syntax": "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@almanac=<YYYY-MM-DD>",
+      "examples": [
+        "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@almanac=2025-01-29",
+        "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@almanac=2024-02-10"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "bazi_benchmark",
+      "description": "CardMove 八字真太阳时精确秒测试向量集的实时校验报告，用于核对节气与换柱边界。",
+      "ref_syntax": "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@benchmark=22",
+      "examples": [
+        "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@benchmark=22"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

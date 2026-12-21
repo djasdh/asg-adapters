@@ -1,0 +1,13 @@
+search:
+  sources:
+    cn_hotrank_get_hot_rank:
+      type: mcp
+      adapter_only: true
+      tool: get_hot_rank
+      transport:
+        type: http
+        url: https://cn-hotrank.7388603.workers.dev/http
+      timeout_ms: 30000
+extensions:
+  cn-hotrank-115c6036:
+    mcp_sources: [cn_hotrank_get_hot_rank]

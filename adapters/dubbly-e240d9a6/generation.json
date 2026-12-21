@@ -1,0 +1,18 @@
+{
+  "adapterId": "dubbly-e240d9a6",
+  "revision": "664bc2dbac629e622a58290a2f1a9ea7180a5498",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2498,
+      "output": 6264,
+      "reasoning": 26437,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 228666
+}

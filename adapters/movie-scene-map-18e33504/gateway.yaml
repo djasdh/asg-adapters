@@ -1,0 +1,41 @@
+search:
+  sources:
+    movie_scene_map_where_was_it_filmed:
+      type: mcp
+      adapter_only: true
+      tool: where_was_it_filmed
+      transport:
+        type: http
+        url: "https://moviescenemap.com/mcp"
+      timeout_ms: 30000
+    movie_scene_map_what_was_filmed_here:
+      type: mcp
+      adapter_only: true
+      tool: what_was_filmed_here
+      transport:
+        type: http
+        url: "https://moviescenemap.com/mcp"
+      timeout_ms: 30000
+    movie_scene_map_search_productions:
+      type: mcp
+      adapter_only: true
+      tool: search_productions
+      transport:
+        type: http
+        url: "https://moviescenemap.com/mcp"
+      timeout_ms: 30000
+    movie_scene_map_search_locations:
+      type: mcp
+      adapter_only: true
+      tool: search_locations
+      transport:
+        type: http
+        url: "https://moviescenemap.com/mcp"
+      timeout_ms: 30000
+extensions:
+  movie_scene_map_18e33504:
+    mcp_sources:
+      - movie_scene_map_where_was_it_filmed
+      - movie_scene_map_what_was_filmed_here
+      - movie_scene_map_search_productions
+      - movie_scene_map_search_locations

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "agency-handy-d37e815c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "AGENCY_HANDY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "d4df1ab481f297ec12efa21b5cbf9ec8c3e793fbc8abfa65f3aeb6a90fb955c2",
+    "index.mjs": "cdc12cd8e809ff8905324be921ff130c3773d4c1d5ae1fad02d8f01e4ffcbdfe",
+    "gateway.yaml": "f53ccf075db9162152707002aeb845d92c0ae3bb1424b3a671b558b1bf4b8933"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "sinoev-china-ev-vin-battery-soh-707bfe10",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "110601f444ff9420c183d3aa79ede6bbd02739ad71514b3728ee6aa1675f97ad",
+    "index.mjs": "7efa9c5e803277e1291608882c4f9b168860e6a5c46f5cb19523082566e606e1",
+    "gateway.yaml": "debad496b14475364b43793bb79ac25cc14704c628563b6847a94652d9f9e0b6"
+  }
+}

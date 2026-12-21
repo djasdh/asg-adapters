@@ -1,0 +1,18 @@
+{
+  "adapterId": "app-sallim-contract-compass-a9345c4e",
+  "revision": "ae0bf00cb4f32a670538992ba5f7b75f7b77268a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4613,
+      "output": 2648,
+      "reasoning": 8390,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 85532
+}

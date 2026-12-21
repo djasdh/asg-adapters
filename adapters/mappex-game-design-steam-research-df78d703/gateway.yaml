@@ -1,0 +1,16 @@
+search:
+  sources:
+    mappex_get_mcp_status:
+      type: mcp
+      adapter_only: true
+      tool: get_mcp_status
+      transport:
+        type: http
+        url: "https://mappex.ai/api/mcp"
+        headers:
+          Authorization: "env:MAPPEX_API_KEY"
+      timeout_ms: 30000
+extensions:
+  mappex-game-design-steam-research-df78d703:
+    mcp_sources:
+      - mappex_get_mcp_status

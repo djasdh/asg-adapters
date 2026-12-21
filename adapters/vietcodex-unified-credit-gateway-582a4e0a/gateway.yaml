@@ -1,0 +1,70 @@
+search:
+  sources:
+    vietcodex_estimate_job_cost_582a:
+      type: mcp
+      adapter_only: true
+      tool: estimate_job_cost
+      transport:
+        type: http
+        url: https://api.vietcodex.com/mcp
+      timeout_ms: 30000
+    vietcodex_transcribe_audio_582a:
+      type: mcp
+      adapter_only: true
+      tool: transcribe_audio
+      transport:
+        type: http
+        url: https://api.vietcodex.com/mcp
+        headers:
+          Authorization: "env:VIETCODEX_AUTHORIZATION"
+      timeout_ms: 300000
+    vietcodex_separate_audio_stems_582a:
+      type: mcp
+      adapter_only: true
+      tool: separate_audio_stems
+      transport:
+        type: http
+        url: https://api.vietcodex.com/mcp
+        headers:
+          Authorization: "env:VIETCODEX_AUTHORIZATION"
+      timeout_ms: 300000
+    vietcodex_extract_pdf_tables_582a:
+      type: mcp
+      adapter_only: true
+      tool: extract_pdf_tables
+      transport:
+        type: http
+        url: https://api.vietcodex.com/mcp
+        headers:
+          Authorization: "env:VIETCODEX_AUTHORIZATION"
+      timeout_ms: 300000
+    vietcodex_extract_video_hardsub_srt_582a:
+      type: mcp
+      adapter_only: true
+      tool: extract_video_hardsub_srt
+      transport:
+        type: http
+        url: https://api.vietcodex.com/mcp
+        headers:
+          Authorization: "env:VIETCODEX_AUTHORIZATION"
+      timeout_ms: 300000
+    vietcodex_generate_qr_art_582a:
+      type: mcp
+      adapter_only: true
+      tool: generate_qr_art
+      transport:
+        type: http
+        url: https://api.vietcodex.com/mcp
+        headers:
+          Authorization: "env:VIETCODEX_AUTHORIZATION"
+      timeout_ms: 300000
+
+extensions:
+  vietcodex-unified-credit-gateway-582a4e0a:
+    mcp_sources:
+      - vietcodex_estimate_job_cost_582a
+      - vietcodex_transcribe_audio_582a
+      - vietcodex_separate_audio_stems_582a
+      - vietcodex_extract_pdf_tables_582a
+      - vietcodex_extract_video_hardsub_srt_582a
+      - vietcodex_generate_qr_art_582a

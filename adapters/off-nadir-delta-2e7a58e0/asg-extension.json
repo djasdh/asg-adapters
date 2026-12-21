@@ -1,0 +1,23 @@
+{
+  "id": "off-nadir-delta-2e7a58e0",
+  "name": "Off-Nadir Delta 卫星过境预测",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "satellite",
+      "description": "指定卫星家族在给定经纬度地点的过境/可成像机会预测（来自 predict_satellite_passes）。",
+      "ref_syntax": "off-nadir-delta-2e7a58e0@satellite=<family>@<lat>,<lon>",
+      "examples": [
+        "off-nadir-delta-2e7a58e0@satellite=sentinel-1-grd@35.6762,139.6503",
+        "off-nadir-delta-2e7a58e0@satellite=sentinel-2-l2a@51.5074,-0.1278"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

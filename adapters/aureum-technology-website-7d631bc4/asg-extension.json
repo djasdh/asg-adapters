@@ -1,0 +1,45 @@
+{
+  "id": "aureum-technology-website-7d631bc4",
+  "name": "Aureum Technology 官网",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "Aureum Technology 的公开企业主数据。上游 firma_und_kontakt 同时返回企业与联系方式，本对象返回该工具的完整数据集。",
+      "ref_syntax": "aureum-technology-website-7d631bc4@company=aureum",
+      "examples": ["aureum-technology-website-7d631bc4@company=aureum"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "contact",
+      "description": "Aureum Technology 的公开联系方式。与 company 共用上游 firma_und_kontakt 工具，因此返回同一完整数据集。",
+      "ref_syntax": "aureum-technology-website-7d631bc4@contact=aureum",
+      "examples": ["aureum-technology-website-7d631bc4@contact=aureum"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "price",
+      "description": "Aureum Technology 的当前公开价格，可按客户群体查询：firma（企业）、privat（私人）或 alle（全部）。",
+      "ref_syntax": "aureum-technology-website-7d631bc4@price=<firma|privat|alle>",
+      "examples": [
+        "aureum-technology-website-7d631bc4@price=firma",
+        "aureum-technology-website-7d631bc4@price=privat",
+        "aureum-technology-website-7d631bc4@price=alle"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

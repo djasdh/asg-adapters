@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "app-business-review-2ff66fb3",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "66f5dc9c736dab31dfb7bc3c6cda7edb4f85124277153249d0ccf78ba8c11ba1",
+    "index.mjs": "2a94526d861abcaa29cb5bb7863853aef443c3dc39b0d3e839b1b6143fff93dd",
+    "gateway.yaml": "982d2db6dc2306d4259037cfc109342a1dcac455514e26fbea7c65949fe51b08"
+  }
+}

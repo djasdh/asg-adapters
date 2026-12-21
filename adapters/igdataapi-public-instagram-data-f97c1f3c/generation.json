@@ -1,0 +1,18 @@
+{
+  "adapterId": "igdataapi-public-instagram-data-f97c1f3c",
+  "revision": "93ed0e5400903e9ead98728a6c5e5516d9c0b26a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2964,
+      "output": 5142,
+      "reasoning": 26972,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 193485
+}

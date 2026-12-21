@@ -1,0 +1,19 @@
+search:
+  sources:
+    messagio_preview_message:
+      type: mcp
+      adapter_only: true
+      tool: preview_message
+      transport:
+        type: stdio
+        command: npx
+        args: ['-y', '-p', '@messagio/mcp@0.2.0', 'messagio-mcp']
+        env:
+          MSGMCP_MCP_NETWORK_ENABLED: "true"
+          MSGMCP_MCP_PUBLIC_BASE_URL: "https://api.messag.io"
+          MSGMCP_MCP_P5_BASE_URL: "https://api.messag.io"
+          MSGMCP_MCP_CUSTOMER_API_KEY: "env:MESSAGIO_CUSTOMER_API_KEY"
+      timeout_ms: 30000
+extensions:
+  messagio-ef7004fa:
+    mcp_sources: [messagio_preview_message]

@@ -1,0 +1,144 @@
+{
+  "id": "star-wars-swapi-build-13f2ac56",
+  "name": "星球大战数据（SWAPI.build）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "film",
+      "description": "星球大战电影记录（Films）",
+      "ref_syntax": "star-wars-swapi-build-13f2ac56@film=<id>",
+      "examples": ["star-wars-swapi-build-13f2ac56@film=1"],
+      "schema": {
+        "type": "object",
+        "description": "电影记录；记录地址末尾的数字即记录 ID。",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "电影片名"
+          },
+          "url": {
+            "type": "string",
+            "description": "记录地址，末尾数字为记录 ID"
+          }
+        },
+        "required": ["url"]
+      }
+    },
+    {
+      "type": "person",
+      "description": "星球大战人物记录（People）",
+      "ref_syntax": "star-wars-swapi-build-13f2ac56@person=<id>",
+      "examples": ["star-wars-swapi-build-13f2ac56@person=1"],
+      "schema": {
+        "type": "object",
+        "description": "人物记录；记录地址末尾的数字即记录 ID。",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "人物姓名"
+          },
+          "url": {
+            "type": "string",
+            "description": "记录地址，末尾数字为记录 ID"
+          }
+        },
+        "required": ["url"]
+      }
+    },
+    {
+      "type": "planet",
+      "description": "星球大战星球记录（Planets）",
+      "ref_syntax": "star-wars-swapi-build-13f2ac56@planet=<id>",
+      "examples": ["star-wars-swapi-build-13f2ac56@planet=1"],
+      "schema": {
+        "type": "object",
+        "description": "星球记录；记录地址末尾的数字即记录 ID。",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "星球名称"
+          },
+          "url": {
+            "type": "string",
+            "description": "记录地址，末尾数字为记录 ID"
+          }
+        },
+        "required": ["url"]
+      }
+    },
+    {
+      "type": "species",
+      "description": "星球大战物种记录（Species）",
+      "ref_syntax": "star-wars-swapi-build-13f2ac56@species=<id>",
+      "examples": ["star-wars-swapi-build-13f2ac56@species=1"],
+      "schema": {
+        "type": "object",
+        "description": "物种记录；记录地址末尾的数字即记录 ID。",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "物种名称"
+          },
+          "url": {
+            "type": "string",
+            "description": "记录地址，末尾数字为记录 ID"
+          }
+        },
+        "required": ["url"]
+      }
+    },
+    {
+      "type": "starship",
+      "description": "星球大战飞船记录（Starships）",
+      "ref_syntax": "star-wars-swapi-build-13f2ac56@starship=<id>",
+      "examples": ["star-wars-swapi-build-13f2ac56@starship=1"],
+      "schema": {
+        "type": "object",
+        "description": "飞船记录；记录地址末尾的数字即记录 ID。",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "飞船名称"
+          },
+          "url": {
+            "type": "string",
+            "description": "记录地址，末尾数字为记录 ID"
+          }
+        },
+        "required": ["url"]
+      }
+    },
+    {
+      "type": "vehicle",
+      "description": "星球大战载具记录（Vehicles）",
+      "ref_syntax": "star-wars-swapi-build-13f2ac56@vehicle=<id>",
+      "examples": ["star-wars-swapi-build-13f2ac56@vehicle=1"],
+      "schema": {
+        "type": "object",
+        "description": "载具记录；记录地址末尾的数字即记录 ID。",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "载具名称"
+          },
+          "url": {
+            "type": "string",
+            "description": "记录地址，末尾数字为记录 ID"
+          }
+        },
+        "required": ["url"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:star-wars-swapi-build-13f2ac56",
+      "name": "SWAPI.build 星球大战搜索",
+      "description": "在人物、电影、星球、物种、飞船和载具中按名称或片名搜索"
+    }
+  ]
+}

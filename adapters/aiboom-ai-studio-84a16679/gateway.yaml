@@ -1,0 +1,16 @@
+search:
+  sources:
+    aiboom_ai_studio_84a16679_catalog:
+      type: mcp
+      adapter_only: true
+      tool: catalog
+      transport:
+        type: http
+        url: "https://aiboom.ai/mcp"
+        headers:
+          Authorization: "env:AIBOOM_MCP_TOKEN"
+      timeout_ms: 30000
+extensions:
+  aiboom-ai-studio-84a16679:
+    mcp_sources:
+      - aiboom_ai_studio_84a16679_catalog

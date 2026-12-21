@@ -1,0 +1,49 @@
+search:
+  sources:
+    renderforge_url_to_markdown:
+      type: mcp
+      adapter_only: true
+      tool: url_to_markdown
+      transport:
+        type: http
+        url: https://renderforgeapi.com/mcp
+        headers:
+          X-API-Key: env:RENDERFORGE_API_KEY
+      timeout_ms: 60000
+    renderforge_extract_contacts:
+      type: mcp
+      adapter_only: true
+      tool: extract_contacts
+      transport:
+        type: http
+        url: https://renderforgeapi.com/mcp
+        headers:
+          X-API-Key: env:RENDERFORGE_API_KEY
+      timeout_ms: 60000
+    renderforge_verify_email:
+      type: mcp
+      adapter_only: true
+      tool: verify_email
+      transport:
+        type: http
+        url: https://renderforgeapi.com/mcp
+        headers:
+          X-API-Key: env:RENDERFORGE_API_KEY
+      timeout_ms: 60000
+    renderforge_html_to_pdf:
+      type: mcp
+      adapter_only: true
+      tool: html_to_pdf
+      transport:
+        type: http
+        url: https://renderforgeapi.com/mcp
+        headers:
+          X-API-Key: env:RENDERFORGE_API_KEY
+      timeout_ms: 120000
+extensions:
+  renderforge-web-document-engine-f6fe494a:
+    mcp_sources:
+      - renderforge_url_to_markdown
+      - renderforge_extract_contacts
+      - renderforge_verify_email
+      - renderforge_html_to_pdf

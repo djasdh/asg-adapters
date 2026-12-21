@@ -1,0 +1,18 @@
+{
+  "adapterId": "google-business-profile-local-seo-ch-de8e35ca",
+  "revision": "28c335f4b405273d186392b13e74f588c45ce8ac",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4976,
+      "output": 2741,
+      "reasoning": 15787,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 138586
+}

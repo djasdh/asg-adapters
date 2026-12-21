@@ -1,0 +1,76 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-aetherwave-studio-aetherwa-83ac3925"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:AETHERWAVE_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:aetherwave_balance"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:aetherwave_characters"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:aetherwave_image_models"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:aetherwave_master_presets"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:aetherwave_video_models"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-aetherwave-studio-aetherwa-83ac3925"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "aetherwave@catalog=image_models",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "aetherwave@account=default",
+      "code": "OBJECT_NOT_FOUND"
+    }
+  ],
+  "adapterId": "io-github-aetherwave-studio-aetherwa-83ac3925",
+  "reason": "检查失败",
+  "elapsedMs": 587
+}

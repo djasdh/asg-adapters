@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "skins-6e27ce31",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APISKINS_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "8f2291ac191084697f03ac50d35bf5c1e369b08d7e703ea66a51f472ad1edeea",
+    "index.mjs": "a271217e711b4544b6941baf1e05014cd9e7555604ed2dc84ff0f9bac4b7a6f7",
+    "gateway.yaml": "3958634b37cf0305264ec9d68a6a462365f25bbbb1f5e553cecfd5314a489fa1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "agentrooms-4e295351",
+  "revision": "5a2680d56a120425521a2aebd0039a12d44d576d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3268,
+      "output": 3058,
+      "reasoning": 8938,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 141040
+}

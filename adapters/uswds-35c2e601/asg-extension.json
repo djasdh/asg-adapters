@@ -1,0 +1,39 @@
+{
+  "id": "uswds-35c2e601",
+  "name": "USWDS 组件参考",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:uswds-35c2e601",
+      "name": "USWDS 组件目录搜索",
+      "description": "按组件 ID、名称或目录说明筛选 USWDS 组件，并返回可解析的组件引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "component",
+      "description": "USWDS 组件的 API 参考、官方来源与 Sass 设置。",
+      "ref_syntax": "uswds-35c2e601@component=<id>",
+      "examples": ["uswds-35c2e601@component=accordion"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "component_examples",
+      "description": "某个 USWDS 组件的全部已渲染示例、源码路径与加载说明。",
+      "ref_syntax": "uswds-35c2e601@component_examples=<id>",
+      "examples": ["uswds-35c2e601@component_examples=accordion"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "component_catalog",
+      "description": "上游当前支持的 USWDS 组件目录。",
+      "ref_syntax": "uswds-35c2e601@component_catalog=all",
+      "examples": ["uswds-35c2e601@component_catalog=all"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

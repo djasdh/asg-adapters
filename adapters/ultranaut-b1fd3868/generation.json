@@ -1,0 +1,18 @@
+{
+  "adapterId": "ultranaut-b1fd3868",
+  "revision": "e5005652dd431f63b34b5a96d9a22079f11831af",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3335,
+      "output": 3903,
+      "reasoning": 12335,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 104840
+}

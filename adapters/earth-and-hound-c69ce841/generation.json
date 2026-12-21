@@ -1,0 +1,18 @@
+{
+  "adapterId": "earth-and-hound-c69ce841",
+  "revision": "94f1a869f19167a05a16700b6467b2ee039844fa",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2540,
+      "output": 2065,
+      "reasoning": 2327,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 27290
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "every-law-firm-agent-72ac49f4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "c8aa028e21b70889e2318eaf486d7f9078885aa40225db6173ba62bfa1dc03a7",
+    "index.mjs": "24cf7b30311b27792edb4bf432f6be9c3ff985482d641986227c4f0b5a32d025",
+    "gateway.yaml": "74b045da866a5688df09df19220d0a04b60f6d03a409509acc4b8602ea43fba2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "tilla-market-data-on-one-clock-95b03d97",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "TILLA_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "fd109d602c72104c30d42caa2f128d3b0b772bd6ee5bfe51759e82c986b22ff3",
+    "index.mjs": "9c21bc1635d4fcbf56e9e265084ddebf4a3648c229304ce6d91f0c47c35d8e94",
+    "gateway.yaml": "54b9c5f9b9fdbb3ebda33aa5d0f32a971c6a3d423472ed7b56b51b71ac486de9"
+  }
+}

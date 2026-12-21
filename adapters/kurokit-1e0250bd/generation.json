@@ -1,0 +1,18 @@
+{
+  "adapterId": "kurokit-1e0250bd",
+  "revision": "29eb17aa4d0408d56440515fc8694af7328032df",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3123,
+      "output": 2922,
+      "reasoning": 16750,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 140928
+}

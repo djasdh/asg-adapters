@@ -1,0 +1,23 @@
+search:
+  sources:
+    scorelook_us_state_leather_climate:
+      type: mcp
+      adapter_only: true
+      tool: get_us_state_leather_climate
+      transport:
+        type: http
+        url: "https://scorelook.style/mcp"
+      timeout_ms: 30000
+    scorelook_us_leather_price_drops:
+      type: mcp
+      adapter_only: true
+      tool: get_us_leather_price_drops
+      transport:
+        type: http
+        url: "https://scorelook.style/mcp"
+      timeout_ms: 30000
+extensions:
+  scorelook-us-real-leather-makeup-0c6b3ed9:
+    mcp_sources:
+      - scorelook_us_state_leather_climate
+      - scorelook_us_leather_price_drops

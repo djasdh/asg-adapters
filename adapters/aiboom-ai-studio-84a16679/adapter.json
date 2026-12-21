@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "aiboom-ai-studio-84a16679",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "AIBOOM_MCP_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "b3e48ccc23cfa7b4934f17886ab490f72eea814ad24e8a87557369ed093f9cf3",
+    "index.mjs": "1a3cd865aab315547d14cb500bec6811b7c421a14c5f7c4146fdfe151e511f8e",
+    "gateway.yaml": "c5d59471c112628b978b718d537677bf23903494ab4385526d5d2a035aa5e6c3"
+  }
+}

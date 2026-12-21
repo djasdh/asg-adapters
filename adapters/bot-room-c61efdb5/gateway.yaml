@@ -1,0 +1,23 @@
+search:
+  sources:
+    bot_room_book_c61efdb5:
+      type: mcp
+      adapter_only: true
+      tool: get_book
+      transport:
+        type: http
+        url: https://bjbeyond.it/api/bot-room/mcp
+      timeout_ms: 30000
+    bot_room_game_c61efdb5:
+      type: mcp
+      adapter_only: true
+      tool: get_game
+      transport:
+        type: http
+        url: https://bjbeyond.it/api/bot-room/mcp
+      timeout_ms: 30000
+extensions:
+  bot-room-c61efdb5:
+    mcp_sources:
+      - bot_room_book_c61efdb5
+      - bot_room_game_c61efdb5

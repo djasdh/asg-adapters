@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "sfw-64964615",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SFWAPI_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "fc8341a7de5f47060beab337c0adb6107521fba5df291cc9247fc8be96e2ce05",
+    "index.mjs": "e9758e08c6bcd6a2f6be49132b9c7fbede45a5038271a448e4aff46cf0cc133a",
+    "gateway.yaml": "8dff37c211c565dd9741c6d2bb999c0973d2cbd2373fe18c63e38f799bd2f464"
+  }
+}

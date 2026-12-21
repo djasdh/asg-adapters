@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "dreamboard-studio-board-game-card-ga-42802684"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "dreamboard-studio-board-game-card-ga-42802684"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "dreamboard-studio-board-game-card-ga-42802684@template=kitbitz-creatures",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "dreamboard-studio-board-game-card-ga-42802684@collection=templates",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:dreamboard-studio-board-game-card-ga-42802684",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "dreamboard-studio-board-game-card-ga-42802684",
+  "reason": "检查失败",
+  "elapsedMs": 1143
+}
