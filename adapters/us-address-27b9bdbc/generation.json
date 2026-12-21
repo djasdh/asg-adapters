@@ -1,0 +1,18 @@
+{
+  "adapterId": "us-address-27b9bdbc",
+  "revision": "c3fe1622a146d56fe0f4c9e4c5d7c15841f6f4e0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5092,
+      "output": 3338,
+      "reasoning": 10391,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 88744
+}

@@ -1,0 +1,45 @@
+{
+  "id": "brave-search",
+  "name": "Brave Search",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "web-page",
+      "description": "Brave 网页搜索结果中的网页条目，以 URL 作为可独立寻址的标识；解析时会在 Brave 网页搜索中按该 URL 定位对应条目。",
+      "ref_syntax": "brave-search@web-page=<encodeURIComponent(网页URL)>",
+      "examples": [
+        "brave-search@web-page=https%3A%2F%2Fbrave.com"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["url", "title", "description"],
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "网页 URL"
+          },
+          "title": {
+            "type": "string",
+            "description": "网页标题"
+          },
+          "description": {
+            "type": "string",
+            "description": "搜索摘要"
+          },
+          "age": {
+            "type": "string",
+            "description": "结果发布时间信息（上游提供时存在）"
+          },
+          "language": {
+            "type": "string",
+            "description": "结果语言（上游提供时存在）"
+          }
+        }
+      }
+    }
+  ]
+}

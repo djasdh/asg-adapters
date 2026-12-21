@@ -1,4 +1,4 @@
-# 已生成 17 个适配器
+# 已生成 23 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -12,8 +12,14 @@
 - [google-workspace-taylor](../adapters/google-workspace-taylor/) · productivity · untested · document、email、calendar
 - [context7-upstash](../adapters/context7-upstash/) · developer · partial · documentation
 - [xiaohongshu-xpzouying](../adapters/xiaohongshu-xpzouying/) · chinese · failed · post、comment
+- [brave-search](../adapters/brave-search/) · web · untested · web-page
 - [reddit-buddy](../adapters/reddit-buddy/) · social · untested · post、comment
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
+- [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
+- [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
+- [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
+- [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
+- [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection

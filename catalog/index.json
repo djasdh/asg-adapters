@@ -158,6 +158,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "brave-search",
+    "platforms": [
+      "brave"
+    ],
+    "domain": "web",
+    "repo": "brave/brave-search-mcp-server",
+    "objects": [
+      "web-page"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "reddit-buddy",
     "platforms": [
       "reddit"
@@ -191,6 +203,23 @@
     "status": "failed"
   },
   {
+    "adapterId": "inaturalist-1bf004be",
+    "platforms": [
+      "inaturalist",
+      "science",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "pipeworx-io/mcp-inaturalist",
+    "url": "https://gateway.pipeworx.io/inaturalist/mcp",
+    "objects": [
+      "species",
+      "observation",
+      "place"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -222,6 +251,57 @@
     "status": "failed"
   },
   {
+    "adapterId": "kalshi-eye-ba9d40e5",
+    "platforms": [
+      "coinbase",
+      "kraken",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "KalshiEye/kalshieye-mcp",
+    "url": "https://kalshieye.com/mcp",
+    "objects": [
+      "book"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
+    "platforms": [
+      "github",
+      "spotify",
+      "trakt",
+      "fred",
+      "twitch",
+      "finnhub",
+      "usgs",
+      "bandcamp",
+      "sourceforge",
+      "nasa",
+      "sqlite",
+      "govinfo",
+      "federal-register",
+      "reddit",
+      "boardgamegeek",
+      "rss",
+      "logseq",
+      "npm",
+      "musicbrainz",
+      "xiaohongshu",
+      "milvus",
+      "deviantart",
+      "weaviate",
+      "discord",
+      "target"
+    ],
+    "domain": "developer",
+    "repo": "mrfentmen/awesome-mcps",
+    "objects": [
+      "tv-show"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -235,6 +315,22 @@
       "package"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "aidrivelab-ai-news-remote-no-key-5bb71ad8",
+    "platforms": [
+      "github"
+    ],
+    "domain": "news",
+    "repo": "aidrivelab/ai-news-mcp",
+    "url": "https://ainews.pcfox.cn/api/mcp",
+    "objects": [
+      "hot_topics",
+      "latest_news",
+      "briefing",
+      "gallery"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "taobao-tmall-c054536d",
@@ -251,5 +347,17 @@
       "product"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "us-address-27b9bdbc",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "MomentsInTheCloud/us-address-api",
+    "url": "https://api.usaddress.dev/mcp",
+    "objects": [
+      "address",
+      "collection"
+    ],
+    "status": "failed"
   }
 ]

@@ -1,0 +1,56 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "us-address-27b9bdbc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "us-address-27b9bdbc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "us-address-27b9bdbc@address=393%20W%20Forest%20Oaks%20Dr%2C%20Sanford%2C%20NC%2027330",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "us-address-27b9bdbc@collection=393%20west%20forest%20oa",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:us-address-27b9bdbc"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:us-address-27b9bdbc",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "us-address-27b9bdbc",
+  "reason": "检查失败",
+  "elapsedMs": 2357
+}

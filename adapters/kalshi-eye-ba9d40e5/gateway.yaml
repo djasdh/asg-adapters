@@ -1,0 +1,16 @@
+search:
+  sources:
+    kalshi_eye_get_market:
+      type: mcp
+      adapter_only: true
+      tool: get_market
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "kalshieye-mcp==0.2.4", "kalshieye-mcp"]
+        env:
+          KALSHIEYE_API_KEY: "env:KALSHIEYE_API_KEY"
+      timeout_ms: 30000
+extensions:
+  kalshi-eye-ba9d40e5:
+    mcp_sources: [kalshi_eye_get_market]

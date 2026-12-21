@@ -1,0 +1,59 @@
+search:
+  sources:
+    aidrivelab_ai_news_hot_topics:
+      type: mcp
+      adapter_only: true
+      tool: myhot_get_hot_topics
+      transport:
+        type: http
+        url: "https://ainews.pcfox.cn/api/mcp"
+      timeout_ms: 30000
+    aidrivelab_ai_news_latest:
+      type: mcp
+      adapter_only: true
+      tool: myhot_get_latest
+      transport:
+        type: http
+        url: "https://ainews.pcfox.cn/api/mcp"
+      timeout_ms: 30000
+    aidrivelab_ai_news_daily:
+      type: mcp
+      adapter_only: true
+      tool: myhot_get_daily
+      transport:
+        type: http
+        url: "https://ainews.pcfox.cn/api/mcp"
+      timeout_ms: 30000
+    aidrivelab_ai_news_weekly:
+      type: mcp
+      adapter_only: true
+      tool: myhot_get_weekly
+      transport:
+        type: http
+        url: "https://ainews.pcfox.cn/api/mcp"
+      timeout_ms: 30000
+    aidrivelab_ai_news_monthly:
+      type: mcp
+      adapter_only: true
+      tool: myhot_get_monthly
+      transport:
+        type: http
+        url: "https://ainews.pcfox.cn/api/mcp"
+      timeout_ms: 30000
+    aidrivelab_ai_news_pictures:
+      type: mcp
+      adapter_only: true
+      tool: myhot_get_pictures
+      transport:
+        type: http
+        url: "https://ainews.pcfox.cn/api/mcp"
+      timeout_ms: 30000
+extensions:
+  aidrivelab_ai_news_no_key_5bb71ad8:
+    mcp_sources:
+      - aidrivelab_ai_news_hot_topics
+      - aidrivelab_ai_news_latest
+      - aidrivelab_ai_news_daily
+      - aidrivelab_ai_news_weekly
+      - aidrivelab_ai_news_monthly
+      - aidrivelab_ai_news_pictures

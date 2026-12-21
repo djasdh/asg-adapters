@@ -1,0 +1,18 @@
+{
+  "adapterId": "aidrivelab-ai-news-remote-no-key-5bb71ad8",
+  "revision": "ef54d8f260b16d858a61ce51a72d5af6b9ab5a85",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3449,
+      "output": 2536,
+      "reasoning": 8538,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 136245
+}

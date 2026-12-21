@@ -1,0 +1,39 @@
+{
+  "id": "inaturalist-1bf004be",
+  "name": "iNaturalist 观测与物种",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "species",
+      "description": "iNaturalist 分类单元（物种或更高级阶元），通过科学名或俗名定位。",
+      "ref_syntax": "inaturalist-1bf004be@species=<科学名或俗名，空格用下划线>",
+      "examples": ["inaturalist-1bf004be@species=Pandion_haliaetus"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "observation",
+      "description": "按分类名、地点、年份、受威胁状态、质量等级检索到的 iNaturalist 观测记录集合。",
+      "ref_syntax": "inaturalist-1bf004be@observation=<查询串：taxon_name/place/year/threatened/quality_grade/per_page>",
+      "examples": ["inaturalist-1bf004be@observation=taxon_name=Pandion%20haliaetus&quality_grade=research"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "place",
+      "description": "某地点最常被观测的物种排行（top_species）。",
+      "ref_syntax": "inaturalist-1bf004be@place=<地点名，空格用下划线>",
+      "examples": ["inaturalist-1bf004be@place=California"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:inaturalist-1bf004be",
+      "name": "iNaturalist 物种",
+      "description": "按科学名或俗名搜索 iNaturalist 分类单元，返回可解析的物种引用。"
+    }
+  ]
+}

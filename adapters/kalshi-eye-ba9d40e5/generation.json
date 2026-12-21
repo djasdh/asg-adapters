@@ -1,0 +1,18 @@
+{
+  "adapterId": "kalshi-eye-ba9d40e5",
+  "revision": "ce1ed1ca4a7be3feb3ad061f1eab03ba21e2b0af",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3831,
+      "output": 1572,
+      "reasoning": 7506,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 117139
+}

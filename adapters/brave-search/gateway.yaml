@@ -1,0 +1,16 @@
+search:
+  sources:
+    brave_web_search:
+      type: mcp
+      adapter_only: true
+      tool: brave_web_search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@brave/brave-search-mcp-server@2.2.0"]
+        env:
+          BRAVE_API_KEY: "env:BRAVE_API_KEY"
+      timeout_ms: 30000
+extensions:
+  brave-search:
+    mcp_sources: [brave_web_search]
