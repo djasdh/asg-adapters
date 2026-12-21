@@ -1,0 +1,32 @@
+search:
+  sources:
+    cth_event_get:
+      type: mcp
+      adapter_only: true
+      tool: get_event
+      transport:
+        type: http
+        url: "https://citreasurehunt.com/api/mcp"
+      timeout_ms: 30000
+    cth_venue_get:
+      type: mcp
+      adapter_only: true
+      tool: get_venue
+      transport:
+        type: http
+        url: "https://citreasurehunt.com/api/mcp"
+      timeout_ms: 30000
+    cth_contact_get:
+      type: mcp
+      adapter_only: true
+      tool: get_contact
+      transport:
+        type: http
+        url: "https://citreasurehunt.com/api/mcp"
+      timeout_ms: 30000
+extensions:
+  ci-treasure-hunt-6050c09f:
+    mcp_sources:
+      - cth_event_get
+      - cth_venue_get
+      - cth_contact_get

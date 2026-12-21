@@ -1,0 +1,10 @@
+{
+  "id": "korea-ocean-leisure-4f3bcf83",
+  "name": "韩国海洋休闲",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": []
+}

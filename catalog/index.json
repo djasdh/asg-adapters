@@ -7589,6 +7589,30 @@
     "status": "failed"
   },
   {
+    "adapterId": "earth-and-hound-c69ce841",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "danielbilsborough/earth-and-hound-mcp",
+    "url": "https://mcp.earthandhound.app/mcp",
+    "objects": [
+      "guideline",
+      "fireworks_watch",
+      "acoustic_status"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "korea-ocean-leisure-4f3bcf83",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "sean-park-funda/korea-ocean-mcp",
+    "url": "https://korea-ocean-mcp.picks-site.workers.dev/mcp",
+    "objects": [],
+    "status": "untested"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -7810,6 +7834,17 @@
     "status": "failed"
   },
   {
+    "adapterId": "mappex-game-design-steam-research-df78d703",
+    "platforms": [
+      "steam"
+    ],
+    "domain": "entertainment",
+    "repo": "MappexAI/mcp",
+    "url": "https://mappex.ai/api/mcp",
+    "objects": [],
+    "status": "untested"
+  },
+  {
     "adapterId": "wwai-bio-microscope-5eb07791",
     "platforms": [],
     "domain": "other",
@@ -7955,6 +7990,19 @@
       "contract",
       "kit_catalog",
       "search"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "ci-treasure-hunt-6050c09f",
+    "platforms": [],
+    "domain": "other",
+    "repo": "ci-treasure-hunt/ci-treasure-web",
+    "url": "https://citreasurehunt.com/api/mcp",
+    "objects": [
+      "event",
+      "venue",
+      "contact"
     ],
     "status": "failed"
   }

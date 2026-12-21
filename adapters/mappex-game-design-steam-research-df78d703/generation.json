@@ -1,0 +1,18 @@
+{
+  "adapterId": "mappex-game-design-steam-research-df78d703",
+  "revision": "2c3c6d3ee6846d5ba3868ec30f10a175576a4b9b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2298,
+      "output": 1149,
+      "reasoning": 3383,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 38392
+}

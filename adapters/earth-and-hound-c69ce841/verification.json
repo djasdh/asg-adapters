@@ -1,0 +1,66 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "earth-and-hound-c69ce841"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:earth_hound_get_acoustic_lab_status"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:earth_hound_get_fireworks_calendar_watch"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:earth_hound_get_pet_calm_guidelines"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "earth-and-hound-c69ce841"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "earth-and-hound-c69ce841@guideline=thunderstorm",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "earth-and-hound-c69ce841@fireworks_watch=US",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "earth-and-hound-c69ce841@acoustic_status=current",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "earth-and-hound-c69ce841",
+  "reason": "检查失败",
+  "elapsedMs": 635
+}

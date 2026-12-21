@@ -1,4 +1,4 @@
-# 已生成 556 个适配器
+# 已生成 560 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -527,6 +527,8 @@
 - [io-github-cyanheads-noaa-climate-b463ac30](../adapters/io-github-cyanheads-noaa-climate-b463ac30/) · environment · partial · collection、dataset、station、observation、storm、disaster
 - [passage-data-cited-environmental-lim-bc04b2ab](../adapters/passage-data-cited-environmental-lim-bc04b2ab/) · environment · passed · species
 - [com-ludivin-ephemeris-3090a24e](../adapters/com-ludivin-ephemeris-3090a24e/) · environment · failed · sky、moon_phase、aspects、current_sky
+- [earth-and-hound-c69ce841](../adapters/earth-and-hound-c69ce841/) · environment · failed · guideline、fireworks_watch、acoustic_status
+- [korea-ocean-leisure-4f3bcf83](../adapters/korea-ocean-leisure-4f3bcf83/) · environment · untested · 
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
@@ -544,6 +546,7 @@
 - [viventii-events-leisure-pois-tickets-1176e02f](../adapters/viventii-events-leisure-pois-tickets-1176e02f/) · entertainment · failed · event、place、ticket
 - [merchgraph-421508d7](../adapters/merchgraph-421508d7/) · entertainment · passed · listing、price
 - [com-mambabuilt-ticketmaster-event-pr-182b2725](../adapters/com-mambabuilt-ticketmaster-event-pr-182b2725/) · entertainment · failed · event
+- [mappex-game-design-steam-research-df78d703](../adapters/mappex-game-design-steam-research-df78d703/) · entertainment · untested · 
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · failed · flight
@@ -556,3 +559,4 @@
 - [superbay-5d308aab](../adapters/superbay-5d308aab/) · other · failed · answer、chat、group
 - [promptdata-ec820bce](../adapters/promptdata-ec820bce/) · other · failed · answer、citation
 - [safety-65f534ed](../adapters/safety-65f534ed/) · other · failed · guide、contract、kit_catalog、search
+- [ci-treasure-hunt-6050c09f](../adapters/ci-treasure-hunt-6050c09f/) · other · failed · event、venue、contact
