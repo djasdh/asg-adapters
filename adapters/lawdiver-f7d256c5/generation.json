@@ -1,0 +1,18 @@
+{
+  "adapterId": "lawdiver-f7d256c5",
+  "revision": "b4ac9cf9e181c131ba713ea46afe4b4077a21288",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2368,
+      "output": 3884,
+      "reasoning": 9754,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 150771
+}

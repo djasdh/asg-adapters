@@ -1,0 +1,68 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ai-smithery-bielacki-igdb-7e8eb042"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SMITHERY_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:igdb_search_games",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:igdb_game_details",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ai-smithery-bielacki-igdb-7e8eb042"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ai-smithery-bielacki-igdb-7e8eb042@game=1942",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:ai-smithery-bielacki-igdb-7e8eb042"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:ai-smithery-bielacki-igdb-7e8eb042",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "ai-smithery-bielacki-igdb-7e8eb042",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 625
+}

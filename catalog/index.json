@@ -1400,6 +1400,18 @@
     "status": "partial"
   },
   {
+    "adapterId": "sinoev-china-ev-vin-battery-soh-707bfe10",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "sinoev-net/sinoev-vin-mcp",
+    "url": "https://www.sinoev.net/api/vin/mcp",
+    "objects": [
+      "plans",
+      "vin_check"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -6148,6 +6160,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "lawdiver-f7d256c5",
+    "platforms": [],
+    "domain": "public",
+    "repo": "lawdiver/lawdiver-claude-plugin",
+    "url": "https://lawdiver.com/mcp",
+    "objects": [
+      "citation",
+      "law",
+      "regulation"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6232,6 +6257,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "ai-smithery-bielacki-igdb-7e8eb042",
+    "platforms": [
+      "igdb"
+    ],
+    "domain": "entertainment",
+    "repo": "bielacki/igdb-mcp-server",
+    "url": "https://server.smithery.ai/@bielacki/igdb-mcp-server/mcp",
+    "objects": [
+      "game"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "wwai-bio-microscope-5eb07791",
     "platforms": [],
     "domain": "other",
@@ -6241,6 +6279,18 @@
       "slide",
       "observation",
       "slides"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "expiryregister-a777c4ec",
+    "platforms": [],
+    "domain": "other",
+    "repo": "expiryregister/expiryregister-mcp-server",
+    "url": "https://mcp.expiryregister.com/mcp",
+    "objects": [
+      "account",
+      "items"
     ],
     "status": "failed"
   }

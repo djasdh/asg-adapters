@@ -1,0 +1,39 @@
+{
+  "id": "lawdiver-f7d256c5",
+  "name": "LawDiver 法律检索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "citation",
+      "description": "美国法律引证核查结果（通过 check_citation 按引证读取）",
+      "ref_syntax": "lawdiver-f7d256c5@citation=<引证>",
+      "examples": ["lawdiver-f7d256c5@citation=576%20U.S.%20644"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "law",
+      "description": "美国法院判例（通过 retrieve_case 按引证读取）",
+      "ref_syntax": "lawdiver-f7d256c5@law=<引证>",
+      "examples": ["lawdiver-f7d256c5@law=576%20U.S.%20644"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "regulation",
+      "description": "美国成文法与法规（通过 retrieve_statute 按引证读取）",
+      "ref_syntax": "lawdiver-f7d256c5@regulation=<引证>",
+      "examples": ["lawdiver-f7d256c5@regulation=42%20U.S.C.%20%C2%A7%201983"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:lawdiver-f7d256c5",
+      "name": "LawDiver 判例检索",
+      "description": "按关键词检索美国法院判例，返回以引证定位、可继续解析的 law 引用。"
+    }
+  ]
+}

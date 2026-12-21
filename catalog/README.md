@@ -1,4 +1,4 @@
-# 已生成 431 个适配器
+# 已生成 435 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -97,6 +97,7 @@
 - [kanxueshan-b4cfcdb4](../adapters/kanxueshan-b4cfcdb4/) · chinese · failed · peak
 - [beaconmfg-china-supplier-directory-b53534c5](../adapters/beaconmfg-china-supplier-directory-b53534c5/) · chinese · failed · vendor
 - [shufa-9002c31e](../adapters/shufa-9002c31e/) · chinese · partial · word、character、dictionary、topic、exam
+- [sinoev-china-ev-vin-battery-soh-707bfe10](../adapters/sinoev-china-ev-vin-battery-soh-707bfe10/) · chinese · failed · plans、vin_check
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -424,10 +425,13 @@
 - [gidocs-vietnamese-law-da04f5f8](../adapters/gidocs-vietnamese-law-da04f5f8/) · public · failed · document、article
 - [docforge-ai-agent-suite-apify-0acb1589](../adapters/docforge-ai-agent-suite-apify-0acb1589/) · public · untested · filing、rss-feed、table
 - [com-stackscan-d1616921](../adapters/com-stackscan-d1616921/) · public · untested · company、techstack
+- [lawdiver-f7d256c5](../adapters/lawdiver-f7d256c5/) · public · failed · citation、law、regulation
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
 - [icos-carbon-and-greenhouse-gas-obser-98cb44e8](../adapters/icos-carbon-and-greenhouse-gas-obser-98cb44e8/) · environment · failed · carbon
 - [berthtime-cfe1e58e](../adapters/berthtime-cfe1e58e/) · environment · untested · shipment、shipments
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
+- [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
+- [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items

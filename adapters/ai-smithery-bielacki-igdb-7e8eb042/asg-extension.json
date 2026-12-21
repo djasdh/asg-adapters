@@ -1,0 +1,38 @@
+{
+  "id": "ai-smithery-bielacki-igdb-7e8eb042",
+  "name": "IGDB 游戏数据库",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "game",
+      "description": "IGDB 中的一款游戏，可通过 IGDB 数字 ID 独立读取。",
+      "ref_syntax": "ai-smithery-bielacki-igdb-7e8eb042@game=<id>",
+      "examples": [
+        "ai-smithery-bielacki-igdb-7e8eb042@game=1942"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": ["id"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:ai-smithery-bielacki-igdb-7e8eb042",
+      "name": "IGDB 游戏",
+      "description": "按名称搜索 IGDB 游戏，结果可直接作为 game 对象引用读取。"
+    }
+  ]
+}
