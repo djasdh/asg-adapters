@@ -1,0 +1,18 @@
+{
+  "adapterId": "tomesphere-937f5740",
+  "revision": "3667cffa795a3eacd4446d49fb2214fffbef3fa6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 65026,
+      "output": 3120,
+      "reasoning": 4608,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 50200
+}

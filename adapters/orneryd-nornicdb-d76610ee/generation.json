@@ -1,0 +1,18 @@
+{
+  "adapterId": "orneryd-nornicdb-d76610ee",
+  "revision": "d6ff8296c48accf38407a7d4435673f09e9d8cf3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 58188,
+      "output": 4632,
+      "reasoning": 18887,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 115290
+}

@@ -1,0 +1,60 @@
+search:
+  sources:
+    meetful_search_meetings:
+      type: mcp
+      adapter_only: true
+      tool: search_meetings
+      transport:
+        type: http
+        url: "https://meetful.com/mcp"
+        headers:
+          Authorization: "env:MEETFUL_AUTHORIZATION"
+      timeout_ms: 30000
+    meetful_get_transcript:
+      type: mcp
+      adapter_only: true
+      tool: get_transcript
+      transport:
+        type: http
+        url: "https://meetful.com/mcp"
+        headers:
+          Authorization: "env:MEETFUL_AUTHORIZATION"
+      timeout_ms: 30000
+    meetful_get_notes:
+      type: mcp
+      adapter_only: true
+      tool: get_notes
+      transport:
+        type: http
+        url: "https://meetful.com/mcp"
+        headers:
+          Authorization: "env:MEETFUL_AUTHORIZATION"
+      timeout_ms: 30000
+    meetful_get_task:
+      type: mcp
+      adapter_only: true
+      tool: get_task
+      transport:
+        type: http
+        url: "https://meetful.com/mcp"
+        headers:
+          Authorization: "env:MEETFUL_AUTHORIZATION"
+      timeout_ms: 30000
+    meetful_my_tasks:
+      type: mcp
+      adapter_only: true
+      tool: my_tasks
+      transport:
+        type: http
+        url: "https://meetful.com/mcp"
+        headers:
+          Authorization: "env:MEETFUL_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  meetful-ai-video-meetings-per-speake-1f89d98b:
+    mcp_sources:
+      - meetful_search_meetings
+      - meetful_get_transcript
+      - meetful_get_notes
+      - meetful_get_task
+      - meetful_my_tasks

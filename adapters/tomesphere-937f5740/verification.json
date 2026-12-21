@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "tomesphere-937f5740"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "tomesphere-937f5740"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "tomesphere-937f5740@paper=1706.03762",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:tomesphere-937f5740"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:tomesphere-937f5740",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "tomesphere-937f5740",
+  "version": "0.1.0",
+  "packageSha256": "71702f81fa5405ce13d20a8f6db43b30d806c0ac8572a3ee092c265c2c7f6b02",
+  "reason": "检查失败",
+  "elapsedMs": 990
+}

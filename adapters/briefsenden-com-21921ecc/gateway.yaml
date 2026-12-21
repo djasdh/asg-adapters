@@ -1,0 +1,38 @@
+search:
+  sources:
+    briefsenden_list_letters:
+      type: mcp
+      adapter_only: true
+      tool: list_letters
+      transport:
+        type: http
+        url: "https://www.briefsenden.com/mcp"
+        headers:
+          X-Api-Key: "env:BRIEFSENDEN_API_KEY"
+      timeout_ms: 30000
+    briefsenden_get_letter:
+      type: mcp
+      adapter_only: true
+      tool: get_letter
+      transport:
+        type: http
+        url: "https://www.briefsenden.com/mcp"
+        headers:
+          X-Api-Key: "env:BRIEFSENDEN_API_KEY"
+      timeout_ms: 30000
+    briefsenden_list_addresses:
+      type: mcp
+      adapter_only: true
+      tool: list_addresses
+      transport:
+        type: http
+        url: "https://www.briefsenden.com/mcp"
+        headers:
+          X-Api-Key: "env:BRIEFSENDEN_API_KEY"
+      timeout_ms: 30000
+extensions:
+  briefsenden-com-21921ecc:
+    mcp_sources:
+      - briefsenden_list_letters
+      - briefsenden_get_letter
+      - briefsenden_list_addresses

@@ -1,0 +1,53 @@
+search:
+  sources:
+    slop_list_rules:
+      type: mcp
+      adapter_only: true
+      tool: list_rules
+      transport:
+        type: http
+        url: "https://slop-checker.lazynext.com/mcp"
+      timeout_ms: 30000
+    slop_scan_text:
+      type: mcp
+      adapter_only: true
+      tool: scan_text
+      transport:
+        type: http
+        url: "https://slop-checker.lazynext.com/mcp"
+      timeout_ms: 30000
+    slop_scan_html:
+      type: mcp
+      adapter_only: true
+      tool: scan_html
+      transport:
+        type: http
+        url: "https://slop-checker.lazynext.com/mcp"
+      timeout_ms: 30000
+    slop_scan_project:
+      type: mcp
+      adapter_only: true
+      tool: scan_project
+      transport:
+        type: http
+        url: "https://slop-checker.lazynext.com/mcp"
+      timeout_ms: 60000
+    slop_judge:
+      type: mcp
+      adapter_only: true
+      tool: judge
+      transport:
+        type: http
+        url: "https://slop-checker.lazynext.com/mcp"
+      timeout_ms: 60000
+    slop_rewrite_text:
+      type: mcp
+      adapter_only: true
+      tool: rewrite_text
+      transport:
+        type: http
+        url: "https://slop-checker.lazynext.com/mcp"
+      timeout_ms: 30000
+extensions:
+  lazynext-ai-slop-checker-53d1a015:
+    mcp_sources: [slop_list_rules, slop_scan_text, slop_scan_html, slop_scan_project, slop_judge, slop_rewrite_text]

@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lazynext-ai-slop-checker-53d1a015"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lazynext-ai-slop-checker-53d1a015"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "lazynext-ai-slop-checker-53d1a015@api=text?text=We%20should%20utilize%20this%20tool."
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "lazynext-ai-slop-checker-53d1a015@project=scan?files=%5B%7B%22name%22%3A%22README.md%22%2C%22text%22%3A%22We%20should%20utilize%20this%20tool.%22%7D%5D"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "lazynext-ai-slop-checker-53d1a015@judge=text?text=We%20should%20utilize%20this%20tool.&mode=audit"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "lazynext-ai-slop-checker-53d1a015@rules=all"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "lazynext-ai-slop-checker-53d1a015@rewrite=text?text=We%20should%20utilize%20this%20tool."
+    }
+  ],
+  "adapterId": "lazynext-ai-slop-checker-53d1a015",
+  "version": "0.1.0",
+  "packageSha256": "9c0d423678fcb1df73ce124f80c4fbf97f5fcc377cf784b2c1df0943bb12f8bc",
+  "elapsedMs": 1332
+}

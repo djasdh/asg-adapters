@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "meetful-ai-video-meetings-per-speake-1f89d98b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MEETFUL_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "92021faf4cb62d373fa1e92ecdd2f55c46c8f01f19accc5c5bec78283c683a10",
+    "index.mjs": "f7064bacbd1e0db9738172da90b835704771aaed852720e4a2e0341c1f808ec1",
+    "gateway.yaml": "35b5d7a0fc4c3a06a2fd343f290cc832518178639d53e5c36457194acea77202"
+  }
+}

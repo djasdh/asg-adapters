@@ -1,0 +1,18 @@
+{
+  "adapterId": "lazynext-ai-slop-checker-53d1a015",
+  "revision": "0735d6ce158b60ede4c2a0bbb49c21d8fdedca2e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 54295,
+      "output": 7830,
+      "reasoning": 22668,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 174574
+}

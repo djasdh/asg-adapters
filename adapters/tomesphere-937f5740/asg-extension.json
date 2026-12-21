@@ -1,0 +1,50 @@
+{
+  "id": "tomesphere-937f5740",
+  "name": "Tomesphere 学术论文",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:tomesphere-937f5740",
+      "name": "tomesphere-937f5740",
+      "displayName": "Tomesphere 论文搜索",
+      "description": "通过 Tomesphere 搜索 arXiv 与生物医学论文，返回可继续读取的论文候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "一篇学术论文的题名、作者与出版信息以及摘要。",
+      "ref_syntax": "tomesphere-937f5740@paper=<论文标识>",
+      "examples": [
+        "tomesphere-937f5740@paper=1706.03762"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "用于读取该论文的上游标识。"
+          },
+          "title": {
+            "type": "string",
+            "description": "论文题名。"
+          },
+          "metadata": {
+            "type": "string",
+            "description": "上游返回的作者、期刊或会议、年份及其他标识信息。"
+          },
+          "abstract": {
+            "type": "string",
+            "description": "论文摘要；上游未提供时为空字符串。"
+          }
+        },
+        "required": ["id", "title", "metadata", "abstract"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

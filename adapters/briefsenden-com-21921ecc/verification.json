@@ -1,0 +1,94 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "briefsenden-com-21921ecc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:BRIEFSENDEN_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:briefsenden_list_letters",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:briefsenden_get_letter",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:briefsenden_list_addresses",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "briefsenden-com-21921ecc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "briefsenden-com-21921ecc@post=00000000-0000-4000-8000-000000000000",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "briefsenden-com-21921ecc@post_list=page:1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "briefsenden-com-21921ecc@address=00000000-0000-4000-8000-000000000000",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "briefsenden-com-21921ecc@address_book=page:1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:briefsenden"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:briefsenden",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "briefsenden-com-21921ecc",
+  "version": "0.1.0",
+  "packageSha256": "e76b40612542d5d9e3e36763b3e20bc2e6d40bc4d22556b4bf007cfa3c06d4eb",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 522
+}

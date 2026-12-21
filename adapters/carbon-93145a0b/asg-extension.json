@@ -1,0 +1,43 @@
+{
+  "id": "carbon-93145a0b",
+  "name": "Carbon 设计系统",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "carbon",
+      "description": "Carbon 组件代码条目（含变体、导入语句与属性目录）或 Carbon Charts 示例清单。",
+      "ref_syntax": "carbon-93145a0b@carbon=react/<component_id> | carbon-93145a0b@carbon=web-components/<component_id> | carbon-93145a0b@carbon=chart/<framework>/<chart_type>[/<variant>]",
+      "examples": [
+        "carbon-93145a0b@carbon=react/button",
+        "carbon-93145a0b@carbon=web-components/button",
+        "carbon-93145a0b@carbon=chart/react/bar/examples-grouped"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "document",
+      "description": "Carbon 文档检索结果页，包含查询词与相关文档条目；条目内嵌，不提供独立地址。",
+      "ref_syntax": "carbon-93145a0b@document=<关键词或 URL 编码查询>",
+      "examples": [
+        "carbon-93145a0b@document=button",
+        "carbon-93145a0b@document=ai%20chat%20setup"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:carbon-93145a0b",
+      "name": "carbon-93145a0b",
+      "description": "检索 Carbon React 与 Web Components 组件代码示例，返回可解析的片段候选。"
+    }
+  ]
+}

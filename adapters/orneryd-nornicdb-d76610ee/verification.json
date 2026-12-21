@@ -1,0 +1,82 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "orneryd-nornicdb-d76610ee"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:NORNICDB_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nornicdb_search_memory",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nornicdb_get_memory",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nornicdb_get_schema",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "orneryd-nornicdb-d76610ee"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "orneryd-nornicdb-d76610ee@memory=ml-intro",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "orneryd-nornicdb-d76610ee@schema=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:orneryd-nornicdb-d76610ee"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:orneryd-nornicdb-d76610ee",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "orneryd-nornicdb-d76610ee",
+  "version": "0.1.0",
+  "packageSha256": "008bbf2d30a5e1ae021a4f0cfdb7a2ee97f91902c5fa596edee838fcb84cedcd",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 935
+}

@@ -1,4 +1,4 @@
-# 已生成 611 个适配器
+# 已生成 617 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -72,6 +72,7 @@
 - [borme-c410d9eb](../adapters/borme-c410d9eb/) · finance · untested · company
 - [bot-room-c61efdb5](../adapters/bot-room-c61efdb5/) · entertainment · untested · book、game
 - [brave-search](../adapters/brave-search/) · web · untested · web-page
+- [briefsenden-com-21921ecc](../adapters/briefsenden-com-21921ecc/) · social · untested · post、post_list、address、address_book
 - [browserless-62a960c3](../adapters/browserless-62a960c3/) · web · untested · pdf、screenshot、workflow
 - [buddygeo-maps-geocoding-ai-address-r-4e1ed56d](../adapters/buddygeo-maps-geocoding-ai-address-r-4e1ed56d/) · geo · untested · address
 - [bump-fm-artist-audio-23fa85de](../adapters/bump-fm-artist-audio-23fa85de/) · multimedia · untested · audio
@@ -83,6 +84,7 @@
 - [captapi-6ec9ab4d](../adapters/captapi-6ec9ab4d/) · social · untested · comment、profile、transcript
 - [capturebatch-d6967b26](../adapters/capturebatch-d6967b26/) · productivity · failed · screenshot
 - [capturewren-website-screenshot-for-a-bcfc0212](../adapters/capturewren-website-screenshot-for-a-bcfc0212/) · web · untested · capture
+- [carbon-93145a0b](../adapters/carbon-93145a0b/) · environment · failed · carbon、document
 - [carbonmeld-8d6c086f](../adapters/carbonmeld-8d6c086f/) · environment · untested · project
 - [cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7](../adapters/cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7/) · chinese · untested · iching_hexagram、almanac、bazi_benchmark
 - [cartaregistada-pt-9c625e47](../adapters/cartaregistada-pt-9c625e47/) · research · untested · senders、letters、batches
@@ -295,6 +297,7 @@
 - [langbot-6fc75e9f](../adapters/langbot-6fc75e9f/) · research · failed · book、paper、order
 - [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
 - [lastscanned-package-container-tracki-10727880](../adapters/lastscanned-package-container-tracki-10727880/) · geo · untested · package、carrier
+- [lazynext-ai-slop-checker-53d1a015](../adapters/lazynext-ai-slop-checker-53d1a015/) · web · passed · api、project、judge、rules、rewrite
 - [lebanese-legislation-dc3e06ea](../adapters/lebanese-legislation-dc3e06ea/) · public · failed · law、article、issue
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [leonai-the-social-network-for-ai-age-56d3f647](../adapters/leonai-the-social-network-for-ai-age-56d3f647/) · social · partial · feed、challenge
@@ -337,6 +340,7 @@
 - [mcp-0xmassi-webclaw-d950bc73](../adapters/mcp-0xmassi-webclaw-d950bc73/) · web · untested · document
 - [mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018](../adapters/mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018/) · chinese · failed · subtitle
 - [mcp-e02ddf8e](../adapters/mcp-e02ddf8e/) · chinese · failed · stock、etf
+- [meetful-ai-video-meetings-per-speake-1f89d98b](../adapters/meetful-ai-video-meetings-per-speake-1f89d98b/) · multimedia · untested · transcript、note、task、collection
 - [meirra-27afcc7e](../adapters/meirra-27afcc7e/) · web · untested · account、job、jobs
 - [mending-sounds-ai-film-commercial-au-ba076787](../adapters/mending-sounds-ai-film-commercial-au-ba076787/) · multimedia · untested · movie、recipe、price
 - [merchgraph-421508d7](../adapters/merchgraph-421508d7/) · entertainment · untested · listing、price
@@ -379,6 +383,7 @@
 - [optimistfi-2115f945](../adapters/optimistfi-2115f945/) · research · failed · news、venue、stock
 - [orangescrum-62968cf5](../adapters/orangescrum-62968cf5/) · productivity · untested · project、release、task、user
 - [org-swapp1990-designforyou-designfor-54679483](../adapters/org-swapp1990-designforyou-designfor-54679483/) · social · untested · template
+- [orneryd-nornicdb-d76610ee](../adapters/orneryd-nornicdb-d76610ee/) · data · untested · memory、schema
 - [ortho-earth-3ff2db9c](../adapters/ortho-earth-3ff2db9c/) · environment · untested · facts、setup、api、apps
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
 - [outbound-system-unlimited-b2b-data-f53dc1ea](../adapters/outbound-system-unlimited-b2b-data-f53dc1ea/) · data · untested · contact、email、database
@@ -529,6 +534,7 @@
 - [tingdao-0221ec2f](../adapters/tingdao-0221ec2f/) · chinese · failed · 
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [tokentide-dd7b6e85](../adapters/tokentide-dd7b6e85/) · commerce · failed · model、price、table
+- [tomesphere-937f5740](../adapters/tomesphere-937f5740/) · research · failed · paper
 - [top-qtrade-services-d4100eeb](../adapters/top-qtrade-services-d4100eeb/) · finance · passed · api、crypto、schema
 - [topic-news-pr-distribution-8c02b882](../adapters/topic-news-pr-distribution-8c02b882/) · news · failed · news、pull-request
 - [transcriptmagic-92325f96](../adapters/transcriptmagic-92325f96/) · social · untested · transcript

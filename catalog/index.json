@@ -4646,6 +4646,98 @@
     ]
   },
   {
+    "adapterId": "briefsenden-com-21921ecc",
+    "platforms": [],
+    "domain": "social",
+    "repo": "AutoLetter/briefsenden-agent",
+    "url": "https://www.briefsenden.com/mcp",
+    "objects": [
+      "post",
+      "post_list",
+      "address",
+      "address_book"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "briefsenden.com 信件与地址簿",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e76b40612542d5d9e3e36763b3e20bc2e6d40bc4d22556b4bf007cfa3c06d4eb",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "BRIEFSENDEN_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "briefsenden-com-21921ecc",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "一封 briefsenden.com 信件，包含状态、页数、费用、收件人、挂号追踪号和事件历史。",
+          "refSyntax": "briefsenden-com-21921ecc@post=<id>",
+          "examples": [
+            "briefsenden-com-21921ecc@post=00000000-0000-4000-8000-000000000000"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "briefsenden-com-21921ecc",
+        "capability": {
+          "type": "post_list",
+          "searchable": false,
+          "description": "briefsenden.com 信件列表的一页，按上游默认顺序返回，每项是指向 post 的引用记录。",
+          "refSyntax": "briefsenden-com-21921ecc@post_list=page:<n>",
+          "examples": [
+            "briefsenden-com-21921ecc@post_list=page:1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "briefsenden-com-21921ecc",
+        "capability": {
+          "type": "address",
+          "searchable": false,
+          "description": "地址簿中的一条联系地址，包含姓名、公司、街道、邮编、城市、国家等上游返回字段。",
+          "refSyntax": "briefsenden-com-21921ecc@address=<id>",
+          "examples": [
+            "briefsenden-com-21921ecc@address=00000000-0000-4000-8000-000000000000"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "briefsenden-com-21921ecc",
+        "capability": {
+          "type": "address_book",
+          "searchable": false,
+          "description": "地址簿的一页，每项是指向 address 的引用记录。",
+          "refSyntax": "briefsenden-com-21921ecc@address_book=page:<n>",
+          "examples": [
+            "briefsenden-com-21921ecc@address_book=page:1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:briefsenden",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Stadtwerke Kündigung",
+            "Finanzamt Berlin",
+            "Musterstraße 12"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "browserless-62a960c3",
     "platforms": [],
     "domain": "web",
@@ -5237,6 +5329,71 @@
           "examples": [
             "capturewren-website-screenshot-for-a-bcfc0212@page=https%3A%2F%2Fexample.com%2F",
             "capturewren-website-screenshot-for-a-bcfc0212@page=https%3A%2F%2Fexample.org%2Fdocs%3Flang%3Dzh"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "carbon-93145a0b",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "carbon-design-system/carbon-mcp",
+    "url": "https://mcp.carbondesignsystem.com/mcp",
+    "objects": [
+      "carbon",
+      "document"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Carbon 设计系统",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "20668eba105e153f314066a024451776ba314c32b2c1fb564d857cd83e9eebaa",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "carbon-93145a0b",
+        "capability": {
+          "type": "carbon",
+          "searchable": false,
+          "description": "Carbon 组件代码条目（含变体、导入语句与属性目录）或 Carbon Charts 示例清单。",
+          "refSyntax": "carbon-93145a0b@carbon=react/<component_id> | carbon-93145a0b@carbon=web-components/<component_id> | carbon-93145a0b@carbon=chart/<framework>/<chart_type>[/<variant>]",
+          "examples": [
+            "carbon-93145a0b@carbon=react/button",
+            "carbon-93145a0b@carbon=web-components/button",
+            "carbon-93145a0b@carbon=chart/react/bar/examples-grouped"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "carbon-93145a0b",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "Carbon 文档检索结果页，包含查询词与相关文档条目；条目内嵌，不提供独立地址。",
+          "refSyntax": "carbon-93145a0b@document=<关键词或 URL 编码查询>",
+          "examples": [
+            "carbon-93145a0b@document=button",
+            "carbon-93145a0b@document=ai%20chat%20setup"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:carbon-93145a0b",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "button",
+            "modal accessibility",
+            "data table"
           ]
         }
       }
@@ -18228,6 +18385,97 @@
     ]
   },
   {
+    "adapterId": "lazynext-ai-slop-checker-53d1a015",
+    "platforms": [],
+    "domain": "web",
+    "repo": "lazynextai/Autonomous-AI-Company-OS",
+    "url": "https://slop-checker.lazynext.com/mcp",
+    "objects": [
+      "api",
+      "project",
+      "judge",
+      "rules",
+      "rewrite"
+    ],
+    "status": "passed",
+    "version": "0.1.0",
+    "name": "Lazynext AI Slop Checker",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9c0d423678fcb1df73ce124f80c4fbf97f5fcc377cf784b2c1df0943bb12f8bc",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "lazynext-ai-slop-checker-53d1a015",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "对调用者给出的纯文本或 HTML 运行 AI slop 检测后返回的确定性扫描报告；上游不保存状态，ref 自带输入内容。",
+          "refSyntax": "lazynext-ai-slop-checker-53d1a015@api=text?text=<urlencoded-text>[&profile=default|strict|lenient][&rewrite=true] 或 lazynext-ai-slop-checker-53d1a015@api=html?html=<urlencoded-html>[&profile=default|strict|lenient]",
+          "examples": [
+            "lazynext-ai-slop-checker-53d1a015@api=text?text=We%20should%20utilize%20this%20tool.",
+            "lazynext-ai-slop-checker-53d1a015@api=html?html=%3Ch1%3EHello%20world%3C%2Fh1%3E%3Cp%3EThis%20is%20a%20test.%3C%2Fp%3E"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lazynext-ai-slop-checker-53d1a015",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "对 ref 中内联提供的项目文本文件运行项目扫描后返回的汇总报告；上游托管 MCP 只接受内联 files，本地目录路径不在此暴露。",
+          "refSyntax": "lazynext-ai-slop-checker-53d1a015@project=scan?files=<urlencoded JSON array of {name,text}>[&topFiles=1..25][&profile=default|strict|lenient]",
+          "examples": [
+            "lazynext-ai-slop-checker-53d1a015@project=scan?files=%5B%7B%22name%22%3A%22README.md%22%2C%22text%22%3A%22We%20should%20utilize%20this%20tool.%22%7D%5D"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lazynext-ai-slop-checker-53d1a015",
+        "capability": {
+          "type": "judge",
+          "searchable": false,
+          "description": "对纯文本、HTML 或内联项目文件运行五问审查与工艺底线检查，返回带机器可判定 PASS | REVIEW | REFUSE 结论的确定性审查报告。",
+          "refSyntax": "lazynext-ai-slop-checker-53d1a015@judge=text?text=<urlencoded-text>[&mode=audit|critique|craft-floor|polish|harden|distill] 或 lazynext-ai-slop-checker-53d1a015@judge=html?html=<urlencoded-html>[&mode=...] 或 lazynext-ai-slop-checker-53d1a015@judge=files?files=<urlencoded JSON array>[&mode=...]",
+          "examples": [
+            "lazynext-ai-slop-checker-53d1a015@judge=text?text=We%20should%20utilize%20this%20tool.&mode=audit"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lazynext-ai-slop-checker-53d1a015",
+        "capability": {
+          "type": "rules",
+          "searchable": false,
+          "description": "上游 list_rules 返回的完整规则清单，包含引擎版本、规则数量、分类与逐条规则定义；只读静态对象，地址固定。",
+          "refSyntax": "lazynext-ai-slop-checker-53d1a015@rules=all",
+          "examples": [
+            "lazynext-ai-slop-checker-53d1a015@rules=all"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lazynext-ai-slop-checker-53d1a015",
+        "capability": {
+          "type": "rewrite",
+          "searchable": false,
+          "description": "对纯文本运行保守安全改写后返回的改写结果与变更列表；与扫描报告分离，便于 Agent 单独取用。",
+          "refSyntax": "lazynext-ai-slop-checker-53d1a015@rewrite=text?text=<urlencoded-text>",
+          "examples": [
+            "lazynext-ai-slop-checker-53d1a015@rewrite=text?text=We%20should%20utilize%20this%20tool."
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "lebanese-legislation-dc3e06ea",
     "platforms": [],
     "domain": "public",
@@ -20780,6 +21028,100 @@
     ]
   },
   {
+    "adapterId": "meetful-ai-video-meetings-per-speake-1f89d98b",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "FlicLabs/meetful-mcp",
+    "url": "https://meetful.com/mcp",
+    "objects": [
+      "transcript",
+      "note",
+      "task",
+      "collection"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Meetful 会议转录、笔记与任务",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "229b6d152fbcc25746c87c372d6489b6160ef172860d65c960dc65d5125821f1",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "MEETFUL_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "meetful-ai-video-meetings-per-speake-1f89d98b",
+        "capability": {
+          "type": "transcript",
+          "searchable": false,
+          "description": "一个 Meetful 会议的逐发言人转录，读取时调用 get_transcript。",
+          "refSyntax": "meetful-ai-video-meetings-per-speake-1f89d98b@transcript=<URL 编码的会议标识或会议链接>",
+          "examples": [
+            "meetful-ai-video-meetings-per-speake-1f89d98b@transcript=weekly-sync"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "meetful-ai-video-meetings-per-speake-1f89d98b",
+        "capability": {
+          "type": "note",
+          "searchable": false,
+          "description": "一个 Meetful 会议当前形成的笔记与摘要，读取时调用 get_notes。",
+          "refSyntax": "meetful-ai-video-meetings-per-speake-1f89d98b@note=<URL 编码的会议标识或会议链接>",
+          "examples": [
+            "meetful-ai-video-meetings-per-speake-1f89d98b@note=weekly-sync"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "meetful-ai-video-meetings-per-speake-1f89d98b",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "一个从会议交接给用户的 Meetful 任务，读取时调用 get_task。",
+          "refSyntax": "meetful-ai-video-meetings-per-speake-1f89d98b@task=<URL 编码的任务标识>",
+          "examples": [
+            "meetful-ai-video-meetings-per-speake-1f89d98b@task=task-id"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "meetful-ai-video-meetings-per-speake-1f89d98b",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "任务集合，读取 collection=tasks 时调用 my_tasks 并返回 task 引用记录。",
+          "refSyntax": "meetful-ai-video-meetings-per-speake-1f89d98b@collection=tasks",
+          "examples": [
+            "meetful-ai-video-meetings-per-speake-1f89d98b@collection=tasks"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:meetful",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "roadmap",
+            "budget review",
+            "customer interview"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "meirra-27afcc7e",
     "platforms": [],
     "domain": "web",
@@ -23320,6 +23662,73 @@
             "instagram sale post",
             "meditation app screenshot",
             "comic panel"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "orneryd-nornicdb-d76610ee",
+    "platforms": [
+      "neo4j",
+      "qdrant",
+      "openai"
+    ],
+    "domain": "data",
+    "repo": "orneryd/NornicDB",
+    "objects": [
+      "memory",
+      "schema"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "NornicDB 记忆与图模式适配器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "008bbf2d30a5e1ae021a4f0cfdb7a2ee97f91902c5fa596edee838fcb84cedcd",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "NORNICDB_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "orneryd-nornicdb-d76610ee",
+        "capability": {
+          "type": "memory",
+          "searchable": false,
+          "description": "NornicDB 中存储的一条记忆对象，通过记忆 ID 读取。",
+          "refSyntax": "orneryd-nornicdb-d76610ee@memory=<id>",
+          "examples": [
+            "orneryd-nornicdb-d76610ee@memory=ml-intro"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "orneryd-nornicdb-d76610ee",
+        "capability": {
+          "type": "schema",
+          "searchable": false,
+          "description": "当前 NornicDB 数据库的图模式信息，例如标签、关系类型、属性键、索引和约束。",
+          "refSyntax": "orneryd-nornicdb-d76610ee@schema=current",
+          "examples": [
+            "orneryd-nornicdb-d76610ee@schema=current"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:orneryd-nornicdb-d76610ee",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "machine learning neural networks",
+            "authentication JWT middleware",
+            "database architecture postgresql"
           ]
         }
       }
@@ -33273,6 +33682,55 @@
             "muse-image-2",
             "kling video",
             "lyria music"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "tomesphere-937f5740",
+    "platforms": [
+      "arxiv"
+    ],
+    "domain": "research",
+    "repo": "MonishSoundarRaj/tomesphere",
+    "url": "https://mcp.tomesphere.com/api/mcp",
+    "objects": [
+      "paper"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Tomesphere 学术论文",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "71702f81fa5405ce13d20a8f6db43b30d806c0ac8572a3ee092c265c2c7f6b02",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "tomesphere-937f5740",
+        "capability": {
+          "type": "paper",
+          "searchable": false,
+          "description": "一篇学术论文的题名、作者与出版信息以及摘要。",
+          "refSyntax": "tomesphere-937f5740@paper=<论文标识>",
+          "examples": [
+            "tomesphere-937f5740@paper=1706.03762"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:tomesphere-937f5740",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "attention is all you need",
+            "protein structure prediction with deep learning"
           ]
         }
       }

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "carbon-93145a0b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "fd2b14a6e961ade882632f6c3797b4c983bd3ff41bd01f83e87674afb6a182a9",
+    "index.mjs": "0acee6b8dffc458eead3aea33e2fa9c49b70144fd744512490b05dd29fa380ce",
+    "gateway.yaml": "d02bc1c52bc132f1a0a7fe3919c276165d3b82ae2daffa7c767601eda9cda300"
+  }
+}

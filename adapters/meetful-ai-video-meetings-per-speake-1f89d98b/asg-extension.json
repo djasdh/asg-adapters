@@ -1,0 +1,84 @@
+{
+  "id": "meetful-ai-video-meetings-per-speake-1f89d98b",
+  "name": "Meetful 会议转录、笔记与任务",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:meetful",
+      "name": "Meetful 会议转录检索",
+      "description": "按关键词或发言人检索已保存的 Meetful 会议与转录，返回可继续读取的转录候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "transcript",
+      "description": "一个 Meetful 会议的逐发言人转录，读取时调用 get_transcript。",
+      "ref_syntax": "meetful-ai-video-meetings-per-speake-1f89d98b@transcript=<URL 编码的会议标识或会议链接>",
+      "examples": [
+        "meetful-ai-video-meetings-per-speake-1f89d98b@transcript=weekly-sync"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "note",
+      "description": "一个 Meetful 会议当前形成的笔记与摘要，读取时调用 get_notes。",
+      "ref_syntax": "meetful-ai-video-meetings-per-speake-1f89d98b@note=<URL 编码的会议标识或会议链接>",
+      "examples": [
+        "meetful-ai-video-meetings-per-speake-1f89d98b@note=weekly-sync"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "task",
+      "description": "一个从会议交接给用户的 Meetful 任务，读取时调用 get_task。",
+      "ref_syntax": "meetful-ai-video-meetings-per-speake-1f89d98b@task=<URL 编码的任务标识>",
+      "examples": [
+        "meetful-ai-video-meetings-per-speake-1f89d98b@task=task-id"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "collection",
+      "description": "任务集合，读取 collection=tasks 时调用 my_tasks 并返回 task 引用记录。",
+      "ref_syntax": "meetful-ai-video-meetings-per-speake-1f89d98b@collection=tasks",
+      "examples": [
+        "meetful-ai-video-meetings-per-speake-1f89d98b@collection=tasks"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

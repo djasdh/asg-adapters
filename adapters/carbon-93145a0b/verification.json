@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "carbon-93145a0b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "carbon-93145a0b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "carbon-93145a0b@carbon=react/button",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "carbon-93145a0b@document=button",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:carbon-93145a0b"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:carbon-93145a0b",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "carbon-93145a0b",
+  "version": "0.1.0",
+  "packageSha256": "20668eba105e153f314066a024451776ba314c32b2c1fb564d857cd83e9eebaa",
+  "reason": "检查失败",
+  "elapsedMs": 1032
+}
