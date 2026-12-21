@@ -1,0 +1,18 @@
+{
+  "adapterId": "podcast-search-by-listen-notes-aef1c5b4",
+  "revision": "6184a88c2df28b531ed62030c6847db89ad3f94c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 42377,
+      "output": 6006,
+      "reasoning": 23384,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 194852
+}

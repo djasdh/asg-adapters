@@ -1,0 +1,18 @@
+{
+  "adapterId": "reportgem-global-research-b715e419",
+  "revision": "d50a0634293d5d558d2bbb45cc983cdefb300aee",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 18367,
+      "output": 5019,
+      "reasoning": 11550,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 78884
+}

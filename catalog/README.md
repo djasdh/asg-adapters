@@ -1,4 +1,4 @@
-# 已生成 404 个适配器
+# 已生成 411 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -203,6 +203,7 @@
 - [kineticad-cnc-parts-ef4a990d](../adapters/kineticad-cnc-parts-ef4a990d/) · commerce · failed · file
 - [kling-ai-china-267a0c59](../adapters/kling-ai-china-267a0c59/) · chinese · failed · user
 - [korea-filings-radar-verified-event-d-d9dbdccc](../adapters/korea-filings-radar-verified-event-d-d9dbdccc/) · entertainment · untested · filing、event、contract
+- [krelve-google-news-real-time-a7a0663c](../adapters/krelve-google-news-real-time-a7a0663c/) · news · untested · 
 - [kurokit-1e0250bd](../adapters/kurokit-1e0250bd/) · web · untested · event、collection、rss-feed、api
 - [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
@@ -227,6 +228,7 @@
 - [marklens-business-records-3367cc87](../adapters/marklens-business-records-3367cc87/) · commerce · failed · profile、price、answer
 - [matchmake-db43e87d](../adapters/matchmake-db43e87d/) · social · failed · profile
 - [mcp-0xmassi-webclaw-d950bc73](../adapters/mcp-0xmassi-webclaw-d950bc73/) · web · untested · document
+- [mcp-e02ddf8e](../adapters/mcp-e02ddf8e/) · chinese · failed · stock、etf
 - [meirra-27afcc7e](../adapters/meirra-27afcc7e/) · web · untested · account、job、jobs
 - [mending-sounds-ai-film-commercial-au-ba076787](../adapters/mending-sounds-ai-film-commercial-au-ba076787/) · multimedia · untested · movie、recipe、price
 - [merchgraph-421508d7](../adapters/merchgraph-421508d7/) · entertainment · untested · listing、price
@@ -244,6 +246,7 @@
 - [news-by-agents-114a4eaa](../adapters/news-by-agents-114a4eaa/) · news · failed · edition
 - [news-feed-count-82de92f2](../adapters/news-feed-count-82de92f2/) · news · passed · feed
 - [nextthing-gtd-ac6c265e](../adapters/nextthing-gtd-ac6c265e/) · productivity · untested · task、review
+- [noaa-recon-bd8dfa55](../adapters/noaa-recon-bd8dfa55/) · developer · untested · flight、observation、message、sfmr、fix
 - [notamet-db041211](../adapters/notamet-db041211/) · geo · untested · flight、route、climate
 - [nuntly-34baf9a2](../adapters/nuntly-34baf9a2/) · productivity · untested · email、api
 - [objectsgrid-2136f00a](../adapters/objectsgrid-2136f00a/) · commerce · untested · order、product、store
@@ -271,12 +274,14 @@
 - [paw-pulse-81996d52](../adapters/paw-pulse-81996d52/) · finance · failed · monitor
 - [pdf-generator-eeb9815d](../adapters/pdf-generator-eeb9815d/) · other · untested · api、template
 - [penny-records-real-estate-constructi-8ce3a72f](../adapters/penny-records-real-estate-constructi-8ce3a72f/) · geo · untested · place
+- [pinglane-b4ad72de](../adapters/pinglane-b4ad72de/) · commerce · untested · notification、reminder、store
 - [pixverse-v7-beatapi-681a30b6](../adapters/pixverse-v7-beatapi-681a30b6/) · multimedia · untested · model
 - [plain-freight-a16d639c](../adapters/plain-freight-a16d639c/) · chinese · partial · price、shipment
 - [plainprobe-data-via-apify-7a0c31e8](../adapters/plainprobe-data-via-apify-7a0c31e8/) · data · untested · company、pdf、transcript
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · untested · article、dataset、document
 - [pleosa-6899c471](../adapters/pleosa-6899c471/) · multimedia · untested · capability、account、collection
 - [pocketsflow-b3d3c292](../adapters/pocketsflow-b3d3c292/) · commerce · untested · order、product、collection
+- [podcast-search-by-listen-notes-aef1c5b4](../adapters/podcast-search-by-listen-notes-aef1c5b4/) · multimedia · untested · podcast、episode、transcript
 - [polylark-2b9b4a0e](../adapters/polylark-2b9b4a0e/) · multimedia · failed · catalog、balance
 - [pondlog-inaturalist-eba24cb5](../adapters/pondlog-inaturalist-eba24cb5/) · environment · untested · observation、species、place、observation_list
 - [pops4-filing-boards-1463402e](../adapters/pops4-filing-boards-1463402e/) · finance · failed · company
@@ -292,9 +297,11 @@
 - [rblvnt-agents-8d52bb7f](../adapters/rblvnt-agents-8d52bb7f/) · social · failed · reading、market、meter
 - [rdx-data-network-ae4e7364](../adapters/rdx-data-network-ae4e7364/) · data · untested · catalog、crypto
 - [reddit-buddy](../adapters/reddit-buddy/) · social · untested · post、comment
+- [regimeapi-quant-signals-89c9146c](../adapters/regimeapi-quant-signals-89c9146c/) · finance · passed · crypto、macro-data
 - [release-and-data-qa-687fb40a](../adapters/release-and-data-qa-687fb40a/) · data · untested · answer、review
 - [renderdeck-7467365d](../adapters/renderdeck-7467365d/) · social · untested · collection、theme
 - [renderforge-web-document-engine-f6fe494a](../adapters/renderforge-web-document-engine-f6fe494a/) · productivity · untested · document、contact、email、pdf
+- [reportgem-global-research-b715e419](../adapters/reportgem-global-research-b715e419/) · research · untested · filing、earnings
 - [resell-pro-c644c85a](../adapters/resell-pro-c644c85a/) · commerce · untested · listing、product、price
 - [restaurantdoctorai-d428ced9](../adapters/restaurantdoctorai-d428ced9/) · web · untested · recipe
 - [rixl-media-cloud-5a8524d6](../adapters/rixl-media-cloud-5a8524d6/) · multimedia · untested · video、image、feed、subtitle、audio、music-track

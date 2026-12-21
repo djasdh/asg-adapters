@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "podcast-search-by-listen-notes-aef1c5b4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "LISTENNOTES_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f3b789da988e1dac1c549f43dfc7d2687678fd7e58352eed0ae3211190990911",
+    "index.mjs": "a2d232f2f19c8f2e01b4b30300864ab5d1d1287cecc9c79540df4cad5099a1c3",
+    "gateway.yaml": "257f5412b2a0f265d80817e60ec94d93da4786ddcd48661d4390f04279bdf6dd"
+  }
+}

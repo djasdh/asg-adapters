@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "regimeapi-quant-signals-89c9146c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "regimeapi-quant-signals-89c9146c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "regimeapi-quant-signals-89c9146c@crypto=BTC-USD"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "regimeapi-quant-signals-89c9146c@macro-data=us"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:regimeapi-quant-signals-89c9146c"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:regimeapi-quant-signals-89c9146c"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "regimeapi-quant-signals-89c9146c@crypto=BTC-USD"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "regimeapi-quant-signals-89c9146c@crypto=ETH-USD"
+    }
+  ],
+  "adapterId": "regimeapi-quant-signals-89c9146c",
+  "version": "0.1.0",
+  "packageSha256": "b452cc910480b85c52cb8551a44b125600b5f64ddac607230577d5bd478afa83",
+  "elapsedMs": 1943
+}

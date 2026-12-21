@@ -1,0 +1,18 @@
+{
+  "adapterId": "regimeapi-quant-signals-89c9146c",
+  "revision": "2c8e5cd474e66b037db06de0bebd2fd08ffdb7e3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 42399,
+      "output": 3384,
+      "reasoning": 9607,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 76692
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mcp-e02ddf8e",
+  "name": "台股題材與高股息",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:mcp-e02ddf8e",
+      "name": "台股題材與高股息",
+      "description": "搜尋台股 AI 題材股與高股息 ETF，回傳可直接讀取的候選 ref"
+    }
+  ],
+  "objects": [
+    {
+      "type": "stock",
+      "description": "台股 AI 題材股個股資料",
+      "ref_syntax": "mcp-e02ddf8e@stock=<ticker>",
+      "examples": ["mcp-e02ddf8e@stock=2330"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "ticker": { "type": "string", "description": "股票代號" },
+          "code": { "type": "string", "description": "股票代號（上游可能使用的欄位名）" },
+          "name": { "type": "string", "description": "股票名稱" },
+          "themes": { "type": "array", "items": { "type": "string" }, "description": "所屬題材" },
+          "theme": { "type": "string", "description": "主要題材" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "etf",
+      "description": "高股息 ETF 與配息資料",
+      "ref_syntax": "mcp-e02ddf8e@etf=<code>",
+      "examples": ["mcp-e02ddf8e@etf=0056"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "code": { "type": "string", "description": "ETF 代碼" },
+          "ticker": { "type": "string", "description": "ETF 代碼（上游可能使用的欄位名）" },
+          "name": { "type": "string", "description": "ETF 名稱" },
+          "dividend": { "type": "object", "description": "配息資訊", "additionalProperties": true },
+          "dividends": { "type": "array", "items": { "type": "object", "additionalProperties": true }, "description": "歷次配息" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -11932,6 +11932,54 @@
     ]
   },
   {
+    "adapterId": "krelve-google-news-real-time-a7a0663c",
+    "platforms": [
+      "google",
+      "google-news",
+      "apify",
+      "github",
+      "bilibili",
+      "shopify",
+      "rss",
+      "amazon",
+      "youtube",
+      "sec-edgar",
+      "douyin",
+      "1688"
+    ],
+    "domain": "news",
+    "repo": "iKrelve/krelve-mcp-servers",
+    "url": "https://krelve--google-news-realtime-mcp.apify.actor/mcp",
+    "objects": [],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Krelve Google News 实时新闻",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f4e1a57857860f58cc39800fba2abbe4405f2b977890240ca88baf7ca454759b",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_AUTH"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:krelve-google-news-real-time-a7a0663c",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "NVIDIA AI",
+            "Google News technology",
+            "气候变化 最新消息"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "kurokit-1e0250bd",
     "platforms": [
       "rss"
@@ -13341,6 +13389,71 @@
     ]
   },
   {
+    "adapterId": "mcp-e02ddf8e",
+    "platforms": [
+      "claude",
+      "openai"
+    ],
+    "domain": "chinese",
+    "repo": "panda2143/taiwan-mcp-tools",
+    "url": "https://stock.penguindriver.com/mcp",
+    "objects": [
+      "stock",
+      "etf"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "台股題材與高股息",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a7bacf4d566e6eaeecfaf3fe0331e334dff7e53c1632fa0355c81644cbeab6b5",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "mcp-e02ddf8e",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "台股 AI 題材股個股資料",
+          "refSyntax": "mcp-e02ddf8e@stock=<ticker>",
+          "examples": [
+            "mcp-e02ddf8e@stock=2330"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "mcp-e02ddf8e",
+        "capability": {
+          "type": "etf",
+          "searchable": false,
+          "description": "高股息 ETF 與配息資料",
+          "refSyntax": "mcp-e02ddf8e@etf=<code>",
+          "examples": [
+            "mcp-e02ddf8e@etf=0056"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:mcp-e02ddf8e",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "台積電",
+            "高股息 ETF",
+            "AI 題材股"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "meirra-27afcc7e",
     "platforms": [],
     "domain": "web",
@@ -14349,6 +14462,116 @@
           "examples": [
             "call dentist",
             "prepare weekly review"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "noaa-recon-bd8dfa55",
+    "platforms": [
+      "noaa",
+      "github",
+      "currents",
+      "usgs"
+    ],
+    "domain": "developer",
+    "repo": "oceanmodeling/ocean-mcp",
+    "objects": [
+      "flight",
+      "observation",
+      "message",
+      "sfmr",
+      "fix"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "NOAA 飓风侦察数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0dfb5260c640b632073fb8a64d9f3b7d64c49cc41c29082d3b60c6a539bc06c2",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "noaa-recon-bd8dfa55",
+        "capability": {
+          "type": "flight",
+          "searchable": false,
+          "description": "一次飓风侦察飞行任务（mission/flight），包含任务标识、风暴、飞机与时间等元数据；links 指向该架次的 HDOB 观测、Vortex Data Message、SFMR 观测以及按需提供的 ATCF 定位集合",
+          "refSyntax": "noaa-recon-bd8dfa55@flight=<missionId>",
+          "examples": [
+            "noaa-recon-bd8dfa55@flight=20240926H1_AL092024_N42RF"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "noaa-recon-bd8dfa55",
+        "capability": {
+          "type": "observation",
+          "searchable": false,
+          "description": "某一架次侦察飞行的 HDOB（High Density Observation）飞行层观测页，记录内嵌在 data 中；links.flight 指向所属飞行任务",
+          "refSyntax": "noaa-recon-bd8dfa55@observation=<missionId>",
+          "examples": [
+            "noaa-recon-bd8dfa55@observation=20240926H1_AL092024_N42RF"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "noaa-recon-bd8dfa55",
+        "capability": {
+          "type": "message",
+          "searchable": false,
+          "description": "某一架次侦察飞行的 Vortex Data Message（VDM，涡旋数据报文）；links.flight 指向所属飞行任务",
+          "refSyntax": "noaa-recon-bd8dfa55@message=<missionId>",
+          "examples": [
+            "noaa-recon-bd8dfa55@message=20240926H1_AL092024_N42RF"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "noaa-recon-bd8dfa55",
+        "capability": {
+          "type": "sfmr",
+          "searchable": false,
+          "description": "某一架次侦察飞行的 SFMR（Steps Frequency Microwave Radiometer）海面风观测页；links.flight 指向所属飞行任务",
+          "refSyntax": "noaa-recon-bd8dfa55@sfmr=<missionId>",
+          "examples": [
+            "noaa-recon-bd8dfa55@sfmr=20240926H1_AL092024_N42RF"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "noaa-recon-bd8dfa55",
+        "capability": {
+          "type": "fix",
+          "searchable": false,
+          "description": "某一热带气旋风暴的 ATCF 定位（fixes）集合页，定位记录内嵌在 data 中，按风暴标识读取",
+          "refSyntax": "noaa-recon-bd8dfa55@fix=<stormId>",
+          "examples": [
+            "noaa-recon-bd8dfa55@fix=AL092024"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:noaa-recon-bd8dfa55",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "AL092024",
+            "Helene 2024 recon",
+            "N42RF"
           ]
         }
       }
@@ -15820,6 +16043,72 @@
     ]
   },
   {
+    "adapterId": "pinglane-b4ad72de",
+    "platforms": [
+      "shopify"
+    ],
+    "domain": "commerce",
+    "repo": "pinglane/skills",
+    "url": "https://mcp.pinglane.com/mcp",
+    "objects": [
+      "notification",
+      "reminder",
+      "store"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "PingLane 通知与提醒",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "da7f173ccec5ab4991e6e8552acbdc6370e8d1c1c3e491fb0cda0465c7814d31",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "PINGLANE_ACCESS_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "pinglane-b4ad72de",
+        "capability": {
+          "type": "notification",
+          "searchable": false,
+          "description": "PingLane 一次性推送通知，即营销活动（campaign），包含发送状态、受众、内容、计划时间和效果统计。",
+          "refSyntax": "pinglane-b4ad72de@notification=<campaign_id>",
+          "examples": [
+            "pinglane-b4ad72de@notification=12345"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "pinglane-b4ad72de",
+        "capability": {
+          "type": "reminder",
+          "searchable": false,
+          "description": "PingLane 日历提醒，可按一次或按日、周、月、年重复发送，包含日程、状态、消息内容和累计效果统计。",
+          "refSyntax": "pinglane-b4ad72de@reminder=<reminder_id>",
+          "examples": [
+            "pinglane-b4ad72de@reminder=67890"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "pinglane-b4ad72de",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "当前已授权连接的 Shopify 店铺，包含店名、店铺 URL、时区和默认货币等基础信息。",
+          "refSyntax": "pinglane-b4ad72de@store=current",
+          "examples": [
+            "pinglane-b4ad72de@store=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "pixverse-v7-beatapi-681a30b6",
     "platforms": [
       "github",
@@ -16197,6 +16486,86 @@
           "examples": [
             "pocketsflow-b3d3c292@collection=orders",
             "pocketsflow-b3d3c292@collection=products"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "podcast-search-by-listen-notes-aef1c5b4",
+    "platforms": [
+      "listennotes"
+    ],
+    "domain": "multimedia",
+    "repo": "PodcastAPI/skills",
+    "url": "https://mcp.listennotes.com/mcp/",
+    "objects": [
+      "podcast",
+      "episode",
+      "transcript"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Listen Notes 播客与单集检索",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d5ab95bc6fe60d7ec6746aa32ae53b0d49af0c538b3b4450c3d9659a7d36d193",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LISTENNOTES_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "podcast-search-by-listen-notes-aef1c5b4",
+        "capability": {
+          "type": "podcast",
+          "searchable": false,
+          "description": "Listen Notes 目录中的一档播客，按播客 ID 直接读取。",
+          "refSyntax": "podcast-search-by-listen-notes-aef1c5b4@podcast=<podcast_id>",
+          "examples": [
+            "podcast-search-by-listen-notes-aef1c5b4@podcast=4d3fe717742d485b8b920b7d4b2f5e36"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "podcast-search-by-listen-notes-aef1c5b4",
+        "capability": {
+          "type": "episode",
+          "searchable": false,
+          "description": "Listen Notes 目录中的一个播客单集，按单集 ID 直接读取。",
+          "refSyntax": "podcast-search-by-listen-notes-aef1c5b4@episode=<episode_id>",
+          "examples": [
+            "podcast-search-by-listen-notes-aef1c5b4@episode=dc09fd798802477b8dba0ca1e10134fa"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "podcast-search-by-listen-notes-aef1c5b4",
+        "capability": {
+          "type": "transcript",
+          "searchable": false,
+          "description": "某一 Listen Notes 单集的发布方提供文字稿；按单集 ID 冷启动读取，不要求先读单集。",
+          "refSyntax": "podcast-search-by-listen-notes-aef1c5b4@transcript=<episode_id>[&cursor=<cursor>]",
+          "examples": [
+            "podcast-search-by-listen-notes-aef1c5b4@transcript=dc09fd798802477b8dba0ca1e10134fa"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:podcast-search-by-listen-notes-aef1c5b4",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "startup bootstrapping interviews",
+            "Cloudflare podcast mentions",
+            "Patrick Collison interview"
           ]
         }
       }
@@ -17152,6 +17521,73 @@
     ]
   },
   {
+    "adapterId": "regimeapi-quant-signals-89c9146c",
+    "platforms": [
+      "fred",
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "garrenudy-ops/regimeapi",
+    "url": "https://regimeapi.com/mcp",
+    "objects": [
+      "crypto",
+      "macro-data"
+    ],
+    "status": "passed",
+    "version": "0.1.0",
+    "name": "RegimeAPI 宏观与加密体制",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b452cc910480b85c52cb8551a44b125600b5f64ddac607230577d5bd478afa83",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "regimeapi-quant-signals-89c9146c",
+        "capability": {
+          "type": "crypto",
+          "searchable": false,
+          "description": "BTC-USD 或 ETH-USD 的加密资产趋势状态、200 日均线、90 日回撤与 30 日已实现波动率。",
+          "refSyntax": "regimeapi-quant-signals-89c9146c@crypto=<pair>",
+          "examples": [
+            "regimeapi-quant-signals-89c9146c@crypto=BTC-USD",
+            "regimeapi-quant-signals-89c9146c@crypto=ETH-USD"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "regimeapi-quant-signals-89c9146c",
+        "capability": {
+          "type": "macro-data",
+          "searchable": false,
+          "description": "美国 FRED 宏观信号：10Y/2Y 收益率、10Y-2Y 利差、HY OAS 信用压力 z-score、VIX、联邦基金利率及宏观体制评分。",
+          "refSyntax": "regimeapi-quant-signals-89c9146c@macro-data=<scope>",
+          "examples": [
+            "regimeapi-quant-signals-89c9146c@macro-data=us"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:regimeapi-quant-signals-89c9146c",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "BTC-USD 趋势",
+            "ETH 波动率",
+            "美国宏观 VIX 信用利差"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "release-and-data-qa-687fb40a",
     "platforms": [
       "github"
@@ -17339,6 +17775,69 @@
           "refSyntax": "renderforge-web-document-engine-f6fe494a@pdf=<urlencoded_http_url>",
           "examples": [
             "renderforge-web-document-engine-f6fe494a@pdf=https%3A%2F%2Fexample.com%2F"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "reportgem-global-research-b715e419",
+    "platforms": [],
+    "domain": "research",
+    "repo": "littlemosquito123/reportgem-global-research",
+    "url": "https://www.reportgem.com/mcp",
+    "objects": [
+      "filing",
+      "earnings"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "ReportGem 全球研报",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0b90d43bcea770cc91be9e3f6ef1a1f34b16b1dcc0ba1abc9752b0557927dff1",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "REPORTGEM_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "reportgem-global-research-b715e419",
+        "capability": {
+          "type": "filing",
+          "searchable": false,
+          "description": "公司公告原文的分页摘录，来源类型为 SEC 文件或中国公司公告。",
+          "refSyntax": "reportgem-global-research-b715e419@filing=<source_type>/<urlencoded_source_id>",
+          "examples": [
+            "reportgem-global-research-b715e419@filing=sec/0000320193-24-000123"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "reportgem-global-research-b715e419",
+        "capability": {
+          "type": "earnings",
+          "searchable": false,
+          "description": "业绩会或会议纪要原文的分页摘录，来源类型为全球或中国会议记录。",
+          "refSyntax": "reportgem-global-research-b715e419@earnings=<source_type>/<urlencoded_source_id>",
+          "examples": [
+            "reportgem-global-research-b715e419@earnings=meeting/1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:reportgem-global-research-b715e419",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "NVIDIA 10-K risk factors",
+            "TSMC latest earnings call advanced node capacity"
           ]
         }
       }

@@ -1,0 +1,77 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "pinglane-b4ad72de"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:PINGLANE_ACCESS_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pinglane_get_campaign",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pinglane_get_reminder",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pinglane_get_store",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "pinglane-b4ad72de"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pinglane-b4ad72de@notification=12345",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pinglane-b4ad72de@reminder=67890",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pinglane-b4ad72de@store=current",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "pinglane-b4ad72de",
+  "version": "0.1.0",
+  "packageSha256": "da7f173ccec5ab4991e6e8552acbdc6370e8d1c1c3e491fb0cda0465c7814d31",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 603
+}

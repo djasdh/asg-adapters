@@ -1,0 +1,41 @@
+{
+  "id": "pinglane-b4ad72de",
+  "name": "PingLane 通知与提醒",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "notification",
+      "description": "PingLane 一次性推送通知，即营销活动（campaign），包含发送状态、受众、内容、计划时间和效果统计。",
+      "ref_syntax": "pinglane-b4ad72de@notification=<campaign_id>",
+      "examples": ["pinglane-b4ad72de@notification=12345"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "reminder",
+      "description": "PingLane 日历提醒，可按一次或按日、周、月、年重复发送，包含日程、状态、消息内容和累计效果统计。",
+      "ref_syntax": "pinglane-b4ad72de@reminder=<reminder_id>",
+      "examples": ["pinglane-b4ad72de@reminder=67890"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "store",
+      "description": "当前已授权连接的 Shopify 店铺，包含店名、店铺 URL、时区和默认货币等基础信息。",
+      "ref_syntax": "pinglane-b4ad72de@store=current",
+      "examples": ["pinglane-b4ad72de@store=current"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

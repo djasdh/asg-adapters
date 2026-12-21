@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "krelve-google-news-real-time-a7a0663c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTH",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:krelve_google_news_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:krelve-google-news-real-time-a7a0663c"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:krelve-google-news-real-time-a7a0663c",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "krelve-google-news-real-time-a7a0663c",
+  "version": "0.1.0",
+  "packageSha256": "f4e1a57857860f58cc39800fba2abbe4405f2b977890240ca88baf7ca454759b",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 853
+}

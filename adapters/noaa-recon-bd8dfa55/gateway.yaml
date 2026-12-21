@@ -1,0 +1,47 @@
+search:
+  sources:
+    noaa_recon_list_missions:
+      type: mcp
+      adapter_only: true
+      tool: recon_list_missions
+      transport: {type: stdio, command: uvx, args: ['recon-mcp@0.1.3']}
+      timeout_ms: 30000
+    noaa_recon_get_mission:
+      type: mcp
+      adapter_only: true
+      tool: recon_get_mission
+      transport: {type: stdio, command: uvx, args: ['recon-mcp@0.1.3']}
+      timeout_ms: 30000
+    noaa_recon_get_hdob:
+      type: mcp
+      adapter_only: true
+      tool: recon_get_hdob
+      transport: {type: stdio, command: uvx, args: ['recon-mcp@0.1.3']}
+      timeout_ms: 30000
+    noaa_recon_get_vdm:
+      type: mcp
+      adapter_only: true
+      tool: recon_get_vdm
+      transport: {type: stdio, command: uvx, args: ['recon-mcp@0.1.3']}
+      timeout_ms: 30000
+    noaa_recon_get_sfmr:
+      type: mcp
+      adapter_only: true
+      tool: recon_get_sfmr
+      transport: {type: stdio, command: uvx, args: ['recon-mcp@0.1.3']}
+      timeout_ms: 30000
+    noaa_recon_get_fixes:
+      type: mcp
+      adapter_only: true
+      tool: recon_get_fixes
+      transport: {type: stdio, command: uvx, args: ['recon-mcp@0.1.3']}
+      timeout_ms: 30000
+extensions:
+  noaa-recon-bd8dfa55:
+    mcp_sources:
+      - noaa_recon_list_missions
+      - noaa_recon_get_mission
+      - noaa_recon_get_hdob
+      - noaa_recon_get_vdm
+      - noaa_recon_get_sfmr
+      - noaa_recon_get_fixes

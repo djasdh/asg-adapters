@@ -1,0 +1,18 @@
+{
+  "adapterId": "pinglane-b4ad72de",
+  "revision": "d1dadec99736125a60e2d7003a04023dec694d5f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 30448,
+      "output": 3063,
+      "reasoning": 6408,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 51837
+}

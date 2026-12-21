@@ -1,0 +1,41 @@
+{
+  "id": "regimeapi-quant-signals-89c9146c",
+  "name": "RegimeAPI 宏观与加密体制",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:regimeapi-quant-signals-89c9146c",
+      "name": "RegimeAPI 宏观与加密体制",
+      "description": "检索 RegimeAPI 的 BTC/ETH 加密趋势与 FRED 美国宏观信号，返回可解析的对象引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "crypto",
+      "description": "BTC-USD 或 ETH-USD 的加密资产趋势状态、200 日均线、90 日回撤与 30 日已实现波动率。",
+      "ref_syntax": "regimeapi-quant-signals-89c9146c@crypto=<pair>",
+      "examples": [
+        "regimeapi-quant-signals-89c9146c@crypto=BTC-USD",
+        "regimeapi-quant-signals-89c9146c@crypto=ETH-USD"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "macro-data",
+      "description": "美国 FRED 宏观信号：10Y/2Y 收益率、10Y-2Y 利差、HY OAS 信用压力 z-score、VIX、联邦基金利率及宏观体制评分。",
+      "ref_syntax": "regimeapi-quant-signals-89c9146c@macro-data=<scope>",
+      "examples": [
+        "regimeapi-quant-signals-89c9146c@macro-data=us"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

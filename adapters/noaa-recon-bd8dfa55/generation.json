@@ -1,0 +1,18 @@
+{
+  "adapterId": "noaa-recon-bd8dfa55",
+  "revision": "b6023b4a7e7ecf9fbc93ada834d191278bd91634",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 52232,
+      "output": 6906,
+      "reasoning": 22419,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 132907
+}

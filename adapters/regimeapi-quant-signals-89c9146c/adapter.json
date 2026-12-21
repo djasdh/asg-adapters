@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "regimeapi-quant-signals-89c9146c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "3f7530130d9bf4acaa0dd52bedbda895d7d0112d1804808d6b0a06fa0abc5498",
+    "index.mjs": "b27cea839861e7e14ed94f41cd42cba36651b2977ff0b9be3c7e35d88757c8ae",
+    "gateway.yaml": "1bca74d7dc21038b477ebb26981297b89db454556f6bac49c114c8853cc90ebe"
+  }
+}
