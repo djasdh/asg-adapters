@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "world-weather-online-e70a6a9e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "world-weather-online-e70a6a9e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "world-weather-online-e70a6a9e@weather=London,UK",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "world-weather-online-e70a6a9e@historical=Paris,France;2025-07-01;2025-07-03",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "world-weather-online-e70a6a9e@marine=Cornwall,UK",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "world-weather-online-e70a6a9e@ski=Chamonix,France",
+      "code": "OBJECT_BAD_RESPONSE"
+    }
+  ],
+  "adapterId": "world-weather-online-e70a6a9e",
+  "reason": "检查失败",
+  "elapsedMs": 3188
+}

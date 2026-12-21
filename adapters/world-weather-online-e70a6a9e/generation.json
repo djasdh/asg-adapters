@@ -1,0 +1,18 @@
+{
+  "adapterId": "world-weather-online-e70a6a9e",
+  "revision": "60a2426c4daa71543fb45097b3555ce6726d209b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4413,
+      "output": 3343,
+      "reasoning": 10001,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 110993
+}

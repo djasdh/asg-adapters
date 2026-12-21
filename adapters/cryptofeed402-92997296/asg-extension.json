@@ -1,0 +1,31 @@
+{
+  "id": "cryptofeed402-92997296",
+  "name": "cryptofeed402 市场快照与简报样本",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "上一期加密市场简报的精简样本，来自上游免费的 get_sample_brief 工具。",
+      "ref_syntax": "cryptofeed402-92997296@news=sample",
+      "examples": ["cryptofeed402-92997296@news=sample"],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的 JSON 对象；若上游仅返回纯文本，则为 {\"text\": \"上游正文\"}。"
+      }
+    },
+    {
+      "type": "feed",
+      "description": "Hyperliquid 市场快照，包含极端资金费率以及 BTC、ETH、SOL 行情与 24 小时涨跌，来自上游免费的 get_teaser 工具。",
+      "ref_syntax": "cryptofeed402-92997296@feed=market",
+      "examples": ["cryptofeed402-92997296@feed=market"],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的 JSON 对象；若上游仅返回纯文本，则为 {\"text\": \"上游正文\"}。"
+      }
+    }
+  ]
+}

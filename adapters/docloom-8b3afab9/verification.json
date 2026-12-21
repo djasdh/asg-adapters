@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "docloom-8b3afab9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "docloom-8b3afab9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "docloom-8b3afab9@pdf=https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "docloom-8b3afab9@table=https://arxiv.org/pdf/1706.03762",
+      "code": "OBJECT_RESOLVE_FAILED"
+    }
+  ],
+  "adapterId": "docloom-8b3afab9",
+  "reason": "检查失败",
+  "elapsedMs": 1183
+}

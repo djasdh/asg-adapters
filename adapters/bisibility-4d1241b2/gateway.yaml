@@ -1,0 +1,31 @@
+search:
+  sources:
+    bisibility_list_projects:
+      type: mcp
+      adapter_only: true
+      tool: list_projects
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@bisibility/mcp@0.22.0"]
+        env:
+          BISIBILITY_API_KEY: "env:BISIBILITY_API_KEY"
+          BISIBILITY_MCP_READ_ONLY: "1"
+      timeout_ms: 30000
+    bisibility_get_project:
+      type: mcp
+      adapter_only: true
+      tool: get_project
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@bisibility/mcp@0.22.0"]
+        env:
+          BISIBILITY_API_KEY: "env:BISIBILITY_API_KEY"
+          BISIBILITY_MCP_READ_ONLY: "1"
+      timeout_ms: 30000
+extensions:
+  bisibility-4d1241b2:
+    mcp_sources:
+      - bisibility_list_projects
+      - bisibility_get_project

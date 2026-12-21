@@ -1,4 +1,4 @@
-# 已生成 309 个适配器
+# 已生成 315 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -153,6 +153,7 @@
 - [bullrun-global-stock-ucits-etf-resea-7e2b0b0d](../adapters/bullrun-global-stock-ucits-etf-resea-7e2b0b0d/) · research · failed · etf、stock
 - [aim-workout-journal-74cd4135](../adapters/aim-workout-journal-74cd4135/) · research · failed · workout、log
 - [dacrel-droit-fran-ais-ue-date-et-v-r-210433a6](../adapters/dacrel-droit-fran-ais-ue-date-et-v-r-210433a6/) · research · untested · citation、law
+- [bisibility-4d1241b2](../adapters/bisibility-4d1241b2/) · research · untested · project、project-list
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -187,6 +188,7 @@
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [web3text-feed-x402-web-to-markdown-r-350a760d](../adapters/web3text-feed-x402-web-to-markdown-r-350a760d/) · finance · failed · page、rss-feed、crypto、repository
 - [entityscout-secretary-of-state-busin-54f3d24f](../adapters/entityscout-secretary-of-state-busin-54f3d24f/) · finance · failed · company、filing
+- [sec-form-d-watch-new-funding-rounds-e6d9d3ee](../adapters/sec-form-d-watch-new-funding-rounds-e6d9d3ee/) · finance · untested · form
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -213,6 +215,7 @@
 - [amit-automations-for-apify-cac4863b](../adapters/amit-automations-for-apify-cac4863b/) · developer · untested · contact、dataset、subtitle
 - [frenchie-fbd36036](../adapters/frenchie-fbd36036/) · developer · untested · file、image、transcript
 - [io-github-invoicepdfs-6a889cc3](../adapters/io-github-invoicepdfs-6a889cc3/) · developer · untested · document
+- [docloom-8b3afab9](../adapters/docloom-8b3afab9/) · developer · failed · pdf、table
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -245,6 +248,7 @@
 - [vr-org-vr-ar-xr-reader-7bdae2d1](../adapters/vr-org-vr-ar-xr-reader-7bdae2d1/) · news · failed · news、event
 - [indonesian-news-153b2edf](../adapters/indonesian-news-153b2edf/) · news · untested · news、article
 - [championsport-ug-de11361d](../adapters/championsport-ug-de11361d/) · news · passed · news、table、collection
+- [cryptofeed402-92997296](../adapters/cryptofeed402-92997296/) · news · failed · news、feed
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -277,6 +281,7 @@
 - [ecomdrive-afede7a8](../adapters/ecomdrive-afede7a8/) · commerce · untested · store、order、inventory
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [e-commerce-store-leads-tech-enricher-a847a4a4](../adapters/e-commerce-store-leads-tech-enricher-a847a4a4/) · commerce · failed · store
+- [hamro-san-restaurant-retail-a2807706](../adapters/hamro-san-restaurant-retail-a2807706/) · commerce · failed · stock、store
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -309,3 +314,4 @@
 - [serpgrab-google-search-maps-and-jobs-3ad23d13](../adapters/serpgrab-google-search-maps-and-jobs-3ad23d13/) · geo · failed · web_search、maps_search
 - [local-seo-data-apple-maps-and-bing-p-3fb74a49](../adapters/local-seo-data-apple-maps-and-bing-p-3fb74a49/) · geo · untested · map、listing
 - [dailymeteo-45d5dee6](../adapters/dailymeteo-45d5dee6/) · geo · failed · climate、location、weather
+- [world-weather-online-e70a6a9e](../adapters/world-weather-online-e70a6a9e/) · geo · failed · weather、historical、marine、ski

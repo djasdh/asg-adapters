@@ -1,0 +1,15 @@
+search:
+  sources:
+    sec_form_d_watch_filings:
+      type: mcp
+      adapter_only: true
+      tool: jacob-droid--sec-form-d-watch
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=jacob-droid/sec-form-d-watch"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+extensions:
+  sec-form-d-watch-new-funding-rounds-e6d9d3ee:
+    mcp_sources: [sec_form_d_watch_filings]

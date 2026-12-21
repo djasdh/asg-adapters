@@ -1,0 +1,23 @@
+search:
+  sources:
+    cryptofeed402_get_teaser:
+      type: mcp
+      adapter_only: true
+      tool: get_teaser
+      transport:
+        type: http
+        url: https://cryptofeed402.site/mcp
+      timeout_ms: 30000
+    cryptofeed402_get_sample_brief:
+      type: mcp
+      adapter_only: true
+      tool: get_sample_brief
+      transport:
+        type: http
+        url: https://cryptofeed402.site/mcp
+      timeout_ms: 30000
+extensions:
+  cryptofeed402-92997296:
+    mcp_sources:
+      - cryptofeed402_get_teaser
+      - cryptofeed402_get_sample_brief

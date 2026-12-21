@@ -1,0 +1,18 @@
+{
+  "adapterId": "docloom-8b3afab9",
+  "revision": "0.1.1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 1975,
+      "output": 2292,
+      "reasoning": 10858,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 114109
+}

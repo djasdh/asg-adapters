@@ -1,0 +1,18 @@
+{
+  "adapterId": "hamro-san-restaurant-retail-a2807706",
+  "revision": "9e3168012103d82b84a83a344aa2989c6bac37a5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2678,
+      "output": 2414,
+      "reasoning": 5876,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 107626
+}

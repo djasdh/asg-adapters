@@ -2211,6 +2211,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "bisibility-4d1241b2",
+    "platforms": [],
+    "domain": "research",
+    "repo": "CorgiCorner/bisibility-mcp",
+    "url": "https://bisibility.com/api/mcp",
+    "objects": [
+      "project",
+      "project-list"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -2705,6 +2717,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "sec-form-d-watch-new-funding-rounds-e6d9d3ee",
+    "platforms": [
+      "sec-edgar",
+      "github",
+      "apify"
+    ],
+    "domain": "finance",
+    "repo": "jacob29-droid/public-data-watch-mcp",
+    "url": "https://mcp.apify.com?tools=jacob-droid/sec-form-d-watch",
+    "objects": [
+      "form"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3183,6 +3210,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "docloom-8b3afab9",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "veltraxlabs-gif/docloom-mcp",
+    "url": "https://docloom.veltraxlabs.workers.dev/mcp",
+    "objects": [
+      "pdf",
+      "table"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -3640,6 +3681,18 @@
     "status": "passed"
   },
   {
+    "adapterId": "cryptofeed402-92997296",
+    "platforms": [],
+    "domain": "news",
+    "repo": "stovepipes55-jpg/-cryptofeed402-mcp-",
+    "url": "https://cryptofeed402.site/mcp",
+    "objects": [
+      "news",
+      "feed"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -4085,6 +4138,18 @@
     "repo": "jvondev/store-leads-mcp",
     "url": "https://jvon--store-leads-enricher.apify.actor/mcp",
     "objects": [
+      "store"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "hamro-san-restaurant-retail-a2807706",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "sansolutionnepal/hamrosan-mcp",
+    "url": "https://api.hamrosan.com/mcp",
+    "objects": [
+      "stock",
       "store"
     ],
     "status": "failed"
@@ -4537,6 +4602,23 @@
       "climate",
       "location",
       "weather"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "world-weather-online-e70a6a9e",
+    "platforms": [
+      "weatherapi",
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "WorldWeatherOnline/wwo-mcp",
+    "url": "https://mcp.worldweatheronline.com/mcp",
+    "objects": [
+      "weather",
+      "historical",
+      "marine",
+      "ski"
     ],
     "status": "failed"
   }

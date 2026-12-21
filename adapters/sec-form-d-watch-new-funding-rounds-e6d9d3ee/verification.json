@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "sec-form-d-watch-new-funding-rounds-e6d9d3ee"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sec_form_d_watch_filings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "sec-form-d-watch-new-funding-rounds-e6d9d3ee"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "sec-form-d-watch-new-funding-rounds-e6d9d3ee@form=D",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "sec-form-d-watch-new-funding-rounds-e6d9d3ee",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 875
+}
