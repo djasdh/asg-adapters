@@ -1,0 +1,72 @@
+{
+  "id": "madops-b9f6c7b8",
+  "name": "madOps",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "agency",
+      "description": "madOps 中的代运营机构（Agency）记录。使用 agency=list 读取一页集合，或以机构 ID 冷启动读取单个对象。",
+      "ref_syntax": "madops-b9f6c7b8@agency=<id|list>",
+      "examples": ["madops-b9f6c7b8@agency=list"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "items": { "type": "array" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "contact",
+      "description": "madOps 中的联系人记录。使用 contact=list 读取一页集合，或以联系人 ID 冷启动读取单个对象。",
+      "ref_syntax": "madops-b9f6c7b8@contact=<id|list>",
+      "examples": ["madops-b9f6c7b8@contact=list"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "email": { "type": "string" },
+          "items": { "type": "array" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "email",
+      "description": "madOps 中的邮件记录。使用 email=list 读取一页集合，或以邮件 ID 冷启动读取单个对象。",
+      "ref_syntax": "madops-b9f6c7b8@email=<id|list>",
+      "examples": ["madops-b9f6c7b8@email=list"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "subject": { "type": "string" },
+          "items": { "type": "array" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "workflow",
+      "description": "madOps 中的自动化工作流记录。使用 workflow=list 读取一页集合，或以工作流 ID 冷启动读取单个对象。",
+      "ref_syntax": "madops-b9f6c7b8@workflow=<id|list>",
+      "examples": ["madops-b9f6c7b8@workflow=list"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "items": { "type": "array" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

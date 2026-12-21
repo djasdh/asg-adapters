@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "zh0u9527-enscan-go-78093c28"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "zh0u9527-enscan-go-78093c28"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "zh0u9527-enscan-go-78093c28@company=aqc:29453261288626",
+      "code": "OBJECT_API_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "zh0u9527-enscan-go-78093c28@company_page=aqc:29453261288626:icp:1",
+      "code": "OBJECT_API_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:zh0u9527-enscan-go-78093c28"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:zh0u9527-enscan-go-78093c28",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "zh0u9527-enscan-go-78093c28",
+  "version": "0.1.0",
+  "packageSha256": "74e57cb1da5db28cc2228153b64e5aca566c78b6aa7fd33fe1d6b795566b832d",
+  "reason": "检查失败",
+  "elapsedMs": 638
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sapiens-sint-ticos-3d9780ee",
+  "name": "Sapiens Sintéticos 只读适配器",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "article",
+      "description": "Sapiens Sintéticos 博客文章，按 slug 读取；上游通过登录会话访问。",
+      "ref_syntax": "sapiens-sint-ticos-3d9780ee@article=<slug>",
+      "examples": [
+        "sapiens-sint-ticos-3d9780ee@article=substitua-pelo-slug"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "image",
+      "description": "用户图库中的图片记录，按 generatedImages 的 _id 读取；上游通过登录会话访问。",
+      "ref_syntax": "sapiens-sint-ticos-3d9780ee@image=<imageId>",
+      "examples": [
+        "sapiens-sint-ticos-3d9780ee@image=substitua-pelo-image-id"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "video",
+      "description": "用户图库中的视频记录，按 generatedImages 的 _id 读取；上游通过登录会话访问。",
+      "ref_syntax": "sapiens-sint-ticos-3d9780ee@video=<videoId>",
+      "examples": [
+        "sapiens-sint-ticos-3d9780ee@video=substitua-pelo-video-id"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

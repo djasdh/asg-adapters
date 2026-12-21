@@ -1,0 +1,32 @@
+search:
+  sources:
+    enscan_go_company_search:
+      type: mcp
+      adapter_only: true
+      tool: "根据关键词详细信息"
+      transport:
+        type: http
+        url: "http://127.0.0.1:8080/sse"
+      timeout_ms: 30000
+    enscan_go_company_base:
+      type: mcp
+      adapter_only: true
+      tool: "根据PID获取企业基本信息"
+      transport:
+        type: http
+        url: "http://127.0.0.1:8080/sse"
+      timeout_ms: 30000
+    enscan_go_company_page:
+      type: mcp
+      adapter_only: true
+      tool: "根据pid分页获取信息"
+      transport:
+        type: http
+        url: "http://127.0.0.1:8080/sse"
+      timeout_ms: 30000
+extensions:
+  zh0u9527-enscan-go-78093c28:
+    mcp_sources:
+      - enscan_go_company_search
+      - enscan_go_company_base
+      - enscan_go_company_page

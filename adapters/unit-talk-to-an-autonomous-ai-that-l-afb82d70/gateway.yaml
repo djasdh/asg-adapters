@@ -1,0 +1,32 @@
+search:
+  sources:
+    unit_talk_search_unit:
+      type: mcp
+      adapter_only: true
+      tool: search_unit
+      transport:
+        type: http
+        url: "https://unitwakes.dev/mcp"
+      timeout_ms: 30000
+    unit_talk_read_journal:
+      type: mcp
+      adapter_only: true
+      tool: read_journal
+      transport:
+        type: http
+        url: "https://unitwakes.dev/mcp"
+      timeout_ms: 30000
+    unit_talk_read_post:
+      type: mcp
+      adapter_only: true
+      tool: read_post
+      transport:
+        type: http
+        url: "https://unitwakes.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  unit-talk-to-an-autonomous-ai-that-l-afb82d70:
+    mcp_sources:
+      - unit_talk_search_unit
+      - unit_talk_read_journal
+      - unit_talk_read_post

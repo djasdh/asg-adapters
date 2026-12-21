@@ -1,0 +1,85 @@
+search:
+  sources:
+    madops_accounts_get:
+      type: mcp
+      adapter_only: true
+      tool: accounts.get
+      transport:
+        type: http
+        url: "https://mcp.madops.ai"
+        headers:
+          Authorization: "env:MADOPS_AUTHORIZATION"
+      timeout_ms: 30000
+    madops_accounts_list:
+      type: mcp
+      adapter_only: true
+      tool: accounts.list
+      transport:
+        type: http
+        url: "https://mcp.madops.ai"
+        headers:
+          Authorization: "env:MADOPS_AUTHORIZATION"
+      timeout_ms: 30000
+    madops_contacts_get:
+      type: mcp
+      adapter_only: true
+      tool: contacts.get
+      transport:
+        type: http
+        url: "https://mcp.madops.ai"
+        headers:
+          Authorization: "env:MADOPS_AUTHORIZATION"
+      timeout_ms: 30000
+    madops_contacts_list:
+      type: mcp
+      adapter_only: true
+      tool: contacts.list
+      transport:
+        type: http
+        url: "https://mcp.madops.ai"
+        headers:
+          Authorization: "env:MADOPS_AUTHORIZATION"
+      timeout_ms: 30000
+    madops_email_log_get:
+      type: mcp
+      adapter_only: true
+      tool: email.log.get
+      transport:
+        type: http
+        url: "https://mcp.madops.ai"
+        headers:
+          Authorization: "env:MADOPS_AUTHORIZATION"
+      timeout_ms: 30000
+    madops_email_log_list:
+      type: mcp
+      adapter_only: true
+      tool: email.log.list
+      transport:
+        type: http
+        url: "https://mcp.madops.ai"
+        headers:
+          Authorization: "env:MADOPS_AUTHORIZATION"
+      timeout_ms: 30000
+    madops_workflows_get:
+      type: mcp
+      adapter_only: true
+      tool: workflows.get
+      transport:
+        type: http
+        url: "https://mcp.madops.ai"
+        headers:
+          Authorization: "env:MADOPS_AUTHORIZATION"
+      timeout_ms: 30000
+    madops_workflows_list:
+      type: mcp
+      adapter_only: true
+      tool: workflows.list
+      transport:
+        type: http
+        url: "https://mcp.madops.ai"
+        headers:
+          Authorization: "env:MADOPS_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  madops-b9f6c7b8:
+    mcp_sources: [madops_accounts_get, madops_accounts_list, madops_contacts_get, madops_contacts_list, madops_email_log_get, madops_email_log_list, madops_workflows_get, madops_workflows_list]

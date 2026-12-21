@@ -1,0 +1,16 @@
+search:
+  sources:
+    zernio_call_operation:
+      type: mcp
+      adapter_only: true
+      tool: call_operation
+      transport:
+        type: http
+        url: "https://mcp.zernio.com/v2/mcp"
+        headers:
+          Authorization: "env:ZERNIO_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  zernio-3aabde01:
+    mcp_sources:
+      - zernio_call_operation

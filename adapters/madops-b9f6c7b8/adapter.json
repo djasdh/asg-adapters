@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "madops-b9f6c7b8",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MADOPS_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "86ed42a576dbd857173d2eed2fff1b44cd3d25097407df6506aec312c9731f48",
+    "index.mjs": "0cd6d92947aa4323027bf71df31950e98711d22cc3dc2b7526de52152d68abfc",
+    "gateway.yaml": "f8c8a27d3ae05ad87fed81013eefd7866a60e46e95cfc423fd67a9b42e2875e5"
+  }
+}

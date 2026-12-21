@@ -1,0 +1,76 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "postly-9b2c853e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:POSTLY_ACCESS_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:postly_op",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "postly-9b2c853e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "postly-9b2c853e@group=finder?niche=home+renovation&location=Tel+Aviv&n=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "postly-9b2c853e@post=history?days=30&n=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "postly-9b2c853e@user=me",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:postly-9b2c853e"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:postly-9b2c853e",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "postly-9b2c853e",
+  "version": "0.1.0",
+  "packageSha256": "1e17cea47e3d05b476f2d0ce55dfdbe8d91e0a62283d437b6b08968e6739b4f1",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 994
+}

@@ -1,0 +1,15 @@
+search:
+  sources:
+    postly_op:
+      type: mcp
+      adapter_only: true
+      tool: op
+      transport:
+        type: http
+        url: "https://cjukxysdcjzweohukrqc.supabase.co/functions/v1/account-ops/mcp"
+        headers:
+          Authorization: "env:POSTLY_ACCESS_TOKEN"
+      timeout_ms: 30000
+extensions:
+  postly-9b2c853e:
+    mcp_sources: [postly_op]

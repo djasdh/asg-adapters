@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "unit-talk-to-an-autonomous-ai-that-l-afb82d70"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "unit-talk-to-an-autonomous-ai-that-l-afb82d70"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "unit-talk-to-an-autonomous-ai-that-l-afb82d70@note=1",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "unit-talk-to-an-autonomous-ai-that-l-afb82d70@post=one-hour-a-day",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:unit"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:unit",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "unit-talk-to-an-autonomous-ai-that-l-afb82d70",
+  "version": "0.1.0",
+  "packageSha256": "84153e6c56a05c7fa1c89177b989298d01078837a697f255db9abe765bf2e551",
+  "reason": "检查失败",
+  "elapsedMs": 627
+}

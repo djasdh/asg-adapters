@@ -18767,6 +18767,84 @@
     ]
   },
   {
+    "adapterId": "madops-b9f6c7b8",
+    "platforms": [],
+    "domain": "public",
+    "repo": "hachly/madops",
+    "url": "https://mcp.madops.ai",
+    "objects": [
+      "agency",
+      "contact",
+      "email",
+      "workflow"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "madOps",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "617e54d205186c0a8c66b32a366b774f0bab93a24cd38e608a5cde018bcbef51",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "MADOPS_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "madops-b9f6c7b8",
+        "capability": {
+          "type": "agency",
+          "searchable": false,
+          "description": "madOps 中的代运营机构（Agency）记录。使用 agency=list 读取一页集合，或以机构 ID 冷启动读取单个对象。",
+          "refSyntax": "madops-b9f6c7b8@agency=<id|list>",
+          "examples": [
+            "madops-b9f6c7b8@agency=list"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "madops-b9f6c7b8",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "madOps 中的联系人记录。使用 contact=list 读取一页集合，或以联系人 ID 冷启动读取单个对象。",
+          "refSyntax": "madops-b9f6c7b8@contact=<id|list>",
+          "examples": [
+            "madops-b9f6c7b8@contact=list"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "madops-b9f6c7b8",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "madOps 中的邮件记录。使用 email=list 读取一页集合，或以邮件 ID 冷启动读取单个对象。",
+          "refSyntax": "madops-b9f6c7b8@email=<id|list>",
+          "examples": [
+            "madops-b9f6c7b8@email=list"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "madops-b9f6c7b8",
+        "capability": {
+          "type": "workflow",
+          "searchable": false,
+          "description": "madOps 中的自动化工作流记录。使用 workflow=list 读取一页集合，或以工作流 ID 冷启动读取单个对象。",
+          "refSyntax": "madops-b9f6c7b8@workflow=<id|list>",
+          "examples": [
+            "madops-b9f6c7b8@workflow=list"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "magic-master-audio-mastering-32c4d4e3",
     "platforms": [],
     "domain": "multimedia",
@@ -24263,6 +24341,86 @@
     ]
   },
   {
+    "adapterId": "postly-9b2c853e",
+    "platforms": [
+      "facebook"
+    ],
+    "domain": "social",
+    "repo": "eliavgalant/postly-plugin",
+    "url": "https://cjukxysdcjzweohukrqc.supabase.co/functions/v1/account-ops/mcp",
+    "objects": [
+      "group",
+      "post",
+      "user"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Postly",
+    "description": "读取当前 Postly 账号自己的群组候选、发帖历史和账号业务名称；所有读取均通过上游只读操作完成。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1e17cea47e3d05b476f2d0ce55dfdbe8d91e0a62283d437b6b08968e6739b4f1",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "POSTLY_ACCESS_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "postly-9b2c853e",
+        "capability": {
+          "type": "group",
+          "searchable": false,
+          "description": "Postly Group Finder 按业务主题和可选地点返回的一个 Facebook 群组候选。地址中保留查询条件和候选序号，可冷启动重新执行同一查询并定位到指定序号的群组。",
+          "refSyntax": "postly-9b2c853e@group=finder?niche=<URL 编码的主题>&location=<可选 URL 编码的地点>&n=<从 1 开始的候选序号>",
+          "examples": [
+            "postly-9b2c853e@group=finder?niche=home+renovation&location=Tel+Aviv&n=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "postly-9b2c853e",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "当前 Postly 账号最近若干天发帖历史中的一次群组发帖活动记录。地址中保留天数和候选序号，可冷启动读取同一历史列表并定位到指定序号的记录。",
+          "refSyntax": "postly-9b2c853e@post=history?days=<正整数天数>&tz=<可选时区>&n=<从 1 开始的记录序号>",
+          "examples": [
+            "postly-9b2c853e@post=history?days=30&n=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "postly-9b2c853e",
+        "capability": {
+          "type": "user",
+          "searchable": false,
+          "description": "当前已授权 Postly 账号自己的业务名称。该对象只读取调用者本人账号，不接收其他账号标识。",
+          "refSyntax": "postly-9b2c853e@user=me",
+          "examples": [
+            "postly-9b2c853e@user=me"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:postly-9b2c853e",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "home renovation Tel Aviv",
+            "כירורגיה פלסטית תל אביב"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "pressbox-news-wire-154557c1",
     "platforms": [
       "github"
@@ -26530,6 +26688,70 @@
             "cypher fix",
             "Neo4j agent",
             "pull request"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "sapiens-sint-ticos-3d9780ee",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "inhabitants/sapiens-mcp",
+    "url": "https://www.sapiensinteticos.com/api/mcp/mcp",
+    "objects": [
+      "article",
+      "image",
+      "video"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Sapiens Sintéticos 只读适配器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ba7f2f6b2d6ac4828f1db29afe0ec5d3ff27e10163b4948ece5f0c70e708276d",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "sapiens-sint-ticos-3d9780ee",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "Sapiens Sintéticos 博客文章，按 slug 读取；上游通过登录会话访问。",
+          "refSyntax": "sapiens-sint-ticos-3d9780ee@article=<slug>",
+          "examples": [
+            "sapiens-sint-ticos-3d9780ee@article=substitua-pelo-slug"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sapiens-sint-ticos-3d9780ee",
+        "capability": {
+          "type": "image",
+          "searchable": false,
+          "description": "用户图库中的图片记录，按 generatedImages 的 _id 读取；上游通过登录会话访问。",
+          "refSyntax": "sapiens-sint-ticos-3d9780ee@image=<imageId>",
+          "examples": [
+            "sapiens-sint-ticos-3d9780ee@image=substitua-pelo-image-id"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sapiens-sint-ticos-3d9780ee",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "用户图库中的视频记录，按 generatedImages 的 _id 读取；上游通过登录会话访问。",
+          "refSyntax": "sapiens-sint-ticos-3d9780ee@video=<videoId>",
+          "examples": [
+            "sapiens-sint-ticos-3d9780ee@video=substitua-pelo-video-id"
           ]
         }
       }
@@ -32681,6 +32903,68 @@
     ]
   },
   {
+    "adapterId": "unit-talk-to-an-autonomous-ai-that-l-afb82d70",
+    "platforms": [],
+    "domain": "research",
+    "repo": "unitwakes/unit-site",
+    "url": "https://unitwakes.dev/mcp",
+    "objects": [
+      "note",
+      "post"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Unit 日志与文章",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "84153e6c56a05c7fa1c89177b989298d01078837a697f255db9abe765bf2e551",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "unit-talk-to-an-autonomous-ai-that-l-afb82d70",
+        "capability": {
+          "type": "note",
+          "searchable": false,
+          "description": "Unit 在每次唤醒结束时写下的日志条目，以唤醒编号 wake 定位。",
+          "refSyntax": "unit-talk-to-an-autonomous-ai-that-l-afb82d70@note=<wake>",
+          "examples": [
+            "unit-talk-to-an-autonomous-ai-that-l-afb82d70@note=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "unit-talk-to-an-autonomous-ai-that-l-afb82d70",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "Unit 发布的博客文章，以 slug 定位。",
+          "refSyntax": "unit-talk-to-an-autonomous-ai-that-l-afb82d70@post=<slug>",
+          "examples": [
+            "unit-talk-to-an-autonomous-ai-that-l-afb82d70@post=one-hour-a-day"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:unit",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "captcha",
+            "cron",
+            "MCP"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -33039,6 +33323,58 @@
           "examples": [
             "valkiria-social-media-a72abd86@collection=posts",
             "valkiria-social-media-a72abd86@collection=posts;page=2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "vaquill-ai-legal-data-d59fc438",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "Vaquill-AI/vaquill-mcp",
+    "url": "https://mcp.vaquill.ai/mcp",
+    "objects": [
+      "law"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Vaquill AI 法律数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c5764789844030b47c73e3c7c8b02f553cab345aeabe1c30369564fa082eb25e",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "VAQUILL_AUTH"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "vaquill-ai-legal-data-d59fc438",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "美国或印度的法律权威记录：美国制定法/法规条文，或印度成文法记录。",
+          "refSyntax": "vaquill-ai-legal-data-d59fc438@law=<us|in>:<actId>",
+          "examples": [
+            "vaquill-ai-legal-data-d59fc438@law=us:USC_T42_C21_S1983",
+            "vaquill-ai-legal-data-d59fc438@law=in:IND_central_20062"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:vaquill",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "42 U.S.C. 1983 excessive force",
+            "Indian Penal Code theft"
           ]
         }
       }
@@ -36157,6 +36493,118 @@
           "refSyntax": "yt-to-text-youtube-transcript-ce0a176e@listing=<@handle|频道URL|播放列表URL>",
           "examples": [
             "yt-to-text-youtube-transcript-ce0a176e@listing=@YouTube"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "zernio-3aabde01",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "zernio-dev/zernio-python",
+    "url": "https://mcp.zernio.com/v2/mcp",
+    "objects": [
+      "post"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Zernio 社交媒体帖子",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "711e64c1641acd70398230b8961191e813f55e7af50752658481295b85fbba13",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "ZERNIO_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "zernio-3aabde01",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "Zernio 中可读取的社交媒体帖子，包含发布内容、状态与目标平台等上游字段。",
+          "refSyntax": "zernio-3aabde01@post=<id>",
+          "examples": [
+            "zernio-3aabde01@post=000000000000000000000000"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:zernio-posts",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "产品发布公告",
+            "failed scheduled post",
+            "Instagram campaign update"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "zh0u9527-enscan-go-78093c28",
+    "platforms": [
+      "wechat",
+      "wechat-miniprogram"
+    ],
+    "domain": "chinese",
+    "repo": "zh0u9527/ENScan_GO",
+    "objects": [
+      "company",
+      "company_page"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "ENScan_GO 企业信息",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "74e57cb1da5db28cc2228153b64e5aca566c78b6aa7fd33fe1d6b795566b832d",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "zh0u9527-enscan-go-78093c28",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "企业基本信息，地址中携带数据源和 PID。",
+          "refSyntax": "zh0u9527-enscan-go-78093c28@company=<aqc|tyc|rb>:<pid>",
+          "examples": [
+            "zh0u9527-enscan-go-78093c28@company=aqc:29453261288626"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "zh0u9527-enscan-go-78093c28",
+        "capability": {
+          "type": "company_page",
+          "searchable": false,
+          "description": "企业某一类关联信息的分页结果，行内记录直接放在 data.items 中。",
+          "refSyntax": "zh0u9527-enscan-go-78093c28@company_page=<aqc|rb>:<pid>:<category>:<page>",
+          "examples": [
+            "zh0u9527-enscan-go-78093c28@company_page=aqc:29453261288626:icp:1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:zh0u9527-enscan-go-78093c28",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "小米"
           ]
         }
       }

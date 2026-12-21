@@ -1,0 +1,64 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "zernio-3aabde01"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:ZERNIO_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:zernio_call_operation",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "zernio-3aabde01"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "zernio-3aabde01@post=000000000000000000000000",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:zernio-posts"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:zernio-posts",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "zernio-3aabde01",
+  "version": "0.1.0",
+  "packageSha256": "711e64c1641acd70398230b8961191e813f55e7af50752658481295b85fbba13",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 746
+}

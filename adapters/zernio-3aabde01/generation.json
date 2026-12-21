@@ -1,0 +1,18 @@
+{
+  "adapterId": "zernio-3aabde01",
+  "revision": "2781b9077c7addee26740c686b4a9a9b1b8e1e37",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 47579,
+      "output": 3985,
+      "reasoning": 14499,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 90855
+}

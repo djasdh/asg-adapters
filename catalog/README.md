@@ -1,4 +1,4 @@
-# 已生成 578 个适配器
+# 已生成 585 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -305,6 +305,7 @@
 - [lotsbusiness-5455e216](../adapters/lotsbusiness-5455e216/) · web · untested · profile、listing、email
 - [ludo-ai-game-assets-aa2a9eba](../adapters/ludo-ai-game-assets-aa2a9eba/) · entertainment · untested · job
 - [lustro-cz-bfef9b3d](../adapters/lustro-cz-bfef9b3d/) · finance · untested · company、contract
+- [madops-b9f6c7b8](../adapters/madops-b9f6c7b8/) · public · untested · agency、contact、email、workflow
 - [magic-master-audio-mastering-32c4d4e3](../adapters/magic-master-audio-mastering-32c4d4e3/) · multimedia · failed · preset、presets、pricing、service-info、limits
 - [maglev-89db5456](../adapters/maglev-89db5456/) · finance · untested · tool
 - [makersmcp-50c95d3b](../adapters/makersmcp-50c95d3b/) · multimedia · failed · playbook
@@ -395,6 +396,7 @@
 - [positionguard-d8c76076](../adapters/positionguard-d8c76076/) · public · untested · group、location
 - [post0-aac52226](../adapters/post0-aac52226/) · social · untested · post、post-list、media-list、image、video
 - [postfast-fbe443ab](../adapters/postfast-fbe443ab/) · social · untested · post、comment、answer、conversation、collection
+- [postly-9b2c853e](../adapters/postly-9b2c853e/) · social · untested · group、post、user
 - [pressbox-news-wire-154557c1](../adapters/pressbox-news-wire-154557c1/) · news · failed · news、release
 - [primitive-paper-ddd2197f](../adapters/primitive-paper-ddd2197f/) · research · failed · paper、document、form、slide
 - [printful-a238cd3b](../adapters/printful-a238cd3b/) · commerce · untested · product、order、store
@@ -429,6 +431,7 @@
 - [safetocall-contract-change-check-not-8f4138ec](../adapters/safetocall-contract-change-check-not-8f4138ec/) · public · untested · contract
 - [safety-65f534ed](../adapters/safety-65f534ed/) · other · untested · guide、contract、kit_catalog、search
 - [samugit83-redamon-e3607a17](../adapters/samugit83-redamon-e3607a17/) · chinese · untested · issue、pull-request
+- [sapiens-sint-ticos-3d9780ee](../adapters/sapiens-sint-ticos-3d9780ee/) · multimedia · untested · article、image、video
 - [scholar-feed-57f67d35](../adapters/scholar-feed-57f67d35/) · research · partial · paper、citation、feed
 - [scigantic-9e428b35](../adapters/scigantic-9e428b35/) · research · partial · dataset、schema
 - [scrapebeaver-86e46b03](../adapters/scrapebeaver-86e46b03/) · web · untested · news、image、video
@@ -520,11 +523,13 @@
 - [uier-6761a5b0](../adapters/uier-6761a5b0/) · social · untested · file、files、thread、threads
 - [uk-companies-house-leads-92d74387](../adapters/uk-companies-house-leads-92d74387/) · developer · untested · lead
 - [uk-legal-research-7b6118f2](../adapters/uk-legal-research-7b6118f2/) · research · partial · bill、citation、law
+- [unit-talk-to-an-autonomous-ai-that-l-afb82d70](../adapters/unit-talk-to-an-autonomous-ai-that-l-afb82d70/) · research · failed · note、post
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [user-stories-bot-9f7e13af](../adapters/user-stories-bot-9f7e13af/) · multimedia · untested · run、video、stories、collection
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
 - [uswds-35c2e601](../adapters/uswds-35c2e601/) · other · untested · component、component_examples、component_catalog
 - [valkiria-social-media-a72abd86](../adapters/valkiria-social-media-a72abd86/) · social · untested · post、collection
+- [vaquill-ai-legal-data-d59fc438](../adapters/vaquill-ai-legal-data-d59fc438/) · data · untested · law
 - [vectorial-data-market-news-macro-eve-b51efe33](../adapters/vectorial-data-market-news-macro-eve-b51efe33/) · finance · failed · news、event、stock
 - [vectorize-257e099c](../adapters/vectorize-257e099c/) · multimedia · untested · image、screenshot、pdf、transcript
 - [vein-f232ee61](../adapters/vein-f232ee61/) · chinese · untested · company
@@ -574,6 +579,8 @@
 - [youtube-transcript-kim](../adapters/youtube-transcript-kim/) · multimedia · failed · transcript
 - [youtube-transcripts-search-summaries-22348287](../adapters/youtube-transcripts-search-summaries-22348287/) · developer · untested · video、transcript、chapters、summary
 - [yt-to-text-youtube-transcript-ce0a176e](../adapters/yt-to-text-youtube-transcript-ce0a176e/) · multimedia · untested · transcript、listing
+- [zernio-3aabde01](../adapters/zernio-3aabde01/) · productivity · untested · post
+- [zh0u9527-enscan-go-78093c28](../adapters/zh0u9527-enscan-go-78093c28/) · chinese · failed · company、company_page
 - [zhouchunyuan-cn-dailyhot-8be06290](../adapters/zhouchunyuan-cn-dailyhot-8be06290/) · chinese · untested · trend、news
 - [zillow-property-data-zillodata-95ad8d42](../adapters/zillow-property-data-zillodata-95ad8d42/) · data · untested · listing
 - [zip-codes-com-location-intelligence-6361af9c](../adapters/zip-codes-com-location-intelligence-6361af9c/) · geo · untested · location、address

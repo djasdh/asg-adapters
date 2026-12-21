@@ -1,0 +1,18 @@
+{
+  "adapterId": "zh0u9527-enscan-go-78093c28",
+  "revision": "e18ba2a94eba1266f9cf81d7cd9de087604608ac",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 58790,
+      "output": 5592,
+      "reasoning": 17296,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 147812
+}
