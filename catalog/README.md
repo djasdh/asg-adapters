@@ -1,4 +1,4 @@
-# 已生成 387 个适配器
+# 已生成 390 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -86,6 +86,7 @@
 - [group-aicare-aicare-67c144cd](../adapters/group-aicare-aicare-67c144cd/) · chinese · untested · detection、job
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · failed · trend
 - [zhouchunyuan-cn-dailyhot-8be06290](../adapters/zhouchunyuan-cn-dailyhot-8be06290/) · chinese · untested · trend、news
+- [codes-onv-onv-8cc5a489](../adapters/codes-onv-onv-8cc5a489/) · chinese · untested · transaction
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -153,6 +154,7 @@
 - [vidtidy-video-0cd26f85](../adapters/vidtidy-video-0cd26f85/) · multimedia · untested · video、transcript
 - [modelrunner-36aab17a](../adapters/modelrunner-36aab17a/) · multimedia · failed · model
 - [io-github-aetherwave-studio-aetherwa-83ac3925](../adapters/io-github-aetherwave-studio-aetherwa-83ac3925/) · multimedia · failed · catalog、account
+- [synthcue-programmable-audio-ad14c3b7](../adapters/synthcue-programmable-audio-ad14c3b7/) · multimedia · untested · voice_catalog、credit_balance
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -387,3 +389,4 @@
 - [igdataapi-public-instagram-data-f97c1f3c](../adapters/igdataapi-public-instagram-data-f97c1f3c/) · data · untested · profile、post、short-video、comment
 - [ultranaut-b1fd3868](../adapters/ultranaut-b1fd3868/) · data · failed · email、file、image、pdf
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
+- [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation

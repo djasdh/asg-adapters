@@ -1,0 +1,27 @@
+search:
+  sources:
+    synthcue_list_voices:
+      type: mcp
+      adapter_only: true
+      tool: list_voices
+      transport:
+        type: http
+        url: https://api.synthcue.com/mcp
+        headers:
+          Authorization: env:SYNTHCUE_MCP_AUTHORIZATION
+      timeout_ms: 30000
+    synthcue_get_balance:
+      type: mcp
+      adapter_only: true
+      tool: get_balance
+      transport:
+        type: http
+        url: https://api.synthcue.com/mcp
+        headers:
+          Authorization: env:SYNTHCUE_MCP_AUTHORIZATION
+      timeout_ms: 30000
+extensions:
+  synthcue-programmable-audio-ad14c3b7:
+    mcp_sources:
+      - synthcue_list_voices
+      - synthcue_get_balance

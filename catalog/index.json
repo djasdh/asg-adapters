@@ -1250,6 +1250,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "codes-onv-onv-8cc5a489",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "sftgroup/onv-mcp",
+    "url": "https://onv.codes/mcp",
+    "objects": [
+      "transaction"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -2194,6 +2205,18 @@
       "account"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "synthcue-programmable-audio-ad14c3b7",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "synthcue/synthcue-mcp",
+    "url": "https://api.synthcue.com/mcp",
+    "objects": [
+      "voice_catalog",
+      "credit_balance"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -5631,5 +5654,18 @@
       "portfolio"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "regai-legal-taiwan-c6b686ed",
+    "platforms": [],
+    "domain": "public",
+    "repo": "RegAI-tw/regai-legal-mcp",
+    "url": "https://mcp.regai.tw/mcp",
+    "objects": [
+      "law",
+      "decision",
+      "regulation"
+    ],
+    "status": "failed"
   }
 ]

@@ -1,0 +1,24 @@
+{
+  "id": "codes-onv-onv-8cc5a489",
+  "name": "ONV 交易记录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "transaction",
+      "description": "ONV 账户的交易历史。上游以当前 API Key 所属用户的可见记录为准；该数据属于用户读权限（L1），匿名调用不可用。",
+      "ref_syntax": "codes-onv-onv-8cc5a489@transaction=history",
+      "examples": [
+        "codes-onv-onv-8cc5a489@transaction=history"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 platform_trade_history 返回的原始数据对象；字段随平台版本变化，适配器不做字段改名。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

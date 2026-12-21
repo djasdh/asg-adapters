@@ -1,0 +1,47 @@
+search:
+  sources:
+    regai_legal_tw_c6b686ed_search_law_titles:
+      type: mcp
+      adapter_only: true
+      tool: search_law_titles
+      transport:
+        type: http
+        url: "https://mcp.regai.tw/mcp"
+      timeout_ms: 30000
+
+    regai_legal_tw_c6b686ed_get_law_details:
+      type: mcp
+      adapter_only: true
+      tool: get_law_details
+      transport:
+        type: http
+        url: "https://mcp.regai.tw/mcp"
+      timeout_ms: 30000
+
+    regai_legal_tw_c6b686ed_get_decision_details:
+      type: mcp
+      adapter_only: true
+      tool: get_decision_details
+      transport:
+        type: http
+        url: "https://mcp.regai.tw/mcp"
+      timeout_ms: 30000
+
+    regai_legal_tw_c6b686ed_get_domain_document:
+      type: mcp
+      adapter_only: true
+      tool: get_domain_document
+      transport:
+        type: http
+        url: "https://mcp.regai.tw/mcp"
+        headers:
+          Authorization: "env:REGAI_LEGAL_AUTHORIZATION"
+      timeout_ms: 30000
+
+extensions:
+  regai-legal-taiwan-c6b686ed:
+    mcp_sources:
+      - regai_legal_tw_c6b686ed_search_law_titles
+      - regai_legal_tw_c6b686ed_get_law_details
+      - regai_legal_tw_c6b686ed_get_decision_details
+      - regai_legal_tw_c6b686ed_get_domain_document
