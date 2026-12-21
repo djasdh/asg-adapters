@@ -1,0 +1,35 @@
+{
+  "id": "rblvnt-agents-8d52bb7f",
+  "name": "rblvnt. Agents 公共读数",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "reading",
+      "description": "公开的周期读数，目前仅支持比特币周期读数。",
+      "ref_syntax": "rblvnt-agents-8d52bb7f@reading=bitcoin-cycle",
+      "examples": ["rblvnt-agents-8d52bb7f@reading=bitcoin-cycle"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "market",
+      "description": "美国股指市场快照，可选择现金市场或期货市场。",
+      "ref_syntax": "rblvnt-agents-8d52bb7f@market=<cash|futures>",
+      "examples": [
+        "rblvnt-agents-8d52bb7f@market=cash",
+        "rblvnt-agents-8d52bb7f@market=futures"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "meter",
+      "description": "公开的 Fourth Turning 刻度及其计算与假设说明。",
+      "ref_syntax": "rblvnt-agents-8d52bb7f@meter=fourth-turning",
+      "examples": ["rblvnt-agents-8d52bb7f@meter=fourth-turning"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

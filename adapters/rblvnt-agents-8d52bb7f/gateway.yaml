@@ -1,0 +1,32 @@
+search:
+  sources:
+    rblvnt_bitcoin_cycle:
+      type: mcp
+      adapter_only: true
+      tool: bitcoin_cycle
+      transport:
+        type: http
+        url: "https://agents.rblvnt.com/mcp"
+      timeout_ms: 30000
+    rblvnt_market_snapshot:
+      type: mcp
+      adapter_only: true
+      tool: market_snapshot
+      transport:
+        type: http
+        url: "https://agents.rblvnt.com/mcp"
+      timeout_ms: 30000
+    rblvnt_apocalypse_meter:
+      type: mcp
+      adapter_only: true
+      tool: apocalypse_meter
+      transport:
+        type: http
+        url: "https://agents.rblvnt.com/mcp"
+      timeout_ms: 30000
+extensions:
+  rblvnt-agents-8d52bb7f:
+    mcp_sources:
+      - rblvnt_bitcoin_cycle
+      - rblvnt_market_snapshot
+      - rblvnt_apocalypse_meter

@@ -1,0 +1,60 @@
+search:
+  sources:
+    abrt_tender_bid_qualifier:
+      type: mcp
+      adapter_only: true
+      tool: phonic_lily/tender-bid-qualifier
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=phonic_lily/tender-bid-qualifier"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+    abrt_policy_change_explainer:
+      type: mcp
+      adapter_only: true
+      tool: phonic_lily/policy-change-explainer
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=phonic_lily/policy-change-explainer"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+    abrt_datasheet_to_specs:
+      type: mcp
+      adapter_only: true
+      tool: phonic_lily/datasheet-to-specs
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=phonic_lily/datasheet-to-specs"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+    abrt_job_posting_tech_signals:
+      type: mcp
+      adapter_only: true
+      tool: phonic_lily/job-posting-tech-signals
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=phonic_lily/job-posting-tech-signals"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+    abrt_podcast_youtube_sponsor_finder:
+      type: mcp
+      adapter_only: true
+      tool: phonic_lily/podcast-youtube-sponsor-finder
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=phonic_lily/podcast-youtube-sponsor-finder"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+extensions:
+  ai-business-research-tenders-policie-55d978c8:
+    mcp_sources:
+      - abrt_tender_bid_qualifier
+      - abrt_policy_change_explainer
+      - abrt_datasheet_to_specs
+      - abrt_job_posting_tech_signals
+      - abrt_podcast_youtube_sponsor_finder

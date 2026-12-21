@@ -1,0 +1,18 @@
+{
+  "adapterId": "gmapsscraper-216c330d",
+  "revision": "e223b93e7c3bce6b1f4343ef97247c0a27372b20",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3236,
+      "output": 3187,
+      "reasoning": 10729,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 92171
+}

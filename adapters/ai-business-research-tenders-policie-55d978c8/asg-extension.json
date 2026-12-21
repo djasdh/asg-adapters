@@ -1,0 +1,71 @@
+{
+  "id": "ai-business-research-tenders-policie-55d978c8",
+  "name": "AI 商业研究：招标、政策、数据手册、招聘与播客赞助",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "tender",
+      "description": "上游 tender-bid-qualifier 工具基于单个招标页面或文件返回的结构化研究结果，字段以上游实际响应为准。",
+      "ref_syntax": "ai-business-research-tenders-policie-55d978c8@tender=<URL编码的http或https地址>",
+      "examples": [
+        "ai-business-research-tenders-policie-55d978c8@tender=https%3A%2F%2Fcommission.europa.eu%2Ffunding-tenders%2Ftenders_en"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "policy",
+      "description": "上游 policy-change-explainer 工具基于单个政策页面或文件返回的结构化解释结果，字段以上游实际响应为准。",
+      "ref_syntax": "ai-business-research-tenders-policie-55d978c8@policy=<URL编码的http或https地址>",
+      "examples": [
+        "ai-business-research-tenders-policie-55d978c8@policy=https%3A%2F%2Feur-lex.europa.eu%2Flegal-content%2FEN%2FTXT%2F%3Furi%3DCELEX%3A32024R1689"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "datasheet",
+      "description": "上游 datasheet-to-specs 工具基于单个数据手册地址返回的结构化规格结果，字段以上游实际响应为准。",
+      "ref_syntax": "ai-business-research-tenders-policie-55d978c8@datasheet=<URL编码的http或https地址>",
+      "examples": [
+        "ai-business-research-tenders-policie-55d978c8@datasheet=https%3A%2F%2Fwww.st.com%2Fresource%2Fen%2Fdatasheet%2Fstm32f103c8.pdf"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "job",
+      "description": "上游 job-posting-tech-signals 工具基于单个招聘页面或文件返回的结构化技术信号结果，字段以上游实际响应为准。",
+      "ref_syntax": "ai-business-research-tenders-policie-55d978c8@job=<URL编码的http或https地址>",
+      "examples": [
+        "ai-business-research-tenders-policie-55d978c8@job=https%3A%2F%2Fcareers.google.com%2Fjobs%2Fresults%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "podcast",
+      "description": "上游 podcast-youtube-sponsor-finder 工具基于单个 YouTube 播客页面返回的结构化赞助发现结果，字段以上游实际响应为准。",
+      "ref_syntax": "ai-business-research-tenders-policie-55d978c8@podcast=<URL编码的http或https地址>",
+      "examples": [
+        "ai-business-research-tenders-policie-55d978c8@podcast=https%3A%2F%2Fwww.youtube.com%2F%40lexfridman"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

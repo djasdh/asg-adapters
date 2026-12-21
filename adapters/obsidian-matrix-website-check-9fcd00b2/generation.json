@@ -1,0 +1,18 @@
+{
+  "adapterId": "obsidian-matrix-website-check-9fcd00b2",
+  "revision": "9269a2df8298fad00702b20616f63097ec3bcf12",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3722,
+      "output": 1974,
+      "reasoning": 3494,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 35006
+}

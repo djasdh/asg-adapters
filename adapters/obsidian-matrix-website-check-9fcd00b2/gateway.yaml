@@ -1,0 +1,23 @@
+search:
+  sources:
+    obsidian_matrix_website_check_free_website_check:
+      type: mcp
+      adapter_only: true
+      tool: free_website_check
+      transport:
+        type: http
+        url: "https://audit.obsidianmatrixllc.com/mcp"
+      timeout_ms: 30000
+    obsidian_matrix_website_check_list_plans:
+      type: mcp
+      adapter_only: true
+      tool: list_plans
+      transport:
+        type: http
+        url: "https://audit.obsidianmatrixllc.com/mcp"
+      timeout_ms: 30000
+extensions:
+  obsidian-matrix-website-check-9fcd00b2:
+    mcp_sources:
+      - obsidian_matrix_website_check_free_website_check
+      - obsidian_matrix_website_check_list_plans

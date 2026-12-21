@@ -1,0 +1,18 @@
+{
+  "adapterId": "ai-business-research-tenders-policie-55d978c8",
+  "revision": "c07184eb0050ffaa26d469b896023e422510f9e9",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3476,
+      "output": 3229,
+      "reasoning": 5823,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 111155
+}

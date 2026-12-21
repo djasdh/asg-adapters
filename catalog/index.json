@@ -454,6 +454,22 @@
     "status": "untested"
   },
   {
+    "adapterId": "obsidian-matrix-website-check-9fcd00b2",
+    "platforms": [
+      "matrix",
+      "obsidian",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "ObsidianMatrixLLC/obsidian-matrix-website-check",
+    "url": "https://audit.obsidianmatrixllc.com/mcp",
+    "objects": [
+      "website_check",
+      "plans"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -702,6 +718,19 @@
       "feed"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "rblvnt-agents-8d52bb7f",
+    "platforms": [],
+    "domain": "social",
+    "repo": "rebelventures/rblvnt",
+    "url": "https://agents.rblvnt.com/mcp",
+    "objects": [
+      "reading",
+      "market",
+      "meter"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -1170,6 +1199,25 @@
     "status": "failed"
   },
   {
+    "adapterId": "ai-business-research-tenders-policie-55d978c8",
+    "platforms": [
+      "apify",
+      "github",
+      "fda"
+    ],
+    "domain": "research",
+    "repo": "adminglobalcostdata/open-data-apis",
+    "url": "https://mcp.apify.com?tools=phonic_lily/tender-bid-qualifier,phonic_lily/policy-change-explainer,phonic_lily/datasheet-to-specs,phonic_lily/job-posting-tech-signals,phonic_lily/podcast-youtube-sponsor-finder",
+    "objects": [
+      "tender",
+      "policy",
+      "datasheet",
+      "job",
+      "podcast"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -1415,6 +1463,17 @@
       "pull-request"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "maglev-89db5456",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "aylon-platform/maglev-mcp",
+    "url": "https://app.maglev.sh/mcp",
+    "objects": [
+      "tool"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -1668,6 +1727,23 @@
       "product"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "fetter-e9f1b8cb",
+    "platforms": [
+      "crates",
+      "npm",
+      "nuget",
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "fetter-io/fetter-mcp",
+    "url": "https://mcp.fetter.io/mcp",
+    "objects": [
+      "package",
+      "vulnerability"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "legalone-8e556b93",
@@ -2364,5 +2440,21 @@
       "address"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "gmapsscraper-216c330d",
+    "platforms": [
+      "google",
+      "google-maps"
+    ],
+    "domain": "geo",
+    "repo": "coodersio/gmapsscraper-mcp",
+    "url": "https://gmapsscraper.app/mcp",
+    "objects": [
+      "place",
+      "map",
+      "email"
+    ],
+    "status": "failed"
   }
 ]

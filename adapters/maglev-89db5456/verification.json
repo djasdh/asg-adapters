@@ -1,0 +1,62 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "maglev-89db5456"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MAGLEV_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:maglev_find_tools",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "maglev-89db5456"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "maglev-89db5456@tool=find_tools",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:maglev-89db5456"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:maglev-89db5456",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "maglev-89db5456",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 621
+}

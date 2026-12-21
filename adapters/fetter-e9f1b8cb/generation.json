@@ -1,0 +1,18 @@
+{
+  "adapterId": "fetter-e9f1b8cb",
+  "revision": "08f736c69a5a2ea2253fc61666c8df26d6b5247d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6715,
+      "output": 3162,
+      "reasoning": 11462,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 166457
+}
