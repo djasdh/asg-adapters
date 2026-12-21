@@ -1,0 +1,23 @@
+search:
+  sources:
+    agent_native_chat_list_threads:
+      type: mcp
+      adapter_only: true
+      tool: list-threads
+      transport:
+        type: http
+        url: https://starter.agent-native.com/mcp
+      timeout_ms: 30000
+    agent_native_chat_get_thread:
+      type: mcp
+      adapter_only: true
+      tool: get-thread
+      transport:
+        type: http
+        url: https://starter.agent-native.com/mcp
+      timeout_ms: 30000
+extensions:
+  agent-native-chat-3ea8c8a0:
+    mcp_sources:
+      - agent_native_chat_list_threads
+      - agent_native_chat_get_thread

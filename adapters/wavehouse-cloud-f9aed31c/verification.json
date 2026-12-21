@@ -1,0 +1,82 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "wavehouse-cloud-f9aed31c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:WAVEHOUSE_MCP_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wavehouse_cloud_list_projects",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wavehouse_cloud_get_project",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wavehouse_cloud_get_api_key",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "wavehouse-cloud-f9aed31c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wavehouse-cloud-f9aed31c@project=analytics",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wavehouse-cloud-f9aed31c@api=ak_demo",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:wavehouse-cloud-f9aed31c"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:wavehouse-cloud-f9aed31c",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "wavehouse-cloud-f9aed31c",
+  "version": "0.1.0",
+  "packageSha256": "f54134261ff87de7fef1ea3753debc41cc90c301841394b26169dbb2dc5f2bbd",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1007
+}

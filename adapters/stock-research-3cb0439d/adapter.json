@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "stock-research-3cb0439d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "STOCK_RESEARCH_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "414afe272308fcb21d205e3ef5763cb2d4e903eb8f4c8109a077c21469850868",
+    "index.mjs": "351bfec08524d91b6dad0a92da72247c14e8e8b352e8e751e678495db1faaf4d",
+    "gateway.yaml": "3273bca9fe7cd01cee7399122a3c6f4335b3c7dc1db10f8d491e75d7c070ed3c"
+  }
+}

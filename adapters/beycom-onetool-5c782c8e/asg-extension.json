@@ -1,0 +1,101 @@
+{
+  "id": "beycom-onetool-5c782c8e",
+  "name": "OneTool 模型、数据库表与文件",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:beycom-onetool-5c782c8e",
+      "name": "OpenRouter 模型",
+      "description": "按关键词搜索 OpenRouter 模型，返回可直接读取的 model 对象引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "model",
+      "description": "OpenRouter 模型目录中的单个模型。",
+      "ref_syntax": "beycom-onetool-5c782c8e@model=<OpenRouter 模型 id>",
+      "examples": [
+        "beycom-onetool-5c782c8e@model=openai/gpt-4o-mini"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "模型完整 ID，例如 openai/gpt-4o-mini。"
+          },
+          "name": {
+            "type": "string",
+            "description": "模型显示名称。"
+          },
+          "description": {
+            "type": "string",
+            "description": "模型说明，上游返回时保留。"
+          },
+          "context_length": {
+            "type": ["integer", "null"],
+            "description": "上下文长度，上游返回时保留。"
+          },
+          "pricing": {
+            "type": ["object", "null"],
+            "description": "上游返回的价格信息，原样保留。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "database",
+      "description": "通过 SQLAlchemy 连接字符串定位的一张数据库表，返回表结构与样例行。",
+      "ref_syntax": "beycom-onetool-5c782c8e@database=<percent-encoded SQLAlchemy db_url>#<table>",
+      "examples": [
+        "beycom-onetool-5c782c8e@database=sqlite%3A%2F%2F%2F%3Amemory%3A%23sqlite_master"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["table", "schema", "sample"],
+        "properties": {
+          "table": {
+            "type": "string",
+            "description": "表名。"
+          },
+          "schema": {
+            "description": "db.schema 返回的表结构定义，保留上游结构或文本。"
+          },
+          "sample": {
+            "description": "db.sample 返回的样例行，保留上游结构或文本。"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "file",
+      "description": "OneTool 文件工具可读取的单个文件。",
+      "ref_syntax": "beycom-onetool-5c782c8e@file=<path>",
+      "examples": [
+        "beycom-onetool-5c782c8e@file=README.md"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["path", "content"],
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "实际读取的文件路径。"
+          },
+          "content": {
+            "type": "string",
+            "description": "文件文本内容。"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

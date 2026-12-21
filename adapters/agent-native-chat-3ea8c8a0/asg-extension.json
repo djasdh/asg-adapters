@@ -1,0 +1,30 @@
+{
+  "id": "agent-native-chat-3ea8c8a0",
+  "name": "Agent-Native Chat 业务适配器",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "thread",
+      "description": "Agent-Native Chat 中的一个持久会话线程，包含线程元数据及其可读取的消息内容。",
+      "ref_syntax": "agent-native-chat-3ea8c8a0@thread=<id>",
+      "examples": [
+        "agent-native-chat-3ea8c8a0@thread=chat-welcome"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:agent-native-chat-3ea8c8a0",
+      "name": "Agent-Native Chat",
+      "description": "按关键词检索 Agent-Native Chat 的会话线程，返回可直接读取的 thread 引用与单行摘要。"
+    }
+  ]
+}

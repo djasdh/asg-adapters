@@ -1,0 +1,88 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "adbanana-ai-fashion-photoshoots-virt-448cb86b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:ADBANANA_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:adbanana_list_products",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:adbanana_get_generated_pictures",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:adbanana_list_films",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "adbanana-ai-fashion-photoshoots-virt-448cb86b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "adbanana-ai-fashion-photoshoots-virt-448cb86b@product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "adbanana-ai-fashion-photoshoots-virt-448cb86b@image",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "adbanana-ai-fashion-photoshoots-virt-448cb86b@video",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:adbanana"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:adbanana",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "adbanana-ai-fashion-photoshoots-virt-448cb86b",
+  "version": "0.1.0",
+  "packageSha256": "1d262dbc0a2a7d4230a1002d229601c92b42ba57f913286291c0fcc7acd5c847",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 696
+}

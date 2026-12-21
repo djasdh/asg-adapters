@@ -1,0 +1,71 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "heurion-clinical-deep-review-eccbd94b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "heurion-clinical-deep-review-eccbd94b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "heurion-clinical-deep-review-eccbd94b@review=PMC12118826",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "heurion-clinical-deep-review-eccbd94b@comment=PMC12118826",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "heurion-clinical-deep-review-eccbd94b@table=PMC12118826",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "heurion-clinical-deep-review-eccbd94b@slide=PMC12118826",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "heurion-clinical-deep-review-eccbd94b@citation=PMC12118826",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "heurion-clinical-deep-review-eccbd94b@document=PMC12118826",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "heurion-clinical-deep-review-eccbd94b",
+  "version": "0.1.0",
+  "packageSha256": "18519f25fda5f3883e190b18caed7bb14be3715892f48a23b79bebd7cadbef2b",
+  "reason": "检查失败",
+  "elapsedMs": 967
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "adbanana-ai-fashion-photoshoots-virt-448cb86b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ADBANANA_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4b72c2e90271238926d38e90eefcc3bc430d6c7811a1213aba8d30da90527968",
+    "index.mjs": "cd2fcdcd6e2efb92c25cd7f4908bcb4af57e7e02ada02452e1a25e35899dd3d6",
+    "gateway.yaml": "7f147082140b1ac79496d963a0a82d4a828da019355751103df72b45b82e59ac"
+  }
+}

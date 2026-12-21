@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "beycom-onetool-5c782c8e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "1d6b48e458d34bfafac62e6c82f078ccaba1170705ac4cbca8aee06ed1e93cf9",
+    "index.mjs": "0696c329dbbea7be2f0b9405b8204e39780d97192f03b066fac0a2e0dc0e67d7",
+    "gateway.yaml": "a3581aca8013bddc7e3f39ec4ca762c02320df452bf4ab9835794979d1c5837e"
+  }
+}

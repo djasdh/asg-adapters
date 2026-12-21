@@ -1,0 +1,53 @@
+search:
+  sources:
+    json2video_get_account:
+      type: mcp
+      adapter_only: true
+      tool: get_account
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@json2video/cli@1.1.8", "json2video", "mcp", "run"]
+        env:
+          JSON2VIDEO_API_KEY: "env:JSON2VIDEO_API_KEY"
+      timeout_ms: 30000
+    json2video_list_featured_templates:
+      type: mcp
+      adapter_only: true
+      tool: list_featured_templates
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@json2video/cli@1.1.8", "json2video", "mcp", "run"]
+        env:
+          JSON2VIDEO_API_KEY: "env:JSON2VIDEO_API_KEY"
+      timeout_ms: 30000
+    json2video_list_templates:
+      type: mcp
+      adapter_only: true
+      tool: list_templates
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@json2video/cli@1.1.8", "json2video", "mcp", "run"]
+        env:
+          JSON2VIDEO_API_KEY: "env:JSON2VIDEO_API_KEY"
+      timeout_ms: 30000
+    json2video_list_recent_renders:
+      type: mcp
+      adapter_only: true
+      tool: list_recent_renders
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@json2video/cli@1.1.8", "json2video", "mcp", "run"]
+        env:
+          JSON2VIDEO_API_KEY: "env:JSON2VIDEO_API_KEY"
+      timeout_ms: 30000
+extensions:
+  json2video-a204a138:
+    mcp_sources:
+      - json2video_get_account
+      - json2video_list_featured_templates
+      - json2video_list_templates
+      - json2video_list_recent_renders

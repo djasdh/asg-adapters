@@ -1,0 +1,38 @@
+search:
+  sources:
+    wavehouse_cloud_list_projects:
+      type: mcp
+      adapter_only: true
+      tool: list_projects
+      transport:
+        type: http
+        url: "https://mcp.wavehouse.cloud"
+        headers:
+          Authorization: "env:WAVEHOUSE_MCP_TOKEN"
+      timeout_ms: 30000
+    wavehouse_cloud_get_project:
+      type: mcp
+      adapter_only: true
+      tool: get_project
+      transport:
+        type: http
+        url: "https://mcp.wavehouse.cloud"
+        headers:
+          Authorization: "env:WAVEHOUSE_MCP_TOKEN"
+      timeout_ms: 30000
+    wavehouse_cloud_get_api_key:
+      type: mcp
+      adapter_only: true
+      tool: get_api_key
+      transport:
+        type: http
+        url: "https://mcp.wavehouse.cloud"
+        headers:
+          Authorization: "env:WAVEHOUSE_MCP_TOKEN"
+      timeout_ms: 30000
+extensions:
+  wavehouse-cloud-f9aed31c:
+    mcp_sources:
+      - wavehouse_cloud_list_projects
+      - wavehouse_cloud_get_project
+      - wavehouse_cloud_get_api_key

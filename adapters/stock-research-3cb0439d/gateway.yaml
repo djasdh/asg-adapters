@@ -1,0 +1,60 @@
+search:
+  sources:
+    stock_research_3cb0439d_search_ticker:
+      type: mcp
+      adapter_only: true
+      tool: search_ticker
+      transport:
+        type: http
+        url: https://stock-research-mcp-server.fastmcp.app/mcp
+        headers:
+          Authorization: "env:STOCK_RESEARCH_AUTHORIZATION"
+      timeout_ms: 30000
+    stock_research_3cb0439d_get_quote:
+      type: mcp
+      adapter_only: true
+      tool: get_quote
+      transport:
+        type: http
+        url: https://stock-research-mcp-server.fastmcp.app/mcp
+        headers:
+          Authorization: "env:STOCK_RESEARCH_AUTHORIZATION"
+      timeout_ms: 30000
+    stock_research_3cb0439d_get_price_history:
+      type: mcp
+      adapter_only: true
+      tool: get_price_history
+      transport:
+        type: http
+        url: https://stock-research-mcp-server.fastmcp.app/mcp
+        headers:
+          Authorization: "env:STOCK_RESEARCH_AUTHORIZATION"
+      timeout_ms: 30000
+    stock_research_3cb0439d_search_filings:
+      type: mcp
+      adapter_only: true
+      tool: search_filings
+      transport:
+        type: http
+        url: https://stock-research-mcp-server.fastmcp.app/mcp
+        headers:
+          Authorization: "env:STOCK_RESEARCH_AUTHORIZATION"
+      timeout_ms: 30000
+    stock_research_3cb0439d_get_filing_section:
+      type: mcp
+      adapter_only: true
+      tool: get_filing_section
+      transport:
+        type: http
+        url: https://stock-research-mcp-server.fastmcp.app/mcp
+        headers:
+          Authorization: "env:STOCK_RESEARCH_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  stock-research-3cb0439d:
+    mcp_sources:
+      - stock_research_3cb0439d_search_ticker
+      - stock_research_3cb0439d_get_quote
+      - stock_research_3cb0439d_get_price_history
+      - stock_research_3cb0439d_search_filings
+      - stock_research_3cb0439d_get_filing_section

@@ -1,0 +1,18 @@
+{
+  "adapterId": "heurion-clinical-deep-review-eccbd94b",
+  "revision": "1b578cf79861636585406a2eac5cf5ee118f0312",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 63031,
+      "output": 3830,
+      "reasoning": 15495,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 90920
+}

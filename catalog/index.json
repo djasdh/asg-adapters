@@ -93,6 +93,84 @@
     ]
   },
   {
+    "adapterId": "adbanana-ai-fashion-photoshoots-virt-448cb86b",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "Adbanana/adbanana-mcp",
+    "url": "https://api.adbanana.co/v1/mcp",
+    "objects": [
+      "product",
+      "image",
+      "video"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "AdBanana 商品、生成图片与商品视频",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1d262dbc0a2a7d4230a1002d229601c92b42ba57f913286291c0fcc7acd5c847",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "ADBANANA_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "adbanana-ai-fashion-photoshoots-virt-448cb86b",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "AdBanana 工作区商品目录。读取 product 返回当前商品列表；读取 product=<id> 返回指定商品，id 必须来自上游实际返回的数据。",
+          "refSyntax": "adbanana-ai-fashion-photoshoots-virt-448cb86b@product 或 adbanana-ai-fashion-photoshoots-virt-448cb86b@product=<id>",
+          "examples": [
+            "adbanana-ai-fashion-photoshoots-virt-448cb86b@product"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "adbanana-ai-fashion-photoshoots-virt-448cb86b",
+        "capability": {
+          "type": "image",
+          "searchable": false,
+          "description": "AdBanana 工作区中由文字生成能力产出的图片列表。该对象只提供集合读取，不虚构单图读取工具。",
+          "refSyntax": "adbanana-ai-fashion-photoshoots-virt-448cb86b@image",
+          "examples": [
+            "adbanana-ai-fashion-photoshoots-virt-448cb86b@image"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "adbanana-ai-fashion-photoshoots-virt-448cb86b",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "AdBanana 工作区的商品视频或短片列表。该对象只提供集合读取，不虚构单条读取参数。",
+          "refSyntax": "adbanana-ai-fashion-photoshoots-virt-448cb86b@video",
+          "examples": [
+            "adbanana-ai-fashion-photoshoots-virt-448cb86b@video"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:adbanana",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "kurta",
+            "saree",
+            "lehenga"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ads-e-commerce-seo-app-store-and-tra-cef64e1c",
     "platforms": [
       "apify",
@@ -296,6 +374,62 @@
           "refSyntax": "agency-handy-d37e815c@churn_risk=overview",
           "examples": [
             "agency-handy-d37e815c@churn_risk=overview"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "agent-native-chat-3ea8c8a0",
+    "platforms": [
+      "threads",
+      "github",
+      "slack",
+      "obsidian",
+      "google",
+      "google-calendar",
+      "telegram"
+    ],
+    "domain": "social",
+    "repo": "BuilderIO/agent-native",
+    "url": "https://starter.agent-native.com/mcp",
+    "objects": [
+      "thread"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Agent-Native Chat 业务适配器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d08ab3556208d9eda743d07a1660735cb1cc926575c0ba5b16c5feca2cfa60e4",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "agent-native-chat-3ea8c8a0",
+        "capability": {
+          "type": "thread",
+          "searchable": false,
+          "description": "Agent-Native Chat 中的一个持久会话线程，包含线程元数据及其可读取的消息内容。",
+          "refSyntax": "agent-native-chat-3ea8c8a0@thread=<id>",
+          "examples": [
+            "agent-native-chat-3ea8c8a0@thread=chat-welcome"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:agent-native-chat-3ea8c8a0",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "welcome",
+            "release notes",
+            "project update"
           ]
         }
       }
@@ -2973,6 +3107,91 @@
     ]
   },
   {
+    "adapterId": "beycom-onetool-5c782c8e",
+    "platforms": [
+      "claude",
+      "aws",
+      "brave-search",
+      "excel",
+      "google",
+      "github",
+      "tavily"
+    ],
+    "domain": "web",
+    "repo": "beycom/onetool-mcp",
+    "objects": [
+      "model",
+      "database",
+      "file"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "OneTool 模型、数据库表与文件",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "3de5717fa88281de8aa34534915aece583a45af838d81e176a7a38e179c219a0",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "beycom-onetool-5c782c8e",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "OpenRouter 模型目录中的单个模型。",
+          "refSyntax": "beycom-onetool-5c782c8e@model=<OpenRouter 模型 id>",
+          "examples": [
+            "beycom-onetool-5c782c8e@model=openai/gpt-4o-mini"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "beycom-onetool-5c782c8e",
+        "capability": {
+          "type": "database",
+          "searchable": false,
+          "description": "通过 SQLAlchemy 连接字符串定位的一张数据库表，返回表结构与样例行。",
+          "refSyntax": "beycom-onetool-5c782c8e@database=<percent-encoded SQLAlchemy db_url>#<table>",
+          "examples": [
+            "beycom-onetool-5c782c8e@database=sqlite%3A%2F%2F%2F%3Amemory%3A%23sqlite_master"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "beycom-onetool-5c782c8e",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "OneTool 文件工具可读取的单个文件。",
+          "refSyntax": "beycom-onetool-5c782c8e@file=<path>",
+          "examples": [
+            "beycom-onetool-5c782c8e@file=README.md"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:beycom-onetool-5c782c8e",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "claude sonnet",
+            "gpt-4o-mini",
+            "gemini flash"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "bibigpt-youtube-video-summarizer-99ff1352",
     "platforms": [
       "youtube",
@@ -4123,6 +4342,61 @@
           "refSyntax": "checkchinatransit-china-24-240-hour-5a68f94d@route=<inboundFrom>~<outboundTo>",
           "examples": [
             "checkchinatransit-china-24-240-hour-5a68f94d@route=United%20States~Japan"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "chenmozhe008-shandian-download-475e115d",
+    "platforms": [
+      "aliyun",
+      "baidu",
+      "bilibili",
+      "douyin",
+      "facebook"
+    ],
+    "domain": "chinese",
+    "repo": "chenmozhe008/shandian-download",
+    "objects": [
+      "downloads"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "闪电全能下载任务",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "8baff6d0ffde6c26a81c7fb6c97077b979cb232de910dc98ef48afdc3acb46ca",
+    "requires": {
+      "commands": [
+        "闪电全能下载.exe"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "chenmozhe008-shandian-download-475e115d",
+        "capability": {
+          "type": "downloads",
+          "searchable": false,
+          "description": "闪电全能下载中可读取的下载任务集合，包括当前任务与已完成任务。",
+          "refSyntax": "chenmozhe008-shandian-download-475e115d@downloads=<all|id:任务ID>",
+          "examples": [
+            "chenmozhe008-shandian-download-475e115d@downloads=all"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:chenmozhe008-shandian-download-475e115d",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "mp4",
+            "mkv",
+            "pdf"
           ]
         }
       }
@@ -11391,6 +11665,112 @@
     ]
   },
   {
+    "adapterId": "heurion-clinical-deep-review-eccbd94b",
+    "platforms": [
+      "pubmed"
+    ],
+    "domain": "research",
+    "repo": "heurion-org/heurion",
+    "url": "https://heurion.org/api/mcp/deep-review",
+    "objects": [
+      "review",
+      "comment",
+      "table",
+      "slide",
+      "citation",
+      "document"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Heurion Clinical Deep Review",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "18519f25fda5f3883e190b18caed7bb14be3715892f48a23b79bebd7cadbef2b",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "heurion-clinical-deep-review-eccbd94b",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "按 PMCID 定位的临床文稿深度审阅结果",
+          "refSyntax": "heurion-clinical-deep-review-eccbd94b@review=<id>",
+          "examples": [
+            "heurion-clinical-deep-review-eccbd94b@review=PMC12118826"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "heurion-clinical-deep-review-eccbd94b",
+        "capability": {
+          "type": "comment",
+          "searchable": false,
+          "description": "按 PMCID 定位的审阅意见或评论条目",
+          "refSyntax": "heurion-clinical-deep-review-eccbd94b@comment=<id>",
+          "examples": [
+            "heurion-clinical-deep-review-eccbd94b@comment=PMC12118826"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "heurion-clinical-deep-review-eccbd94b",
+        "capability": {
+          "type": "table",
+          "searchable": false,
+          "description": "按 PMCID 定位的文稿表格及表格文本一致性检查结果",
+          "refSyntax": "heurion-clinical-deep-review-eccbd94b@table=<id>",
+          "examples": [
+            "heurion-clinical-deep-review-eccbd94b@table=PMC12118826"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "heurion-clinical-deep-review-eccbd94b",
+        "capability": {
+          "type": "slide",
+          "searchable": false,
+          "description": "按 PMCID 定位的演示文稿或幻灯片内容",
+          "refSyntax": "heurion-clinical-deep-review-eccbd94b@slide=<id>",
+          "examples": [
+            "heurion-clinical-deep-review-eccbd94b@slide=PMC12118826"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "heurion-clinical-deep-review-eccbd94b",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "按 PMCID 定位的文献引用及 PubMed 核验信息",
+          "refSyntax": "heurion-clinical-deep-review-eccbd94b@citation=<id>",
+          "examples": [
+            "heurion-clinical-deep-review-eccbd94b@citation=PMC12118826"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "heurion-clinical-deep-review-eccbd94b",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "按 PMCID 定位的被审阅文稿本体",
+          "refSyntax": "heurion-clinical-deep-review-eccbd94b@document=<id>",
+          "examples": [
+            "heurion-clinical-deep-review-eccbd94b@document=PMC12118826"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "hi-new-3f45452f",
     "platforms": [],
     "domain": "geo",
@@ -12992,6 +13372,73 @@
           "examples": [
             "japanese-law-diet-records-e-gov-c85e82bc@citation=行政手続法第8条",
             "japanese-law-diet-records-e-gov-c85e82bc@citation=民法第900条"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "json2video-a204a138",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "JSON2Video/json2video-mcp",
+    "url": "https://mcp.json2video.com/mcp",
+    "objects": [
+      "account",
+      "template",
+      "video"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "JSON2Video 只读视图",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7b24294a5903b610c4b7690de09c766fc2a803bf45939b2d4a0e600b1dff71b6",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "JSON2VIDEO_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "json2video-a204a138",
+        "capability": {
+          "type": "account",
+          "searchable": false,
+          "description": "JSON2Video 当前账户信息与剩余额度快照",
+          "refSyntax": "json2video-a204a138@account=current",
+          "examples": [
+            "json2video-a204a138@account=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "json2video-a204a138",
+        "capability": {
+          "type": "template",
+          "searchable": false,
+          "description": "JSON2Video 模板列表快照，可为公开模板库或当前账户模板",
+          "refSyntax": "json2video-a204a138@templates=<featured|mine>",
+          "examples": [
+            "json2video-a204a138@templates=featured",
+            "json2video-a204a138@templates=mine"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "json2video-a204a138",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "JSON2Video 最近渲染记录快照",
+          "refSyntax": "json2video-a204a138@renders=recent",
+          "examples": [
+            "json2video-a204a138@renders=recent"
           ]
         }
       }
@@ -22889,6 +23336,89 @@
     ]
   },
   {
+    "adapterId": "stock-research-3cb0439d",
+    "platforms": [
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "farmanmohd124/stock-research-mcp-server",
+    "url": "https://stock-research-mcp-server.fastmcp.app/mcp",
+    "objects": [
+      "stock",
+      "price",
+      "filing"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "股票研究（Stock Research）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7e10f5eb3344758fc5f13cbd5d19d99c5a50f966cfa7c186e02f01d939c0d0d5",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "STOCK_RESEARCH_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "stock-research-3cb0439d",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "单只证券的最新行情快照，包含最新价、昨收、开高低、成交量、52 周区间、市值、币种与交易所。",
+          "refSyntax": "stock-research-3cb0439d@stock=<ticker>",
+          "examples": [
+            "stock-research-3cb0439d@stock=RELIANCE.NS",
+            "stock-research-3cb0439d@stock=AAPL"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "stock-research-3cb0439d",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "单只证券在指定周期与粒度下的复权 OHLCV 历史，包含摘要统计与上游等距抽样后的行。",
+          "refSyntax": "stock-research-3cb0439d@price=<ticker>;period=<period>;interval=<interval>",
+          "examples": [
+            "stock-research-3cb0439d@price=AAPL;period=6mo;interval=1d",
+            "stock-research-3cb0439d@price=RELIANCE.NS;period=1y;interval=1wk"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "stock-research-3cb0439d",
+        "capability": {
+          "type": "filing",
+          "searchable": false,
+          "description": "一只美国上市公司某一近期 SEC 申报的指定章节文本页，按 offset 分页。form 与 index 必填；section、offset、chars 可省略，默认 risk_factors、0、8000。",
+          "refSyntax": "stock-research-3cb0439d@filing=<ticker>;form=<10-K|10-Q|8-K|20-F|6-K|DEF14A>;index=<0-14>;section=<business|risk_factors|mda>;offset=<非负整数>;chars=<1000-20000>",
+          "examples": [
+            "stock-research-3cb0439d@filing=AAPL;form=10-K;index=0;section=risk_factors;offset=0;chars=8000"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:stock-research-3cb0439d",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Reliance",
+            "Infosys",
+            "Apple"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "stock-scanner-wbsu",
     "platforms": [
       "stock-scanner"
@@ -23852,6 +24382,98 @@
           "refSyntax": "synthcue-programmable-audio-ad14c3b7@credit_balance=current",
           "examples": [
             "synthcue-programmable-audio-ad14c3b7@credit_balance=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "synup-5a965cc1",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "synup/synup-agent-plugins",
+    "url": "https://ai.synup.com/mcp",
+    "objects": [
+      "location",
+      "listing",
+      "review",
+      "post"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Synup 本地营销",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "143c5d37fc2c9127a5b290dfb0c6f3f02a164f713108a94b1b279f8483254936",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SYNUP_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "synup-5a965cc1",
+        "capability": {
+          "type": "location",
+          "searchable": false,
+          "description": "Synup 地点完整档案，包含地址、营业时间、分类等地点资料。",
+          "refSyntax": "synup-5a965cc1@location=<locationId>",
+          "examples": [
+            "synup-5a965cc1@location=12345"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "synup-5a965cc1",
+        "capability": {
+          "type": "listing",
+          "searchable": false,
+          "description": "某个地点在各目录的刊登概览，包含同步状态、资料完整度、重复项和待修复项。",
+          "refSyntax": "synup-5a965cc1@listing=<locationId>",
+          "examples": [
+            "synup-5a965cc1@listing=12345"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "synup-5a965cc1",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "某个地点的评论页，评论记录内嵌在 data.reviews 中；当前上游证据未提供按单条评论 ID 冷启动读取的工具，因此不生成单条评论引用。",
+          "refSyntax": "synup-5a965cc1@review=<locationId>",
+          "examples": [
+            "synup-5a965cc1@review=12345"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "synup-5a965cc1",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "某个地点的帖子页，帖子记录内嵌在 data.posts 中；当前上游证据未提供按单条帖子 ID 冷启动读取的工具，因此不生成单条帖子引用。",
+          "refSyntax": "synup-5a965cc1@post=<locationId>",
+          "examples": [
+            "synup-5a965cc1@post=12345"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:synup-5a965cc1",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Bright Smile Dental",
+            "Austin",
+            "emergency plumber"
           ]
         }
       }
@@ -26703,6 +27325,73 @@
           "refSyntax": "wanjige-ai-15b75a83@tax=<monthly_salary>",
           "examples": [
             "wanjige-ai-15b75a83@tax=20000"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "wavehouse-cloud-f9aed31c",
+    "platforms": [
+      "clickhouse"
+    ],
+    "domain": "developer",
+    "repo": "Wave-RF/WaveHouse",
+    "url": "https://mcp.wavehouse.cloud",
+    "objects": [
+      "project",
+      "api"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "WaveHouse Cloud",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f54134261ff87de7fef1ea3753debc41cc90c301841394b26169dbb2dc5f2bbd",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "WAVEHOUSE_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "wavehouse-cloud-f9aed31c",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "WaveHouse Cloud 托管项目，包含项目标识、名称、描述与状态等元数据",
+          "refSyntax": "wavehouse-cloud-f9aed31c@project=<project_id>",
+          "examples": [
+            "wavehouse-cloud-f9aed31c@project=analytics",
+            "wavehouse-cloud-f9aed31c@project=demo-project"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "wavehouse-cloud-f9aed31c",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "WaveHouse Cloud API 密钥的元数据对象（不返回密钥明文）",
+          "refSyntax": "wavehouse-cloud-f9aed31c@api=<api_key_id>",
+          "examples": [
+            "wavehouse-cloud-f9aed31c@api=ak_demo",
+            "wavehouse-cloud-f9aed31c@api=key_123456"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:wavehouse-cloud-f9aed31c",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "analytics",
+            "demo project"
           ]
         }
       }

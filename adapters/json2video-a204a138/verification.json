@@ -1,0 +1,103 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "json2video-a204a138"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:JSON2VIDEO_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:json2video_get_account"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:json2video_list_featured_templates"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:json2video_list_recent_renders"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:json2video_list_templates"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:json2video_get_account",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:json2video_list_featured_templates",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:json2video_list_templates",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:json2video_list_recent_renders",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "json2video-a204a138"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "json2video-a204a138@account=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "json2video-a204a138@templates=featured",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "json2video-a204a138@renders=recent",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "json2video-a204a138",
+  "version": "0.1.0",
+  "packageSha256": "7b24294a5903b610c4b7690de09c766fc2a803bf45939b2d4a0e600b1dff71b6",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 959
+}

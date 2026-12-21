@@ -1,0 +1,38 @@
+search:
+  sources:
+    adbanana_list_products:
+      type: mcp
+      adapter_only: true
+      tool: list_products
+      transport:
+        type: http
+        url: https://api.adbanana.co/v1/mcp
+        headers:
+          Authorization: "env:ADBANANA_AUTHORIZATION"
+      timeout_ms: 30000
+    adbanana_get_generated_pictures:
+      type: mcp
+      adapter_only: true
+      tool: get_generated_pictures
+      transport:
+        type: http
+        url: https://api.adbanana.co/v1/mcp
+        headers:
+          Authorization: "env:ADBANANA_AUTHORIZATION"
+      timeout_ms: 30000
+    adbanana_list_films:
+      type: mcp
+      adapter_only: true
+      tool: list_films
+      transport:
+        type: http
+        url: https://api.adbanana.co/v1/mcp
+        headers:
+          Authorization: "env:ADBANANA_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  adbanana-ai-fashion-photoshoots-virt-448cb86b:
+    mcp_sources:
+      - adbanana_list_products
+      - adbanana_get_generated_pictures
+      - adbanana_list_films

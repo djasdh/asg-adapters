@@ -1,0 +1,77 @@
+{
+  "id": "heurion-clinical-deep-review-eccbd94b",
+  "name": "Heurion Clinical Deep Review",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "review",
+      "description": "按 PMCID 定位的临床文稿深度审阅结果",
+      "ref_syntax": "heurion-clinical-deep-review-eccbd94b@review=<id>",
+      "examples": ["heurion-clinical-deep-review-eccbd94b@review=PMC12118826"],
+      "schema": {
+        "type": "object",
+        "description": "上游 review 工具返回的审阅结果对象；若上游以纯文本返回则包装为 { text }",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "comment",
+      "description": "按 PMCID 定位的审阅意见或评论条目",
+      "ref_syntax": "heurion-clinical-deep-review-eccbd94b@comment=<id>",
+      "examples": ["heurion-clinical-deep-review-eccbd94b@comment=PMC12118826"],
+      "schema": {
+        "type": "object",
+        "description": "上游 comment 工具返回的评论对象；若上游以纯文本返回则包装为 { text }",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "table",
+      "description": "按 PMCID 定位的文稿表格及表格文本一致性检查结果",
+      "ref_syntax": "heurion-clinical-deep-review-eccbd94b@table=<id>",
+      "examples": ["heurion-clinical-deep-review-eccbd94b@table=PMC12118826"],
+      "schema": {
+        "type": "object",
+        "description": "上游 table 工具返回的表格检查对象；若上游以纯文本返回则包装为 { text }",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "slide",
+      "description": "按 PMCID 定位的演示文稿或幻灯片内容",
+      "ref_syntax": "heurion-clinical-deep-review-eccbd94b@slide=<id>",
+      "examples": ["heurion-clinical-deep-review-eccbd94b@slide=PMC12118826"],
+      "schema": {
+        "type": "object",
+        "description": "上游 slide 工具返回的演示内容对象；若上游以纯文本返回则包装为 { text }",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "citation",
+      "description": "按 PMCID 定位的文献引用及 PubMed 核验信息",
+      "ref_syntax": "heurion-clinical-deep-review-eccbd94b@citation=<id>",
+      "examples": ["heurion-clinical-deep-review-eccbd94b@citation=PMC12118826"],
+      "schema": {
+        "type": "object",
+        "description": "上游 citation 工具返回的引用核验对象；若上游以纯文本返回则包装为 { text }",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "document",
+      "description": "按 PMCID 定位的被审阅文稿本体",
+      "ref_syntax": "heurion-clinical-deep-review-eccbd94b@document=<id>",
+      "examples": ["heurion-clinical-deep-review-eccbd94b@document=PMC12118826"],
+      "schema": {
+        "type": "object",
+        "description": "上游 document 工具返回的文稿对象；若上游以纯文本返回则包装为 { text }",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "json2video-a204a138",
+  "name": "JSON2Video 只读视图",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "account",
+      "description": "JSON2Video 当前账户信息与剩余额度快照",
+      "ref_syntax": "json2video-a204a138@account=current",
+      "examples": ["json2video-a204a138@account=current"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "template",
+      "description": "JSON2Video 模板列表快照，可为公开模板库或当前账户模板",
+      "ref_syntax": "json2video-a204a138@templates=<featured|mine>",
+      "examples": [
+        "json2video-a204a138@templates=featured",
+        "json2video-a204a138@templates=mine"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "video",
+      "description": "JSON2Video 最近渲染记录快照",
+      "ref_syntax": "json2video-a204a138@renders=recent",
+      "examples": ["json2video-a204a138@renders=recent"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "json2video-a204a138",
+  "revision": "ac6f38f0864bc62ca5f3f9c1778fa397505517d6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 20030,
+      "output": 3211,
+      "reasoning": 5583,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 63636
+}
