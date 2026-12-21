@@ -1,0 +1,23 @@
+{
+  "id": "intelliform-by-chemenova-567fb9e8",
+  "name": "IntelliForm 产品碳足迹护照",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "carbon",
+      "description": "IntelliForm 按 ISO 14067 思路计算的摇篮到大门产品碳足迹，包含范围 1/2/3 与欧盟 CBAM 适用性判断。地址中携带配方参数，由上游实时计算，不依赖任何已保存记录。",
+      "ref_syntax": "intelliform-by-chemenova-567fb9e8@carbon=<encodeURIComponent(JSON 参数对象)>",
+      "examples": [
+        "intelliform-by-chemenova-567fb9e8@carbon=%7B%22vertical%22%3A%22food%22%2C%22blend%22%3A%7B%22Lecithin%22%3A15%2C%22SSL%22%3A8%7D%7D"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "IntelliForm generate_carbon_passport 返回的碳足迹结果对象"
+      }
+    }
+  ]
+}

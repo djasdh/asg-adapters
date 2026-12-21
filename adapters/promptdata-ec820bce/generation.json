@@ -1,0 +1,18 @@
+{
+  "adapterId": "promptdata-ec820bce",
+  "revision": "e2a6982e4b972fe989c3a728dd83d52709b5427f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2577,
+      "output": 2332,
+      "reasoning": 8501,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 77540
+}

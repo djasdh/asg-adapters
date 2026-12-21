@@ -1,0 +1,58 @@
+{
+  "id": "io-github-yl124915300-dot-civic-poli-99fd0746",
+  "name": "CivicPolicyDesk 税务抵免与福利核对",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "alert",
+      "description": "CivicPolicyDesk 针对 2026–2027 年税务抵免与政府福利截止日期提供的 RFC 5545 日历提醒（.ics），按国家与固定提醒标识定位。",
+      "ref_syntax": "io-github-yl124915300-dot-civic-poli-99fd0746@alert=<slug>",
+      "examples": [
+        "io-github-yl124915300-dot-civic-poli-99fd0746@alert=us-irs-dec31",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@alert=jp-furusato-dec31-jan10",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@alert=de-kfw-dec31",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@alert=uk-backdating-window",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@alert=au-fy-check"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id", "country", "calendar_url"],
+        "properties": {
+          "id": { "type": "string" },
+          "country": { "type": "string" },
+          "title": { "type": "string" },
+          "calendar_url": { "type": "string", "format": "uri" },
+          "details": { "type": "object" }
+        }
+      }
+    },
+    {
+      "type": "form",
+      "description": "已在上游资格核对结果中出现的官方税务或福利表单/申报代码，并附带命中的政策记录。",
+      "ref_syntax": "io-github-yl124915300-dot-civic-poli-99fd0746@form=<code>",
+      "examples": [
+        "io-github-yl124915300-dot-civic-poli-99fd0746@form=US-5695",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@form=US-8812",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@form=DE-458",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@form=UK-AA1A",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@form=UK-PC1",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@form=JP-1-10",
+        "io-github-yl124915300-dot-civic-poli-99fd0746@form=AU-CCS"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id", "country", "official_code", "details"],
+        "properties": {
+          "id": { "type": "string" },
+          "country": { "type": "string" },
+          "official_code": { "type": "string" },
+          "details": { "type": "object" }
+        }
+      }
+    }
+  ]
+}

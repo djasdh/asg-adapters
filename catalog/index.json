@@ -6713,6 +6713,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "dataset-aggregate-pivot-654e3adf",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "Nero-Engine/dataset-aggregate-pivot-mcp",
+    "url": "https://dataset-aggregate-pivot.nerolabs.workers.dev/mcp",
+    "objects": [],
+    "status": "untested"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -7051,6 +7062,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "io-github-yl124915300-dot-civic-poli-99fd0746",
+    "platforms": [
+      "github"
+    ],
+    "domain": "public",
+    "repo": "yl124915300-dot/global-smb-tax-credits-2027",
+    "url": "https://a2a.civicpolicydesk.xyz/mcp",
+    "objects": [
+      "alert",
+      "form"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -7333,6 +7358,17 @@
       "company"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "intelliform-by-chemenova-567fb9e8",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "Cheme-Nova/intelliform-mcp",
+    "url": "https://intelliform-mcp.chemenova.workers.dev/mcp",
+    "objects": [
+      "carbon"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "tmdb-6dd07c34",
@@ -7633,6 +7669,18 @@
       "answer",
       "chat",
       "group"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "promptdata-ec820bce",
+    "platforms": [],
+    "domain": "other",
+    "repo": "promptdata-dev/promptdata-skills",
+    "url": "https://mcp.promptdata.dev/mcp",
+    "objects": [
+      "answer",
+      "citation"
     ],
     "status": "failed"
   }
