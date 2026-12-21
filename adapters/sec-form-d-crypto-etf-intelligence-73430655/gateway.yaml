@@ -1,0 +1,67 @@
+search:
+  sources:
+    sec_formd_preview_operating_startups:
+      type: mcp
+      adapter_only: true
+      tool: preview_operating_startups
+      transport:
+        type: http
+        url: "https://sec-formd-intel.nguyenthanhnam-pye.workers.dev/mcp"
+      timeout_ms: 30000
+    sec_formd_crypto_filing_delta_sample:
+      type: mcp
+      adapter_only: true
+      tool: crypto_filing_delta_sample
+      transport:
+        type: http
+        url: "https://sec-formd-intel.nguyenthanhnam-pye.workers.dev/mcp"
+      timeout_ms: 45000
+    sec_formd_get_formd_filing:
+      type: mcp
+      adapter_only: true
+      tool: get_formd_filing
+      transport:
+        type: http
+        url: "https://sec-formd-intel.nguyenthanhnam-pye.workers.dev/mcp"
+        headers:
+          X-API-Key: "env:SEC_FORMD_API_KEY"
+      timeout_ms: 45000
+    sec_formd_get_company_formd_history:
+      type: mcp
+      adapter_only: true
+      tool: get_company_formd_history
+      transport:
+        type: http
+        url: "https://sec-formd-intel.nguyenthanhnam-pye.workers.dev/mcp"
+        headers:
+          X-API-Key: "env:SEC_FORMD_API_KEY"
+      timeout_ms: 45000
+    sec_formd_get_crypto_etf_filings:
+      type: mcp
+      adapter_only: true
+      tool: get_crypto_etf_filings
+      transport:
+        type: http
+        url: "https://sec-formd-intel.nguyenthanhnam-pye.workers.dev/mcp"
+        headers:
+          X-API-Key: "env:SEC_FORMD_API_KEY"
+      timeout_ms: 45000
+    sec_formd_search_formd_filings:
+      type: mcp
+      adapter_only: true
+      tool: search_formd_filings
+      transport:
+        type: http
+        url: "https://sec-formd-intel.nguyenthanhnam-pye.workers.dev/mcp"
+        headers:
+          X-API-Key: "env:SEC_FORMD_API_KEY"
+      timeout_ms: 45000
+extensions:
+  sec-form-d-crypto-etf-intelligence-73430655:
+    mcp_sources:
+      - sec_formd_preview_operating_startups
+      - sec_formd_crypto_filing_delta_sample
+      - sec_formd_get_formd_filing
+      - sec_formd_get_company_formd_history
+      - sec_formd_get_crypto_etf_filings
+      - sec_formd_search_formd_filings

@@ -1,0 +1,16 @@
+search:
+  sources:
+    renderdeck_7467365d_list_themes:
+      type: mcp
+      adapter_only: true
+      tool: list_themes
+      transport:
+        type: http
+        url: "https://renderdeck.dev/api/mcp"
+        headers:
+          Authorization: "env:RENDERDECK_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  renderdeck-7467365d:
+    mcp_sources:
+      - renderdeck_7467365d_list_themes

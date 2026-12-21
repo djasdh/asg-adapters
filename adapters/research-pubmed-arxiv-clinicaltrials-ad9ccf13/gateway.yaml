@@ -1,0 +1,25 @@
+search:
+  sources:
+    research_pubmed_ad9ccf13:
+      type: mcp
+      adapter_only: true
+      tool: search_pubmed
+      transport:
+        type: http
+        url: "https://capable-coach--research-papers-mcp-server.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 60000
+    research_arxiv_ad9ccf13:
+      type: mcp
+      adapter_only: true
+      tool: search_arxiv
+      transport:
+        type: http
+        url: "https://capable-coach--research-papers-mcp-server.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  research-pubmed-arxiv-clinicaltrials-ad9ccf13:
+    mcp_sources: [research_pubmed_ad9ccf13, research_arxiv_ad9ccf13]

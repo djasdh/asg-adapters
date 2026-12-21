@@ -1,0 +1,42 @@
+{
+  "id": "research-pubmed-arxiv-clinicaltrials-ad9ccf13",
+  "name": "科研文献检索（PubMed / arXiv）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "citation",
+      "description": "PubMed 文献引用记录，保留上游返回的 PMID、标题、摘要、作者、期刊、日期、DOI、MeSH 等字段。",
+      "ref_syntax": "research-pubmed-arxiv-clinicaltrials-ad9ccf13@citation=<PMID>",
+      "examples": [
+        "research-pubmed-arxiv-clinicaltrials-ad9ccf13@citation=27633186"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "paper",
+      "description": "arXiv 预印本记录，保留上游返回的 arXiv ID、标题、摘要、作者、分类、日期、DOI、PDF 链接等字段。",
+      "ref_syntax": "research-pubmed-arxiv-clinicaltrials-ad9ccf13@paper=<arXiv ID>",
+      "examples": [
+        "research-pubmed-arxiv-clinicaltrials-ad9ccf13@paper=1706.03762"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:research-pubmed-arxiv-clinicaltrials-ad9ccf13",
+      "name": "research-pubmed-arxiv",
+      "description": "用关键词或 PubMed / arXiv 查询语法检索 PubMed 文献与 arXiv 预印本，返回 citation 和 paper 引用。"
+    }
+  ]
+}

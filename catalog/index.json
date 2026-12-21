@@ -1216,6 +1216,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "hot-topics-ac2b9091",
+    "platforms": [
+      "github",
+      "baidu",
+      "google",
+      "weibo",
+      "zhihu"
+    ],
+    "domain": "chinese",
+    "repo": "jayniebingyu-cyber/hot-topics-mcp",
+    "url": "https://hot.mcp.goaimoat.com/mcp",
+    "objects": [
+      "trend"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1582,6 +1599,22 @@
       "overview"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "renderdeck-7467365d",
+    "platforms": [
+      "instagram",
+      "linkedin",
+      "render"
+    ],
+    "domain": "social",
+    "repo": "joelcmk/renderdeck-mcp",
+    "url": "https://renderdeck.dev/api/mcp",
+    "objects": [
+      "collection",
+      "theme"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -2121,6 +2154,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "modelrunner-36aab17a",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "modelrunner/modelrunner-mcp",
+    "url": "https://mcp.modelrunner.run/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -2620,6 +2664,24 @@
       "citation"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "research-pubmed-arxiv-clinicaltrials-ad9ccf13",
+    "platforms": [
+      "arxiv",
+      "clinicaltrials",
+      "pubmed",
+      "apify",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "imbertjules/research-papers-mcp-server",
+    "url": "https://capable-coach--research-papers-mcp-server.apify.actor/mcp",
+    "objects": [
+      "citation",
+      "paper"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -3216,6 +3278,25 @@
       "crypto"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "sec-form-d-crypto-etf-intelligence-73430655",
+    "platforms": [
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "Drax3041-tech/sec-formd-mcp",
+    "url": "https://sec-formd-intel.nguyenthanhnam-pye.workers.dev/mcp",
+    "objects": [
+      "formd_preview",
+      "formd_preview_filing",
+      "formd_filing",
+      "company",
+      "crypto_delta_sample",
+      "crypto_etf_latest"
+    ],
+    "status": "partial"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -5360,6 +5441,17 @@
     "status": "partial"
   },
   {
+    "adapterId": "debitura-cross-border-debt-collectio-d0371f2d",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "debitura/Debitura.MCP",
+    "url": "https://mcp.debitura.com/mcp",
+    "objects": [
+      "coverage"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -5431,6 +5523,22 @@
       "crypto"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "igdataapi-public-instagram-data-f97c1f3c",
+    "platforms": [
+      "instagram"
+    ],
+    "domain": "data",
+    "repo": "igdataapi/igdataapi",
+    "url": "https://api.igdataapi.com/mcp",
+    "objects": [
+      "profile",
+      "post",
+      "short-video",
+      "comment"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "flowleap-patent-ai-d77a4652",

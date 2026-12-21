@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "debitura-cross-border-debt-collectio-d0371f2d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "debitura-cross-border-debt-collectio-d0371f2d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "debitura-cross-border-debt-collectio-d0371f2d@coverage=US"
+    }
+  ],
+  "adapterId": "debitura-cross-border-debt-collectio-d0371f2d",
+  "elapsedMs": 2476
+}
