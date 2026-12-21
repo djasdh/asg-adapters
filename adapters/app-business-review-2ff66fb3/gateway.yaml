@@ -1,0 +1,32 @@
+search:
+  sources:
+    app_business_review_get_review:
+      type: mcp
+      adapter_only: true
+      tool: get_review
+      transport:
+        type: http
+        url: https://appreview-mcp.lorchlabs.com/mcp
+      timeout_ms: 30000
+    app_business_review_get_inventory:
+      type: mcp
+      adapter_only: true
+      tool: get_inventory
+      transport:
+        type: http
+        url: https://appreview-mcp.lorchlabs.com/mcp
+      timeout_ms: 30000
+    app_business_review_get_user:
+      type: mcp
+      adapter_only: true
+      tool: get_user
+      transport:
+        type: http
+        url: https://appreview-mcp.lorchlabs.com/mcp
+      timeout_ms: 30000
+extensions:
+  app-business-review-2ff66fb3:
+    mcp_sources:
+      - app_business_review_get_review
+      - app_business_review_get_inventory
+      - app_business_review_get_user

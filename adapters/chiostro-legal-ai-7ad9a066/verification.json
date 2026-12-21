@@ -1,0 +1,57 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "chiostro-legal-ai-7ad9a066"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CHIOSTRO_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:chiostro_legal_ai_7ad9a066_chiedi_a_chiostro",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "chiostro-legal-ai-7ad9a066"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "chiostro-legal-ai-7ad9a066@answer=termine%20di%20prescrizione",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "chiostro-legal-ai-7ad9a066@citation=termine%20di%20prescrizione:1",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "chiostro-legal-ai-7ad9a066",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 621
+}

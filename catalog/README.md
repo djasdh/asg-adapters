@@ -1,4 +1,4 @@
-# 已生成 369 个适配器
+# 已生成 375 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -49,6 +49,7 @@
 - [scrapebeaver-86e46b03](../adapters/scrapebeaver-86e46b03/) · web · untested · news、image、video
 - [pagepeeker-62eba1cf](../adapters/pagepeeker-62eba1cf/) · web · untested · screenshot、usage
 - [emetzor-eu-compliance-domain-checks-5cb135ed](../adapters/emetzor-eu-compliance-domain-checks-5cb135ed/) · web · untested · email、feed、screenshot
+- [aureum-technology-website-7d631bc4](../adapters/aureum-technology-website-7d631bc4/) · web · failed · company、contact、price
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -82,6 +83,7 @@
 - [seekapi-china-supplier-quotes-for-ag-79a0a221](../adapters/seekapi-china-supplier-quotes-for-ag-79a0a221/) · chinese · failed · price
 - [kanto-labs-1dee0cab](../adapters/kanto-labs-1dee0cab/) · chinese · untested · video
 - [cn-hotrank-115c6036](../adapters/cn-hotrank-115c6036/) · chinese · failed · trend
+- [group-aicare-aicare-67c144cd](../adapters/group-aicare-aicare-67c144cd/) · chinese · untested · detection、job
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -180,6 +182,7 @@
 - [io-github-amano-tooko-paper-fetch-dc2ad632](../adapters/io-github-amano-tooko-paper-fetch-dc2ad632/) · research · failed · paper
 - [nomas-research-da191ebb](../adapters/nomas-research-da191ebb/) · research · failed · issuer
 - [shapers-f553c757](../adapters/shapers-f553c757/) · research · untested · profile
+- [chiostro-legal-ai-7ad9a066](../adapters/chiostro-legal-ai-7ad9a066/) · research · untested · answer、citation
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -255,6 +258,7 @@
 - [shipmail-031a1732](../adapters/shipmail-031a1732/) · developer · untested · account、email、newsletter、webhook
 - [lutsum-am-armenia-intelligence-874c47a4](../adapters/lutsum-am-armenia-intelligence-874c47a4/) · developer · failed · company
 - [happycluster-architecture-jobs-bde3c5ff](../adapters/happycluster-architecture-jobs-bde3c5ff/) · developer · failed · studio
+- [app-business-review-2ff66fb3](../adapters/app-business-review-2ff66fb3/) · developer · failed · review、inventory、user
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -369,3 +373,5 @@
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document
+- [rdx-data-network-ae4e7364](../adapters/rdx-data-network-ae4e7364/) · data · partial · catalog、crypto
+- [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio

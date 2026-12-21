@@ -750,6 +750,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "aureum-technology-website-7d631bc4",
+    "platforms": [],
+    "domain": "web",
+    "repo": "aureum-technology/aureum-website-mcp",
+    "url": "https://aureum-tech.com/mcp",
+    "objects": [
+      "company",
+      "contact",
+      "price"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1189,6 +1202,18 @@
       "trend"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "group-aicare-aicare-67c144cd",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "AvatarGaia/aicare-mcp",
+    "url": "https://agent.avatargaia.top/api/mcp/aicare",
+    "objects": [
+      "detection",
+      "job"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -2585,6 +2610,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "chiostro-legal-ai-7ad9a066",
+    "platforms": [],
+    "domain": "research",
+    "repo": "morettiteo-beep/chiostro-legal-connector",
+    "url": "https://chiostro.legal/mcp",
+    "objects": [
+      "answer",
+      "citation"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -3747,6 +3784,19 @@
     "url": "https://www.happycluster.xyz/api/mcp",
     "objects": [
       "studio"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "app-business-review-2ff66fb3",
+    "platforms": [],
+    "domain": "developer",
+    "repo": "LorchZachery/app-business-review",
+    "url": "https://appreview-mcp.lorchlabs.com/mcp",
+    "objects": [
+      "review",
+      "inventory",
+      "user"
     ],
     "status": "failed"
   },
@@ -5367,5 +5417,35 @@
       "document"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "rdx-data-network-ae4e7364",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "dautonb/rdx-data-mcp",
+    "url": "https://mcp.rdxdata.xyz/mcp",
+    "objects": [
+      "catalog",
+      "crypto"
+    ],
+    "status": "partial"
+  },
+  {
+    "adapterId": "flowleap-patent-ai-d77a4652",
+    "platforms": [
+      "epo",
+      "uspto"
+    ],
+    "domain": "public",
+    "repo": "flowleap-ai/flowleap-mcp",
+    "url": "https://api.flowleap.co/mcp",
+    "objects": [
+      "patent",
+      "citation",
+      "portfolio"
+    ],
+    "status": "untested"
   }
 ]

@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "flowleap-patent-ai-d77a4652"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "flowleap-patent-ai-d77a4652"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "flowleap-patent-ai-d77a4652@patent=US6285999B1",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "flowleap-patent-ai-d77a4652@citation=US6285999B1",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "flowleap-patent-ai-d77a4652@portfolio=Samsung%20Electronics",
+      "code": "OBJECT_AUTH_REQUIRED"
+    }
+  ],
+  "adapterId": "flowleap-patent-ai-d77a4652",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1410
+}
