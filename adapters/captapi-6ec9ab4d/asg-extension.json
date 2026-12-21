@@ -1,0 +1,47 @@
+{
+  "id": "captapi-6ec9ab4d",
+  "name": "Captapi 公开社媒数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "comment",
+      "description": "TikTok 公开视频的评论线程；单条评论没有独立地址，内嵌在 data 中",
+      "ref_syntax": "captapi-6ec9ab4d@comment=tiktok:<videoUrl>",
+      "examples": [
+        "captapi-6ec9ab4d@comment=tiktok:https://www.tiktok.com/@bellapoarch/video/6862153058223197445"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "profile",
+      "description": "Instagram 公开主页资料",
+      "ref_syntax": "captapi-6ec9ab4d@profile=instagram:<handle>",
+      "examples": [
+        "captapi-6ec9ab4d@profile=instagram:instagram"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "transcript",
+      "description": "YouTube 公开视频转录文本",
+      "ref_syntax": "captapi-6ec9ab4d@transcript=youtube:<videoId>",
+      "examples": [
+        "captapi-6ec9ab4d@transcript=youtube:dQw4w9WgXcQ"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -859,6 +859,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb",
+    "platforms": [
+      "bilibili"
+    ],
+    "domain": "chinese",
+    "repo": "222wcnm/BiliStalkerMCP",
+    "url": "https://server.smithery.ai/@222wcnm/bilistalkermcp/mcp",
+    "objects": [
+      "user",
+      "video"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1067,6 +1081,21 @@
       "document"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "captapi-6ec9ab4d",
+    "platforms": [
+      "github"
+    ],
+    "domain": "social",
+    "repo": "CDCStream/captapi-mcp",
+    "url": "https://api.captapi.com/mcp",
+    "objects": [
+      "comment",
+      "profile",
+      "transcript"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -1806,6 +1835,22 @@
     "status": "passed"
   },
   {
+    "adapterId": "scopus-93da90a1",
+    "platforms": [
+      "elsevier",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "Anddrrew/scopus-mcp",
+    "objects": [
+      "publication",
+      "profile",
+      "citation",
+      "metric"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -2212,6 +2257,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85",
+    "platforms": [
+      "sec-edgar",
+      "federal-register",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "digitalfuture/filingfeed-x402",
+    "url": "https://filingfeed.pulauberapi.workers.dev/mcp",
+    "objects": [
+      "filing",
+      "financials",
+      "regulation"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -2598,6 +2660,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "relayshield-firewall-98b79f22",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "relayshield/relayshield-firewall",
+    "url": "https://relayshieldadmin-relayshield-free-mcp.hf.space/mcp",
+    "objects": [
+      "screen"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -2947,6 +3022,20 @@
       "email",
       "feed",
       "rss-feed"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "gallery-magazine-f0286a50",
+    "platforms": [],
+    "domain": "news",
+    "repo": "factoryjersey/Gallery",
+    "url": "https://gallery.je/mcp",
+    "objects": [
+      "article",
+      "issue",
+      "articles",
+      "issues"
     ],
     "status": "failed"
   },
@@ -3676,5 +3765,18 @@
       "review"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "dearkarl-2a5ca4ad",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "jaal/dearkarl-app",
+    "url": "https://dearkarl.com/mcp",
+    "objects": [
+      "address",
+      "collection",
+      "file"
+    ],
+    "status": "untested"
   }
 ]

@@ -1,0 +1,103 @@
+{
+  "id": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85",
+  "name": "FilingFeed SEC EDGAR、XBRL 财务数据与美国联邦法规",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:filingfeed-sec-edgar-xbrl-us-regulat-1147ec85",
+      "name": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85",
+      "description": "检索美国联邦公报规则、拟议规则、通知和总统文件"
+    }
+  ],
+  "objects": [
+    {
+      "type": "filing",
+      "description": "SEC EDGAR 单条披露记录，通过公司股票代码或 CIK 与 accession number 定位",
+      "ref_syntax": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@filing=ticker=<ticker>&accession=<accession> 或 filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@filing=cik=<cik>&accession=<accession>",
+      "examples": [
+        "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@filing=ticker=AAPL&accession=0000320193-24-000123"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "ticker": { "type": ["string", "null"] },
+          "cik": { "type": ["string", "null"] },
+          "companyName": { "type": ["string", "null"] },
+          "sicDescription": { "type": ["string", "null"] },
+          "exchanges": { "type": "array", "items": { "type": "string" } },
+          "form": { "type": "string" },
+          "filingDate": { "type": "string" },
+          "reportDate": { "type": ["string", "null"] },
+          "accessionNumber": { "type": "string" },
+          "primaryDocument": { "type": "string" },
+          "documentUrl": { "type": "string" },
+          "description": { "type": "string" },
+          "fetchedAt": { "type": ["string", "null"] }
+        }
+      }
+    },
+    {
+      "type": "financials",
+      "description": "公司标准化 US-GAAP XBRL 财务时间序列，通过股票代码或 CIK 定位",
+      "ref_syntax": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@financials=ticker=<ticker>[&periods=<1-16>] 或 filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@financials=cik=<cik>[&periods=<1-16>]",
+      "examples": [
+        "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@financials=ticker=AAPL"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "ticker": { "type": ["string", "null"] },
+          "cik": { "type": "string" },
+          "companyName": { "type": "string" },
+          "metrics": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "val": { "type": "number" },
+                  "unit": { "type": "string" },
+                  "form": { "type": "string" },
+                  "fy": { "type": ["number", "null"] },
+                  "fp": { "type": ["string", "null"] },
+                  "end": { "type": "string" },
+                  "filed": { "type": "string" }
+                }
+              }
+            }
+          },
+          "fetchedAt": { "type": "string" }
+        }
+      }
+    },
+    {
+      "type": "regulation",
+      "description": "美国联邦公报法规文件，通过检索词与 document number 定位",
+      "ref_syntax": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@regulation=q=<查询词>&document=<documentNumber>",
+      "examples": [
+        "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@regulation=q=stablecoin&document=2026-12345"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "documentNumber": { "type": "string" },
+          "title": { "type": "string" },
+          "type": { "type": "string" },
+          "publicationDate": { "type": "string" },
+          "agencies": { "type": "array", "items": { "type": "string" } },
+          "abstract": { "type": "string" },
+          "htmlUrl": { "type": "string" },
+          "pdfUrl": { "type": ["string", "null"] },
+          "query": { "type": "string" },
+          "totalCount": { "type": ["number", "null"] },
+          "fetchedAt": { "type": ["string", "null"] }
+        }
+      }
+    }
+  ]
+}

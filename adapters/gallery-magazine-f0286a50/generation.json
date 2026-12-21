@@ -1,0 +1,18 @@
+{
+  "adapterId": "gallery-magazine-f0286a50",
+  "revision": "489b6a07e1b1ce3e33291749f5d953ef9189d31c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2636,
+      "output": 3237,
+      "reasoning": 10686,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 107251
+}

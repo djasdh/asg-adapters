@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "captapi-6ec9ab4d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CAPTAPI_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:captapi_instagram_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:captapi_youtube_transcript",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:captapi_tiktok_comments",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "captapi-6ec9ab4d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "captapi-6ec9ab4d@comment=tiktok:https://www.tiktok.com/@bellapoarch/video/6862153058223197445",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "captapi-6ec9ab4d@profile=instagram:instagram",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "captapi-6ec9ab4d@transcript=youtube:dQw4w9WgXcQ",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "captapi-6ec9ab4d",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 611
+}

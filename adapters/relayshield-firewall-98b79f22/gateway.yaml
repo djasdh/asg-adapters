@@ -1,0 +1,11 @@
+search:
+  sources:
+    relayshield_screen:
+      type: mcp
+      adapter_only: true
+      tool: screen_target
+      transport: {type: http, url: "https://relayshieldadmin-relayshield-free-mcp.hf.space/mcp"}
+      timeout_ms: 30000
+extensions:
+  relayshield-firewall-98b79f22:
+    mcp_sources: [relayshield_screen]

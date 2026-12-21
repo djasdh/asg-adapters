@@ -1,0 +1,124 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "scopus-93da90a1"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:ELSEVIER_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:scopus_93da90a1_affiliation_search"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:scopus_93da90a1_author_search"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:scopus_93da90a1_citation_overview"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:scopus_93da90a1_plumx_metrics"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:scopus_93da90a1_scopus_search"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scopus_93da90a1_scopus_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scopus_93da90a1_author_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scopus_93da90a1_affiliation_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scopus_93da90a1_citation_overview",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scopus_93da90a1_plumx_metrics",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "scopus-93da90a1"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "scopus-93da90a1@publication=2-s2.0-84937859924",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "scopus-93da90a1@profile=author:7004212771",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "scopus-93da90a1@citation=2-s2.0-84937859924",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "scopus-93da90a1@metric=doi:10.1038/nature14539",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:scopus-93da90a1",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "scopus-93da90a1",
+  "reason": "检查失败",
+  "elapsedMs": 636
+}

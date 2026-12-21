@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "gallery-magazine-f0286a50"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "gallery-magazine-f0286a50"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "gallery-magazine-f0286a50@article=1",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "gallery-magazine-f0286a50@issue=1",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "gallery-magazine-f0286a50@articles=1",
+      "code": "OBJECT_INVALID_RESULT"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "gallery-magazine-f0286a50@issues=1",
+      "code": "OBJECT_NOT_FOUND"
+    }
+  ],
+  "adapterId": "gallery-magazine-f0286a50",
+  "reason": "检查失败",
+  "elapsedMs": 2529
+}

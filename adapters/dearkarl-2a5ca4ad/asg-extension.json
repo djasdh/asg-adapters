@@ -1,0 +1,66 @@
+{
+  "id": "dearkarl-2a5ca4ad",
+  "name": "dearkarl 转发邮件",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "address",
+      "description": "当前账号专属的 dearkarl 秘密转发邮箱地址。它只用于把邮件转发给 dearkarl，不代表可登录该邮箱或读取原邮箱。",
+      "ref_syntax": "dearkarl-2a5ca4ad@address=me",
+      "examples": ["dearkarl-2a5ca4ad@address=me"],
+      "schema": {
+        "type": "object",
+        "required": ["email"],
+        "properties": {
+          "email": {
+            "type": "string",
+            "format": "email",
+            "description": "可转发邮件的秘密地址"
+          }
+        }
+      }
+    },
+    {
+      "type": "collection",
+      "description": "已转发到秘密地址的邮件集合。items 中每一项引用一封已转发邮件的 Markdown 文件对象；翻页使用 links.next 或 links.prev。",
+      "ref_syntax": "dearkarl-2a5ca4ad@collection=inbox[?cursor=<翻页游标>]",
+      "examples": ["dearkarl-2a5ca4ad@collection=inbox"],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "file",
+      "description": "一封已转发邮件的只读 Markdown 文件。文件标识取自邮件集合返回的条目，而不是原邮箱中的邮件 ID。",
+      "ref_syntax": "dearkarl-2a5ca4ad@file=<URL 编码的邮件文件标识>",
+      "examples": ["dearkarl-2a5ca4ad@file=welcome.md"],
+      "schema": {
+        "type": "object",
+        "required": ["id", "title", "markdown"],
+        "properties": {
+          "id": {"type": "string", "description": "上游邮件文件标识"},
+          "title": {"type": "string", "description": "邮件主题或文件标题"},
+          "markdown": {"type": "string", "description": "邮件 Markdown 正文"}
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+search:
+  sources:
+    scopus_93da90a1_scopus_search:
+      type: mcp
+      adapter_only: true
+      tool: scopus_search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "scopus-mcp@0.5.1"]
+        env:
+          ELSEVIER_API_KEY: "env:ELSEVIER_API_KEY"
+      timeout_ms: 30000
+    scopus_93da90a1_author_search:
+      type: mcp
+      adapter_only: true
+      tool: author_search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "scopus-mcp@0.5.1"]
+        env:
+          ELSEVIER_API_KEY: "env:ELSEVIER_API_KEY"
+      timeout_ms: 30000
+    scopus_93da90a1_affiliation_search:
+      type: mcp
+      adapter_only: true
+      tool: affiliation_search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "scopus-mcp@0.5.1"]
+        env:
+          ELSEVIER_API_KEY: "env:ELSEVIER_API_KEY"
+      timeout_ms: 30000
+    scopus_93da90a1_citation_overview:
+      type: mcp
+      adapter_only: true
+      tool: citation_overview
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "scopus-mcp@0.5.1"]
+        env:
+          ELSEVIER_API_KEY: "env:ELSEVIER_API_KEY"
+      timeout_ms: 30000
+    scopus_93da90a1_plumx_metrics:
+      type: mcp
+      adapter_only: true
+      tool: plumx_metrics
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "scopus-mcp@0.5.1"]
+        env:
+          ELSEVIER_API_KEY: "env:ELSEVIER_API_KEY"
+      timeout_ms: 30000
+extensions:
+  scopus-93da90a1:
+    mcp_sources:
+      - scopus_93da90a1_scopus_search
+      - scopus_93da90a1_author_search
+      - scopus_93da90a1_affiliation_search
+      - scopus_93da90a1_citation_overview
+      - scopus_93da90a1_plumx_metrics

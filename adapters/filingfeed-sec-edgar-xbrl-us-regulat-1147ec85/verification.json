@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@filing=ticker=AAPL&accession=0000320193-24-000123",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@financials=ticker=AAPL",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85@regulation=q=stablecoin&document=2026-12345",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:filingfeed-sec-edgar-xbrl-us-regulat-1147ec85"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:filingfeed-sec-edgar-xbrl-us-regulat-1147ec85",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85",
+  "reason": "检查失败",
+  "elapsedMs": 770
+}

@@ -1,0 +1,38 @@
+search:
+  sources:
+    captapi_instagram_profile:
+      type: mcp
+      adapter_only: true
+      tool: instagram_profile
+      transport:
+        type: http
+        url: "https://api.captapi.com/mcp"
+        headers:
+          Authorization: "env:CAPTAPI_AUTHORIZATION"
+      timeout_ms: 30000
+    captapi_youtube_transcript:
+      type: mcp
+      adapter_only: true
+      tool: youtube_transcript
+      transport:
+        type: http
+        url: "https://api.captapi.com/mcp"
+        headers:
+          Authorization: "env:CAPTAPI_AUTHORIZATION"
+      timeout_ms: 30000
+    captapi_tiktok_comments:
+      type: mcp
+      adapter_only: true
+      tool: tiktok_comments
+      transport:
+        type: http
+        url: "https://api.captapi.com/mcp"
+        headers:
+          Authorization: "env:CAPTAPI_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  captapi-6ec9ab4d:
+    mcp_sources:
+      - captapi_instagram_profile
+      - captapi_youtube_transcript
+      - captapi_tiktok_comments

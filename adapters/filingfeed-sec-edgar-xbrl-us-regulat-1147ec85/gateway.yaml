@@ -1,0 +1,32 @@
+search:
+  sources:
+    filingfeed_sec_filings:
+      type: mcp
+      adapter_only: true
+      tool: sec_filings
+      transport:
+        type: http
+        url: "https://filingfeed.pulauberapi.workers.dev/mcp"
+      timeout_ms: 30000
+    filingfeed_sec_financials:
+      type: mcp
+      adapter_only: true
+      tool: sec_financials
+      transport:
+        type: http
+        url: "https://filingfeed.pulauberapi.workers.dev/mcp"
+      timeout_ms: 30000
+    filingfeed_us_regulations:
+      type: mcp
+      adapter_only: true
+      tool: us_regulations
+      transport:
+        type: http
+        url: "https://filingfeed.pulauberapi.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  filingfeed-sec-edgar-xbrl-us-regulat-1147ec85:
+    mcp_sources:
+      - filingfeed_sec_filings
+      - filingfeed_sec_financials
+      - filingfeed_us_regulations
