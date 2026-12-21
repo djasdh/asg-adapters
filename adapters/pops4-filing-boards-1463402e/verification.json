@@ -1,0 +1,50 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "pops4-filing-boards-1463402e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "pops4-filing-boards-1463402e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "pops4-filing-boards-1463402e@company=PEP",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:pops4-filing-boards-1463402e"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:pops4-filing-boards-1463402e",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "pops4-filing-boards-1463402e",
+  "reason": "检查失败",
+  "elapsedMs": 551
+}

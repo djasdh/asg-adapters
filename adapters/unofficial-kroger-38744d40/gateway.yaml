@@ -1,0 +1,32 @@
+search:
+  sources:
+    unofficial_kroger_find_stores:
+      type: mcp
+      adapter_only: true
+      tool: find_stores
+      transport:
+        type: http
+        url: "https://grocery-mcp.josephcoz.com/mcp"
+      timeout_ms: 30000
+    unofficial_kroger_get_preferred_store:
+      type: mcp
+      adapter_only: true
+      tool: get_preferred_store
+      transport:
+        type: http
+        url: "https://grocery-mcp.josephcoz.com/mcp"
+      timeout_ms: 30000
+    unofficial_kroger_search_products:
+      type: mcp
+      adapter_only: true
+      tool: search_products
+      transport:
+        type: http
+        url: "https://grocery-mcp.josephcoz.com/mcp"
+      timeout_ms: 30000
+extensions:
+  unofficial_kroger_38744d40:
+    mcp_sources:
+      - unofficial_kroger_find_stores
+      - unofficial_kroger_get_preferred_store
+      - unofficial_kroger_search_products

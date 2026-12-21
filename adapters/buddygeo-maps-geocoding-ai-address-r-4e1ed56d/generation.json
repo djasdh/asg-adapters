@@ -1,0 +1,18 @@
+{
+  "adapterId": "buddygeo-maps-geocoding-ai-address-r-4e1ed56d",
+  "revision": "5856f1715bdc8dfa9974f384f13545cfff5c3c59",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4250,
+      "output": 2614,
+      "reasoning": 12408,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 178293
+}

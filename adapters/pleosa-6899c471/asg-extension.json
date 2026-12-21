@@ -1,0 +1,67 @@
+{
+  "id": "pleosa-6899c471",
+  "name": "Pleosa 能力与账户",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "capability",
+      "description": "Pleosa 可通过 generate 使用的一项生成能力，例如 text-to-image、product-commercial、voiceover、storybook、movie；包含输入 JSON Schema、当前积分价格、结果结构和可用状态。",
+      "ref_syntax": "pleosa-6899c471@capability=<id>",
+      "examples": [
+        "pleosa-6899c471@capability=text-to-image",
+        "pleosa-6899c471@capability=storybook",
+        "pleosa-6899c471@capability=movie"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "list_capabilities 返回的单项能力对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "account",
+      "description": "当前 API 密钥对应账户的套餐、积分钱包和团队状态。固定地址 account=me，账户由凭据确定。",
+      "ref_syntax": "pleosa-6899c471@account=me",
+      "examples": ["pleosa-6899c471@account=me"],
+      "schema": {
+        "type": "object",
+        "description": "get_account 返回的账户对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "collection",
+      "description": "Pleosa 当前全部可用生成能力的引用集合。",
+      "ref_syntax": "pleosa-6899c471@collection=capabilities",
+      "examples": ["pleosa-6899c471@collection=capabilities"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:pleosa-6899c471",
+      "name": "Pleosa 能力搜索",
+      "description": "按关键词过滤 Pleosa 的生成能力清单，返回可独立寻址的能力引用。需要有效的 Pleosa API 密钥。"
+    }
+  ]
+}

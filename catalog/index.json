@@ -1203,6 +1203,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "pleosa-6899c471",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "pleosa-public/mcp",
+    "url": "https://www.pleosa.com/api/v1/mcp",
+    "objects": [
+      "capability",
+      "account",
+      "collection"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1860,6 +1873,20 @@
       "collection"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "pops4-filing-boards-1463402e",
+    "platforms": [
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "HuangGoodmanAgency/filing-boards",
+    "url": "https://www.pops4.com/boards/mcp",
+    "objects": [
+      "company"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -2784,6 +2811,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "unofficial-kroger-38744d40",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "josephcoz/unofficial-kroger-mcp",
+    "url": "https://grocery-mcp.josephcoz.com/mcp",
+    "objects": [
+      "store",
+      "product"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -3106,6 +3147,19 @@
     "url": "https://api.whalesync.com/mcp",
     "objects": [
       "issue"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "buddygeo-maps-geocoding-ai-address-r-4e1ed56d",
+    "platforms": [
+      "openstreetmap"
+    ],
+    "domain": "geo",
+    "repo": "BuddyGeo/buddygeo-mcp",
+    "url": "https://www.buddygeo.com/v1/mcp",
+    "objects": [
+      "address"
     ],
     "status": "untested"
   }

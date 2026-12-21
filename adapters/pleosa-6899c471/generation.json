@@ -1,0 +1,18 @@
+{
+  "adapterId": "pleosa-6899c471",
+  "revision": "323fe44e70adfe1bfb6ab90e356acfcf72c3829d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3286,
+      "output": 3198,
+      "reasoning": 3121,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 77603
+}
