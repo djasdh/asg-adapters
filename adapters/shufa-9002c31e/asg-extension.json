@@ -1,0 +1,107 @@
+{
+  "id": "shufa-9002c31e",
+  "name": "Shufa 中文词典与汉字查询",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "word",
+      "description": "单个词典义项，可按书写形式、拼音、注音或稳定键读取；数据保留上游返回的读音、释义、课程归属等字段。",
+      "ref_syntax": "shufa-9002c31e@word=<书写形式|拼音|注音|稳定键>",
+      "examples": ["shufa-9002c31e@word=学习", "shufa-9002c31e@word=你好"],
+      "schema": {
+        "type": "object",
+        "description": "上游 lookup_word 返回的义项对象"
+      }
+    },
+    {
+      "type": "character",
+      "description": "单个汉字的读音、异体、相关词汇、笔画数、笔顺动画和字帖链接等数据。",
+      "ref_syntax": "shufa-9002c31e@character=<单个汉字>",
+      "examples": ["shufa-9002c31e@character=学", "shufa-9002c31e@character=好"],
+      "schema": {
+        "type": "object",
+        "description": "上游 lookup_character 返回的汉字对象"
+      }
+    },
+    {
+      "type": "dictionary",
+      "description": "词典检索结果集合，支持标准、包含、拼音和注音四种模式；每项引用一个 word 对象。",
+      "ref_syntax": "shufa-9002c31e@dictionary=<检索词>[&mode=<standard|contains|pinyin|zhuyin>][&offset=<偏移>]",
+      "examples": ["shufa-9002c31e@dictionary=学习", "shufa-9002c31e@dictionary=study&mode=contains"],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "topic",
+      "description": "按主题查找的 Shufa 词典词汇集合，可按课程和级别筛选；每项引用一个 word 对象。",
+      "ref_syntax": "shufa-9002c31e@topic=<主题>[&curriculum=<课程>][&level=<级别>][&offset=<偏移>]",
+      "examples": ["shufa-9002c31e@topic=食物", "shufa-9002c31e@topic=旅行&curriculum=hsk3&level=1"],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "exam",
+      "description": "HSK 2.0、HSK 3.0 或 TOCFL 指定级别的考试词汇集合，按页读取；每项引用一个 word 对象。",
+      "ref_syntax": "shufa-9002c31e@exam=<hsk2|hsk3|tocfl>&level=<级别>[&offset=<偏移>]",
+      "examples": ["shufa-9002c31e@exam=hsk3&level=1", "shufa-9002c31e@exam=hsk2&level=1"],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:shufa-9002c31e",
+      "name": "Shufa 中文词典",
+      "description": "按中文词语、拼音或英文/俄文释义检索 Shufa 词典，返回可寻址的词条。"
+    }
+  ]
+}

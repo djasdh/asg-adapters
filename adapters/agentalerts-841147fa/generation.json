@@ -1,0 +1,18 @@
+{
+  "adapterId": "agentalerts-841147fa",
+  "revision": "0.6.0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 1665,
+      "output": 2366,
+      "reasoning": 11850,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 120156
+}

@@ -1,0 +1,41 @@
+search:
+  sources:
+    agentalerts_841147fa_get_alert:
+      type: mcp
+      adapter_only: true
+      tool: get_alert
+      transport:
+        type: http
+        url: "https://alerts.datacensus.org/mcp"
+      timeout_ms: 30000
+    agentalerts_841147fa_get_filing:
+      type: mcp
+      adapter_only: true
+      tool: get_filing
+      transport:
+        type: http
+        url: "https://alerts.datacensus.org/mcp"
+      timeout_ms: 30000
+    agentalerts_841147fa_get_crypto:
+      type: mcp
+      adapter_only: true
+      tool: get_crypto
+      transport:
+        type: http
+        url: "https://alerts.datacensus.org/mcp"
+      timeout_ms: 30000
+    agentalerts_841147fa_get_price:
+      type: mcp
+      adapter_only: true
+      tool: get_price
+      transport:
+        type: http
+        url: "https://alerts.datacensus.org/mcp"
+      timeout_ms: 30000
+extensions:
+  agentalerts-841147fa:
+    mcp_sources:
+      - agentalerts_841147fa_get_alert
+      - agentalerts_841147fa_get_filing
+      - agentalerts_841147fa_get_crypto
+      - agentalerts_841147fa_get_price

@@ -1,0 +1,127 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "icos-carbon-and-greenhouse-gas-obser-98cb44e8"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "icos-carbon-and-greenhouse-gas-obser-98cb44e8"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "icos-carbon-and-greenhouse-gas-obser-98cb44e8@carbon=ch4",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.reverse_image:baidu"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.reverse_image:saucenao"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.reverse_image:tracemoe"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:exa"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:firecrawl"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:tavily"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:zhihu"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:zhihu_web"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.reverse_image:saucenao",
+      "code": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:exa",
+      "code": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:firecrawl",
+      "code": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:tavily",
+      "code": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:zhihu",
+      "code": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:zhihu_web",
+      "code": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.reverse_image:baidu",
+      "code": "SEARCH_INVALID"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.reverse_image:tracemoe",
+      "code": "SEARCH_ABORTED"
+    }
+  ],
+  "adapterId": "icos-carbon-and-greenhouse-gas-obser-98cb44e8",
+  "reason": "检查失败",
+  "elapsedMs": 1979
+}

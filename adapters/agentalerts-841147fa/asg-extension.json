@@ -1,0 +1,39 @@
+{
+  "id": "agentalerts-841147fa",
+  "name": "AgentAlerts",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "alert",
+      "description": "AgentAlerts 发布的 SEC、内部人交易、13D 或价格类警报",
+      "ref_syntax": "agentalerts-841147fa@alert=<id>",
+      "examples": ["agentalerts-841147fa@alert=1"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "filing",
+      "description": "SEC EDGAR 文件记录，以申报编号定位",
+      "ref_syntax": "agentalerts-841147fa@filing=<accession>",
+      "examples": ["agentalerts-841147fa@filing=0000320193-24-000123"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "crypto",
+      "description": "加密货币资产品种信息，以交易代码定位",
+      "ref_syntax": "agentalerts-841147fa@crypto=<symbol>",
+      "examples": ["agentalerts-841147fa@crypto=BTC"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "price",
+      "description": "加密货币或外汇的价格行情，以基础货币/计价货币对定位",
+      "ref_syntax": "agentalerts-841147fa@price=<base>/<quote>",
+      "examples": ["agentalerts-841147fa@price=BTC/USD", "agentalerts-841147fa@price=EUR/USD"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

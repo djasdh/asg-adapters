@@ -1,4 +1,4 @@
-# 已生成 419 个适配器
+# 已生成 425 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -54,6 +54,7 @@
 - [suprsonic-5db8a478](../adapters/suprsonic-5db8a478/) · web · failed · company、email、page
 - [microlink-by-usefulapi-2d14902a](../adapters/microlink-by-usefulapi-2d14902a/) · web · failed · web-page、screenshot、pdf
 - [publicrows-web-3275c17a](../adapters/publicrows-web-3275c17a/) · web · untested · search-result、pdf、contact、map
+- [webshot-404073bb](../adapters/webshot-404073bb/) · web · passed · screenshot、pdf
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -95,6 +96,7 @@
 - [verify-china-supplier-supplier-check-05a2c2e9](../adapters/verify-china-supplier-supplier-check-05a2c2e9/) · chinese · failed · company
 - [kanxueshan-b4cfcdb4](../adapters/kanxueshan-b4cfcdb4/) · chinese · failed · peak
 - [beaconmfg-china-supplier-directory-b53534c5](../adapters/beaconmfg-china-supplier-directory-b53534c5/) · chinese · failed · vendor
+- [shufa-9002c31e](../adapters/shufa-9002c31e/) · chinese · partial · word、character、dictionary、topic、exam
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -205,6 +207,7 @@
 - [chiostro-legal-ai-7ad9a066](../adapters/chiostro-legal-ai-7ad9a066/) · research · untested · answer、citation
 - [research-pubmed-arxiv-clinicaltrials-ad9ccf13](../adapters/research-pubmed-arxiv-clinicaltrials-ad9ccf13/) · research · failed · citation、paper
 - [citepulse-3ddd325e](../adapters/citepulse-3ddd325e/) · research · failed · citation、paper
+- [papers-by-ouroboros-apps-2ea8495c](../adapters/papers-by-ouroboros-apps-2ea8495c/) · research · failed · paper、citation
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -252,6 +255,7 @@
 - [borme-c410d9eb](../adapters/borme-c410d9eb/) · finance · failed · company
 - [sprawd-firm-polish-company-data-f6347629](../adapters/sprawd-firm-polish-company-data-f6347629/) · finance · failed · company
 - [tilla-market-data-on-one-clock-95b03d97](../adapters/tilla-market-data-on-one-clock-95b03d97/) · finance · failed · market、quote、series
+- [agentalerts-841147fa](../adapters/agentalerts-841147fa/) · finance · failed · alert、filing、crypto、price
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -416,6 +420,8 @@
 - [every-law-firm-agent-72ac49f4](../adapters/every-law-firm-agent-72ac49f4/) · public · partial · task
 - [corpus-us-law-search-down-to-the-cit-b7ab47f7](../adapters/corpus-us-law-search-down-to-the-cit-b7ab47f7/) · public · failed · law
 - [gidocs-vietnamese-law-da04f5f8](../adapters/gidocs-vietnamese-law-da04f5f8/) · public · failed · document、article
+- [docforge-ai-agent-suite-apify-0acb1589](../adapters/docforge-ai-agent-suite-apify-0acb1589/) · public · untested · filing、rss-feed、table
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
+- [icos-carbon-and-greenhouse-gas-obser-98cb44e8](../adapters/icos-carbon-and-greenhouse-gas-obser-98cb44e8/) · environment · failed · carbon
