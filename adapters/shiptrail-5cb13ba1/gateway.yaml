@@ -1,0 +1,32 @@
+search:
+  sources:
+    shiptrail_get_port:
+      type: mcp
+      adapter_only: true
+      tool: get_port
+      transport:
+        type: http
+        url: "https://shiptrail.io/mcp"
+      timeout_ms: 30000
+    shiptrail_get_ship:
+      type: mcp
+      adapter_only: true
+      tool: get_ship
+      transport:
+        type: http
+        url: "https://shiptrail.io/mcp"
+      timeout_ms: 30000
+    shiptrail_get_trends:
+      type: mcp
+      adapter_only: true
+      tool: get_trends
+      transport:
+        type: http
+        url: "https://shiptrail.io/mcp"
+      timeout_ms: 30000
+extensions:
+  shiptrail-5cb13ba1:
+    mcp_sources:
+      - shiptrail_get_port
+      - shiptrail_get_ship
+      - shiptrail_get_trends

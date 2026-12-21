@@ -1,0 +1,16 @@
+search:
+  sources:
+    robosystems_list_graphs:
+      type: mcp
+      adapter_only: true
+      tool: list-graphs
+      transport:
+        type: http
+        url: https://api.robosystems.ai/v1/mcp/graphs
+        headers:
+          X-API-Key: env:ROBOSYSTEMS_API_KEY
+      timeout_ms: 30000
+extensions:
+  robosystems-bridge-953f4594:
+    mcp_sources:
+      - robosystems_list_graphs

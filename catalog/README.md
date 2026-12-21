@@ -1,4 +1,4 @@
-# 已生成 194 个适配器
+# 已生成 198 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -76,6 +76,7 @@
 - [structmint-automation-fonts-sitemap-cae3cf35](../adapters/structmint-automation-fonts-sitemap-cae3cf35/) · multimedia · untested · workflow
 - [mcp-4kcine-catalog-9a177c2d](../adapters/mcp-4kcine-catalog-9a177c2d/) · multimedia · failed · release
 - [gettranscript-736f356d](../adapters/gettranscript-736f356d/) · multimedia · untested · transcript
+- [haryai-029c5200](../adapters/haryai-029c5200/) · multimedia · untested · price、video
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -95,6 +96,7 @@
 - [chatacademia-0fd92958](../adapters/chatacademia-0fd92958/) · research · failed · paper、citation
 - [cartaregistada-pt-9c625e47](../adapters/cartaregistada-pt-9c625e47/) · research · untested · senders、letters、batches
 - [common-paper-a3d2715f](../adapters/common-paper-a3d2715f/) · research · failed · contract
+- [newscatcher-e34a02cd](../adapters/newscatcher-e34a02cd/) · research · failed · news
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -118,6 +120,7 @@
 - [can-i-pay-with-crypto-822723e9](../adapters/can-i-pay-with-crypto-822723e9/) · finance · failed · store、crypto
 - [markettrace-crypto-da78f8e2](../adapters/markettrace-crypto-da78f8e2/) · finance · untested · book
 - [jawad-khan-portfolio-066354bc](../adapters/jawad-khan-portfolio-066354bc/) · finance · partial · portfolio、profile、project
+- [robosystems-bridge-953f4594](../adapters/robosystems-bridge-953f4594/) · finance · untested · graph、collection
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -194,3 +197,4 @@
 - [locl-hva-skjer-i-norske-byer-5560d395](../adapters/locl-hva-skjer-i-norske-byer-5560d395/) · geo · failed · event、place、venue
 - [weather-geo-intel-6e00d599](../adapters/weather-geo-intel-6e00d599/) · geo · partial · weather、alert、earthquake
 - [open-paddock-ai-a2cbd34e](../adapters/open-paddock-ai-a2cbd34e/) · geo · partial · venue、music-track、route
+- [shiptrail-5cb13ba1](../adapters/shiptrail-5cb13ba1/) · geo · partial · place、shipment、trend

@@ -1,0 +1,44 @@
+{
+  "id": "shiptrail-5cb13ba1",
+  "name": "Shiptrail 船舶与港口动态",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "place",
+      "description": "港口及其当前到港、离港和锚泊候泊船舶，按 UN/LOCODE 定位，数据来自上游 get_port。",
+      "ref_syntax": "shiptrail-5cb13ba1@place=<UN/LOCODE>",
+      "examples": ["shiptrail-5cb13ba1@place=NLRTM"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_port 返回的港口结构化数据",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "shipment",
+      "description": "按 MMSI 读取的单船档案、当前位置、航次、船舶资料、照片及制裁名单匹配信息，数据来自上游 get_ship。",
+      "ref_syntax": "shiptrail-5cb13ba1@shipment=<9位MMSI>",
+      "examples": ["shiptrail-5cb13ba1@shipment=353136000"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_ship 返回的单船结构化数据",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "trend",
+      "description": "当前船队态势快照，包括锚地排队、繁忙海峡和异常位置等动态，数据来自上游 get_trends。",
+      "ref_syntax": "shiptrail-5cb13ba1@trend=current",
+      "examples": ["shiptrail-5cb13ba1@trend=current"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_trends 返回的当前态势结构化数据",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

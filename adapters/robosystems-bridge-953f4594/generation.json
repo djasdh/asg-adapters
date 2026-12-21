@@ -1,0 +1,18 @@
+{
+  "adapterId": "robosystems-bridge-953f4594",
+  "revision": "0629e290728e5c26f1e7087fa3fceafa75093934",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5830,
+      "output": 2687,
+      "reasoning": 7526,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 121278
+}

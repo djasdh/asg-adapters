@@ -1147,6 +1147,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "haryai-029c5200",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "haryai-com/mcp",
+    "url": "https://haryai.com/api/mcp",
+    "objects": [
+      "price",
+      "video"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1430,6 +1442,17 @@
     "url": "https://mcp.commonpaper.com/v1",
     "objects": [
       "contract"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "newscatcher-e34a02cd",
+    "platforms": [],
+    "domain": "research",
+    "repo": "Newscatcher/newscatcher-mcp",
+    "url": "https://mcp.newscatcherapi.com/mcp",
+    "objects": [
+      "news"
     ],
     "status": "failed"
   },
@@ -1767,6 +1790,20 @@
       "project"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "robosystems-bridge-953f4594",
+    "platforms": [
+      "sec-edgar"
+    ],
+    "domain": "finance",
+    "repo": "RoboFinSystems/robosystems-mcp-bridge",
+    "url": "https://api.robosystems.ai/v1/mcp/graphs",
+    "objects": [
+      "graph",
+      "collection"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -2961,6 +2998,19 @@
       "venue",
       "music-track",
       "route"
+    ],
+    "status": "partial"
+  },
+  {
+    "adapterId": "shiptrail-5cb13ba1",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "npqk4vrzsx-gif/shiptrail-mcp",
+    "url": "https://shiptrail.io/mcp",
+    "objects": [
+      "place",
+      "shipment",
+      "trend"
     ],
     "status": "partial"
   }

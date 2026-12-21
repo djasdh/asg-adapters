@@ -1,0 +1,18 @@
+{
+  "adapterId": "shiptrail-5cb13ba1",
+  "revision": "025b7973e525d4904cbeef9e4d4fc56cc4d6d31e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3333,
+      "output": 2335,
+      "reasoning": 11140,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 48821
+}

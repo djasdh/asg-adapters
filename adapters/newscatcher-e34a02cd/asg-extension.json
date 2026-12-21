@@ -1,0 +1,35 @@
+{
+  "id": "newscatcher-e34a02cd",
+  "name": "NewsCatcher 新闻搜索与故事",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:newscatcher-e34a02cd",
+      "name": "newscatcher",
+      "display_name": "NewsCatcher 新闻搜索",
+      "description": "通过 NewsCatcher 的 search_news 按主题、公司或事件检索近 30 天新闻故事，并返回可按 story_id 继续读取的引用"
+    }
+  ],
+  "objects": [
+    {
+      "type": "news",
+      "description": "NewsCatcher 新闻故事。使用 search_news 返回的 story_id 调用 get_story，读取该故事的报道集合；不提供虚构的 story_id。",
+      "ref_syntax": "newscatcher-e34a02cd@news=<story_id>",
+      "examples": [
+        "newscatcher-e34a02cd@news=story_id_from_search_news"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_story 返回的故事内容。保留原始字段，不另行伪造属性。"
+      }
+    }
+  ]
+}

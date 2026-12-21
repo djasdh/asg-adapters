@@ -1,0 +1,49 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "shiptrail-5cb13ba1"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "shiptrail-5cb13ba1"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shiptrail-5cb13ba1@place=NLRTM",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "shiptrail-5cb13ba1@shipment=353136000"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "shiptrail-5cb13ba1@trend=current"
+    }
+  ],
+  "adapterId": "shiptrail-5cb13ba1",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 2179
+}
