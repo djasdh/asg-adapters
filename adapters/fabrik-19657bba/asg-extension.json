@@ -1,0 +1,25 @@
+{
+  "id": "fabrik-19657bba",
+  "name": "Fabrik",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "当前 Fabrik 组织已连接的 API 连接器目录。取值为 list_connectors 的原始返回，连接器需由组织成员在 Fabrik 应用中授权添加。",
+      "ref_syntax": "fabrik-19657bba@api=connectors",
+      "examples": ["fabrik-19657bba@api=connectors"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "workflow",
+      "description": "一个 Fabrik 工作流，按工作流 ID 读取。返回 get_workflow 的原始结果，不猜测或改写字段。",
+      "ref_syntax": "fabrik-19657bba@workflow=<workflow_id>",
+      "examples": ["fabrik-19657bba@workflow=wf_demo"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

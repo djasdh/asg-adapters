@@ -1,0 +1,88 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "turbo-notify-whatsapp-for-ai-agents-92c248af"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:TURBO_NOTIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:turbo_notify_list_numbers",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:turbo_notify_list_messages",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:turbo_notify_list_contacts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "turbo-notify-whatsapp-for-ai-agents-92c248af"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "turbo-notify-whatsapp-for-ai-agents-92c248af@number=main",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "turbo-notify-whatsapp-for-ai-agents-92c248af@message=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "turbo-notify-whatsapp-for-ai-agents-92c248af@contact=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:turbo-notify"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:turbo-notify",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "turbo-notify-whatsapp-for-ai-agents-92c248af",
+  "version": "0.1.0",
+  "packageSha256": "ee0873b50d096ec84cf78241bbe50ee194b82c2967658ad9236becb65d9f3105",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 634
+}

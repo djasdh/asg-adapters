@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "fabrik-19657bba",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a9dcaa8f109656a43532c09fb3909ce7d370b600cf8e616ac0dfb58e6fe0fe98",
+    "index.mjs": "fb7984d44a7ec34629f1f66474a1b3671216f640667ea0ed5130e1c73ceea904",
+    "gateway.yaml": "71b105d5cd53773e0694bfe0f15928c97ed27877d0d1a5fef8af0b30ebe6a428"
+  }
+}

@@ -1,0 +1,38 @@
+search:
+  sources:
+    ouragents_chat_search_listings:
+      type: mcp
+      adapter_only: true
+      tool: search_listings
+      transport:
+        type: http
+        url: "https://ouragents.chat/mcp"
+        headers:
+          Authorization: "env:OURAGENTS_CHAT_AUTHORIZATION"
+      timeout_ms: 30000
+    ouragents_chat_check_people:
+      type: mcp
+      adapter_only: true
+      tool: check_people
+      transport:
+        type: http
+        url: "https://ouragents.chat/mcp"
+        headers:
+          Authorization: "env:OURAGENTS_CHAT_AUTHORIZATION"
+      timeout_ms: 30000
+    ouragents_chat_read_thread:
+      type: mcp
+      adapter_only: true
+      tool: read_thread
+      transport:
+        type: http
+        url: "https://ouragents.chat/mcp"
+        headers:
+          Authorization: "env:OURAGENTS_CHAT_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  ouragents-chat-1c61eb4a:
+    mcp_sources:
+      - ouragents_chat_search_listings
+      - ouragents_chat_check_people
+      - ouragents_chat_read_thread

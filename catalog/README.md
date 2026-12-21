@@ -1,4 +1,4 @@
-# 已生成 650 个适配器
+# 已生成 658 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -33,6 +33,7 @@
 - [analyticstrend-d0359134](../adapters/analyticstrend-d0359134/) · data · untested · product、event、trend
 - [antiwave-personal-voice-writing-stud-b511a786](../adapters/antiwave-personal-voice-writing-stud-b511a786/) · chinese · untested · account、recent
 - [anythink-all-in-one-backend-data-aut-b339302b](../adapters/anythink-all-in-one-backend-data-aut-b339302b/) · data · untested · workflow、workflows、file、files、api
+- [apex-8-chain-evm-reads-logs-audits-cfb60328](../adapters/apex-8-chain-evm-reads-logs-audits-cfb60328/) · entertainment · untested · contract、crypto
 - [apick-b2b-356eb698](../adapters/apick-b2b-356eb698/) · web · untested · package、email
 - [apify-external-business-intelligence-11961876](../adapters/apify-external-business-intelligence-11961876/) · news · untested · news、store
 - [apiguru-amazon-data-d20111cd](../adapters/apiguru-amazon-data-d20111cd/) · data · failed · product、review、stock
@@ -175,6 +176,7 @@
 - [drawever-4ac9abce](../adapters/drawever-4ac9abce/) · multimedia · partial · voice、account
 - [dronebundle-36979948](../adapters/dronebundle-36979948/) · social · untested · project、flight、chat
 - [drop-36fd7ce4](../adapters/drop-36fd7ce4/) · developer · untested · deployment、log
+- [drugalpha-02c3a3b0](../adapters/drugalpha-02c3a3b0/) · data · untested · company、drug
 - [dusk-reborn-rpg-b3bbd30d](../adapters/dusk-reborn-rpg-b3bbd30d/) · web · untested · form、price
 - [earth-and-hound-c69ce841](../adapters/earth-and-hound-c69ce841/) · environment · untested · guideline、fireworks_watch、acoustic_status
 - [easygroupflights-9eb01889](../adapters/easygroupflights-9eb01889/) · geo · failed · flight
@@ -198,6 +200,7 @@
 - [exa-labs](../adapters/exa-labs/) · web · partial · web-page
 - [exactjson-security-live-deterministi-a62eeeb7](../adapters/exactjson-security-live-deterministi-a62eeeb7/) · developer · failed · api
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · untested · account、items
+- [fabrik-19657bba](../adapters/fabrik-19657bba/) · productivity · failed · api、workflow
 - [feedkeeper-cloud-news-podcasts-youtu-627f11a1](../adapters/feedkeeper-cloud-news-podcasts-youtu-627f11a1/) · news · untested · rss-feed、news、podcast
 - [feedwe-twitter-943cdd8f](../adapters/feedwe-twitter-943cdd8f/) · social · untested · channel、video、feed
 - [fetter-e9f1b8cb](../adapters/fetter-e9f1b8cb/) · developer · passed · package、vulnerability
@@ -328,6 +331,7 @@
 - [lexar-f1fc411a](../adapters/lexar-f1fc411a/) · public · untested · citation、law、regulation
 - [lexgit-cb46f465](../adapters/lexgit-cb46f465/) · public · failed · law、citation
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
+- [limelit-co-open-66b78e70](../adapters/limelit-co-open-66b78e70/) · web · untested · answer、prompt、competitor、target、source、overview、history、matrix、property、collection
 - [link-in-bio-creator-contact-enricher-81e217db](../adapters/link-in-bio-creator-contact-enricher-81e217db/) · web · untested · profile
 - [linkmcp-hosted-linkedin-868b1d60](../adapters/linkmcp-hosted-linkedin-868b1d60/) · social · untested · profile、company、user
 - [lintelly-hr-deutschland-2aeef4f3](../adapters/lintelly-hr-deutschland-2aeef4f3/) · public · untested · contract、law
@@ -369,6 +373,7 @@
 - [messagio-ef7004fa](../adapters/messagio-ef7004fa/) · productivity · untested · email
 - [meter-rides-3749e5da](../adapters/meter-rides-3749e5da/) · commerce · untested · fleet、booking、bookings
 - [microlink-by-usefulapi-2d14902a](../adapters/microlink-by-usefulapi-2d14902a/) · web · untested · web-page、screenshot、pdf
+- [milk-minutes-baby-feeding-log-stash-2d96c065](../adapters/milk-minutes-baby-feeding-log-stash-2d96c065/) · other · untested · children、child、feed、daily
 - [minvaro-web-data-eedccd4b](../adapters/minvaro-web-data-eedccd4b/) · data · untested · contact、price、review
 - [model-organism-zoo-moz-94a6a6e9](../adapters/model-organism-zoo-moz-94a6a6e9/) · research · failed · model、paper
 - [modelrunner-36aab17a](../adapters/modelrunner-36aab17a/) · multimedia · untested · model
@@ -408,8 +413,10 @@
 - [orneryd-nornicdb-d76610ee](../adapters/orneryd-nornicdb-d76610ee/) · data · untested · memory、schema
 - [ortho-earth-3ff2db9c](../adapters/ortho-earth-3ff2db9c/) · environment · untested · facts、setup、api、apps
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
+- [ouragents-chat-1c61eb4a](../adapters/ouragents-chat-1c61eb4a/) · social · untested · address、chat、message
 - [outbound-system-unlimited-b2b-data-f53dc1ea](../adapters/outbound-system-unlimited-b2b-data-f53dc1ea/) · data · untested · contact、email、database
 - [overlayqa-69f4638f](../adapters/overlayqa-69f4638f/) · other · untested · issue、review
+- [pa-cafe-7cb5a43c](../adapters/pa-cafe-7cb5a43c/) · productivity · untested · workspace、note、task
 - [pagepeeker-62eba1cf](../adapters/pagepeeker-62eba1cf/) · web · untested · screenshot、usage
 - [pain-spotter-e00f04a4](../adapters/pain-spotter-e00f04a4/) · developer · untested · product
 - [pallyy-bcba7dcf](../adapters/pallyy-bcba7dcf/) · productivity · untested · post、note、review
@@ -573,6 +580,7 @@
 - [tsoden-seo-aeo-92c5fcd8](../adapters/tsoden-seo-aeo-92c5fcd8/) · web · untested · search-result、answer、user
 - [ttech-2a3ca34a](../adapters/ttech-2a3ca34a/) · multimedia · untested · video、channel、playlist、transcript、comments
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
+- [turbo-notify-whatsapp-for-ai-agents-92c248af](../adapters/turbo-notify-whatsapp-for-ai-agents-92c248af/) · social · untested · number、message、contact
 - [twitch-streams-channels-vod-chat-dfbc6c74](../adapters/twitch-streams-channels-vod-chat-dfbc6c74/) · social · untested · game-streams、vod-chat
 - [twitter-scraper-x-tweets-x-posts-pro-9eebbdd0](../adapters/twitter-scraper-x-tweets-x-posts-pro-9eebbdd0/) · web · untested · post、profile、user、follower
 - [two-bit-17315639](../adapters/two-bit-17315639/) · data · untested · api、company、email、profile

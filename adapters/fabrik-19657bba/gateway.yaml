@@ -1,0 +1,23 @@
+search:
+  sources:
+    fabrik_get_workflow:
+      type: mcp
+      adapter_only: true
+      tool: get_workflow
+      transport:
+        type: http
+        url: "https://app.fbrk.cloud/api/mcp"
+      timeout_ms: 30000
+    fabrik_list_connectors:
+      type: mcp
+      adapter_only: true
+      tool: list_connectors
+      transport:
+        type: http
+        url: "https://app.fbrk.cloud/api/mcp"
+      timeout_ms: 30000
+extensions:
+  fabrik-19657bba:
+    mcp_sources:
+      - fabrik_get_workflow
+      - fabrik_list_connectors

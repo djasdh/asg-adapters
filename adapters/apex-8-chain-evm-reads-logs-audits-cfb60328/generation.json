@@ -1,0 +1,18 @@
+{
+  "adapterId": "apex-8-chain-evm-reads-logs-audits-cfb60328",
+  "revision": "c0e9ffb261d51674cac9669e36a48b0505c882be",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 8835,
+      "output": 2815,
+      "reasoning": 5677,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 51010
+}

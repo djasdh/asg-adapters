@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "pa-cafe-7cb5a43c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "PA_CAFE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "78942e35c9383e2e63fa89b1c709de44baf7b5010eb9f199404fb122e5a48412",
+    "index.mjs": "cf5f2ce677f5f8db16c633e7be34f386be1d5770a3f7ad1b896d251ee9c491f8",
+    "gateway.yaml": "ee255ceafb3e65f720ab68966b869b5522eef7612f7b09131d8b1587d7f2a7f1"
+  }
+}

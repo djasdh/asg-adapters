@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "fabrik-19657bba"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "fabrik-19657bba"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fabrik-19657bba@api=connectors",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fabrik-19657bba@workflow=wf_demo",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "fabrik-19657bba",
+  "version": "0.1.0",
+  "packageSha256": "adf64b07b34412a66b1bb14f8f299f61695bad4bc097075f1fffb8ad0d2bf178",
+  "reason": "检查失败",
+  "elapsedMs": 676
+}

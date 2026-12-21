@@ -1,0 +1,18 @@
+{
+  "adapterId": "limelit-co-open-66b78e70",
+  "revision": "f2eebc925f11fbfabe4123f6052cb58b823ce155",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 55802,
+      "output": 11055,
+      "reasoning": 35357,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 239603
+}

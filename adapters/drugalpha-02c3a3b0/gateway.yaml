@@ -1,0 +1,16 @@
+search:
+  sources:
+    drugalpha_02c3a3b0_resolve_entities:
+      type: mcp
+      adapter_only: true
+      tool: resolve_entities
+      transport:
+        type: http
+        url: "https://drugalpha.com/mcp"
+        headers:
+          Authorization: "env:DRUGALPHA_TOKEN"
+      timeout_ms: 30000
+extensions:
+  drugalpha-02c3a3b0:
+    mcp_sources:
+      - drugalpha_02c3a3b0_resolve_entities

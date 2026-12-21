@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "apex-8-chain-evm-reads-logs-audits-cfb60328",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APEX_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "e4d0d9a65165c3749c4e27911b0968cb680b53879b28e446eb6e9add477e9ac3",
+    "index.mjs": "25fe38f822ffec0b543912fbbfbd7103075c271ea475c98e6c84e871618c2deb",
+    "gateway.yaml": "e77b17194220ed21b67c239a6d4ba707b9231ccbcbcef3db6409bd2ad0c03850"
+  }
+}

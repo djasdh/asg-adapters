@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "drugalpha-02c3a3b0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "DRUGALPHA_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "437bfabb5cecdca5e081179935a54d21a9e6ef794c3c6766a94566604da3d92e",
+    "index.mjs": "c82384927aef0cb805cf97f4c38609bd50a87dec0d0a279dca85f5cd7831f9f2",
+    "gateway.yaml": "9fa26145339fb90746a561323fdafb0409f4e0ee3fba85d4f3d5e6fe1de8cb0b"
+  }
+}

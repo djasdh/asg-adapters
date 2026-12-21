@@ -1,0 +1,69 @@
+{
+  "id": "milk-minutes-baby-feeding-log-stash-2d96c065",
+  "name": "Milk & Minutes 家庭喂养记录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "children",
+      "description": "当前登录家庭看护人可访问的儿童列表，每行是指向 child 对象的引用。",
+      "ref_syntax": "milk-minutes-baby-feeding-log-stash-2d96c065@children=all",
+      "examples": [
+        "milk-minutes-baby-feeding-log-stash-2d96c065@children=all"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": { "type": "string" },
+                "text": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "child",
+      "description": "单个儿童档案，只包含上游返回的不透明 childRef、名字标签和年龄文本；地址中的 ID 为示意占位，实际值来自 children 集合。",
+      "ref_syntax": "milk-minutes-baby-feeding-log-stash-2d96c065@child=<childRef>",
+      "examples": [
+        "milk-minutes-baby-feeding-log-stash-2d96c065@child=opaque-child-ref"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "feed",
+      "description": "指定儿童最近一次已完成的喂养摘要。",
+      "ref_syntax": "milk-minutes-baby-feeding-log-stash-2d96c065@feed=<childRef>",
+      "examples": [
+        "milk-minutes-baby-feeding-log-stash-2d96c065@feed=opaque-child-ref"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "daily",
+      "description": "指定儿童当天的喂养与照护日志摘要。",
+      "ref_syntax": "milk-minutes-baby-feeding-log-stash-2d96c065@daily=<childRef>",
+      "examples": [
+        "milk-minutes-baby-feeding-log-stash-2d96c065@daily=opaque-child-ref"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

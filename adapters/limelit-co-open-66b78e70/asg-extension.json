@@ -1,0 +1,262 @@
+{
+  "id": "limelit-co-open-66b78e70",
+  "name": "Limelit Open AI 可见性",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:limelit-co-open-66b78e70",
+      "name": "Limelit Open 搜索",
+      "description": "在自托管 Limelit Open 实例中检索已存储的 AI 回答、跟踪提示词、竞争者、目标与近 30 天被引用来源。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "answer",
+      "description": "一条已存储的 AI 引擎回答全文，包含品牌提及、引用来源、引擎实际搜索（fan-out）与 token 计数。",
+      "ref_syntax": "limelit-co-open-66b78e70@answer=<id>",
+      "examples": ["limelit-co-open-66b78e70@answer=1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "integer"},
+          "prompt_id": {"type": "integer"},
+          "prompt": {"type": "string"},
+          "target": {"type": "string"},
+          "engine": {"type": "string"},
+          "access": {"type": "string"},
+          "status": {"type": "string"},
+          "model": {"type": "string"},
+          "created_at": {"type": "string"},
+          "preview": {"type": "string"},
+          "mentioned": {"type": "boolean"},
+          "mentions": {"type": "integer"},
+          "citations": {"type": "integer"},
+          "position": {"type": "number"},
+          "text": {"type": "string"},
+          "brands": {"type": "array", "items": {"type": "object"}},
+          "sources": {"type": "array", "items": {"type": "object"}},
+          "fan_out": {"type": "array", "items": {"type": "string"}},
+          "input_tokens": {"type": "integer"},
+          "output_tokens": {"type": "integer"},
+          "error": {"type": "string"}
+        },
+        "required": ["id", "text"]
+      }
+    },
+    {
+      "type": "prompt",
+      "description": "一条被跟踪的提示词，含类别、是否 branded 与是否启用。",
+      "ref_syntax": "limelit-co-open-66b78e70@prompt=<id>",
+      "examples": ["limelit-co-open-66b78e70@prompt=1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "integer"},
+          "text": {"type": "string"},
+          "category": {"type": "string"},
+          "branded": {"type": "boolean"},
+          "is_active": {"type": "boolean"}
+        },
+        "required": ["id", "text"]
+      }
+    },
+    {
+      "type": "competitor",
+      "description": "一个被跟踪的竞争者，以域名作为业务标识。",
+      "ref_syntax": "limelit-co-open-66b78e70@competitor=<domain>",
+      "examples": ["limelit-co-open-66b78e70@competitor=otterly.ai"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "integer"},
+          "name": {"type": "string"},
+          "domain": {"type": "string"}
+        },
+        "required": ["domain"]
+      }
+    },
+    {
+      "type": "target",
+      "description": "一个已配置的引擎目标（engine:provider[:model][:online]），含访问方式与启用状态。",
+      "ref_syntax": "limelit-co-open-66b78e70@target=<spec>",
+      "examples": ["limelit-co-open-66b78e70@target=chatgpt:openai:online"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "integer"},
+          "target": {"type": "string"},
+          "engine": {"type": "string"},
+          "provider": {"type": "string"},
+          "model": {"type": "string"},
+          "access": {"type": "string"},
+          "enabled": {"type": "boolean"}
+        },
+        "required": ["id", "target"]
+      }
+    },
+    {
+      "type": "source",
+      "description": "一个被 AI 回答引用的站点（裸主机名）及其被引用页面列表，默认近 30 天、最多 50 页。",
+      "ref_syntax": "limelit-co-open-66b78e70@source=<host>",
+      "examples": ["limelit-co-open-66b78e70@source=otterly.ai"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "site": {"type": "string"},
+          "window_days": {"type": "integer"},
+          "n": {"type": "integer"},
+          "low_n": {"type": "boolean"},
+          "targets": {"type": "array", "items": {"type": "object"}},
+          "urls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {"type": "string"},
+                "title": {"type": "string"},
+                "citations": {"type": "integer"},
+                "answers": {"type": "integer"}
+              }
+            }
+          }
+        },
+        "required": ["site", "urls"]
+      }
+    },
+    {
+      "type": "overview",
+      "description": "指定窗口天数的可见性概览：可见度、声量份额、引用份额、平均位置、竞争者排名与被引来源。",
+      "ref_syntax": "limelit-co-open-66b78e70@overview=<days>",
+      "examples": ["limelit-co-open-66b78e70@overview=30"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "window_days": {"type": "integer"},
+          "n": {"type": "integer"},
+          "low_n": {"type": "boolean"},
+          "targets": {"type": "array", "items": {"type": "object"}},
+          "visibility_pct": {"type": "number"},
+          "share_of_voice_pct": {"type": "number"},
+          "citation_share_pct": {"type": "number"},
+          "mean_position": {"type": "number"},
+          "answers_with_mentions": {"type": "integer"},
+          "prompt_count": {"type": "integer"},
+          "competitor_count": {"type": "integer"},
+          "by_category": {"type": "array", "items": {"type": "object"}},
+          "ranking": {"type": "array", "items": {"type": "object"}},
+          "top_sources": {"type": "array", "items": {"type": "object"}},
+          "excluded": {"type": "object"}
+        },
+        "required": ["window_days", "n", "visibility_pct", "share_of_voice_pct"]
+      }
+    },
+    {
+      "type": "history",
+      "description": "指定窗口天数的逐日可见性序列，仅包含实际运行过的日期。",
+      "ref_syntax": "limelit-co-open-66b78e70@history=<days>",
+      "examples": ["limelit-co-open-66b78e70@history=30"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "window_days": {"type": "integer"},
+          "n": {"type": "integer"},
+          "low_n": {"type": "boolean"},
+          "targets": {"type": "array", "items": {"type": "object"}},
+          "days": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "day": {"type": "string"},
+                "visibility_pct": {"type": "number"},
+                "n": {"type": "integer"},
+                "mentions": {"type": "integer"}
+              }
+            }
+          }
+        },
+        "required": ["days"]
+      }
+    },
+    {
+      "type": "matrix",
+      "description": "提示词 × 目标的网格指标，metric 可选 visibility、sov 或 position。",
+      "ref_syntax": "limelit-co-open-66b78e70@matrix=<metric>",
+      "examples": ["limelit-co-open-66b78e70@matrix=visibility"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "metric": {"type": "string"},
+          "n": {"type": "integer"},
+          "low_n": {"type": "boolean"},
+          "targets": {"type": "array", "items": {"type": "object"}},
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "prompt_id": {"type": "integer"},
+                "prompt": {"type": "string"},
+                "category": {"type": "string"},
+                "branded": {"type": "boolean"},
+                "cells": {"type": "array", "items": {"type": "object"}}
+              }
+            }
+          }
+        },
+        "required": ["metric", "rows"]
+      }
+    },
+    {
+      "type": "property",
+      "description": "当前实例跟踪的品牌属性与设置状态（get_active_property），地址固定为 active。",
+      "ref_syntax": "limelit-co-open-66b78e70@property=active",
+      "examples": ["limelit-co-open-66b78e70@property=active"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "website_domain": {"type": "string"},
+          "aliases": {"type": "array", "items": {"type": "string"}},
+          "targets": {"type": "array", "items": {"type": "object"}},
+          "setup": {"type": "object"}
+        },
+        "required": ["setup"]
+      }
+    },
+    {
+      "type": "collection",
+      "description": "分页集合。kind 可选 answers、prompts、competitors、targets；answers 支持 offset、prompt_id、target 查询参数，翻页通过顶层 links.next/prev 提供。",
+      "ref_syntax": "limelit-co-open-66b78e70@collection=<kind>[?offset=<n>&prompt_id=<n>&target=<spec>]",
+      "examples": [
+        "limelit-co-open-66b78e70@collection=answers",
+        "limelit-co-open-66b78e70@collection=prompts"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "kind": {"type": "string"},
+          "offset": {"type": "integer"},
+          "limit": {"type": "integer"},
+          "total": {"type": "integer"},
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref", "text"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ]
+}

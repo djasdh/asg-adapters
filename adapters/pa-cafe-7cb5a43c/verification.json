@@ -1,0 +1,71 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "pa-cafe-7cb5a43c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:PA_CAFE_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pa_cafe_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pa_cafe_notice_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "pa-cafe-7cb5a43c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pa-cafe-7cb5a43c@workspace=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pa-cafe-7cb5a43c@note=board",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pa-cafe-7cb5a43c@task=mine",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "pa-cafe-7cb5a43c",
+  "version": "0.1.0",
+  "packageSha256": "0baa16211da26ceab95e162f41b199075240e8b19d52dc1dcf74f45ddad296a0",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 661
+}

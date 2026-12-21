@@ -1,0 +1,38 @@
+search:
+  sources:
+    milk_minutes_list_children:
+      type: mcp
+      adapter_only: true
+      tool: list_children
+      transport:
+        type: http
+        url: "https://parentingsuite-cardin.web.app/mcp"
+        headers:
+          Authorization: "env:MILK_MINUTES_FAMILY_AUTHORIZATION"
+      timeout_ms: 30000
+    milk_minutes_get_last_feed:
+      type: mcp
+      adapter_only: true
+      tool: get_last_feed
+      transport:
+        type: http
+        url: "https://parentingsuite-cardin.web.app/mcp"
+        headers:
+          Authorization: "env:MILK_MINUTES_FAMILY_AUTHORIZATION"
+      timeout_ms: 30000
+    milk_minutes_get_daily_summary:
+      type: mcp
+      adapter_only: true
+      tool: get_daily_summary
+      transport:
+        type: http
+        url: "https://parentingsuite-cardin.web.app/mcp"
+        headers:
+          Authorization: "env:MILK_MINUTES_FAMILY_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  milk-minutes-baby-feeding-log-stash-2d96c065:
+    mcp_sources:
+      - milk_minutes_list_children
+      - milk_minutes_get_last_feed
+      - milk_minutes_get_daily_summary

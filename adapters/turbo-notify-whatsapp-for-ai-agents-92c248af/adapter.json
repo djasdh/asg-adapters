@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "turbo-notify-whatsapp-for-ai-agents-92c248af",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "TURBO_NOTIFY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "c0340ef6d4419861ce32f1ddd1f850624e8b0d2858abadf7d27723b71a6beb9f",
+    "index.mjs": "91e966e81fb449def349b3307acbb2f7f04faa17aa7339591695268d67bb174f",
+    "gateway.yaml": "bb37a3cf5e20e42925e61ed8df19c73fdcbfb99402e2a7aea24600fefe84e8b4"
+  }
+}

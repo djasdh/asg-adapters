@@ -1,0 +1,18 @@
+{
+  "adapterId": "ouragents-chat-1c61eb4a",
+  "revision": "575683c595924d0ea41fb2a000441ac16f3e6d31",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 26673,
+      "output": 5247,
+      "reasoning": 12295,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 79113
+}

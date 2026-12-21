@@ -1,0 +1,137 @@
+search:
+  sources:
+    limelit_get_active_property:
+      type: mcp
+      adapter_only: true
+      tool: get_active_property
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_list_competitors:
+      type: mcp
+      adapter_only: true
+      tool: list_competitors
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_list_prompts:
+      type: mcp
+      adapter_only: true
+      tool: list_prompts
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_get_overview_kpis:
+      type: mcp
+      adapter_only: true
+      tool: get_overview_kpis
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_get_kpi_history:
+      type: mcp
+      adapter_only: true
+      tool: get_kpi_history
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_get_matrix:
+      type: mcp
+      adapter_only: true
+      tool: get_matrix
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_list_top_sources:
+      type: mcp
+      adapter_only: true
+      tool: list_top_sources
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_list_source_urls:
+      type: mcp
+      adapter_only: true
+      tool: list_source_urls
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_list_chats:
+      type: mcp
+      adapter_only: true
+      tool: list_chats
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_get_chat:
+      type: mcp
+      adapter_only: true
+      tool: get_chat
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+    limelit_list_targets:
+      type: mcp
+      adapter_only: true
+      tool: list_targets
+      transport:
+        type: stdio
+        command: limelit
+        args: ["mcp"]
+        env:
+          LIMELIT_DATA_DIR: "/data"
+      timeout_ms: 30000
+extensions:
+  limelit-co-open-66b78e70:
+    mcp_sources:
+      - limelit_get_active_property
+      - limelit_list_competitors
+      - limelit_list_prompts
+      - limelit_get_overview_kpis
+      - limelit_get_kpi_history
+      - limelit_get_matrix
+      - limelit_list_top_sources
+      - limelit_list_source_urls
+      - limelit_list_chats
+      - limelit_get_chat
+      - limelit_list_targets

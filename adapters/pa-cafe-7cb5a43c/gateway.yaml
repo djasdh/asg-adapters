@@ -1,0 +1,27 @@
+search:
+  sources:
+    pa_cafe_list:
+      type: mcp
+      adapter_only: true
+      tool: list
+      transport:
+        type: http
+        url: "https://pacafe.dnplus.dev/mcp"
+        headers:
+          Authorization: "env:PA_CAFE_AUTHORIZATION"
+      timeout_ms: 30000
+    pa_cafe_notice_list:
+      type: mcp
+      adapter_only: true
+      tool: notice_list
+      transport:
+        type: http
+        url: "https://pacafe.dnplus.dev/mcp"
+        headers:
+          Authorization: "env:PA_CAFE_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  pa-cafe-7cb5a43c:
+    mcp_sources:
+      - pa_cafe_list
+      - pa_cafe_notice_list

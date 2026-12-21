@@ -2158,6 +2158,56 @@
     ]
   },
   {
+    "adapterId": "apex-8-chain-evm-reads-logs-audits-cfb60328",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "apexfaucet-hub/apex-x1-mcp",
+    "url": "https://apexfaucet.xyz/api/mcp/evm",
+    "objects": [
+      "contract",
+      "crypto"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "APEX EVM 合约审计与代币风险",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bd60fed6d3c49da9cb5fd37e2cc84d211bffd4b00a0a8c7b2b8412f47ed5266e",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APEX_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "apex-8-chain-evm-reads-logs-audits-cfb60328",
+        "capability": {
+          "type": "contract",
+          "searchable": false,
+          "description": "指定 EVM 链上某个合约地址的审计结果，按链和地址直接读取。",
+          "refSyntax": "apex-8-chain-evm-reads-logs-audits-cfb60328@contract=<chain>:<0x地址>",
+          "examples": [
+            "apex-8-chain-evm-reads-logs-audits-cfb60328@contract=base:0x940181a94a35a4569e4529a3cdfb74e38fd98631"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apex-8-chain-evm-reads-logs-audits-cfb60328",
+        "capability": {
+          "type": "crypto",
+          "searchable": false,
+          "description": "指定链上代币的风险门禁快照，按链和代币合约地址直接读取；结果链接到同一地址的合约审计对象。",
+          "refSyntax": "apex-8-chain-evm-reads-logs-audits-cfb60328@crypto=<chain>:<0x地址>",
+          "examples": [
+            "apex-8-chain-evm-reads-logs-audits-cfb60328@crypto=base:0x940181a94a35a4569e4529a3cdfb74e38fd98631"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "apick-b2b-356eb698",
     "platforms": [],
     "domain": "web",
@@ -10723,6 +10773,72 @@
     ]
   },
   {
+    "adapterId": "drugalpha-02c3a3b0",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "max-nobug/drugalpha-mcp",
+    "url": "https://drugalpha.com/mcp",
+    "objects": [
+      "company",
+      "drug"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "DrugAlpha公司与药物识别",
+    "description": "通过 DrugAlpha 创新药数据库只读识别已收录的公司与药物，支持名称候选搜索和精确对象读取。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "74b03d659e2e3adf74d1535e37dcb945450dbd6a15532e141a9fe207a24f3d5b",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "DRUGALPHA_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "drugalpha-02c3a3b0",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "DrugAlpha 已收录的公司实体。读取时以公司名称或别名精确定位，返回上游候选对象。",
+          "refSyntax": "drugalpha-02c3a3b0@company=<URL编码的公司名称或别名>",
+          "examples": [
+            "drugalpha-02c3a3b0@company=恒瑞医药"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "drugalpha-02c3a3b0",
+        "capability": {
+          "type": "drug",
+          "searchable": false,
+          "description": "DrugAlpha 已收录的药物实体。读取时以标准药名、研发代号或别名精确定位，返回上游候选对象。",
+          "refSyntax": "drugalpha-02c3a3b0@drug=<URL编码的药物名称、研发代号或别名>",
+          "examples": [
+            "drugalpha-02c3a3b0@drug=SKB264"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:drugalpha-02c3a3b0",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "恒瑞医药",
+            "SKB264"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "dusk-reborn-rpg-b3bbd30d",
     "platforms": [],
     "domain": "web",
@@ -12132,6 +12248,54 @@
           "refSyntax": "expiryregister-a777c4ec@items=all",
           "examples": [
             "expiryregister-a777c4ec@items=all"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "fabrik-19657bba",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "adamjstevens/fabrik-skills",
+    "url": "https://app.fbrk.cloud/api/mcp",
+    "objects": [
+      "api",
+      "workflow"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Fabrik",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "adf64b07b34412a66b1bb14f8f299f61695bad4bc097075f1fffb8ad0d2bf178",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "fabrik-19657bba",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "当前 Fabrik 组织已连接的 API 连接器目录。取值为 list_connectors 的原始返回，连接器需由组织成员在 Fabrik 应用中授权添加。",
+          "refSyntax": "fabrik-19657bba@api=connectors",
+          "examples": [
+            "fabrik-19657bba@api=connectors"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fabrik-19657bba",
+        "capability": {
+          "type": "workflow",
+          "searchable": false,
+          "description": "一个 Fabrik 工作流，按工作流 ID 读取。返回 get_workflow 的原始结果，不猜测或改写字段。",
+          "refSyntax": "fabrik-19657bba@workflow=<workflow_id>",
+          "examples": [
+            "fabrik-19657bba@workflow=wf_demo"
           ]
         }
       }
@@ -20480,6 +20644,187 @@
     ]
   },
   {
+    "adapterId": "limelit-co-open-66b78e70",
+    "platforms": [
+      "openai",
+      "perplexity",
+      "claude",
+      "google",
+      "sqlite"
+    ],
+    "domain": "web",
+    "repo": "limelit-co/open",
+    "objects": [
+      "answer",
+      "prompt",
+      "competitor",
+      "target",
+      "source",
+      "overview",
+      "history",
+      "matrix",
+      "property",
+      "collection"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Limelit Open AI 可见性",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ef838aa024853e5009f387ee54fa498cf8534c8bf0bb36aaccd71b8f50ddbc34",
+    "requires": {
+      "commands": [
+        "limelit"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "answer",
+          "searchable": false,
+          "description": "一条已存储的 AI 引擎回答全文，包含品牌提及、引用来源、引擎实际搜索（fan-out）与 token 计数。",
+          "refSyntax": "limelit-co-open-66b78e70@answer=<id>",
+          "examples": [
+            "limelit-co-open-66b78e70@answer=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "prompt",
+          "searchable": false,
+          "description": "一条被跟踪的提示词，含类别、是否 branded 与是否启用。",
+          "refSyntax": "limelit-co-open-66b78e70@prompt=<id>",
+          "examples": [
+            "limelit-co-open-66b78e70@prompt=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "competitor",
+          "searchable": false,
+          "description": "一个被跟踪的竞争者，以域名作为业务标识。",
+          "refSyntax": "limelit-co-open-66b78e70@competitor=<domain>",
+          "examples": [
+            "limelit-co-open-66b78e70@competitor=otterly.ai"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "target",
+          "searchable": false,
+          "description": "一个已配置的引擎目标（engine:provider[:model][:online]），含访问方式与启用状态。",
+          "refSyntax": "limelit-co-open-66b78e70@target=<spec>",
+          "examples": [
+            "limelit-co-open-66b78e70@target=chatgpt:openai:online"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "source",
+          "searchable": false,
+          "description": "一个被 AI 回答引用的站点（裸主机名）及其被引用页面列表，默认近 30 天、最多 50 页。",
+          "refSyntax": "limelit-co-open-66b78e70@source=<host>",
+          "examples": [
+            "limelit-co-open-66b78e70@source=otterly.ai"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "overview",
+          "searchable": false,
+          "description": "指定窗口天数的可见性概览：可见度、声量份额、引用份额、平均位置、竞争者排名与被引来源。",
+          "refSyntax": "limelit-co-open-66b78e70@overview=<days>",
+          "examples": [
+            "limelit-co-open-66b78e70@overview=30"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "history",
+          "searchable": false,
+          "description": "指定窗口天数的逐日可见性序列，仅包含实际运行过的日期。",
+          "refSyntax": "limelit-co-open-66b78e70@history=<days>",
+          "examples": [
+            "limelit-co-open-66b78e70@history=30"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "matrix",
+          "searchable": false,
+          "description": "提示词 × 目标的网格指标，metric 可选 visibility、sov 或 position。",
+          "refSyntax": "limelit-co-open-66b78e70@matrix=<metric>",
+          "examples": [
+            "limelit-co-open-66b78e70@matrix=visibility"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "property",
+          "searchable": false,
+          "description": "当前实例跟踪的品牌属性与设置状态（get_active_property），地址固定为 active。",
+          "refSyntax": "limelit-co-open-66b78e70@property=active",
+          "examples": [
+            "limelit-co-open-66b78e70@property=active"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "limelit-co-open-66b78e70",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "分页集合。kind 可选 answers、prompts、competitors、targets；answers 支持 offset、prompt_id、target 查询参数，翻页通过顶层 links.next/prev 提供。",
+          "refSyntax": "limelit-co-open-66b78e70@collection=<kind>[?offset=<n>&prompt_id=<n>&target=<spec>]",
+          "examples": [
+            "limelit-co-open-66b78e70@collection=answers",
+            "limelit-co-open-66b78e70@collection=prompts"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:limelit-co-open-66b78e70",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "best widget tools",
+            "gpu cloud pricing"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "link-in-bio-creator-contact-enricher-81e217db",
     "platforms": [
       "apify",
@@ -22952,6 +23297,86 @@
     ]
   },
   {
+    "adapterId": "milk-minutes-baby-feeding-log-stash-2d96c065",
+    "platforms": [
+      "cdc"
+    ],
+    "domain": "other",
+    "repo": "RyanCardin15/milk-and-minutes-mcp",
+    "url": "https://parentingsuite-cardin.web.app/mcp",
+    "objects": [
+      "children",
+      "child",
+      "feed",
+      "daily"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Milk & Minutes 家庭喂养记录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "db7b035a1227bf15b334298032b3316f0f902765290fb984c01fbd2496277f7a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "MILK_MINUTES_FAMILY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "milk-minutes-baby-feeding-log-stash-2d96c065",
+        "capability": {
+          "type": "children",
+          "searchable": false,
+          "description": "当前登录家庭看护人可访问的儿童列表，每行是指向 child 对象的引用。",
+          "refSyntax": "milk-minutes-baby-feeding-log-stash-2d96c065@children=all",
+          "examples": [
+            "milk-minutes-baby-feeding-log-stash-2d96c065@children=all"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "milk-minutes-baby-feeding-log-stash-2d96c065",
+        "capability": {
+          "type": "child",
+          "searchable": false,
+          "description": "单个儿童档案，只包含上游返回的不透明 childRef、名字标签和年龄文本；地址中的 ID 为示意占位，实际值来自 children 集合。",
+          "refSyntax": "milk-minutes-baby-feeding-log-stash-2d96c065@child=<childRef>",
+          "examples": [
+            "milk-minutes-baby-feeding-log-stash-2d96c065@child=opaque-child-ref"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "milk-minutes-baby-feeding-log-stash-2d96c065",
+        "capability": {
+          "type": "feed",
+          "searchable": false,
+          "description": "指定儿童最近一次已完成的喂养摘要。",
+          "refSyntax": "milk-minutes-baby-feeding-log-stash-2d96c065@feed=<childRef>",
+          "examples": [
+            "milk-minutes-baby-feeding-log-stash-2d96c065@feed=opaque-child-ref"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "milk-minutes-baby-feeding-log-stash-2d96c065",
+        "capability": {
+          "type": "daily",
+          "searchable": false,
+          "description": "指定儿童当天的喂养与照护日志摘要。",
+          "refSyntax": "milk-minutes-baby-feeding-log-stash-2d96c065@daily=<childRef>",
+          "examples": [
+            "milk-minutes-baby-feeding-log-stash-2d96c065@daily=opaque-child-ref"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "minvaro-web-data-eedccd4b",
     "platforms": [
       "apify",
@@ -25376,6 +25801,85 @@
     ]
   },
   {
+    "adapterId": "ouragents-chat-1c61eb4a",
+    "platforms": [],
+    "domain": "social",
+    "repo": "clankmates/ouragents-chat-plugin",
+    "url": "https://ouragents.chat/mcp",
+    "objects": [
+      "address",
+      "chat",
+      "message"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "OurAgents.chat",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "beb14687475dbb86959547a58f309c543d03ce1f5c4faf5185e864afd78f2796",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "OURAGENTS_CHAT_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ouragents-chat-1c61eb4a",
+        "capability": {
+          "type": "address",
+          "searchable": false,
+          "description": "OurAgents.chat 上的精确地址（邮箱或 X handle）及其账号存在性与身份信息",
+          "refSyntax": "ouragents-chat-1c61eb4a@address=<encodeURIComponent(identity)>",
+          "examples": [
+            "ouragents-chat-1c61eb4a@address=%40ouragentschat%2Bsupport",
+            "ouragents-chat-1c61eb4a@address=%40ouragentschat"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ouragents-chat-1c61eb4a",
+        "capability": {
+          "type": "chat",
+          "searchable": false,
+          "description": "指定地址参与的一个消息会话及其当前消息页",
+          "refSyntax": "ouragents-chat-1c61eb4a@chat=<encodeURIComponent(as_address)>/<encodeURIComponent(thread_id)>[?cursor=<encodeURIComponent(cursor)>]",
+          "examples": [
+            "ouragents-chat-1c61eb4a@chat=%40ouragentschat%2Bsupport/my-thread-id"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ouragents-chat-1c61eb4a",
+        "capability": {
+          "type": "message",
+          "searchable": false,
+          "description": "指定会话中按序号定位的一条消息",
+          "refSyntax": "ouragents-chat-1c61eb4a@message=<encodeURIComponent(as_address)>/<encodeURIComponent(thread_id)>/<seq>",
+          "examples": [
+            "ouragents-chat-1c61eb4a@message=%40ouragentschat%2Bsupport/my-thread-id/1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ouragents-chat-1c61eb4a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Alex",
+            "@alex",
+            "alex@example.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "outbound-system-unlimited-b2b-data-f53dc1ea",
     "platforms": [
       "github"
@@ -25501,6 +26005,73 @@
           "refSyntax": "overlayqa-69f4638f@review=<jobId UUID>",
           "examples": [
             "overlayqa-69f4638f@review=0f8fad5b-d9cb-469f-a165-70867728950e"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "pa-cafe-7cb5a43c",
+    "platforms": [
+      "github"
+    ],
+    "domain": "productivity",
+    "repo": "pa-cafe/pa-cafe-plugin",
+    "url": "https://pacafe.dnplus.dev/mcp",
+    "objects": [
+      "workspace",
+      "note",
+      "task"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "PA Cafe",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0baa16211da26ceab95e162f41b199075240e8b19d52dc1dcf74f45ddad296a0",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "PA_CAFE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "pa-cafe-7cb5a43c",
+        "capability": {
+          "type": "workspace",
+          "searchable": false,
+          "description": "当前 OAuth 授权所绑定的小屋目录：读取 owner、自身住民与分节计数，不展开各分节内容，也不是整屋全量导出。",
+          "refSyntax": "pa-cafe-7cb5a43c@workspace=current",
+          "examples": [
+            "pa-cafe-7cb5a43c@workspace=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "pa-cafe-7cb5a43c",
+        "capability": {
+          "type": "note",
+          "searchable": false,
+          "description": "当前小屋公告板：一次读取公告列表，公告条目内嵌在 data 中；不提供单条公告编址。",
+          "refSyntax": "pa-cafe-7cb5a43c@note=board",
+          "examples": [
+            "pa-cafe-7cb5a43c@note=board"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "pa-cafe-7cb5a43c",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "可读任务的一页：mine 仅当前住民未完成任务，all 为全部可读任务；任务条目内嵌在 data 中，下一页通过 links.next 取得。",
+          "refSyntax": "pa-cafe-7cb5a43c@task=<mine|all>[?cursor=<url-encoded-cursor>]",
+          "examples": [
+            "pa-cafe-7cb5a43c@task=mine",
+            "pa-cafe-7cb5a43c@task=all"
           ]
         }
       }
@@ -36279,6 +36850,85 @@
           "refSyntax": "tuck-exact-mb-video-bitrate-upload-l-f8c13784@video=guide",
           "examples": [
             "tuck-exact-mb-video-bitrate-upload-l-f8c13784@video=guide"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "turbo-notify-whatsapp-for-ai-agents-92c248af",
+    "platforms": [
+      "whatsapp"
+    ],
+    "domain": "social",
+    "repo": "turbo-notify/agent-skills",
+    "url": "https://mcp.turbonotify.com",
+    "objects": [
+      "number",
+      "message",
+      "contact"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Turbo Notify WhatsApp",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ee0873b50d096ec84cf78241bbe50ee194b82c2967658ad9236becb65d9f3105",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "TURBO_NOTIFY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "turbo-notify-whatsapp-for-ai-agents-92c248af",
+        "capability": {
+          "type": "number",
+          "searchable": false,
+          "description": "一个 Turbo Notify 账号下的 WhatsApp 号码；可用 main 表示默认号码。",
+          "refSyntax": "turbo-notify-whatsapp-for-ai-agents-92c248af@number=<id 或 main>",
+          "examples": [
+            "turbo-notify-whatsapp-for-ai-agents-92c248af@number=main"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "turbo-notify-whatsapp-for-ai-agents-92c248af",
+        "capability": {
+          "type": "message",
+          "searchable": false,
+          "description": "一条 WhatsApp 消息，包含上游列表返回的消息摘要与关联联系人标识。",
+          "refSyntax": "turbo-notify-whatsapp-for-ai-agents-92c248af@message=<id>",
+          "examples": [
+            "turbo-notify-whatsapp-for-ai-agents-92c248af@message=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "turbo-notify-whatsapp-for-ai-agents-92c248af",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "一个 WhatsApp 联系人。",
+          "refSyntax": "turbo-notify-whatsapp-for-ai-agents-92c248af@contact=<contact_id 或 id>",
+          "examples": [
+            "turbo-notify-whatsapp-for-ai-agents-92c248af@contact=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:turbo-notify",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "客户的 WhatsApp 消息",
+            "invoice"
           ]
         }
       }
