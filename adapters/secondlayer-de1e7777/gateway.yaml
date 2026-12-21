@@ -1,0 +1,35 @@
+search:
+  sources:
+    secondlayer_contracts_find:
+      type: mcp
+      adapter_only: true
+      tool: contracts_find
+      transport:
+        type: http
+        url: "https://api.secondlayer.tools/mcp"
+        headers:
+          Authorization: "env:SECONDLAYER_AUTHORIZATION"
+      timeout_ms: 30000
+    secondlayer_contracts_get_abi:
+      type: mcp
+      adapter_only: true
+      tool: contracts_get_abi
+      transport:
+        type: http
+        url: "https://api.secondlayer.tools/mcp"
+        headers:
+          Authorization: "env:SECONDLAYER_AUTHORIZATION"
+      timeout_ms: 30000
+    secondlayer_index_events:
+      type: mcp
+      adapter_only: true
+      tool: index_events
+      transport:
+        type: http
+        url: "https://api.secondlayer.tools/mcp"
+        headers:
+          Authorization: "env:SECONDLAYER_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  secondlayer-de1e7777:
+    mcp_sources: [secondlayer_contracts_find, secondlayer_contracts_get_abi, secondlayer_index_events]

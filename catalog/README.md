@@ -1,4 +1,4 @@
-# 已生成 506 个适配器
+# 已生成 512 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -53,6 +53,7 @@
 - [bibigpt-youtube-video-summarizer-99ff1352](../adapters/bibigpt-youtube-video-summarizer-99ff1352/) · multimedia · untested · video、chapter、transcript
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [bisibility-4d1241b2](../adapters/bisibility-4d1241b2/) · research · untested · project、project-list
+- [books-papers-7a9ffb85](../adapters/books-papers-7a9ffb85/) · research · failed · book、paper、citation
 - [bootpay-3f36f376](../adapters/bootpay-3f36f376/) · social · failed · document
 - [borme-c410d9eb](../adapters/borme-c410d9eb/) · finance · untested · company
 - [bot-room-c61efdb5](../adapters/bot-room-c61efdb5/) · entertainment · untested · book、game
@@ -60,6 +61,7 @@
 - [browserless-62a960c3](../adapters/browserless-62a960c3/) · web · untested · pdf、screenshot、workflow
 - [buddygeo-maps-geocoding-ai-address-r-4e1ed56d](../adapters/buddygeo-maps-geocoding-ai-address-r-4e1ed56d/) · geo · untested · address
 - [bump-fm-artist-audio-23fa85de](../adapters/bump-fm-artist-audio-23fa85de/) · multimedia · untested · audio
+- [calibration-ledger-forecast-track-re-9437fdd5](../adapters/calibration-ledger-forecast-track-re-9437fdd5/) · geo · untested · track-record
 - [calori-313acd06](../adapters/calori-313acd06/) · commerce · untested · user
 - [can-i-pay-with-crypto-822723e9](../adapters/can-i-pay-with-crypto-822723e9/) · finance · failed · store、crypto
 - [canopy-fe274e8b](../adapters/canopy-fe274e8b/) · commerce · untested · product、price
@@ -266,6 +268,7 @@
 - [longevity-review-296d2337](../adapters/longevity-review-296d2337/) · commerce · failed · review、price、profile
 - [lotsbusiness-5455e216](../adapters/lotsbusiness-5455e216/) · web · untested · profile、listing、email
 - [ludo-ai-game-assets-aa2a9eba](../adapters/ludo-ai-game-assets-aa2a9eba/) · entertainment · untested · job
+- [lustro-cz-bfef9b3d](../adapters/lustro-cz-bfef9b3d/) · finance · untested · company、contract
 - [maglev-89db5456](../adapters/maglev-89db5456/) · finance · untested · tool
 - [mangagen-script-to-manga-comics-and-f4df1edd](../adapters/mangagen-script-to-manga-comics-and-f4df1edd/) · entertainment · untested · credit、pricing
 - [mapnetwork-61145eab](../adapters/mapnetwork-61145eab/) · geo · failed · map
@@ -345,6 +348,7 @@
 - [portugal-public-data-7a08edbd](../adapters/portugal-public-data-7a08edbd/) · data · untested · contract、transit、weather
 - [positionguard-d8c76076](../adapters/positionguard-d8c76076/) · public · untested · group、location
 - [post0-aac52226](../adapters/post0-aac52226/) · social · untested · post、post-list、media-list、image、video
+- [postfast-fbe443ab](../adapters/postfast-fbe443ab/) · social · untested · post、comment、answer、conversation、collection
 - [primitive-paper-ddd2197f](../adapters/primitive-paper-ddd2197f/) · research · failed · paper、document、form、slide
 - [printful-a238cd3b](../adapters/printful-a238cd3b/) · commerce · untested · product、order、store
 - [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
@@ -384,6 +388,7 @@
 - [search1api-6a1682bd](../adapters/search1api-6a1682bd/) · geo · failed · news、article
 - [sec-edgar-financials-insider-trading-0c9cf507](../adapters/sec-edgar-financials-insider-trading-0c9cf507/) · finance · untested · form
 - [sec-form-d-watch-new-funding-rounds-e6d9d3ee](../adapters/sec-form-d-watch-new-funding-rounds-e6d9d3ee/) · finance · untested · form
+- [secondlayer-de1e7777](../adapters/secondlayer-de1e7777/) · web · untested · contract、event
 - [sfw-64964615](../adapters/sfw-64964615/) · public · untested · image、gif、video、account
 - [shapers-f553c757](../adapters/shapers-f553c757/) · research · untested · profile
 - [sharepdf-56e155fe](../adapters/sharepdf-56e155fe/) · public · untested · account、documents
@@ -492,6 +497,7 @@
 - [with-postage-usps-letters-and-certif-6a223ea8](../adapters/with-postage-usps-letters-and-certif-6a223ea8/) · commerce · passed · price、collection
 - [world-weather-online-e70a6a9e](../adapters/world-weather-online-e70a6a9e/) · geo · failed · weather、historical、marine、ski
 - [xcircle-055518dc](../adapters/xcircle-055518dc/) · social · failed · profile、post、thread
+- [xerj-org-xerj-b9ba40a0](../adapters/xerj-org-xerj-b9ba40a0/) · developer · failed · document
 - [xiaohongshu-xpzouying](../adapters/xiaohongshu-xpzouying/) · chinese · failed · post、comment
 - [xrplme-paid-data-apis-for-ai-agents-f1fd81eb](../adapters/xrplme-paid-data-apis-for-ai-agents-f1fd81eb/) · data · untested · country、country_list、pricing、weather、company
 - [yangsik-law-9d5553df](../adapters/yangsik-law-9d5553df/) · public · untested · document

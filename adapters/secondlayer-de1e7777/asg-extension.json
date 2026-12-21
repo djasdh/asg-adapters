@@ -1,0 +1,40 @@
+{
+  "id": "secondlayer-de1e7777",
+  "name": "SecondLayer Stacks 合约与事件",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:secondlayer-de1e7777",
+      "name": "SecondLayer 合约",
+      "description": "按 SIP 特性（如 sip-010、sip-009）检索符合标准的 Stacks 合约，返回可冷启动读取的合约候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "contract",
+      "description": "SecondLayer 合约注册表中的 Stacks 合约，包括元数据与完整 ABI。",
+      "ref_syntax": "secondlayer-de1e7777@contract=<contractId>",
+      "examples": [
+        "secondlayer-de1e7777@contract=SP2C2YFP12AJZB4MABJBAJ55XECVS7E4PMMZ89YZR.arkadiko-token"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "event",
+      "description": "按事件类型读取的一页 Stacks 链上事件，可带合约、区块高度、排序与游标条件。",
+      "ref_syntax": "secondlayer-de1e7777@event=<eventType>[?contractId=<contractId>&fromHeight=<n>&toHeight=<n>&limit=<n>&order=<asc|desc>&cursor=<token>]",
+      "examples": [
+        "secondlayer-de1e7777@event=stx_transfer"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

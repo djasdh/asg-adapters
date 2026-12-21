@@ -1,0 +1,18 @@
+{
+  "adapterId": "books-papers-7a9ffb85",
+  "revision": "1425d7b583ba2423b21e608893597047645427c6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 57991,
+      "output": 5071,
+      "reasoning": 17571,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 120045
+}

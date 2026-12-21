@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "xerj-org-xerj-b9ba40a0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "3257f9a4c98124ff56c65da55bc4f4eb80862b3cbd5c77ece26409d5a1131d36",
+    "index.mjs": "72f992c15e31ee139c673db514175ad974b24b3429c4ac0995e05b732647449d",
+    "gateway.yaml": "245dd5e7a1ecf68c57600e7fd5a38cbd9a8fdec8fbff4cf1ab509286cfbc2cf1"
+  }
+}

@@ -1,0 +1,41 @@
+search:
+  sources:
+    books_papers_7a9ffb85_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@jmrp.io/libgen-mcp@2.2.1"]
+        env:
+          LIBGEN_MCP_TIMEOUT: "25s"
+      timeout_ms: 30000
+    books_papers_7a9ffb85_get_details:
+      type: mcp
+      adapter_only: true
+      tool: get_details
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@jmrp.io/libgen-mcp@2.2.1"]
+        env:
+          LIBGEN_MCP_TIMEOUT: "25s"
+      timeout_ms: 30000
+    books_papers_7a9ffb85_get_citations:
+      type: mcp
+      adapter_only: true
+      tool: get_citations
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@jmrp.io/libgen-mcp@2.2.1"]
+        env:
+          LIBGEN_MCP_TIMEOUT: "25s"
+      timeout_ms: 30000
+extensions:
+  books-papers-7a9ffb85:
+    mcp_sources:
+      - books_papers_7a9ffb85_search
+      - books_papers_7a9ffb85_get_details
+      - books_papers_7a9ffb85_get_citations

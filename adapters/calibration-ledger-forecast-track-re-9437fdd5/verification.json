@@ -1,0 +1,64 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "calibration-ledger-forecast-track-re-9437fdd5"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:calibration_ledger_track",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "calibration-ledger-forecast-track-re-9437fdd5"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "calibration-ledger-forecast-track-re-9437fdd5@track-record=imf",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:calibration-ledger"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:calibration-ledger",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "calibration-ledger-forecast-track-re-9437fdd5",
+  "version": "0.1.0",
+  "packageSha256": "db55b0f83910f90eae390b3be68a6654dae4f4cdf643ab7b2b93a17edfb88d87",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 591
+}

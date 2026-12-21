@@ -1,0 +1,15 @@
+search:
+  sources:
+    calibration_ledger_track:
+      type: mcp
+      adapter_only: true
+      tool: calibration_ledger_track_record
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=publicrecords/calibration-ledger"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 120000
+extensions:
+  calibration-ledger-forecast-track-re-9437fdd5:
+    mcp_sources: [calibration_ledger_track]

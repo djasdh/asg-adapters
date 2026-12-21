@@ -1,0 +1,54 @@
+{
+  "id": "xerj-org-xerj-b9ba40a0",
+  "name": "XERJ 文档检索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "document",
+      "description": "XERJ 索引中的已存储文档，可通过索引名与文档 _id 冷启动读取。",
+      "ref_syntax": "xerj-org-xerj-b9ba40a0@document=<index>/<url-encoded _id>",
+      "examples": [
+        "xerj-org-xerj-b9ba40a0@document=advisories/RUSTSEC-2021-0003"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "index": {
+            "type": "string",
+            "description": "文档所在索引名。"
+          },
+          "id": {
+            "type": "string",
+            "description": "文档的 _id。"
+          },
+          "source": {
+            "type": "object",
+            "description": "上游返回的文档 _source 原始字段。",
+            "additionalProperties": true
+          },
+          "citation": {
+            "type": "object",
+            "description": "该文档的引用定位信息。",
+            "properties": {
+              "_index": { "type": "string" },
+              "_id": { "type": "string" }
+            },
+            "required": ["_index", "_id"]
+          }
+        },
+        "required": ["index", "id", "source"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:xerj-org-xerj-b9ba40a0",
+      "name": "XERJ 文档检索",
+      "description": "调用 XERJ 批量检索接口搜索已索引文档，返回可继续读取的 document 引用。"
+    }
+  ]
+}

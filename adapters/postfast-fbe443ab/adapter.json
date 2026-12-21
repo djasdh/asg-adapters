@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "postfast-fbe443ab",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "POSTFAST_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4289545a0ac9cbcfaf7f136be85fac095dfcee0165cda8b1395fc5be6a2e5dcb",
+    "index.mjs": "9cc2604f040b9f6f1902e11cb32eb00fb7c6e64dbfd9890055cb830ed3a0be91",
+    "gateway.yaml": "bf7d4f0545158aa3265979d2df60085d33b11c2435c3b20d65d4a40f76710852"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lustro-cz-bfef9b3d",
+  "name": "Lustro.cz 捷克企业检索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:lustro-cz",
+      "name": "Lustro.cz 企业检索",
+      "description": "按企业名称、IČO 或地址片段检索捷克企业，返回可寻址的公司候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "Lustro.cz 中的捷克企业或机构档案，以 8 位 IČO 定位。",
+      "ref_syntax": "lustro-cz-bfef9b3d@company=<8位IČO>",
+      "examples": [
+        "lustro-cz-bfef9b3d@company=27082440"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "contract",
+      "description": "指定 IČO 的公共合同列表中的一条合同；序号从 0 开始，按上游最新优先顺序计数。",
+      "ref_syntax": "lustro-cz-bfef9b3d@contract=<8位IČO>:<从0开始的序号>",
+      "examples": [
+        "lustro-cz-bfef9b3d@contract=00064581:0"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

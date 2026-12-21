@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "calibration-ledger-forecast-track-re-9437fdd5",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "17757318cff48d3eaac6ca4268540e6d0180f1ff2dea0e0b7da1a1ea34ceff49",
+    "index.mjs": "e4bc505d7e8a58210d7fb2c58df60908943bd024ac080e2e1ed34052d3b12b48",
+    "gateway.yaml": "a1abab6badb2e52e010f660484d4aa7f72e0d32527e15db9f99f1c8ed41001e8"
+  }
+}

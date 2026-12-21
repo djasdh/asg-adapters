@@ -1,0 +1,18 @@
+{
+  "adapterId": "postfast-fbe443ab",
+  "revision": "b64798de4fa44fda318edac31b47ebfa913ae1ed",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 48482,
+      "output": 6223,
+      "reasoning": 20095,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 112670
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "xerj-org-xerj-b9ba40a0",
+  "revision": "4206aa77642eb823dd0dcada40050191ffd403b6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 58183,
+      "output": 4254,
+      "reasoning": 16509,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 119548
+}

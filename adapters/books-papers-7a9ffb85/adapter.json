@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "books-papers-7a9ffb85",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "243b0e8f85fe21b8c9c239445393f7bf3385397f79d4db2cf3c2399370d07868",
+    "index.mjs": "a703fd31596b423614bf3ecf58e8e9e1d67ba13678567466e20f3849e75c913e",
+    "gateway.yaml": "cb665b7de3332caa77f5f0839c1efedf49715c4f202f1cbee42c4d21760f951a"
+  }
+}
