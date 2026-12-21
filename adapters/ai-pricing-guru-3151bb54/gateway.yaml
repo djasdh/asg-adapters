@@ -1,0 +1,14 @@
+search:
+  sources:
+    ai_pricing_guru_3151bb54_list_priced_models:
+      type: mcp
+      adapter_only: true
+      tool: list_priced_models
+      transport:
+        type: http
+        url: "https://www.aipricing.guru/mcp"
+      timeout_ms: 30000
+extensions:
+  ai-pricing-guru-3151bb54:
+    mcp_sources:
+      - ai_pricing_guru_3151bb54_list_priced_models

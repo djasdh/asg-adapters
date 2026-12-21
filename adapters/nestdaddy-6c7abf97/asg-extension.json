@@ -1,0 +1,44 @@
+{
+  "id": "nestdaddy-6c7abf97",
+  "name": "NestDaddy 文章、新闻与论文全文",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "article",
+      "description": "通过网页 URL 定位并读取的网页文章全文，使用上游 read_page 工具。",
+      "ref_syntax": "nestdaddy-6c7abf97@article=<URL 编码的 http(s) 地址>",
+      "examples": [
+        "nestdaddy-6c7abf97@article=https%3A%2F%2Fnestdaddy.com%2Fapis"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "news",
+      "description": "通过新闻网页 URL 定位并读取的新闻内容，使用上游 read_page 工具。",
+      "ref_syntax": "nestdaddy-6c7abf97@news=<URL 编码的 http(s) 地址>",
+      "examples": [
+        "nestdaddy-6c7abf97@news=https%3A%2F%2Fnestdaddy.com%2Fblog%2Fadd-live-web-search-to-claude-mcp"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "paper",
+      "description": "通过论文页面 URL 定位并读取的论文内容，使用上游 read_page 工具。",
+      "ref_syntax": "nestdaddy-6c7abf97@paper=<URL 编码的 http(s) 地址>",
+      "examples": [
+        "nestdaddy-6c7abf97@paper=https%3A%2F%2Farxiv.org%2Fabs%2F1706.03762"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

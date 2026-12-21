@@ -1,4 +1,4 @@
-# 已生成 130 个适配器
+# 已生成 134 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -53,6 +53,7 @@
 - [nppu-ai-image-video-faa752c6](../adapters/nppu-ai-image-video-faa752c6/) · multimedia · failed · api
 - [vertov-ai-video-model-pricing-radar-6899a957](../adapters/vertov-ai-video-model-pricing-radar-6899a957/) · multimedia · failed · model、api、video
 - [echoteka-audio-mastering-for-ai-song-aae4a0e4](../adapters/echoteka-audio-mastering-for-ai-song-aae4a0e4/) · multimedia · failed · service、limits、presets
+- [muart-0eda4612](../adapters/muart-0eda4612/) · multimedia · failed · model
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -80,6 +81,7 @@
 - [cryptomarkets-exchange-listings-and-a18c064a](../adapters/cryptomarkets-exchange-listings-and-a18c064a/) · finance · failed · crypto
 - [the-valuation-street-4ec12fb0](../adapters/the-valuation-street-4ec12fb0/) · finance · untested · sheet
 - [vsnews-7cfb214e](../adapters/vsnews-7cfb214e/) · finance · partial · news、collection
+- [com-bykaranteli-44cf0671](../adapters/com-bykaranteli-44cf0671/) · finance · untested · crypto
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -106,6 +108,7 @@
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
 - [live-sports-scores-betting-odds-d851da4e](../adapters/live-sports-scores-betting-odds-d851da4e/) · news · failed · scoreboard、sport
 - [global-news-with-sentiment-gdelt-04725777](../adapters/global-news-with-sentiment-gdelt-04725777/) · news · failed · news
+- [nestdaddy-6c7abf97](../adapters/nestdaddy-6c7abf97/) · news · untested · article、news、paper
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -117,6 +120,7 @@
 - [howtoplay-ro-romanian-board-game-pri-4ae92309](../adapters/howtoplay-ro-romanian-board-game-pri-4ae92309/) · commerce · failed · game、price
 - [upfront-b24ecb15](../adapters/upfront-b24ecb15/) · commerce · failed · event、venue
 - [with-postage-usps-letters-and-certif-6a223ea8](../adapters/with-postage-usps-letters-and-certif-6a223ea8/) · commerce · passed · price、collection
+- [ai-pricing-guru-3151bb54](../adapters/ai-pricing-guru-3151bb54/) · commerce · passed · model、price、catalog
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

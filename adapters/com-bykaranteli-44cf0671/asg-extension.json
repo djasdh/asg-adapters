@@ -1,0 +1,27 @@
+{
+  "id": "com-bykaranteli-44cf0671",
+  "name": "ByKaranteli 加密衍生品市场数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "crypto",
+      "description": "ByKaranteli 只读加密衍生品市场数据板快照，按数据板名独立寻址：market_indices（恐惧贪婪指数、BTC 市占率）、funding_heatmap（资金费率）、funding_arbitrage（跨所资金费率套利）、pressure_scores（杠杆拥挤度）、top_movers（持仓量与资金费率异动）、liquidations（爆仓）、liquidation_leaderboard（爆仓排行）、insurance_funds（保险基金）。每块返回上游该数据板的完整原始响应，行内数据不再单独寻址。",
+      "ref_syntax": "com-bykaranteli-44cf0671@crypto=<board>",
+      "examples": [
+        "com-bykaranteli-44cf0671@crypto=market_indices",
+        "com-bykaranteli-44cf0671@crypto=funding_heatmap",
+        "com-bykaranteli-44cf0671@crypto=funding_arbitrage",
+        "com-bykaranteli-44cf0671@crypto=liquidations"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "所选数据板的上游只读工具响应；顶层字段与嵌套结构随数据板而异。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+search:
+  sources:
+    nestdaddy_read_page:
+      type: mcp
+      adapter_only: true
+      tool: read_page
+      transport:
+        type: http
+        url: "https://mcp.nestdaddy.com/mcp"
+        headers:
+          Authorization: "env:NESTDADDY_API_KEY"
+      timeout_ms: 30000
+extensions:
+  nestdaddy-6c7abf97:
+    mcp_sources: [nestdaddy_read_page]

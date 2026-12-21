@@ -1,0 +1,93 @@
+search:
+  sources:
+    bkar_market_indices:
+      type: mcp
+      adapter_only: true
+      tool: get_market_indices
+      transport:
+        type: http
+        url: "https://mcp.bykaranteli.com/"
+        headers:
+          x-api-key: "env:BYKARANTELI_API_KEY"
+      timeout_ms: 30000
+    bkar_funding_heatmap:
+      type: mcp
+      adapter_only: true
+      tool: get_funding_heatmap
+      transport:
+        type: http
+        url: "https://mcp.bykaranteli.com/"
+        headers:
+          x-api-key: "env:BYKARANTELI_API_KEY"
+      timeout_ms: 30000
+    bkar_funding_arbitrage:
+      type: mcp
+      adapter_only: true
+      tool: get_funding_arbitrage
+      transport:
+        type: http
+        url: "https://mcp.bykaranteli.com/"
+        headers:
+          x-api-key: "env:BYKARANTELI_API_KEY"
+      timeout_ms: 30000
+    bkar_pressure_scores:
+      type: mcp
+      adapter_only: true
+      tool: get_pressure_scores
+      transport:
+        type: http
+        url: "https://mcp.bykaranteli.com/"
+        headers:
+          x-api-key: "env:BYKARANTELI_API_KEY"
+      timeout_ms: 30000
+    bkar_top_movers:
+      type: mcp
+      adapter_only: true
+      tool: get_top_movers
+      transport:
+        type: http
+        url: "https://mcp.bykaranteli.com/"
+        headers:
+          x-api-key: "env:BYKARANTELI_API_KEY"
+      timeout_ms: 30000
+    bkar_liquidations:
+      type: mcp
+      adapter_only: true
+      tool: get_liquidations
+      transport:
+        type: http
+        url: "https://mcp.bykaranteli.com/"
+        headers:
+          x-api-key: "env:BYKARANTELI_API_KEY"
+      timeout_ms: 30000
+    bkar_liquidation_leaderboard:
+      type: mcp
+      adapter_only: true
+      tool: get_liquidation_leaderboard
+      transport:
+        type: http
+        url: "https://mcp.bykaranteli.com/"
+        headers:
+          x-api-key: "env:BYKARANTELI_API_KEY"
+      timeout_ms: 30000
+    bkar_insurance_funds:
+      type: mcp
+      adapter_only: true
+      tool: get_insurance_funds
+      transport:
+        type: http
+        url: "https://mcp.bykaranteli.com/"
+        headers:
+          x-api-key: "env:BYKARANTELI_API_KEY"
+      timeout_ms: 30000
+extensions:
+  com-bykaranteli-44cf0671:
+    mcp_sources:
+      - bkar_market_indices
+      - bkar_funding_heatmap
+      - bkar_funding_arbitrage
+      - bkar_pressure_scores
+      - bkar_top_movers
+      - bkar_liquidations
+      - bkar_liquidation_leaderboard
+      - bkar_insurance_funds

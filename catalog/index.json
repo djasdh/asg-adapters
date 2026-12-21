@@ -814,6 +814,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "muart-0eda4612",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "ZheLogic/muart-mcp",
+    "url": "https://muart.ai/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1223,6 +1236,17 @@
       "collection"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "com-bykaranteli-44cf0671",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "bykarantelicom/bykaranteli-mcp",
+    "url": "https://mcp.bykaranteli.com/",
+    "objects": [
+      "crypto"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -1703,6 +1727,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "nestdaddy-6c7abf97",
+    "platforms": [],
+    "domain": "news",
+    "repo": "nestdaddy/nestdaddy-examples",
+    "url": "https://mcp.nestdaddy.com/mcp",
+    "objects": [
+      "article",
+      "news",
+      "paper"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -1852,6 +1889,19 @@
     "objects": [
       "price",
       "collection"
+    ],
+    "status": "passed"
+  },
+  {
+    "adapterId": "ai-pricing-guru-3151bb54",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "aumedia/aipricing-mcp",
+    "url": "https://www.aipricing.guru/mcp",
+    "objects": [
+      "model",
+      "price",
+      "catalog"
     ],
     "status": "passed"
   },

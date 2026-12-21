@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "nestdaddy-6c7abf97"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:NESTDADDY_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nestdaddy_read_page",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "nestdaddy-6c7abf97"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "nestdaddy-6c7abf97@article=https%3A%2F%2Fnestdaddy.com%2Fapis",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "nestdaddy-6c7abf97@news=https%3A%2F%2Fnestdaddy.com%2Fblog%2Fadd-live-web-search-to-claude-mcp",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "nestdaddy-6c7abf97@paper=https%3A%2F%2Farxiv.org%2Fabs%2F1706.03762",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "nestdaddy-6c7abf97",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 614
+}
