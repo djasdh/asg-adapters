@@ -1,0 +1,16 @@
+search:
+  sources:
+    objectsgrid_2136f00a_get_object:
+      type: mcp
+      adapter_only: true
+      tool: get_object
+      transport:
+        type: http
+        url: "https://mcp.objectsgrid.com/mcp"
+        headers:
+          Authorization: "env:OBJECTSGRID_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  objectsgrid-2136f00a:
+    mcp_sources:
+      - objectsgrid_2136f00a_get_object

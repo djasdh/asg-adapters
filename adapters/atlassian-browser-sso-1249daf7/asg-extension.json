@@ -1,0 +1,21 @@
+{
+  "id": "atlassian-browser-sso-1249daf7",
+  "name": "Atlassian 浏览器 SSO 状态",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "auth",
+      "description": "Atlassian Jira/Confluence 的浏览器会话认证状态，直接取自上游 atlassian_auth_status 工具。",
+      "ref_syntax": "atlassian-browser-sso-1249daf7@auth=status",
+      "examples": ["atlassian-browser-sso-1249daf7@auth=status"],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的认证状态对象；数组结果规范为 items，原始文本规范为 report，标量结果规范为 value。"
+      }
+    }
+  ]
+}

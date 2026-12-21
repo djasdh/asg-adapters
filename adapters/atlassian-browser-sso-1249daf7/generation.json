@@ -1,0 +1,18 @@
+{
+  "adapterId": "atlassian-browser-sso-1249daf7",
+  "revision": "3138f2e2b44fe0e37ebb36f36fa590209afce11e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4470,
+      "output": 2245,
+      "reasoning": 7530,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 66965
+}

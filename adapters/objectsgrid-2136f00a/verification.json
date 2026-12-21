@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "objectsgrid-2136f00a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:OBJECTSGRID_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:objectsgrid_2136f00a_get_object",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "objectsgrid-2136f00a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "objectsgrid-2136f00a@order=123",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "objectsgrid-2136f00a@product=123",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "objectsgrid-2136f00a@store=123",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "objectsgrid-2136f00a",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 567
+}

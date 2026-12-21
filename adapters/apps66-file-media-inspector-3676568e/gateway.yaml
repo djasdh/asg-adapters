@@ -1,0 +1,40 @@
+search:
+  sources:
+    apps66_file_media_inspector_3676568e_amazon_flat_file:
+      type: mcp
+      adapter_only: true
+      tool: preflight_amazon_flat_file
+      transport: {type: http, url: "https://apps66.com/api/mcp"}
+      timeout_ms: 30000
+    apps66_file_media_inspector_3676568e_loudness:
+      type: mcp
+      adapter_only: true
+      tool: check_audio_loudness_compliance
+      transport: {type: http, url: "https://apps66.com/api/mcp"}
+      timeout_ms: 30000
+    apps66_file_media_inspector_3676568e_game_audio_header:
+      type: mcp
+      adapter_only: true
+      tool: inspect_game_audio_header
+      transport: {type: http, url: "https://apps66.com/api/mcp"}
+      timeout_ms: 30000
+    apps66_file_media_inspector_3676568e_subtitle_qc:
+      type: mcp
+      adapter_only: true
+      tool: validate_subtitles
+      transport: {type: http, url: "https://apps66.com/api/mcp"}
+      timeout_ms: 30000
+    apps66_file_media_inspector_3676568e_tool_recommendation:
+      type: mcp
+      adapter_only: true
+      tool: recommend_apps66_tool
+      transport: {type: http, url: "https://apps66.com/api/mcp"}
+      timeout_ms: 30000
+extensions:
+  apps66-file-media-inspector-3676568e:
+    mcp_sources:
+      - apps66_file_media_inspector_3676568e_amazon_flat_file
+      - apps66_file_media_inspector_3676568e_loudness
+      - apps66_file_media_inspector_3676568e_game_audio_header
+      - apps66_file_media_inspector_3676568e_subtitle_qc
+      - apps66_file_media_inspector_3676568e_tool_recommendation

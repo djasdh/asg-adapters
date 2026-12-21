@@ -1,4 +1,4 @@
-# 已生成 243 个适配器
+# 已生成 246 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -37,6 +37,7 @@
 - [hasdata-bing-22ee0f95](../adapters/hasdata-bing-22ee0f95/) · web · untested · search-result
 - [google-flights-search-real-time-fare-75e27b43](../adapters/google-flights-search-real-time-fare-75e27b43/) · web · failed · flight、price
 - [com-repuso-monitoring-18516c7f](../adapters/com-repuso-monitoring-18516c7f/) · web · untested · api、review
+- [atlassian-browser-sso-1249daf7](../adapters/atlassian-browser-sso-1249daf7/) · web · untested · auth
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -97,6 +98,7 @@
 - [flickdirect-movie-6d9ba27e](../adapters/flickdirect-movie-6d9ba27e/) · multimedia · partial · movie
 - [amazon-listing-image-and-video-amazo-ec8b8406](../adapters/amazon-listing-image-and-video-amazo-ec8b8406/) · multimedia · untested · guide
 - [crazyrouter-unified-ai-gateway-ce6a1cd6](../adapters/crazyrouter-unified-ai-gateway-ce6a1cd6/) · multimedia · failed · model
+- [apps66-file-media-inspector-3676568e](../adapters/apps66-file-media-inspector-3676568e/) · multimedia · failed · file、audio、game、subtitle
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -215,6 +217,7 @@
 - [sextanta-aso-dfda712d](../adapters/sextanta-aso-dfda712d/) · commerce · failed · search-result、store、review
 - [kilowatt-e-banane-7cf798a1](../adapters/kilowatt-e-banane-7cf798a1/) · commerce · failed · price、bill、alert
 - [walmart-by-kompy-9bc39360](../adapters/walmart-by-kompy-9bc39360/) · commerce · untested · product、price、review
+- [objectsgrid-2136f00a](../adapters/objectsgrid-2136f00a/) · commerce · untested · order、product、store
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

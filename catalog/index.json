@@ -585,6 +585,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "atlassian-browser-sso-1249daf7",
+    "platforms": [
+      "github",
+      "confluence",
+      "jira"
+    ],
+    "domain": "web",
+    "repo": "GeiserX/atlassian-browser-mcp",
+    "objects": [
+      "auth"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1432,6 +1446,23 @@
     "url": "https://crazyrouter.com/v1/mcp",
     "objects": [
       "model"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "apps66-file-media-inspector-3676568e",
+    "platforms": [
+      "amazon",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "PeakProductivity/apps66-mcp",
+    "url": "https://apps66.com/api/mcp",
+    "objects": [
+      "file",
+      "audio",
+      "game",
+      "subtitle"
     ],
     "status": "failed"
   },
@@ -3241,6 +3272,19 @@
       "product",
       "price",
       "review"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "objectsgrid-2136f00a",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "objectsgrid/objectsgrid-mcp",
+    "url": "https://mcp.objectsgrid.com/mcp",
+    "objects": [
+      "order",
+      "product",
+      "store"
     ],
     "status": "untested"
   },

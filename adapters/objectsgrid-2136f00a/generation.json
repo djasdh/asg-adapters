@@ -1,0 +1,18 @@
+{
+  "adapterId": "objectsgrid-2136f00a",
+  "revision": "ff7cf68d213a54a25372281313cfb5660552e6b3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3175,
+      "output": 2077,
+      "reasoning": 3324,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 68643
+}

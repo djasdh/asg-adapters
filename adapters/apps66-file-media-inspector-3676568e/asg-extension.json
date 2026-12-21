@@ -1,0 +1,47 @@
+{
+  "id": "apps66-file-media-inspector-3676568e",
+  "name": "Apps66 文件与媒体检查",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "file",
+      "description": "Amazon 卖家平铺文件预检报告：检查 GTIN 校验位、科学计数法损坏、前导零丢失、重复 SKU 与父子变体孤立项。",
+      "ref_syntax": "apps66-file-media-inspector-3676568e@file=<JSON 参数对象>",
+      "examples": [
+        "apps66-file-media-inspector-3676568e@file={\"content\":\"sku,gtin\\nSKU-1,0012345678905\\n\",\"format\":\"csv\"}"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "audio",
+      "description": "音频响度合规报告：按 Spotify、YouTube、Apple Music、EBU R128、ATSC A/85、Netflix 或游戏音频目标评估 Integrated LUFS、True Peak 与 LRA。",
+      "ref_syntax": "apps66-file-media-inspector-3676568e@audio=<JSON 参数对象>",
+      "examples": [
+        "apps66-file-media-inspector-3676568e@audio={\"platform\":\"spotify\",\"integratedLufs\":-14,\"truePeakDbtp\":-1,\"lra\":7}"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "game",
+      "description": "游戏音频容器头解析报告：根据前 64 KB 魔数与头部元数据识别 FMOD、Wwise、Nintendo、CRIWARE、Xbox、PlayStation 等格式。",
+      "ref_syntax": "apps66-file-media-inspector-3676568e@game=<JSON 参数对象>",
+      "examples": [
+        "apps66-file-media-inspector-3676568e@game={\"fileName\":\"sample.fsb\",\"base64\":\"RlNCNQ==\"}"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "subtitle",
+      "description": "字幕质检报告：按 Netflix、BBC 或 YouTube 规则检查 SRT/WebVTT 的 CPS、CPL、时长、重叠、畸形块与阅读速度。",
+      "ref_syntax": "apps66-file-media-inspector-3676568e@subtitle=<JSON 参数对象>",
+      "examples": [
+        "apps66-file-media-inspector-3676568e@subtitle={\"content\":\"1\\n00:00:01,000 --> 00:00:03,000\\nHello world.\\n\",\"format\":\"srt\",\"profile\":\"netflix\"}"
+      ],
+      "schema": {"type": "object"}
+    }
+  ]
+}
