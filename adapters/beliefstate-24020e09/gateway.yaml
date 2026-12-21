@@ -1,0 +1,25 @@
+search:
+  sources:
+    beliefstate_news:
+      type: mcp
+      adapter_only: true
+      tool: get_news
+      transport:
+        type: http
+        url: "https://beliefstate.ai/v1/research/mcp"
+      timeout_ms: 30000
+    beliefstate_company_snapshot:
+      type: mcp
+      adapter_only: true
+      tool: get_company_snapshot
+      transport:
+        type: http
+        url: "https://beliefstate.ai/mcp"
+        headers:
+          Authorization: "env:BELIEFSTATE_API_KEY"
+      timeout_ms: 60000
+extensions:
+  beliefstate-24020e09:
+    mcp_sources:
+      - beliefstate_news
+      - beliefstate_company_snapshot

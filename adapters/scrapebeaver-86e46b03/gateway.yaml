@@ -1,0 +1,38 @@
+search:
+  sources:
+    scrapebeaver_google_news:
+      type: mcp
+      adapter_only: true
+      tool: google_news
+      transport:
+        type: http
+        url: https://api.scrapebeaver.com/mcp
+        headers:
+          X-API-Key: "env:SCRAPEBEAVER_API_KEY"
+      timeout_ms: 30000
+    scrapebeaver_google_images:
+      type: mcp
+      adapter_only: true
+      tool: google_images
+      transport:
+        type: http
+        url: https://api.scrapebeaver.com/mcp
+        headers:
+          X-API-Key: "env:SCRAPEBEAVER_API_KEY"
+      timeout_ms: 30000
+    scrapebeaver_google_videos:
+      type: mcp
+      adapter_only: true
+      tool: google_videos
+      transport:
+        type: http
+        url: https://api.scrapebeaver.com/mcp
+        headers:
+          X-API-Key: "env:SCRAPEBEAVER_API_KEY"
+      timeout_ms: 30000
+extensions:
+  scrapebeaver-86e46b03:
+    mcp_sources:
+      - scrapebeaver_google_news
+      - scrapebeaver_google_images
+      - scrapebeaver_google_videos

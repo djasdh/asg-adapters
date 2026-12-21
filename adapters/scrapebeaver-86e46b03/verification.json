@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "scrapebeaver-86e46b03"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SCRAPEBEAVER_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scrapebeaver_google_news",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scrapebeaver_google_images",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scrapebeaver_google_videos",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "scrapebeaver-86e46b03"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "scrapebeaver-86e46b03@news=espresso",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "scrapebeaver-86e46b03@image=espresso",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "scrapebeaver-86e46b03@video=espresso",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "scrapebeaver-86e46b03",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 714
+}

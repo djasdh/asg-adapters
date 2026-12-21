@@ -706,6 +706,22 @@
     "status": "partial"
   },
   {
+    "adapterId": "scrapebeaver-86e46b03",
+    "platforms": [
+      "google",
+      "openai"
+    ],
+    "domain": "web",
+    "repo": "ScrapeBeaver/mcp",
+    "url": "https://api.scrapebeaver.com/mcp",
+    "objects": [
+      "news",
+      "image",
+      "video"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1075,6 +1091,18 @@
       "company"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "foodcalorie-china-bd9ff859",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "Jihaochang1/foodcalorie-mcp",
+    "objects": [
+      "food"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -2903,6 +2931,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "beliefstate-24020e09",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "Antcolombo/beliefstate-agent-integrations",
+    "url": "https://beliefstate.ai/v1/research/mcp",
+    "objects": [
+      "company",
+      "filing"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3939,6 +3979,15 @@
     "status": "partial"
   },
   {
+    "adapterId": "agingresearch-news-8668f5be",
+    "platforms": [],
+    "domain": "news",
+    "repo": "paperfoot/agingresearch-news-mcp",
+    "url": "https://agingresearch.news/api/mcp",
+    "objects": [],
+    "status": "untested"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -4906,6 +4955,21 @@
     "objects": [
       "task",
       "review"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "multi-drive-624d945c",
+    "platforms": [
+      "dropbox",
+      "google",
+      "onedrive"
+    ],
+    "domain": "productivity",
+    "repo": "lumman-lab/multi-drive",
+    "url": "https://drive.lumman.co/mcp",
+    "objects": [
+      "file"
     ],
     "status": "untested"
   }

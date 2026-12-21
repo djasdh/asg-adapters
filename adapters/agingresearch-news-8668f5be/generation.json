@@ -1,0 +1,18 @@
+{
+  "adapterId": "agingresearch-news-8668f5be",
+  "revision": "a9fb8fbc5e568d7360ba1eeee1524d4fe4b097ec",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2828,
+      "output": 1890,
+      "reasoning": 4590,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 60149
+}

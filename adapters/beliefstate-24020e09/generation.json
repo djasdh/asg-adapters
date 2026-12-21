@@ -1,0 +1,18 @@
+{
+  "adapterId": "beliefstate-24020e09",
+  "revision": "e1e6dd768b6a1e5b5616e1c05142d4d7342c6464",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3370,
+      "output": 2191,
+      "reasoning": 4612,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 51026
+}
