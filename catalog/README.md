@@ -1,4 +1,4 @@
-# 已生成 390 个适配器
+# 已生成 394 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -50,6 +50,7 @@
 - [pagepeeker-62eba1cf](../adapters/pagepeeker-62eba1cf/) · web · untested · screenshot、usage
 - [emetzor-eu-compliance-domain-checks-5cb135ed](../adapters/emetzor-eu-compliance-domain-checks-5cb135ed/) · web · untested · email、feed、screenshot
 - [aureum-technology-website-7d631bc4](../adapters/aureum-technology-website-7d631bc4/) · web · failed · company、contact、price
+- [meirra-27afcc7e](../adapters/meirra-27afcc7e/) · web · untested · account、job、jobs
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -155,6 +156,7 @@
 - [modelrunner-36aab17a](../adapters/modelrunner-36aab17a/) · multimedia · failed · model
 - [io-github-aetherwave-studio-aetherwa-83ac3925](../adapters/io-github-aetherwave-studio-aetherwa-83ac3925/) · multimedia · failed · catalog、account
 - [synthcue-programmable-audio-ad14c3b7](../adapters/synthcue-programmable-audio-ad14c3b7/) · multimedia · untested · voice_catalog、credit_balance
+- [transcriptfetch-7c6fd964](../adapters/transcriptfetch-7c6fd964/) · multimedia · failed · transcript、channel
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -270,6 +272,7 @@
 - [happycluster-architecture-jobs-bde3c5ff](../adapters/happycluster-architecture-jobs-bde3c5ff/) · developer · failed · studio
 - [app-business-review-2ff66fb3](../adapters/app-business-review-2ff66fb3/) · developer · failed · review、inventory、user
 - [vidogrid-956c5fc9](../adapters/vidogrid-956c5fc9/) · developer · untested · image、music-track、video
+- [aiboom-ai-studio-84a16679](../adapters/aiboom-ai-studio-84a16679/) · developer · untested · model
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -388,5 +391,6 @@
 - [rdx-data-network-ae4e7364](../adapters/rdx-data-network-ae4e7364/) · data · partial · catalog、crypto
 - [igdataapi-public-instagram-data-f97c1f3c](../adapters/igdataapi-public-instagram-data-f97c1f3c/) · data · untested · profile、post、short-video、comment
 - [ultranaut-b1fd3868](../adapters/ultranaut-b1fd3868/) · data · failed · email、file、image、pdf
+- [scrapely-x-data-e8e07086](../adapters/scrapely-x-data-e8e07086/) · data · untested · profile
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation

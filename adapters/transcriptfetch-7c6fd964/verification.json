@@ -1,0 +1,72 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "transcriptfetch-7c6fd964"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:TRANSCRIPTFETCH_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transcriptfetch_get_transcript"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transcriptfetch_list_channel_videos"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transcriptfetch_search_videos"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "transcriptfetch-7c6fd964"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "transcriptfetch-7c6fd964@transcript=https%3A%2F%2Fyoutu.be%2FaircAruvnKk",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "transcriptfetch-7c6fd964@channel=@lexfridman",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:transcriptfetch-7c6fd964",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "transcriptfetch-7c6fd964",
+  "reason": "检查失败",
+  "elapsedMs": 623
+}

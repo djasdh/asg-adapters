@@ -763,6 +763,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "meirra-27afcc7e",
+    "platforms": [],
+    "domain": "web",
+    "repo": "MeirraTeam/meirra-mcp",
+    "url": "https://api.meirra.com/mcp",
+    "objects": [
+      "account",
+      "job",
+      "jobs"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -2217,6 +2230,24 @@
       "credit_balance"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "transcriptfetch-7c6fd964",
+    "platforms": [
+      "youtube",
+      "instagram",
+      "tiktok",
+      "claude",
+      "openai"
+    ],
+    "domain": "multimedia",
+    "repo": "TranscriptFetch/youtube-tiktok-instagram-transcript-mcp",
+    "url": "https://transcriptfetch.com/mcp",
+    "objects": [
+      "transcript",
+      "channel"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -3965,6 +3996,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "aiboom-ai-studio-84a16679",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "tenlyra-ai/aiboom-mcp-recipes",
+    "url": "https://aiboom.ai/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -5638,6 +5682,19 @@
       "pdf"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "scrapely-x-data-e8e07086",
+    "platforms": [
+      "twitter"
+    ],
+    "domain": "data",
+    "repo": "deepblue6/scrapely-x-mcp",
+    "url": "https://mcp.scrapely.co/mcp",
+    "objects": [
+      "profile"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "flowleap-patent-ai-d77a4652",

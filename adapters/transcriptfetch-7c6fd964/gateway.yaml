@@ -1,0 +1,41 @@
+search:
+  sources:
+    transcriptfetch_get_transcript:
+      type: mcp
+      adapter_only: true
+      tool: get_transcript
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "transcriptfetch-mcp@0.3.2"]
+        env:
+          TRANSCRIPTFETCH_API_KEY: "env:TRANSCRIPTFETCH_API_KEY"
+      timeout_ms: 180000
+    transcriptfetch_search_videos:
+      type: mcp
+      adapter_only: true
+      tool: search_videos
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "transcriptfetch-mcp@0.3.2"]
+        env:
+          TRANSCRIPTFETCH_API_KEY: "env:TRANSCRIPTFETCH_API_KEY"
+      timeout_ms: 60000
+    transcriptfetch_list_channel_videos:
+      type: mcp
+      adapter_only: true
+      tool: list_channel_videos
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "transcriptfetch-mcp@0.3.2"]
+        env:
+          TRANSCRIPTFETCH_API_KEY: "env:TRANSCRIPTFETCH_API_KEY"
+      timeout_ms: 60000
+extensions:
+  transcriptfetch_7c6fd964:
+    mcp_sources:
+      - transcriptfetch_get_transcript
+      - transcriptfetch_search_videos
+      - transcriptfetch_list_channel_videos

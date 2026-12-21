@@ -1,0 +1,36 @@
+search:
+  sources:
+    meirra_get_account:
+      type: mcp
+      adapter_only: true
+      tool: get_account
+      transport:
+        type: http
+        url: "https://api.meirra.com/mcp"
+        headers:
+          x-api-key: "env:MEIRRA_API_KEY"
+      timeout_ms: 30000
+    meirra_get_job:
+      type: mcp
+      adapter_only: true
+      tool: get_job
+      transport:
+        type: http
+        url: "https://api.meirra.com/mcp"
+        headers:
+          x-api-key: "env:MEIRRA_API_KEY"
+      timeout_ms: 30000
+    meirra_list_jobs:
+      type: mcp
+      adapter_only: true
+      tool: list_jobs
+      transport:
+        type: http
+        url: "https://api.meirra.com/mcp"
+        headers:
+          x-api-key: "env:MEIRRA_API_KEY"
+      timeout_ms: 30000
+
+extensions:
+  meirra-27afcc7e:
+    mcp_sources: [meirra_get_account, meirra_get_job, meirra_list_jobs]

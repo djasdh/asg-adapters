@@ -1,0 +1,62 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "aiboom-ai-studio-84a16679"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:AIBOOM_MCP_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:aiboom_ai_studio_84a16679_catalog",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "aiboom-ai-studio-84a16679"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "aiboom-ai-studio-84a16679@model=vivix_w12",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:aiboom-ai-studio-84a16679"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:aiboom-ai-studio-84a16679",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "aiboom-ai-studio-84a16679",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 757
+}

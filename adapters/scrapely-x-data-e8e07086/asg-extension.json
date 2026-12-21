@@ -1,0 +1,25 @@
+{
+  "id": "scrapely-x-data-e8e07086",
+  "name": "Scrapely X 资料",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "X/Twitter 公开账号资料，通过用户名读取姓名、简介、粉丝数、所在地、认证状态和真实外链等字段。",
+      "ref_syntax": "scrapely-x-data-e8e07086@profile=<X 用户名>",
+      "examples": [
+        "scrapely-x-data-e8e07086@profile=elonmusk",
+        "scrapely-x-data-e8e07086@profile=jack",
+        "scrapely-x-data-e8e07086@profile=scrapely"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 enrich_profile 返回的账号资料对象；字段集合以上游实际响应为准。"
+      }
+    }
+  ]
+}

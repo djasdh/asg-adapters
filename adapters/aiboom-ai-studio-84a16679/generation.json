@@ -1,0 +1,18 @@
+{
+  "adapterId": "aiboom-ai-studio-84a16679",
+  "revision": "1bf4e144d095f398fd8a878b105076a8179cb5b1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3347,
+      "output": 3719,
+      "reasoning": 15424,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 125558
+}
