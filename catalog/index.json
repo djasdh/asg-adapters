@@ -567,6 +567,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "user-stories-bot-9f7e13af",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "shkomg/userstoriesbot-mcp",
+    "url": "https://app.userstoriesbot.com/api/mcp",
+    "objects": [
+      "run",
+      "video",
+      "stories",
+      "collection"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -706,6 +720,22 @@
     "url": "https://mcp.christianopenlibrary.org/mcp",
     "objects": [
       "passage"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "amz666-amazon-research-bcc7e975",
+    "platforms": [
+      "amazon",
+      "1688"
+    ],
+    "domain": "research",
+    "repo": "amz666-ai/amz666-mcp",
+    "url": "https://open.amz666.ai/mcp",
+    "objects": [
+      "product",
+      "review",
+      "trend"
     ],
     "status": "failed"
   },
@@ -852,6 +882,18 @@
       "price"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "finquest-korea-stock-kospi-kosdaq-da-1041f964",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "finquest-kr/korea-stock-mcp",
+    "url": "https://mcp.finquest.space/public/mcp",
+    "objects": [
+      "stock",
+      "price"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -1017,6 +1059,23 @@
     "objects": [
       "place",
       "route"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "exactjson-security-live-deterministi-a62eeeb7",
+    "platforms": [
+      "aliyun-oss",
+      "github",
+      "clinicaltrials",
+      "crossref",
+      "pubchem"
+    ],
+    "domain": "developer",
+    "repo": "exactjsondev/exactjson",
+    "url": "https://exactjson.com/mcp/security",
+    "objects": [
+      "api"
     ],
     "status": "failed"
   },
@@ -1195,6 +1254,22 @@
     "status": "failed"
   },
   {
+    "adapterId": "pinpai1-press-release-4351de02",
+    "platforms": [
+      "github"
+    ],
+    "domain": "news",
+    "repo": "soyoungtim/pinpai1-mcp-server",
+    "url": "https://www.pinpai1.com/mcp/index.php",
+    "objects": [
+      "media",
+      "collection",
+      "order",
+      "account"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -1286,6 +1361,17 @@
       "stock"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "swaprail-905a5b04",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "idioma/swaprail",
+    "url": "https://swaprail.aiutino-sfida.workers.dev/mcp",
+    "objects": [
+      "quote"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "us-address-27b9bdbc",
@@ -1415,5 +1501,21 @@
       "climate"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "search1api-6a1682bd",
+    "platforms": [
+      "google",
+      "google-maps",
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "superagents-lab/search1api-mcp",
+    "url": "https://mcp.search1api.com/mcp",
+    "objects": [
+      "news",
+      "article"
+    ],
+    "status": "failed"
   }
 ]

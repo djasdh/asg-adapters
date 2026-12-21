@@ -1,0 +1,18 @@
+{
+  "adapterId": "exactjson-security-live-deterministi-a62eeeb7",
+  "revision": "7310f41798a63715bec9c5fb4eeb8972ce998206",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 8677,
+      "output": 1753,
+      "reasoning": 5666,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 45455
+}

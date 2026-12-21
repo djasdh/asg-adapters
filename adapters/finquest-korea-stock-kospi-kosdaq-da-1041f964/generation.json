@@ -1,0 +1,18 @@
+{
+  "adapterId": "finquest-korea-stock-kospi-kosdaq-da-1041f964",
+  "revision": "20a425a547b57fffe80df47d4debdf0e973a2fc8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4533,
+      "output": 3206,
+      "reasoning": 10099,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 96800
+}

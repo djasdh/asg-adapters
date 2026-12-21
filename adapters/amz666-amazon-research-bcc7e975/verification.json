@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "amz666-amazon-research-bcc7e975"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:AMZ666_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "amz666-amazon-research-bcc7e975"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "amz666-amazon-research-bcc7e975@product=B08N5WRWNW",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "amz666-amazon-research-bcc7e975@review=B08N5WRWNW",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "amz666-amazon-research-bcc7e975@trend=wireless%20earbuds",
+      "code": "OBJECT_RESOLVE_FAILED"
+    }
+  ],
+  "adapterId": "amz666-amazon-research-bcc7e975",
+  "reason": "检查失败",
+  "elapsedMs": 985
+}

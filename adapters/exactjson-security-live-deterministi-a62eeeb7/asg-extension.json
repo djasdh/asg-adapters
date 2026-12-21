@@ -1,0 +1,23 @@
+{
+  "id": "exactjson-security-live-deterministi-a62eeeb7",
+  "name": "ExactJSON Security API 目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "ExactJSON Security 工具包目录中的单个 API 端点定义，由上游免费工具 exactjson_catalog 返回，包含端点路径、说明、价格和参数等信息。",
+      "ref_syntax": "exactjson-security-live-deterministi-a62eeeb7@api=<端点路径>",
+      "examples": [
+        "exactjson-security-live-deterministi-a62eeeb7@api=/v1/oss/package-audit",
+        "exactjson-security-live-deterministi-a62eeeb7@api=/v1/sec/cve-triage"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

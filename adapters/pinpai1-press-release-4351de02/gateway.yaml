@@ -1,0 +1,56 @@
+search:
+  sources:
+    pinpai1_release_search_media:
+      type: mcp
+      adapter_only: true
+      tool: search_media
+      transport:
+        type: http
+        url: "https://www.pinpai1.com/mcp/index.php"
+      timeout_ms: 30000
+    pinpai1_release_get_media_detail:
+      type: mcp
+      adapter_only: true
+      tool: get_media_detail
+      transport:
+        type: http
+        url: "https://www.pinpai1.com/mcp/index.php"
+      timeout_ms: 30000
+    pinpai1_release_get_my_account:
+      type: mcp
+      adapter_only: true
+      tool: get_my_account
+      transport:
+        type: http
+        url: "https://www.pinpai1.com/mcp/index.php"
+        headers:
+          Authorization: "env:PINPAI1_AUTHORIZATION"
+      timeout_ms: 30000
+    pinpai1_release_list_my_orders:
+      type: mcp
+      adapter_only: true
+      tool: list_my_orders
+      transport:
+        type: http
+        url: "https://www.pinpai1.com/mcp/index.php"
+        headers:
+          Authorization: "env:PINPAI1_AUTHORIZATION"
+      timeout_ms: 30000
+    pinpai1_release_get_order_detail:
+      type: mcp
+      adapter_only: true
+      tool: get_order_detail
+      transport:
+        type: http
+        url: "https://www.pinpai1.com/mcp/index.php"
+        headers:
+          Authorization: "env:PINPAI1_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  pinpai1-press-release-4351de02:
+    mcp_sources:
+      - pinpai1_release_search_media
+      - pinpai1_release_get_media_detail
+      - pinpai1_release_get_my_account
+      - pinpai1_release_list_my_orders
+      - pinpai1_release_get_order_detail

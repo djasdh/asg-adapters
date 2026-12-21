@@ -1,0 +1,39 @@
+search:
+  sources:
+    user_stories_bot_run_status:
+      type: mcp
+      adapter_only: true
+      tool: run_status
+      transport:
+        type: http
+        url: "https://app.userstoriesbot.com/api/mcp"
+        headers:
+          Authorization: "env:USB_MCP_KEY"
+      timeout_ms: 30000
+    user_stories_bot_videos_list:
+      type: mcp
+      adapter_only: true
+      tool: videos_list
+      transport:
+        type: http
+        url: "https://app.userstoriesbot.com/api/mcp"
+        headers:
+          Authorization: "env:USB_MCP_KEY"
+      timeout_ms: 30000
+    user_stories_bot_stories_get:
+      type: mcp
+      adapter_only: true
+      tool: stories_get
+      transport:
+        type: http
+        url: "https://app.userstoriesbot.com/api/mcp"
+        headers:
+          Authorization: "env:USB_MCP_KEY"
+      timeout_ms: 30000
+
+extensions:
+  user-stories-bot-9f7e13af:
+    mcp_sources:
+      - user_stories_bot_run_status
+      - user_stories_bot_videos_list
+      - user_stories_bot_stories_get

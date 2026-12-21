@@ -1,0 +1,81 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "user-stories-bot-9f7e13af"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:USB_MCP_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:user_stories_bot_run_status",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:user_stories_bot_videos_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:user_stories_bot_stories_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "user-stories-bot-9f7e13af"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "user-stories-bot-9f7e13af@run=runId",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "user-stories-bot-9f7e13af@video=runId/demo",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "user-stories-bot-9f7e13af@stories=runId",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "user-stories-bot-9f7e13af@videos=owner%2Frepo",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "user-stories-bot-9f7e13af",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 700
+}

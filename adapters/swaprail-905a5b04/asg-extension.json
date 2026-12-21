@@ -1,0 +1,87 @@
+{
+  "id": "swaprail-905a5b04",
+  "name": "SwapRail 代币兑换报价",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "quote",
+      "description": "指定链、输入代币、输出代币和输入数量下的最优聚合兑换报价（已扣除服务费），不包含待签名交易。",
+      "ref_syntax": "swaprail-905a5b04@quote=<chain>:<tokenIn>:<tokenOut>:<amountIn>",
+      "examples": [
+        "swaprail-905a5b04@quote=base:native:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913:1000000000000000"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "chain": {
+            "type": "string",
+            "description": "链名，如 base、arbitrum、ethereum。"
+          },
+          "chainId": {
+            "type": "integer",
+            "description": "EVM 链 ID。"
+          },
+          "tokenIn": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "输入代币地址；原生币由上游规范化为 0xEeee...EEeE。"
+          },
+          "tokenOut": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "输出代币地址。"
+          },
+          "amountIn": {
+            "type": "string",
+            "pattern": "^[0-9]+$",
+            "description": "输入数量，代币最小单位（如 wei）。"
+          },
+          "amountOut": {
+            "type": "string",
+            "pattern": "^[0-9]+$",
+            "description": "预计输出数量，代币最小单位，已扣除服务费。"
+          },
+          "amountInUsd": {
+            "type": ["string", "number", "null"],
+            "description": "输入资产的美元估值。"
+          },
+          "amountOutUsd": {
+            "type": ["string", "number", "null"],
+            "description": "输出资产的美元估值。"
+          },
+          "gasUsd": {
+            "type": ["string", "number", "null"],
+            "description": "预估 gas 成本的美元估值。"
+          },
+          "feeBps": {
+            "type": "integer",
+            "description": "服务费基点，15 表示 0.15%。"
+          },
+          "feeNote": {
+            "type": "string",
+            "description": "服务费说明。"
+          },
+          "router": {
+            "type": "string",
+            "pattern": "^0x[0-9a-fA-F]{40}$",
+            "description": "聚合路由合约地址。"
+          }
+        },
+        "required": [
+          "chain",
+          "chainId",
+          "tokenIn",
+          "tokenOut",
+          "amountIn",
+          "amountOut",
+          "feeBps",
+          "router"
+        ]
+      }
+    }
+  ]
+}

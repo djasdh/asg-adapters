@@ -1,0 +1,18 @@
+{
+  "adapterId": "pinpai1-press-release-4351de02",
+  "revision": "20ee8aaa8b325606de4630d77188c1d9341eaaa5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3439,
+      "output": 5560,
+      "reasoning": 28454,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 377651
+}

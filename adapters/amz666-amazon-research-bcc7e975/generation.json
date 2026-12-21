@@ -1,0 +1,18 @@
+{
+  "adapterId": "amz666-amazon-research-bcc7e975",
+  "revision": "e90e9788d51205852abd41de6de952f1982c091e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3455,
+      "output": 3650,
+      "reasoning": 10040,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 162602
+}

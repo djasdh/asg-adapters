@@ -1,0 +1,49 @@
+{
+  "id": "pinpai1-press-release-4351de02",
+  "name": "品牌一号媒体资源与发稿订单",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "media",
+      "description": "品牌一号可投稿媒体或发稿渠道。按媒体编号读取详情、案例与当前可见价格；匿名读取时价格可能被打码。",
+      "ref_syntax": "pinpai1-press-release-4351de02@media=<media_id>",
+      "examples": ["pinpai1-press-release-4351de02@media=1"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "collection",
+      "description": "当前账号的发稿订单列表，可按状态筛选并分页。需要品牌一号账号授权。",
+      "ref_syntax": "pinpai1-press-release-4351de02@orders[?page=<n>&page_size=<1-50>&status=<0-3>]",
+      "examples": [
+        "pinpai1-press-release-4351de02@orders",
+        "pinpai1-press-release-4351de02@orders?status=0&page=1"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "order",
+      "description": "单条发稿订单记录，包含发布链接或驳回原因等状态信息。需要品牌一号账号授权。",
+      "ref_syntax": "pinpai1-press-release-4351de02@order=<rwid>",
+      "examples": ["pinpai1-press-release-4351de02@order=1"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "account",
+      "description": "当前品牌一号账号的会员等级、余额与可提现金额。需要品牌一号账号授权。",
+      "ref_syntax": "pinpai1-press-release-4351de02@account=me",
+      "examples": ["pinpai1-press-release-4351de02@account=me"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:pinpai1-press-release-4351de02",
+      "name": "品牌一号媒体搜索",
+      "description": "按关键词检索品牌一号可投稿媒体，返回基于 media_id 的媒体引用与单行摘要。匿名可用，价格可能被打码。"
+    }
+  ]
+}

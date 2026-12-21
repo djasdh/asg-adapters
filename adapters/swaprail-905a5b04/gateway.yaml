@@ -1,0 +1,13 @@
+search:
+  sources:
+    swaprail_swap_quote:
+      type: mcp
+      adapter_only: true
+      tool: swap_quote
+      transport:
+        type: http
+        url: "https://swaprail.aiutino-sfida.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  swaprail-905a5b04:
+    mcp_sources: [swaprail_swap_quote]

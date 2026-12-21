@@ -1,0 +1,52 @@
+{
+  "id": "amz666-amazon-research-bcc7e975",
+  "name": "AMZ666 亚马逊选品研究",
+  "description": "通过 AMZ666 远程 MCP 读取亚马逊商品详情、分页评论页与 ABA 关键词排名趋势。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "product",
+      "description": "按 ASIN 读取的亚马逊商品研究数据，包含上游返回的标题、价格、评分、BSR、销量、图片及公开评论摘要等字段。",
+      "ref_syntax": "amz666-amazon-research-bcc7e975@product=<asin>",
+      "examples": [
+        "amz666-amazon-research-bcc7e975@product=B08N5WRWNW"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_asin_detail 的上游返回对象，字段以 AMZ666 实际响应为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "review",
+      "description": "某个 ASIN 的一页客户评论，每页最多 10 条；评论正文作为行内数据返回，下一页与上一页通过 links 关联。",
+      "ref_syntax": "amz666-amazon-research-bcc7e975@review=<asin>[:<page>]",
+      "examples": [
+        "amz666-amazon-research-bcc7e975@review=B08N5WRWNW",
+        "amz666-amazon-research-bcc7e975@review=B08N5WRWNW:2"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_product_reviews 的上游返回对象，包含评论数组及分页信息，字段以实际响应为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "trend",
+      "description": "单个精确关键词的亚马逊美国站 ABA 搜索频率排名趋势，包括历史排名、同比信息与点击 ASIN 份额。",
+      "ref_syntax": "amz666-amazon-research-bcc7e975@trend=<url-encoded-keyword>",
+      "examples": [
+        "amz666-amazon-research-bcc7e975@trend=wireless%20earbuds"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_aba_rank_trend 的上游返回对象，字段以 AMZ666 实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}
