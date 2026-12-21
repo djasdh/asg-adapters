@@ -1,0 +1,18 @@
+{
+  "adapterId": "valkiria-social-media-a72abd86",
+  "revision": "a913f9df063063b1a5341c2ccd9547aba70ca51f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 23612,
+      "output": 2743,
+      "reasoning": 6206,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 57148
+}

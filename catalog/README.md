@@ -1,4 +1,4 @@
-# 已生成 395 个适配器
+# 已生成 404 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -48,6 +48,7 @@
 - [brave-search](../adapters/brave-search/) · web · untested · web-page
 - [browserless-62a960c3](../adapters/browserless-62a960c3/) · web · untested · pdf、screenshot、workflow
 - [buddygeo-maps-geocoding-ai-address-r-4e1ed56d](../adapters/buddygeo-maps-geocoding-ai-address-r-4e1ed56d/) · geo · untested · address
+- [bump-fm-artist-audio-23fa85de](../adapters/bump-fm-artist-audio-23fa85de/) · multimedia · untested · audio
 - [calori-313acd06](../adapters/calori-313acd06/) · commerce · untested · user
 - [can-i-pay-with-crypto-822723e9](../adapters/can-i-pay-with-crypto-822723e9/) · finance · failed · store、crypto
 - [canopy-fe274e8b](../adapters/canopy-fe274e8b/) · commerce · untested · product、price
@@ -68,6 +69,7 @@
 - [chinapulse-bilingual-china-tech-fina-d238acb0](../adapters/chinapulse-bilingual-china-tech-fina-d238acb0/) · chinese · untested · news、trend
 - [chiostro-legal-ai-7ad9a066](../adapters/chiostro-legal-ai-7ad9a066/) · research · untested · answer、citation
 - [ci-treasure-hunt-6050c09f](../adapters/ci-treasure-hunt-6050c09f/) · other · untested · event、venue、contact
+- [citation-dialogue-fbb5b7db](../adapters/citation-dialogue-fbb5b7db/) · research · failed · citation
 - [citepulse-3ddd325e](../adapters/citepulse-3ddd325e/) · research · untested · citation、paper
 - [citestamp-e9ef1f5a](../adapters/citestamp-e9ef1f5a/) · research · failed · paper、citation
 - [clearly-workspace-0f3150cd](../adapters/clearly-workspace-0f3150cd/) · productivity · untested · workspace、task、music-track
@@ -173,6 +175,7 @@
 - [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
 - [hyperodds-b3e1842d](../adapters/hyperodds-b3e1842d/) · research · passed · stock
 - [igdataapi-public-instagram-data-f97c1f3c](../adapters/igdataapi-public-instagram-data-f97c1f3c/) · data · untested · profile、post、short-video、comment
+- [impressum-check-5-ddg-bf78e3b4](../adapters/impressum-check-5-ddg-bf78e3b4/) · web · failed · check、pflichtangaben、pflichtfeld
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [indonesian-news-153b2edf](../adapters/indonesian-news-153b2edf/) · news · untested · news、article
 - [inferindex-7da44f95](../adapters/inferindex-7da44f95/) · developer · failed · model、price
@@ -181,11 +184,13 @@
 - [io-github-0xka13b-ms-contacts-63586ca7](../adapters/io-github-0xka13b-ms-contacts-63586ca7/) · developer · untested · contact
 - [io-github-abangdwie-calmlet-c0b654b0](../adapters/io-github-abangdwie-calmlet-c0b654b0/) · developer · failed · weather、forecast、email
 - [io-github-acedatacloud-acedatacloud-cd56542e](../adapters/io-github-acedatacloud-acedatacloud-cd56542e/) · developer · failed · api、user
+- [io-github-appwrite-7244331a](../adapters/io-github-appwrite-7244331a/) · developer · untested · database、databases、deployment、deployments
 - [io-github-cyanheads-noaa-climate-b463ac30](../adapters/io-github-cyanheads-noaa-climate-b463ac30/) · environment · untested · collection、dataset、station、observation、storm、disaster
 - [io-github-invoicepdfs-6a889cc3](../adapters/io-github-invoicepdfs-6a889cc3/) · developer · untested · document
 - [io-github-khizarshabir1-portfolio-si-2f186f7d](../adapters/io-github-khizarshabir1-portfolio-si-2f186f7d/) · finance · failed · price、stock、portfolio
 - [io-github-uxjulie-climate-sustainabi-3d42131d](../adapters/io-github-uxjulie-climate-sustainabi-3d42131d/) · environment · untested · climate、carbon
 - [io-github-yl124915300-dot-civic-poli-99fd0746](../adapters/io-github-yl124915300-dot-civic-poli-99fd0746/) · public · untested · alert、form
+- [ireland-e264db23](../adapters/ireland-e264db23/) · geo · partial · law、map、weather
 - [jackal-alpha-data-05b8e601](../adapters/jackal-alpha-data-05b8e601/) · data · untested · email、pdf、post
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · untested · law、article、citation
@@ -210,6 +215,7 @@
 - [live-sports-scores-betting-odds-d851da4e](../adapters/live-sports-scores-betting-odds-d851da4e/) · news · failed · scoreboard、sport
 - [llm-prices-8ccc2604](../adapters/llm-prices-8ccc2604/) · commerce · passed · model
 - [local-seo-data-apple-maps-and-bing-p-3fb74a49](../adapters/local-seo-data-apple-maps-and-bing-p-3fb74a49/) · geo · untested · map、listing
+- [local-store-hours-map-conflict-holid-7aca2c79](../adapters/local-store-hours-map-conflict-holid-7aca2c79/) · commerce · untested · store_hours
 - [locl-hva-skjer-i-norske-byer-5560d395](../adapters/locl-hva-skjer-i-norske-byer-5560d395/) · geo · failed · event、place、venue
 - [logbrew-26e8b792](../adapters/logbrew-26e8b792/) · commerce · untested · issue、log、product
 - [ludo-ai-game-assets-aa2a9eba](../adapters/ludo-ai-game-assets-aa2a9eba/) · entertainment · untested · job
@@ -353,6 +359,7 @@
 - [user-stories-bot-9f7e13af](../adapters/user-stories-bot-9f7e13af/) · multimedia · untested · run、video、stories、collection
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
 - [uswds-35c2e601](../adapters/uswds-35c2e601/) · other · untested · component、component_examples、component_catalog
+- [valkiria-social-media-a72abd86](../adapters/valkiria-social-media-a72abd86/) · social · untested · post、collection
 - [vectorial-data-market-news-macro-eve-b51efe33](../adapters/vectorial-data-market-news-macro-eve-b51efe33/) · finance · failed · news、event、stock
 - [vectorize-257e099c](../adapters/vectorize-257e099c/) · multimedia · untested · image、screenshot、pdf、transcript
 - [verify-china-supplier-supplier-check-05a2c2e9](../adapters/verify-china-supplier-supplier-check-05a2c2e9/) · chinese · untested · company
@@ -365,6 +372,7 @@
 - [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide
 - [walmart-by-kompy-9bc39360](../adapters/walmart-by-kompy-9bc39360/) · commerce · untested · product、price、review
 - [wanjige-ai-15b75a83](../adapters/wanjige-ai-15b75a83/) · chinese · untested · weather、tax
+- [wealthnow-8880df1b](../adapters/wealthnow-8880df1b/) · finance · untested · stock、crypto
 - [weather-geo-intel-6e00d599](../adapters/weather-geo-intel-6e00d599/) · geo · partial · weather、alert、earthquake
 - [weatherradar-ca-canada-weather-water-2a88ad37](../adapters/weatherradar-ca-canada-weather-water-2a88ad37/) · geo · failed · weather、alert、bill、log
 - [web-data-f2b130b4](../adapters/web-data-f2b130b4/) · data · untested · company、price、rss-feed
@@ -374,6 +382,7 @@
 - [website-contact-decision-maker-email-a62933cf](../adapters/website-contact-decision-maker-email-a62933cf/) · web · untested · contact
 - [website-rag-markdown-crawler-contact-7b5d4374](../adapters/website-rag-markdown-crawler-contact-7b5d4374/) · web · untested · contact、email、model
 - [website-screenshot-e6b4c0ec](../adapters/website-screenshot-e6b4c0ec/) · web · untested · screenshot
+- [webz-io-news-answers-2466a8ed](../adapters/webz-io-news-answers-2466a8ed/) · news · untested · answer
 - [wechat-articles-jj](../adapters/wechat-articles-jj/) · chinese · untested · article
 - [weibo-qinyuanpei](../adapters/weibo-qinyuanpei/) · chinese · untested · post、user、trend、posts、trends
 - [weir-x-twitter-data-2b8d679a](../adapters/weir-x-twitter-data-2b8d679a/) · social · untested · post、profile、thread、api

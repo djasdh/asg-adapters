@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "citation-dialogue-fbb5b7db",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "node"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "55ec3ea0e6e782c1012355e064f6b0ea9089d122461b46dbf458925e42d8fb9a",
+    "index.mjs": "b8961d63c61e52c706c40593012ac6de5f75184d7d1662fea353d0ec140a1693",
+    "gateway.yaml": "b56c6e98aad9894ecf7fb4508cad3319dafb7d14c358a722553c645e9e339cf7"
+  }
+}

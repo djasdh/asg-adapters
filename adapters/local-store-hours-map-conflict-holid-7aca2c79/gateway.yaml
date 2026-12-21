@@ -1,0 +1,15 @@
+search:
+  sources:
+    lsh_check_local_hours_holiday:
+      type: mcp
+      adapter_only: true
+      tool: check_local_hours_holiday
+      transport:
+        type: http
+        url: "https://api.unitcostlab.com/mcp/local-hours-holiday-check"
+        headers:
+          Authorization: "env:UNITCOSTLAB_API_KEY"
+      timeout_ms: 30000
+extensions:
+  local-store-hours-map-conflict-holid-7aca2c79:
+    mcp_sources: [lsh_check_local_hours_holiday]

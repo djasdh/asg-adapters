@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "impressum-check-5-ddg-bf78e3b4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "58856ac8efef64120b2021810a64822d8de5c40b04c633a34b1fb606c46bd46f",
+    "index.mjs": "4a4b5e952b9fbe25644a4c3a6112ac6678af0930cd04ffa49be7147d250c551c",
+    "gateway.yaml": "099f89b237bc064228aab62a7794d48cc55a9b2d44a521fcd07ee62f1bbbd16d"
+  }
+}

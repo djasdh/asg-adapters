@@ -1,0 +1,18 @@
+{
+  "adapterId": "ireland-e264db23",
+  "revision": "90b815b150a935c11adca72f0213474839a75e84",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 55083,
+      "output": 5242,
+      "reasoning": 15663,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 151131
+}

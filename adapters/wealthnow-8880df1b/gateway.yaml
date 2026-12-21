@@ -1,0 +1,35 @@
+search:
+  sources:
+    wn_stock_snapshot:
+      type: mcp
+      adapter_only: true
+      tool: fundamentals_price_snapshot
+      transport:
+        type: http
+        url: https://mcp.wealthnow.io/mcp
+        headers:
+          X-API-Key: env:WEALTHNOW_API_KEY
+      timeout_ms: 30000
+    wn_crypto_quote:
+      type: mcp
+      adapter_only: true
+      tool: crypto_quote
+      transport:
+        type: http
+        url: https://mcp.wealthnow.io/mcp
+        headers:
+          X-API-Key: env:WEALTHNOW_API_KEY
+      timeout_ms: 30000
+    wn_crypto_search:
+      type: mcp
+      adapter_only: true
+      tool: crypto_market_search
+      transport:
+        type: http
+        url: https://mcp.wealthnow.io/mcp
+        headers:
+          X-API-Key: env:WEALTHNOW_API_KEY
+      timeout_ms: 30000
+extensions:
+  wealthnow-8880df1b:
+    mcp_sources: [wn_stock_snapshot, wn_crypto_quote, wn_crypto_search]

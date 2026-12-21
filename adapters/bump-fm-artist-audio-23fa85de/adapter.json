@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "bump-fm-artist-audio-23fa85de",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "BUMP_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "fa3f3c1c4c916c0d0a76c52d12ee6b7d1eb8c226cb6efd1b2559e1a519ea1d71",
+    "index.mjs": "f48df3ad49736e035566f1642c017ad7688cce66bf396a9a7840b8530f1c96d0",
+    "gateway.yaml": "ac15ac51b877903566954c885f83fda4e09adfe59e08c6111c9b7d40e4272736"
+  }
+}

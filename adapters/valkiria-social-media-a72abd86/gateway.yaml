@@ -1,0 +1,16 @@
+search:
+  sources:
+    valkiria_social_media_smm_posts_list:
+      type: mcp
+      adapter_only: true
+      tool: smm_posts_list
+      transport:
+        type: http
+        url: "https://valkiria.pro/mcp/social-media"
+        headers:
+          Authorization: "env:VALKIRIA_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  valkiria-social-media-a72abd86:
+    mcp_sources:
+      - valkiria_social_media_smm_posts_list

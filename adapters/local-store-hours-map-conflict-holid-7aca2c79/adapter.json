@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "local-store-hours-map-conflict-holid-7aca2c79",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "UNITCOSTLAB_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a2012ee673b10c4c68b7b6ded16862149810450ac3df0f400343b94b7994175a",
+    "index.mjs": "2e1eda15c1d5d49910d627c15497c60c2ae940120e32c1ceb482c4f9473d5361",
+    "gateway.yaml": "2f81624d53d3d0225fcaec0a4b09a83b5ff9431808507bd618133a36ca228224"
+  }
+}

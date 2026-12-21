@@ -1,0 +1,18 @@
+{
+  "adapterId": "io-github-appwrite-7244331a",
+  "revision": "31648189217371a20b9879e518d10956463e1764",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 48720,
+      "output": 5777,
+      "reasoning": 19014,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 172243
+}

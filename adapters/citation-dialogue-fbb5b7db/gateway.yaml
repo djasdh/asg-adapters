@@ -1,0 +1,45 @@
+search:
+  sources:
+    citation_dialogue_list_graphs:
+      type: mcp
+      adapter_only: true
+      tool: list_graphs
+      transport:
+        type: stdio
+        command: node
+        args: ["/opt/citation-dialogue/server/server.mjs", "--connection", "/opt/citation-dialogue/mcp-connection.json"]
+      timeout_ms: 30000
+    citation_dialogue_get_graph:
+      type: mcp
+      adapter_only: true
+      tool: get_graph
+      transport:
+        type: stdio
+        command: node
+        args: ["/opt/citation-dialogue/server/server.mjs", "--connection", "/opt/citation-dialogue/mcp-connection.json"]
+      timeout_ms: 95000
+    citation_dialogue_get_paper:
+      type: mcp
+      adapter_only: true
+      tool: get_paper
+      transport:
+        type: stdio
+        command: node
+        args: ["/opt/citation-dialogue/server/server.mjs", "--connection", "/opt/citation-dialogue/mcp-connection.json"]
+      timeout_ms: 95000
+    citation_dialogue_list_candidates:
+      type: mcp
+      adapter_only: true
+      tool: list_candidates
+      transport:
+        type: stdio
+        command: node
+        args: ["/opt/citation-dialogue/server/server.mjs", "--connection", "/opt/citation-dialogue/mcp-connection.json"]
+      timeout_ms: 95000
+extensions:
+  citation-dialogue-fbb5b7db:
+    mcp_sources:
+      - citation_dialogue_list_graphs
+      - citation_dialogue_get_graph
+      - citation_dialogue_get_paper
+      - citation_dialogue_list_candidates

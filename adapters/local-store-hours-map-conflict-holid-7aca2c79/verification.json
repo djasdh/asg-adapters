@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "local-store-hours-map-conflict-holid-7aca2c79"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:UNITCOSTLAB_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lsh_check_local_hours_holiday",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "local-store-hours-map-conflict-holid-7aca2c79"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "local-store-hours-map-conflict-holid-7aca2c79@store_hours=store_name=Blue%20Bottle%20Coffee&city=San%20Francisco&target_date=2026-12-25&country=US",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "local-store-hours-map-conflict-holid-7aca2c79",
+  "version": "0.1.0",
+  "packageSha256": "ed7687ccdf9bd4bcfff021beda73c3366f3ac3841c5b8bfcb390adcc938a996a",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 700
+}

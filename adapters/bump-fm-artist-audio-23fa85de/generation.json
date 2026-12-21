@@ -1,0 +1,18 @@
+{
+  "adapterId": "bump-fm-artist-audio-23fa85de",
+  "revision": "1cc619dde750a75b42bbc7da4d73930ffec594ee",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 9562,
+      "output": 2796,
+      "reasoning": 8461,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 62926
+}

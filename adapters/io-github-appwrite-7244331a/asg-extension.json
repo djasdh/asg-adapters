@@ -1,0 +1,114 @@
+{
+  "id": "io-github-appwrite-7244331a",
+  "name": "Appwrite 数据库与部署",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:io-github-appwrite-7244331a",
+      "name": "Appwrite 数据库",
+      "description": "按数据库名称或 ID 检索 Appwrite TablesDB 数据库候选"
+    }
+  ],
+  "objects": [
+    {
+      "type": "database",
+      "description": "Appwrite TablesDB 中的单个数据库",
+      "ref_syntax": "io-github-appwrite-7244331a@database=<databaseId>",
+      "examples": [
+        "io-github-appwrite-7244331a@database=my-database"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["$id"],
+        "properties": {
+          "$id": { "type": "string" },
+          "name": { "type": "string" },
+          "enabled": { "type": "boolean" },
+          "$createdAt": { "type": "string" },
+          "$updatedAt": { "type": "string" }
+        }
+      }
+    },
+    {
+      "type": "databases",
+      "description": "Appwrite 数据库列表的一页引用",
+      "ref_syntax": "io-github-appwrite-7244331a@databases[?offset=<offset>]",
+      "examples": [
+        "io-github-appwrite-7244331a@databases",
+        "io-github-appwrite-7244331a@databases?offset=5"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": { "type": "string" },
+                "text": { "type": "string" }
+              }
+            }
+          },
+          "total": { "type": "integer" }
+        }
+      }
+    },
+    {
+      "type": "deployment",
+      "description": "Appwrite Function 或 Site 的单个部署",
+      "ref_syntax": "io-github-appwrite-7244331a@deployment=(function|site)/<ownerId>/<deploymentId>",
+      "examples": [
+        "io-github-appwrite-7244331a@deployment=function/my-function/my-deployment",
+        "io-github-appwrite-7244331a@deployment=site/my-site/my-deployment"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["$id"],
+        "properties": {
+          "$id": { "type": "string" },
+          "status": { "type": "string" },
+          "resourceId": { "type": "string" },
+          "resourceType": { "type": "string" },
+          "entrypoint": { "type": "string" },
+          "runtime": { "type": "string" },
+          "$createdAt": { "type": "string" },
+          "$updatedAt": { "type": "string" }
+        }
+      }
+    },
+    {
+      "type": "deployments",
+      "description": "某个 Function 或 Site 的部署列表的一页引用",
+      "ref_syntax": "io-github-appwrite-7244331a@deployments=(function|site)/<ownerId>[?offset=<offset>]",
+      "examples": [
+        "io-github-appwrite-7244331a@deployments=function/my-function",
+        "io-github-appwrite-7244331a@deployments=site/my-site?offset=5"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": { "type": "string" },
+                "text": { "type": "string" }
+              }
+            }
+          },
+          "total": { "type": "integer" }
+        }
+      }
+    }
+  ]
+}

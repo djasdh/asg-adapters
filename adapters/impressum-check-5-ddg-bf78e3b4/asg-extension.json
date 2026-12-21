@@ -1,0 +1,58 @@
+{
+  "id": "impressum-check-5-ddg-bf78e3b4",
+  "name": "Impressum-Check (§ 5 DDG)",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "check",
+      "description": "对指定公开网站执行一次 § 5 DDG Impressum 文本检查的结果，包含交通灯、各必填项状态、统计、来源和免责声明。",
+      "ref_syntax": "impressum-check-5-ddg-bf78e3b4@check=<http(s)://URL>",
+      "examples": [
+        "impressum-check-5-ddg-bf78e3b4@check=https://ki-automatisieren.de"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "pflichtangaben",
+      "description": "德国 Impressum 必填项目录（§ 5 DDG 及 § 36 VSBG 提示），一页集合，items 为指向各 pflichtfeld 的引用记录。",
+      "ref_syntax": "impressum-check-5-ddg-bf78e3b4@pflichtangaben=ddg",
+      "examples": [
+        "impressum-check-5-ddg-bf78e3b4@pflichtangaben=ddg"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "pflichtfeld",
+      "description": "单个 Impressum 必填项条目，包含名称、法律依据、通常/条件适用、说明和来源。",
+      "ref_syntax": "impressum-check-5-ddg-bf78e3b4@pflichtfeld=<id>",
+      "examples": [
+        "impressum-check-5-ddg-bf78e3b4@pflichtfeld=anschrift"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

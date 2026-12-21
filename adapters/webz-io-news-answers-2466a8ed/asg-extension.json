@@ -1,0 +1,71 @@
+{
+  "id": "webz-io-news-answers-2466a8ed",
+  "name": "Webz.io News Answers",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:webz-news-answers",
+      "name": "Webz.io News Answers",
+      "description": "用自然语言新闻问题生成一条带引用的 Webz.io 答案候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "answer",
+      "description": "Webz.io 针对一个自然语言新闻问题生成的书面回答，正文中保留引用编号和链接。",
+      "ref_syntax": "webz-io-news-answers-2466a8ed@answer=<URL 编码的问题>[&detailed=true]",
+      "examples": [
+        "webz-io-news-answers-2466a8ed@answer=Why%20has%20Nvidia%20been%20under%20regulatory%20scrutiny%20in%20the%20past%20week%3F",
+        "webz-io-news-answers-2466a8ed@answer=What%20were%20the%20major%20global%20news%20developments%20this%20week%3F&detailed=true"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "规范化后的原始问题。"
+          },
+          "detailed": {
+            "type": "boolean",
+            "description": "是否请求详细回答。"
+          },
+          "style": {
+            "type": "string",
+            "enum": [
+              "short",
+              "detailed",
+              "unknown"
+            ],
+            "description": "从上游 respuesta 开头 Style 标记解析；无法识别时为 unknown。"
+          },
+          "text": {
+            "type": "string",
+            "description": "上游返回的完整答案文本，包含引用编号和链接。"
+          },
+          "totalResults": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "支持该回答的新闻匹配数；上游未提供时为 null。"
+          }
+        },
+        "required": [
+          "query",
+          "detailed",
+          "style",
+          "text",
+          "totalResults"
+        ]
+      }
+    }
+  ]
+}

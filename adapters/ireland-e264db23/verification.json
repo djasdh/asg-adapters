@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ireland-e264db23"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ireland-e264db23"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "ireland-e264db23@law=celex:32016R0679"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "ireland-e264db23@map=53.3498,-6.2603"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ireland-e264db23@weather=53.3498,-6.2603",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:ireland-e264db23"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:ireland-e264db23"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "ireland-e264db23@map=52.13876,-10.27053"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "failed",
+      "ref": "ireland-e264db23@weather=53.3498,-6.2603",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "failed",
+      "ref": "ireland-e264db23@weather=52.13876,-10.27053",
+      "code": "OBJECT_UPSTREAM"
+    }
+  ],
+  "adapterId": "ireland-e264db23",
+  "version": "0.1.0",
+  "packageSha256": "48c62fda96b97dc230c752c3038f243609f76a19fcec6abc5a51efa9f8fbba92",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 5601
+}

@@ -1,0 +1,94 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-appwrite-7244331a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APPWRITE_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APPWRITE_ENDPOINT",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APPWRITE_PROJECT_ID",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:appwrite_call_tool",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-appwrite-7244331a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-appwrite-7244331a@database=my-database",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-appwrite-7244331a@databases",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-appwrite-7244331a@deployment=function/my-function/my-deployment",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-appwrite-7244331a@deployments=function/my-function",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:io-github-appwrite-7244331a"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:io-github-appwrite-7244331a",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "io-github-appwrite-7244331a",
+  "version": "0.1.0",
+  "packageSha256": "c359196959a14ea58e892e84c392ce0083cc73005cdc27547a4cdcefcb8d3974",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 748
+}

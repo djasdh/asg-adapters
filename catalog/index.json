@@ -2951,6 +2951,44 @@
     ]
   },
   {
+    "adapterId": "bump-fm-artist-audio-23fa85de",
+    "platforms": [
+      "vercel"
+    ],
+    "domain": "multimedia",
+    "repo": "BumpIntoPresent/bump-tools-mcp",
+    "url": "https://tools-bump-fm.vercel.app/api/mcp",
+    "objects": [
+      "audio"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Bump.fm 音频响度分析",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "966ccadc6eadd600f46cae578bcfae01555d7b5f40bd0440f4d3a9ef7b3dc6c9",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "BUMP_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "bump-fm-artist-audio-23fa85de",
+        "capability": {
+          "type": "audio",
+          "searchable": false,
+          "description": "通过音频 URL 读取 Bump.fm 的 EBU R128 响度分析结果。上游要求 Bump.fm Artist Account 授权；不提供搜索、音频文件下载或艺术家/用户资料读取。",
+          "refSyntax": "bump-fm-artist-audio-23fa85de@audio=<encodeURIComponent(https 音频 URL)>",
+          "examples": [
+            "bump-fm-artist-audio-23fa85de@audio=https%3A%2F%2Fdownload.samplelib.com%2Fwav%2Fsample-3s.wav"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "calori-313acd06",
     "platforms": [],
     "domain": "commerce",
@@ -4046,6 +4084,60 @@
           "refSyntax": "ci-treasure-hunt-6050c09f@contact=<id>",
           "examples": [
             "ci-treasure-hunt-6050c09f@contact=1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "citation-dialogue-fbb5b7db",
+    "platforms": [
+      "notion",
+      "obsidian",
+      "zotero",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "6forwater29/citation-dialogue",
+    "objects": [
+      "citation"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "文献对话引文图谱",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "de284bf4589f90f8b4fa8d1b7f2dc9d969e8714b5522e22525a5de83e2623b76",
+    "requires": {
+      "commands": [
+        "node"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "citation-dialogue-fbb5b7db",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "Zotero 文献对话图谱中的一篇已加载论文，以及它在当前图谱内已观察到的引用邻居。引用方向为引用者指向被引者；引用关系本身不代表支持、批评或理论传承。",
+          "refSyntax": "citation-dialogue-fbb5b7db@citation=<graphId>/<encodedPaperId>",
+          "examples": [
+            "citation-dialogue-fbb5b7db@citation=1/oa%3AW2741809807"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:citation-dialogue-fbb5b7db",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Absorptive Capacity",
+            "organizational learning",
+            "10.2307/2393553"
           ]
         }
       }
@@ -10118,6 +10210,71 @@
     ]
   },
   {
+    "adapterId": "impressum-check-5-ddg-bf78e3b4",
+    "platforms": [
+      "duckduckgo",
+      "ft"
+    ],
+    "domain": "web",
+    "repo": "TRW123123/impressum-check-mcp",
+    "url": "https://impressum-mcp.ki-automatisieren.de/mcp",
+    "objects": [
+      "check",
+      "pflichtangaben",
+      "pflichtfeld"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Impressum-Check (§ 5 DDG)",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e641eab1aac9bc2e389efe79803260971168060ae5ba77bbb70f786f2a87b864",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "impressum-check-5-ddg-bf78e3b4",
+        "capability": {
+          "type": "check",
+          "searchable": false,
+          "description": "对指定公开网站执行一次 § 5 DDG Impressum 文本检查的结果，包含交通灯、各必填项状态、统计、来源和免责声明。",
+          "refSyntax": "impressum-check-5-ddg-bf78e3b4@check=<http(s)://URL>",
+          "examples": [
+            "impressum-check-5-ddg-bf78e3b4@check=https://ki-automatisieren.de"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "impressum-check-5-ddg-bf78e3b4",
+        "capability": {
+          "type": "pflichtangaben",
+          "searchable": false,
+          "description": "德国 Impressum 必填项目录（§ 5 DDG 及 § 36 VSBG 提示），一页集合，items 为指向各 pflichtfeld 的引用记录。",
+          "refSyntax": "impressum-check-5-ddg-bf78e3b4@pflichtangaben=ddg",
+          "examples": [
+            "impressum-check-5-ddg-bf78e3b4@pflichtangaben=ddg"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "impressum-check-5-ddg-bf78e3b4",
+        "capability": {
+          "type": "pflichtfeld",
+          "searchable": false,
+          "description": "单个 Impressum 必填项条目，包含名称、法律依据、通常/条件适用、说明和来源。",
+          "refSyntax": "impressum-check-5-ddg-bf78e3b4@pflichtfeld=<id>",
+          "examples": [
+            "impressum-check-5-ddg-bf78e3b4@pflichtfeld=anschrift"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "inaturalist-1bf004be",
     "platforms": [
       "inaturalist",
@@ -10571,6 +10728,109 @@
     ]
   },
   {
+    "adapterId": "io-github-appwrite-7244331a",
+    "platforms": [
+      "appwrite",
+      "github",
+      "mysql",
+      "postgresql"
+    ],
+    "domain": "developer",
+    "repo": "appwrite/mcp",
+    "url": "https://mcp.appwrite.io/",
+    "objects": [
+      "database",
+      "databases",
+      "deployment",
+      "deployments"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Appwrite 数据库与部署",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c359196959a14ea58e892e84c392ce0083cc73005cdc27547a4cdcefcb8d3974",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": [
+        "APPWRITE_API_KEY",
+        "APPWRITE_ENDPOINT",
+        "APPWRITE_PROJECT_ID"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "io-github-appwrite-7244331a",
+        "capability": {
+          "type": "database",
+          "searchable": false,
+          "description": "Appwrite TablesDB 中的单个数据库",
+          "refSyntax": "io-github-appwrite-7244331a@database=<databaseId>",
+          "examples": [
+            "io-github-appwrite-7244331a@database=my-database"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "io-github-appwrite-7244331a",
+        "capability": {
+          "type": "databases",
+          "searchable": false,
+          "description": "Appwrite 数据库列表的一页引用",
+          "refSyntax": "io-github-appwrite-7244331a@databases[?offset=<offset>]",
+          "examples": [
+            "io-github-appwrite-7244331a@databases",
+            "io-github-appwrite-7244331a@databases?offset=5"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "io-github-appwrite-7244331a",
+        "capability": {
+          "type": "deployment",
+          "searchable": false,
+          "description": "Appwrite Function 或 Site 的单个部署",
+          "refSyntax": "io-github-appwrite-7244331a@deployment=(function|site)/<ownerId>/<deploymentId>",
+          "examples": [
+            "io-github-appwrite-7244331a@deployment=function/my-function/my-deployment",
+            "io-github-appwrite-7244331a@deployment=site/my-site/my-deployment"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "io-github-appwrite-7244331a",
+        "capability": {
+          "type": "deployments",
+          "searchable": false,
+          "description": "某个 Function 或 Site 的部署列表的一页引用",
+          "refSyntax": "io-github-appwrite-7244331a@deployments=(function|site)/<ownerId>[?offset=<offset>]",
+          "examples": [
+            "io-github-appwrite-7244331a@deployments=function/my-function",
+            "io-github-appwrite-7244331a@deployments=site/my-site?offset=5"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:io-github-appwrite-7244331a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "users",
+            "auth-db"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "io-github-cyanheads-noaa-climate-b463ac30",
     "platforms": [
       "noaa",
@@ -10908,6 +11168,84 @@
             "io-github-yl124915300-dot-civic-poli-99fd0746@form=UK-PC1",
             "io-github-yl124915300-dot-civic-poli-99fd0746@form=JP-1-10",
             "io-github-yl124915300-dot-civic-poli-99fd0746@form=AU-CCS"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "ireland-e264db23",
+    "platforms": [
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "c-mongan/ireland-mcp",
+    "url": "https://irishopendata.ie/api/mcp",
+    "objects": [
+      "law",
+      "map",
+      "weather"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Ireland MCP 爱尔兰公共数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "48c62fda96b97dc230c752c3038f243609f76a19fcec6abc5a51efa9f8fbba92",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ireland-e264db23",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "欧盟法律文件元数据：通过 CELEX 或 ELI 读取 Publications Office Cellar 中的英文标题、类型、日期、生效标志与 EUR-Lex 链接。",
+          "refSyntax": "ireland-e264db23@law=<celex:CELEX编号|eli:ELI地址>",
+          "examples": [
+            "ireland-e264db23@law=celex:32016R0679"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ireland-e264db23",
+        "capability": {
+          "type": "map",
+          "searchable": false,
+          "description": "爱尔兰某 WGS84 坐标的行政区划与边界信息：县、地方当局、议会选区、地方选举区、选举分区、小区域和居民点。",
+          "refSyntax": "ireland-e264db23@map=<纬度>,<经度>",
+          "examples": [
+            "ireland-e264db23@map=53.3498,-6.2603"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ireland-e264db23",
+        "capability": {
+          "type": "weather",
+          "searchable": false,
+          "description": "爱尔兰某 WGS84 坐标的 Met Éireann 天气预报、最近气象站和全国天气预警摘要。",
+          "refSyntax": "ireland-e264db23@weather=<纬度>,<经度>",
+          "examples": [
+            "ireland-e264db23@weather=53.3498,-6.2603"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ireland-e264db23",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Dingle",
+            "Galway",
+            "An Daingean"
           ]
         }
       }
@@ -12286,6 +12624,62 @@
           "examples": [
             "plumber in Denver, CO",
             "dentist in Austin, TX"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "local-store-hours-map-conflict-holid-7aca2c79",
+    "platforms": [
+      "google",
+      "google-maps",
+      "yelp",
+      "sec-edgar",
+      "shopify",
+      "npm",
+      "pypi",
+      "aliyun-oss",
+      "epa",
+      "fda",
+      "amazon",
+      "reddit",
+      "doi",
+      "tiktok",
+      "openai",
+      "linkedin",
+      "target",
+      "ebay"
+    ],
+    "domain": "commerce",
+    "repo": "unitcostlab/unitcostlab-meta-api",
+    "url": "https://api.unitcostlab.com/mcp/local-hours-holiday-check",
+    "objects": [
+      "store_hours"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "本地门店营业时间、地图冲突与假日检查",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ed7687ccdf9bd4bcfff021beda73c3366f3ac3841c5b8bfcb390adcc938a996a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "UNITCOSTLAB_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "local-store-hours-map-conflict-holid-7aca2c79",
+        "capability": {
+          "type": "store_hours",
+          "searchable": false,
+          "description": "针对指定门店、地址或官方来源的一次营业时间、地图冲突、夏令时与中/英/美公共假日闭店检查报告。",
+          "refSyntax": "local-store-hours-map-conflict-holid-7aca2c79@store_hours=store_name=<URL编码门店名>&city=<URL编码城市>&target_date=YYYY-MM-DD&country=US|UK|CN",
+          "examples": [
+            "local-store-hours-map-conflict-holid-7aca2c79@store_hours=store_name=Blue%20Bottle%20Coffee&city=San%20Francisco&target_date=2026-12-25&country=US",
+            "local-store-hours-map-conflict-holid-7aca2c79@store_hours=store_name=Pret%20A%20Manger&city=London&target_date=2026-12-25&country=UK"
           ]
         }
       }
@@ -20884,6 +21278,74 @@
     ]
   },
   {
+    "adapterId": "valkiria-social-media-a72abd86",
+    "platforms": [
+      "amazon",
+      "amazon-ads",
+      "tiktok",
+      "tiktok-ads",
+      "telegram",
+      "snapchat",
+      "google",
+      "reddit",
+      "pinterest",
+      "bing",
+      "facebook-ads",
+      "facebook",
+      "instagram",
+      "linkedin",
+      "linkedin-ads",
+      "google-ads"
+    ],
+    "domain": "social",
+    "repo": "valkiria-pro/valkiria-ai-plugins",
+    "url": "https://valkiria.pro/mcp/social-media",
+    "objects": [
+      "post",
+      "collection"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Valkiria 社交帖子",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "8f9c07bc3e3f0a552d346a3e2ad1d383f1b27c5fccd795b6232da0477c8ab158",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "VALKIRIA_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "valkiria-social-media-a72abd86",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "Valkiria Social Media 中的一条自然社交帖子；按 smm_posts_list 返回列表中的 1 起始序号定位。",
+          "refSyntax": "valkiria-social-media-a72abd86@post=<序号>",
+          "examples": [
+            "valkiria-social-media-a72abd86@post=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "valkiria-social-media-a72abd86",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "Valkiria Social Media 帖子列表的一页；每行引用指向对应序号的 post。",
+          "refSyntax": "valkiria-social-media-a72abd86@collection=posts 或 valkiria-social-media-a72abd86@collection=posts;page=<页码>",
+          "examples": [
+            "valkiria-social-media-a72abd86@collection=posts",
+            "valkiria-social-media-a72abd86@collection=posts;page=2"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "vectorial-data-market-news-macro-eve-b51efe33",
     "platforms": [],
     "domain": "finance",
@@ -21638,6 +22100,72 @@
     ]
   },
   {
+    "adapterId": "wealthnow-8880df1b",
+    "platforms": [
+      "copernicus"
+    ],
+    "domain": "finance",
+    "repo": "Hlobo-dev/wealthnow-mcp",
+    "url": "https://mcp.wealthnow.io/mcp",
+    "objects": [
+      "stock",
+      "crypto"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Wealthnow 金融数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e3b0e01c63a795fdc4af3c49cf611579e35fb96f5c8342029042733f745ca2da",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "WEALTHNOW_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "wealthnow-8880df1b",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "美股最新价格快照，包含最新价格和截至时间",
+          "refSyntax": "wealthnow-8880df1b@stock=<ticker>",
+          "examples": [
+            "wealthnow-8880df1b@stock=AAPL"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "wealthnow-8880df1b",
+        "capability": {
+          "type": "crypto",
+          "searchable": false,
+          "description": "加密货币实时报价，包含最新成交价、区间涨跌和成交量",
+          "refSyntax": "wealthnow-8880df1b@crypto=<ticker>",
+          "examples": [
+            "wealthnow-8880df1b@crypto=BTC"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:wealthnow-crypto",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "bitcoin",
+            "BTC",
+            "solana"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "weather-geo-intel-6e00d599",
     "platforms": [],
     "domain": "geo",
@@ -22195,6 +22723,59 @@
           "refSyntax": "website-screenshot-e6b4c0ec@screenshot=<base64url(URL)>",
           "examples": [
             "website-screenshot-e6b4c0ec@screenshot=aHR0cHM6Ly9leGFtcGxlLmNvbS8"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "webz-io-news-answers-2466a8ed",
+    "platforms": [
+      "threads",
+      "stackoverflow"
+    ],
+    "domain": "news",
+    "repo": "Webhose/webz-mcp-plugin",
+    "url": "https://mcp.webz.io/news-answers/mcp",
+    "objects": [
+      "answer"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Webz.io News Answers",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "5e2a4b4f0e2d8be6229ab68f5464fa8ea7740407d98079297b4472c71888428e",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "WEBZ_API_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "webz-io-news-answers-2466a8ed",
+        "capability": {
+          "type": "answer",
+          "searchable": false,
+          "description": "Webz.io 针对一个自然语言新闻问题生成的书面回答，正文中保留引用编号和链接。",
+          "refSyntax": "webz-io-news-answers-2466a8ed@answer=<URL 编码的问题>[&detailed=true]",
+          "examples": [
+            "webz-io-news-answers-2466a8ed@answer=Why%20has%20Nvidia%20been%20under%20regulatory%20scrutiny%20in%20the%20past%20week%3F",
+            "webz-io-news-answers-2466a8ed@answer=What%20were%20the%20major%20global%20news%20developments%20this%20week%3F&detailed=true"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:webz-news-answers",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Why has Nvidia been under regulatory scrutiny in the past week?",
+            "What has been happening with global climate policy this week?"
           ]
         }
       }
