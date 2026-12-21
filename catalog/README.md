@@ -1,6 +1,7 @@
-# 已生成 560 个适配器
+# 已生成 566 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
+- [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
 - [adbanana-ai-fashion-photoshoots-virt-448cb86b](../adapters/adbanana-ai-fashion-photoshoots-virt-448cb86b/) · commerce · untested · product、image、video
 - [ads-e-commerce-seo-app-store-and-tra-cef64e1c](../adapters/ads-e-commerce-seo-app-store-and-tra-cef64e1c/) · commerce · untested · store、transcript、flight、pdf
@@ -112,6 +113,7 @@
 - [codes-onv-onv-8cc5a489](../adapters/codes-onv-onv-8cc5a489/) · chinese · untested · transaction
 - [colddata-5f9bd5af](../adapters/colddata-5f9bd5af/) · data · untested · dataset、collection
 - [com-bykaranteli-44cf0671](../adapters/com-bykaranteli-44cf0671/) · finance · untested · crypto
+- [com-howtobuyetf-etf-data-376f9b99](../adapters/com-howtobuyetf-etf-data-376f9b99/) · data · untested · etf、metric、profile
 - [com-mambabuilt-google-flights-fares-ef4c6fb5](../adapters/com-mambabuilt-google-flights-fares-ef4c6fb5/) · web · untested · route、flight
 - [com-pontofato-pontofato-00f654dc](../adapters/com-pontofato-pontofato-00f654dc/) · geo · failed · address、company、location
 - [com-prominara-prominara-f42a3c30](../adapters/com-prominara-prominara-f42a3c30/) · geo · failed · site、site-list
@@ -198,6 +200,7 @@
 - [geoseo-46413571](../adapters/geoseo-46413571/) · web · untested · page、citation
 - [gettranscript-736f356d](../adapters/gettranscript-736f356d/) · multimedia · untested · transcript
 - [github-official](../adapters/github-official/) · developer · untested · repository、issue、commit
+- [github-trending-repos-releases-monit-ce078b06](../adapters/github-trending-repos-releases-monit-ce078b06/) · developer · untested · release、releases
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [gmaps-lead-finder-267c001f](../adapters/gmaps-lead-finder-267c001f/) · web · untested · map、review、image
 - [gmapsscraper-216c330d](../adapters/gmapsscraper-216c330d/) · geo · failed · place、map、email
@@ -253,6 +256,7 @@
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · untested · law、article、citation
 - [jasonjarvan-zhihu-collections-ecf38259](../adapters/jasonjarvan-zhihu-collections-ecf38259/) · chinese · failed · collection
+- [joinbot-704448be](../adapters/joinbot-704448be/) · web · untested · answer
 - [joxo-23187666](../adapters/joxo-23187666/) · social · failed · project、collection、task
 - [json-schema-enforcer-atom-b87211ca](../adapters/json-schema-enforcer-atom-b87211ca/) · news · untested · verdict
 - [json2video-a204a138](../adapters/json2video-a204a138/) · multimedia · untested · account、template、video
@@ -298,6 +302,7 @@
 - [lustro-cz-bfef9b3d](../adapters/lustro-cz-bfef9b3d/) · finance · untested · company、contract
 - [magic-master-audio-mastering-32c4d4e3](../adapters/magic-master-audio-mastering-32c4d4e3/) · multimedia · failed · preset、presets、pricing、service-info、limits
 - [maglev-89db5456](../adapters/maglev-89db5456/) · finance · untested · tool
+- [makersmcp-50c95d3b](../adapters/makersmcp-50c95d3b/) · multimedia · failed · playbook
 - [mangagen-script-to-manga-comics-and-f4df1edd](../adapters/mangagen-script-to-manga-comics-and-f4df1edd/) · entertainment · untested · credit、pricing
 - [mapnetwork-61145eab](../adapters/mapnetwork-61145eab/) · geo · failed · map
 - [maps-agent-bfbb6675](../adapters/maps-agent-bfbb6675/) · geo · failed · term、page、ranking、ranking_plans、changelog
@@ -465,6 +470,7 @@
 - [suprsend-a9d85c48](../adapters/suprsend-a9d85c48/) · data · untested · user、workflow、notification
 - [swaprail-905a5b04](../adapters/swaprail-905a5b04/) · commerce · passed · quote
 - [sweetcornna-free-search-95bff603](../adapters/sweetcornna-free-search-95bff603/) · web · untested · document
+- [synaplan-74d56cef](../adapters/synaplan-74d56cef/) · productivity · untested · document、chat、workspace
 - [syncdate-7effff22](../adapters/syncdate-7effff22/) · web · failed · event
 - [synorb-news-context-for-ai-agents-332679b0](../adapters/synorb-news-context-for-ai-agents-332679b0/) · news · failed · company、podcast、news
 - [synthcue-programmable-audio-ad14c3b7](../adapters/synthcue-programmable-audio-ad14c3b7/) · multimedia · untested · voice_catalog、credit_balance

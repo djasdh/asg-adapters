@@ -1,0 +1,49 @@
+search:
+  sources:
+    synaplan_search_documents:
+      type: mcp
+      adapter_only: true
+      tool: search_documents
+      transport:
+        type: http
+        url: "https://web.synaplan.com/mcp"
+        headers:
+          X-API-Key: "env:SYNAPLAN_API_KEY"
+      timeout_ms: 30000
+    synaplan_get_document:
+      type: mcp
+      adapter_only: true
+      tool: get_document
+      transport:
+        type: http
+        url: "https://web.synaplan.com/mcp"
+        headers:
+          X-API-Key: "env:SYNAPLAN_API_KEY"
+      timeout_ms: 30000
+    synaplan_get_chat:
+      type: mcp
+      adapter_only: true
+      tool: get_chat
+      transport:
+        type: http
+        url: "https://web.synaplan.com/mcp"
+        headers:
+          X-API-Key: "env:SYNAPLAN_API_KEY"
+      timeout_ms: 30000
+    synaplan_get_workspace:
+      type: mcp
+      adapter_only: true
+      tool: get_workspace
+      transport:
+        type: http
+        url: "https://web.synaplan.com/mcp"
+        headers:
+          X-API-Key: "env:SYNAPLAN_API_KEY"
+      timeout_ms: 30000
+extensions:
+  synaplan-74d56cef:
+    mcp_sources:
+      - synaplan_search_documents
+      - synaplan_get_document
+      - synaplan_get_chat
+      - synaplan_get_workspace

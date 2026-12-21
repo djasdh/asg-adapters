@@ -1,0 +1,18 @@
+{
+  "adapterId": "synaplan-74d56cef",
+  "revision": "ec69a47875fc73ded237f988bfa20bc8259fb1e3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 53323,
+      "output": 3442,
+      "reasoning": 7387,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 64397
+}

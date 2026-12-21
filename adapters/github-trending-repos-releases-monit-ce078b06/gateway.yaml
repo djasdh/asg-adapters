@@ -1,0 +1,16 @@
+search:
+  sources:
+    github_trending_releases_actor:
+      type: mcp
+      adapter_only: true
+      tool: kesar_chen--github-trending-releases-monitor
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=kesar_chen/github-trending-releases-monitor"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 120000
+extensions:
+  github-trending-repos-releases-monit-ce078b06:
+    mcp_sources:
+      - github_trending_releases_actor

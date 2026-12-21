@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "com-howtobuyetf-etf-data-376f9b99",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "HOWTOBUYETF_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "6da0d289ccd460938f2534c5bfaebb67cdc600edaf6c7bbee2a7f114e68ab3b9",
+    "index.mjs": "df6597c9002f26b8fd41f6c42ba5e7953818c293665df5bc4ce0bdeceb7df01c",
+    "gateway.yaml": "24a873cb3617b67ac8627cb6a191ee0aadf3ed054cd83772529b67cc94c9305a"
+  }
+}

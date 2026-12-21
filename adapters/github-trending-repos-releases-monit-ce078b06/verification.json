@@ -1,0 +1,59 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "github-trending-repos-releases-monit-ce078b06"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:github_trending_releases_actor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "github-trending-repos-releases-monit-ce078b06"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "github-trending-repos-releases-monit-ce078b06@release=vercel/next.js@latest",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "github-trending-repos-releases-monit-ce078b06@releases=vercel/next.js",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "github-trending-repos-releases-monit-ce078b06",
+  "version": "0.1.0",
+  "packageSha256": "a35a047271eb6e6aaaaca3fefa510b1f2a964aceb10fd0a23814bdda2c361b94",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 882
+}

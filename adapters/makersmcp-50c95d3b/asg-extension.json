@@ -1,0 +1,34 @@
+{
+  "id": "makersmcp-50c95d3b",
+  "name": "MakersMCP 制作手册",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "playbook",
+      "description": "MakersMCP 的只读制作主题说明，用于查询某项媒体制作流程、前置条件和注意事项。",
+      "ref_syntax": "makersmcp-50c95d3b@playbook=<topic>",
+      "examples": [
+        "makersmcp-50c95d3b@playbook=getting-started"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "description": "制作主题名称"
+          },
+          "text": {
+            "type": "string",
+            "description": "上游返回的主题说明正文"
+          }
+        },
+        "required": ["topic", "text"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

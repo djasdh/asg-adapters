@@ -1,0 +1,82 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "academic-research-openalex-pubmed-ar-00ccbb0e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:academic_research_search_all_sources",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:academic_research_paper_details",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:academic_research_citation_graph",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "academic-research-openalex-pubmed-ar-00ccbb0e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "academic-research-openalex-pubmed-ar-00ccbb0e@paper=doi:10.1038%2Fnature14539",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "academic-research-openalex-pubmed-ar-00ccbb0e@citation=doi:10.1038%2Fnature14539",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:academic-research-openalex-pubmed-ar-00ccbb0e"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:academic-research-openalex-pubmed-ar-00ccbb0e",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "academic-research-openalex-pubmed-ar-00ccbb0e",
+  "version": "0.1.0",
+  "packageSha256": "c52db631caaddb6ad17421a4c1606d19bfb63f756b8fbbdef37d5bd77e7d228a",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1074
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "makersmcp-50c95d3b",
+  "revision": "adba5fdd202a0f6547ff6e922d5b193b5b42e2c1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 49743,
+      "output": 1908,
+      "reasoning": 10767,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 84884
+}

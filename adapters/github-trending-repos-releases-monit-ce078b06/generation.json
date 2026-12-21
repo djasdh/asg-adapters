@@ -1,0 +1,18 @@
+{
+  "adapterId": "github-trending-repos-releases-monit-ce078b06",
+  "revision": "37e1b9f85cd3347ba6c51a746e453b8bc56528cb",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 22457,
+      "output": 3766,
+      "reasoning": 9489,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 78601
+}

@@ -1,0 +1,41 @@
+{
+  "id": "academic-research-openalex-pubmed-ar-00ccbb0e",
+  "name": "Academic Research（OpenAlex、PubMed、arXiv）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:academic-research-openalex-pubmed-ar-00ccbb0e",
+      "name": "academic-research-openalex-pubmed-ar-00ccbb0e",
+      "displayName": "Academic Research 论文搜索",
+      "description": "通过上游 search_all_sources 检索论文，返回带 DOI 的可寻址论文候选；仅返回可继续冷启动读取的引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "论文元数据对象，通过 DOI 冷启动读取；可链接到以该 DOI 为根的引用图谱。",
+      "ref_syntax": "academic-research-openalex-pubmed-ar-00ccbb0e@paper=doi:<URL 编码的 DOI>",
+      "examples": [
+        "academic-research-openalex-pubmed-ar-00ccbb0e@paper=doi:10.1038%2Fnature14539"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "citation",
+      "description": "以论文 DOI 为根的引用图谱对象，通过 citation_graph 读取；不把图谱中的单条边拆成不可验证的独立地址。",
+      "ref_syntax": "academic-research-openalex-pubmed-ar-00ccbb0e@citation=doi:<URL 编码的 DOI>",
+      "examples": [
+        "academic-research-openalex-pubmed-ar-00ccbb0e@citation=doi:10.1038%2Fnature14539"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

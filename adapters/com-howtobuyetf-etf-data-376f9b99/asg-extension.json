@@ -1,0 +1,62 @@
+{
+  "id": "com-howtobuyetf-etf-data-376f9b99",
+  "name": "HowToBuyETF 全球 ETF 数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:etf",
+      "name": "HowToBuyETF ETF 搜索",
+      "description": "按关键词搜索 HowToBuyETF 全球 ETF 目录，返回可解析的 ETF 候选引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "etf",
+      "description": "ETF 基金档案，包含代码、名称、ISIN、发行人、费用、规模、价格与分类等字段。",
+      "ref_syntax": "com-howtobuyetf-etf-data-376f9b99@etf=<ticker>",
+      "examples": [
+        "com-howtobuyetf-etf-data-376f9b99@etf=VOO"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["ticker"],
+        "properties": {
+          "ticker": { "type": "string" },
+          "name": { "type": ["string", "null"] },
+          "isin": { "type": ["string", "null"] },
+          "issuer": { "type": ["string", "null"] },
+          "exchange": { "type": ["string", "null"] },
+          "currency": { "type": ["string", "null"] },
+          "ter": { "type": ["number", "null"] },
+          "aum_usd": { "type": ["number", "null"] }
+        }
+      }
+    },
+    {
+      "type": "metric",
+      "description": "单只 ETF 的业绩与风险指标，包含收益、波动、回撤、夏普、Sortino、Calmar、Beta、Alpha、捕获率与 TTM 收益率等。",
+      "ref_syntax": "com-howtobuyetf-etf-data-376f9b99@metric=<ticker>",
+      "examples": [
+        "com-howtobuyetf-etf-data-376f9b99@metric=VOO"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "profile",
+      "description": "资产管理机构档案，按发行人名称精确读取。",
+      "ref_syntax": "com-howtobuyetf-etf-data-376f9b99@profile=<issuer>",
+      "examples": [
+        "com-howtobuyetf-etf-data-376f9b99@profile=Vanguard"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

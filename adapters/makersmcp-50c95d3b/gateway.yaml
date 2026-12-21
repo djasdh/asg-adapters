@@ -1,0 +1,15 @@
+search:
+  sources:
+    makersmcp_50c95d3b_playbook:
+      type: mcp
+      adapter_only: true
+      tool: makersmcp_playbook
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "makersmcp@0.2.8"]
+      timeout_ms: 30000
+extensions:
+  makersmcp-50c95d3b:
+    mcp_sources:
+      - makersmcp_50c95d3b_playbook

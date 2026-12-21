@@ -1,0 +1,94 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "synaplan-74d56cef"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SYNAPLAN_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:synaplan_search_documents",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:synaplan_get_document",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:synaplan_get_chat",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:synaplan_get_workspace",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "synaplan-74d56cef"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "synaplan-74d56cef@document=101",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "synaplan-74d56cef@chat=201",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "synaplan-74d56cef@workspace=301",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:synaplan-74d56cef"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:synaplan-74d56cef",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "synaplan-74d56cef",
+  "version": "0.1.0",
+  "packageSha256": "bb3c1343ce7a73bc7037df91ebc3052bb30a33f96942ec1b378f3e93d6f87c5b",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 942
+}

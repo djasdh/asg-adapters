@@ -49,6 +49,75 @@
     ]
   },
   {
+    "adapterId": "academic-research-openalex-pubmed-ar-00ccbb0e",
+    "platforms": [
+      "arxiv",
+      "pubmed",
+      "apify",
+      "openalex",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "scrapecapy/mcp-servers",
+    "url": "https://scrapecapy--academic-research-mcp-server.apify.actor/mcp",
+    "objects": [
+      "paper",
+      "citation"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Academic Research（OpenAlex、PubMed、arXiv）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c52db631caaddb6ad17421a4c1606d19bfb63f756b8fbbdef37d5bd77e7d228a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "academic-research-openalex-pubmed-ar-00ccbb0e",
+        "capability": {
+          "type": "paper",
+          "searchable": false,
+          "description": "论文元数据对象，通过 DOI 冷启动读取；可链接到以该 DOI 为根的引用图谱。",
+          "refSyntax": "academic-research-openalex-pubmed-ar-00ccbb0e@paper=doi:<URL 编码的 DOI>",
+          "examples": [
+            "academic-research-openalex-pubmed-ar-00ccbb0e@paper=doi:10.1038%2Fnature14539"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "academic-research-openalex-pubmed-ar-00ccbb0e",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "以论文 DOI 为根的引用图谱对象，通过 citation_graph 读取；不把图谱中的单条边拆成不可验证的独立地址。",
+          "refSyntax": "academic-research-openalex-pubmed-ar-00ccbb0e@citation=doi:<URL 编码的 DOI>",
+          "examples": [
+            "academic-research-openalex-pubmed-ar-00ccbb0e@citation=doi:10.1038%2Fnature14539"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:academic-research-openalex-pubmed-ar-00ccbb0e",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "deep learning LeCun Nature 2015",
+            "CRISPR cancer immunotherapy review"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ad-library-google-ads-transparency-l-930e5509",
     "platforms": [
       "apify",
@@ -6802,6 +6871,83 @@
     ]
   },
   {
+    "adapterId": "com-howtobuyetf-etf-data-376f9b99",
+    "platforms": [],
+    "domain": "data",
+    "repo": "docetism-beep/howtobuyetf-global-etf-sample",
+    "url": "https://howtobuyetf.com/mcp",
+    "objects": [
+      "etf",
+      "metric",
+      "profile"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "HowToBuyETF 全球 ETF 数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f61bc4668b8e3a48c32289a50f1a4309d6729e03a337729dc910ef09b53e7a87",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "HOWTOBUYETF_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "com-howtobuyetf-etf-data-376f9b99",
+        "capability": {
+          "type": "etf",
+          "searchable": false,
+          "description": "ETF 基金档案，包含代码、名称、ISIN、发行人、费用、规模、价格与分类等字段。",
+          "refSyntax": "com-howtobuyetf-etf-data-376f9b99@etf=<ticker>",
+          "examples": [
+            "com-howtobuyetf-etf-data-376f9b99@etf=VOO"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "com-howtobuyetf-etf-data-376f9b99",
+        "capability": {
+          "type": "metric",
+          "searchable": false,
+          "description": "单只 ETF 的业绩与风险指标，包含收益、波动、回撤、夏普、Sortino、Calmar、Beta、Alpha、捕获率与 TTM 收益率等。",
+          "refSyntax": "com-howtobuyetf-etf-data-376f9b99@metric=<ticker>",
+          "examples": [
+            "com-howtobuyetf-etf-data-376f9b99@metric=VOO"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "com-howtobuyetf-etf-data-376f9b99",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "资产管理机构档案，按发行人名称精确读取。",
+          "refSyntax": "com-howtobuyetf-etf-data-376f9b99@profile=<issuer>",
+          "examples": [
+            "com-howtobuyetf-etf-data-376f9b99@profile=Vanguard"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:etf",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Vanguard S&P 500 ETF",
+            "UCITS S&P 500"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "com-mambabuilt-google-flights-fares-ef4c6fb5",
     "platforms": [
       "google"
@@ -12008,6 +12154,67 @@
     ]
   },
   {
+    "adapterId": "github-trending-repos-releases-monit-ce078b06",
+    "platforms": [
+      "github",
+      "apify",
+      "rss",
+      "google",
+      "google-news",
+      "hackernews",
+      "substack",
+      "sec-edgar",
+      "steam",
+      "shopify"
+    ],
+    "domain": "developer",
+    "repo": "ClaymanTwinkle/apify-incremental-monitors-mcp",
+    "url": "https://mcp.apify.com/?tools=kesar_chen/github-trending-releases-monitor",
+    "objects": [
+      "release",
+      "releases"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "GitHub Releases 监控",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a35a047271eb6e6aaaaca3fefa510b1f2a964aceb10fd0a23814bdda2c361b94",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "github-trending-repos-releases-monit-ce078b06",
+        "capability": {
+          "type": "release",
+          "searchable": false,
+          "description": "GitHub 仓库的单个 Release，包含标签、标题、发布说明和链接。",
+          "refSyntax": "github-trending-repos-releases-monit-ce078b06@release=<owner>/<repo>@<tag>",
+          "examples": [
+            "github-trending-repos-releases-monit-ce078b06@release=vercel/next.js@latest"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "github-trending-repos-releases-monit-ce078b06",
+        "capability": {
+          "type": "releases",
+          "searchable": false,
+          "description": "指定 GitHub 仓库近期 Release 的集合页，每个条目通过 release 引用定位。",
+          "refSyntax": "github-trending-repos-releases-monit-ce078b06@releases=<owner>/<repo>",
+          "examples": [
+            "github-trending-repos-releases-monit-ce078b06@releases=vercel/next.js"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "glucobeat-c701cd55",
     "platforms": [],
     "domain": "social",
@@ -15581,6 +15788,45 @@
     ]
   },
   {
+    "adapterId": "joinbot-704448be",
+    "platforms": [
+      "google",
+      "zoom"
+    ],
+    "domain": "web",
+    "repo": "engmsaleh/joinbot-plugin",
+    "url": "https://usejoinbot.com/api/mcp",
+    "objects": [
+      "answer"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "JoinBot 会议回答记录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "41db8bbb52041620657d9cf968bd08336071ce767a6ff50dbaad18a4cc482c9c",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "JOINBOT_CONNECT_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "joinbot-704448be",
+        "capability": {
+          "type": "answer",
+          "searchable": false,
+          "description": "一次 JoinBot 会议会话的回答与发言转录记录。会话结束后可读取带说话人标记的全文转录；记录在 24 小时后删除。data 保留上游转录对象，调用者可在 Python 中筛选问答、总结或分析。",
+          "refSyntax": "joinbot-704448be@answer=<session_id>",
+          "examples": [
+            "joinbot-704448be@answer=SESSION_ID"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "joxo-23187666",
     "platforms": [],
     "domain": "social",
@@ -18366,6 +18612,44 @@
             "公司财报 SEC filing 数据",
             "比特币价格行情",
             "美股股票报价"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "makersmcp-50c95d3b",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "MakersMCP/makersmcp",
+    "url": "https://mcp.makersmcp.com/v1",
+    "objects": [
+      "playbook"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "MakersMCP 制作手册",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bcae56bc0f665ca7b3221e9d559b48cbb3a3db2db35ce9efdc22f6f2b4386e98",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "makersmcp-50c95d3b",
+        "capability": {
+          "type": "playbook",
+          "searchable": false,
+          "description": "MakersMCP 的只读制作主题说明，用于查询某项媒体制作流程、前置条件和注意事项。",
+          "refSyntax": "makersmcp-50c95d3b@playbook=<topic>",
+          "examples": [
+            "makersmcp-50c95d3b@playbook=getting-started"
           ]
         }
       }
@@ -29041,6 +29325,85 @@
           "examples": [
             "Rust programming language official documentation",
             "climate change latest assessment report"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "synaplan-74d56cef",
+    "platforms": [
+      "github"
+    ],
+    "domain": "productivity",
+    "repo": "metadist/synaplan",
+    "url": "https://web.synaplan.com/mcp",
+    "objects": [
+      "document",
+      "chat",
+      "workspace"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Synaplan",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bb3c1343ce7a73bc7037df91ebc3052bb30a33f96942ec1b378f3e93d6f87c5b",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SYNAPLAN_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "synaplan-74d56cef",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "Synaplan 知识库中的文档",
+          "refSyntax": "synaplan-74d56cef@document=<id>",
+          "examples": [
+            "synaplan-74d56cef@document=101"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "synaplan-74d56cef",
+        "capability": {
+          "type": "chat",
+          "searchable": false,
+          "description": "Synaplan 会话",
+          "refSyntax": "synaplan-74d56cef@chat=<id>",
+          "examples": [
+            "synaplan-74d56cef@chat=201"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "synaplan-74d56cef",
+        "capability": {
+          "type": "workspace",
+          "searchable": false,
+          "description": "Synaplan 工作区",
+          "refSyntax": "synaplan-74d56cef@workspace=<id>",
+          "examples": [
+            "synaplan-74d56cef@workspace=301"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:synaplan-74d56cef",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Synaplan 安装与配置",
+            "项目知识库 检索"
           ]
         }
       }

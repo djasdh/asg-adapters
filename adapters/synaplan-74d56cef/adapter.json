@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "synaplan-74d56cef",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SYNAPLAN_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "60bc9277932dcfc59aca53be095ebd81ed44b00244dc056a6ce369e4052cb2cd",
+    "index.mjs": "53ff6a94dab6ccbfb8a0140900c8c06d18d7209b5479e8eac9fc8c3be7d56381",
+    "gateway.yaml": "c93e620a7ef922f60308fa612a76d45d9f19da45dbe542d8072aa3487616a524"
+  }
+}

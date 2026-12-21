@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "github-trending-repos-releases-monit-ce078b06",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "b70ef8737f797b2c6aad287cd1526116548ca2e890ca5b6b126ebae8c81ef02e",
+    "index.mjs": "bdfc96efa0cad5a3d28c1bac03281a99eb00c7cb032d4d482dba32acbd0ee965",
+    "gateway.yaml": "7038ce7ea3ebaa7674955b39d0febe3f1e80c0345285b0e085034d60b9b3fed9"
+  }
+}

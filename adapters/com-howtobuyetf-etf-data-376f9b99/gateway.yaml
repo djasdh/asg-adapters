@@ -1,0 +1,49 @@
+search:
+  sources:
+    howtobuyetf_search_etfs:
+      type: mcp
+      adapter_only: true
+      tool: search_etfs
+      transport:
+        type: http
+        url: https://howtobuyetf.com/mcp
+        headers:
+          X-API-Key: "env:HOWTOBUYETF_API_KEY"
+      timeout_ms: 30000
+    howtobuyetf_get_etf:
+      type: mcp
+      adapter_only: true
+      tool: get_etf
+      transport:
+        type: http
+        url: https://howtobuyetf.com/mcp
+        headers:
+          X-API-Key: "env:HOWTOBUYETF_API_KEY"
+      timeout_ms: 30000
+    howtobuyetf_get_etf_performance:
+      type: mcp
+      adapter_only: true
+      tool: get_etf_performance
+      transport:
+        type: http
+        url: https://howtobuyetf.com/mcp
+        headers:
+          X-API-Key: "env:HOWTOBUYETF_API_KEY"
+      timeout_ms: 30000
+    howtobuyetf_get_issuer:
+      type: mcp
+      adapter_only: true
+      tool: get_issuer
+      transport:
+        type: http
+        url: https://howtobuyetf.com/mcp
+        headers:
+          X-API-Key: "env:HOWTOBUYETF_API_KEY"
+      timeout_ms: 30000
+extensions:
+  com-howtobuyetf-etf-data-376f9b99:
+    mcp_sources:
+      - howtobuyetf_search_etfs
+      - howtobuyetf_get_etf
+      - howtobuyetf_get_etf_performance
+      - howtobuyetf_get_issuer
