@@ -1,0 +1,33 @@
+{
+  "id": "taskade-327445c9",
+  "name": "Taskade 项目与任务",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "project",
+      "description": "Taskade 项目。地址中的 projectId 为 Taskade 项目 ID；读取需要 TASKADE_API_KEY。",
+      "ref_syntax": "taskade-327445c9@project=<projectId>",
+      "examples": [
+        "taskade-327445c9@project=PROJECT_ID"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "task",
+      "description": "Taskade 项目中的任务。地址同时携带项目 ID 与任务 ID，任务 ID 在所属项目数据中定位；读取需要 TASKADE_API_KEY。",
+      "ref_syntax": "taskade-327445c9@task=<projectId>/<taskId>",
+      "examples": [
+        "taskade-327445c9@task=PROJECT_ID/TASK_ID"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

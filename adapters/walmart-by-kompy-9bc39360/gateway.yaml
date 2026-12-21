@@ -1,0 +1,38 @@
+search:
+  sources:
+    walmart_by_kompy_product:
+      type: mcp
+      adapter_only: true
+      tool: product
+      transport:
+        type: http
+        url: "https://api.kompy.io/mcp"
+        headers:
+          X-API-Key: "env:KOMPY_API_KEY"
+      timeout_ms: 90000
+    walmart_by_kompy_reviews:
+      type: mcp
+      adapter_only: true
+      tool: reviews
+      transport:
+        type: http
+        url: "https://api.kompy.io/mcp"
+        headers:
+          X-API-Key: "env:KOMPY_API_KEY"
+      timeout_ms: 90000
+    walmart_by_kompy_history_product:
+      type: mcp
+      adapter_only: true
+      tool: history_product
+      transport:
+        type: http
+        url: "https://api.kompy.io/mcp"
+        headers:
+          X-API-Key: "env:KOMPY_API_KEY"
+      timeout_ms: 90000
+extensions:
+  walmart-by-kompy-9bc39360:
+    mcp_sources:
+      - walmart_by_kompy_product
+      - walmart_by_kompy_reviews
+      - walmart_by_kompy_history_product

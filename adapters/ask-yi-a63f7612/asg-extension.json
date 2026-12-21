@@ -1,0 +1,38 @@
+{
+  "id": "ask-yi-a63f7612",
+  "name": "Ask Yi 易经",
+  "description": "查询《Ask Yi I Ching》六十四卦与指定爻辞，并读取按六爻数值排出的卦象。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "hexagram",
+      "description": "六十四卦之一，可按卦序 1–64 独立读取；上游返回的卦辞、爻辞及中英文内容原样保留。",
+      "ref_syntax": "ask-yi-a63f7612@hexagram=<1-64>",
+      "examples": [
+        "ask-yi-a63f7612@hexagram=1",
+        "ask-yi-a63f7612@hexagram=64"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_hexagram 返回的 structuredContent；字段结构以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "reading",
+      "description": "由用户自卜的六个爻值从下到上组成的卦象解读，包含本卦、变爻、之卦及全文阅读链接；相同爻值可重复读取。",
+      "ref_syntax": "ask-yi-a63f7612@reading=<六位爻值，每位为6、7、8或9>",
+      "examples": [
+        "ask-yi-a63f7612@reading=789987",
+        "ask-yi-a63f7612@reading=666666"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "read_lines 返回的 structuredContent，含本卦、变爻、之卦与 full_reading_url 等上游字段。"
+      }
+    }
+  ]
+}

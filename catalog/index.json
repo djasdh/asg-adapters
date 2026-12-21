@@ -570,6 +570,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "com-repuso-monitoring-18516c7f",
+    "platforms": [
+      "google",
+      "tripadvisor"
+    ],
+    "domain": "web",
+    "repo": "repuso-hq/claude-plugins",
+    "url": "https://api.repuso.com/public/v1/mcp",
+    "objects": [
+      "api",
+      "review"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -816,6 +831,18 @@
       "shipment"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "ask-yi-a63f7612",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "manpoai/ask-yi-mcp",
+    "url": "https://askyi.app/api/mcp",
+    "objects": [
+      "hexagram",
+      "reading"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -1394,6 +1421,19 @@
       "guide"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "crazyrouter-unified-ai-gateway-ce6a1cd6",
+    "platforms": [
+      "claude"
+    ],
+    "domain": "multimedia",
+    "repo": "xujfcn/crazyrouter-mcp",
+    "url": "https://crazyrouter.com/v1/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -2513,6 +2553,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "taskade-327445c9",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "taskade/mcp",
+    "url": "https://www.taskade.com/mcp",
+    "objects": [
+      "project",
+      "task"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -3176,6 +3230,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "walmart-by-kompy-9bc39360",
+    "platforms": [
+      "walmart"
+    ],
+    "domain": "commerce",
+    "repo": "kompy-io/walmart-mcp",
+    "url": "https://api.kompy.io/mcp",
+    "objects": [
+      "product",
+      "price",
+      "review"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -3549,6 +3618,18 @@
       "alert",
       "bill",
       "log"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "reviewinc-4d80a083",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "LMP-Software/reviewinc-mcp",
+    "url": "https://mcp.reviewinc.com/mcp",
+    "objects": [
+      "location",
+      "review"
     ],
     "status": "failed"
   }

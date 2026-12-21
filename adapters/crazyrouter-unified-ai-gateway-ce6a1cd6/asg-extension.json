@@ -1,0 +1,37 @@
+{
+  "id": "crazyrouter-unified-ai-gateway-ce6a1cd6",
+  "name": "Crazyrouter 模型目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "model",
+      "description": "Crazyrouter 账户可访问的 AI 模型目录条目，以模型 ID 独立寻址。",
+      "ref_syntax": "crazyrouter-unified-ai-gateway-ce6a1cd6@model=<模型ID>",
+      "examples": [
+        "crazyrouter-unified-ai-gateway-ce6a1cd6@model=gpt-4o-mini",
+        "crazyrouter-unified-ai-gateway-ce6a1cd6@model=deepseek-chat"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "上游 list_models 返回的模型 ID 字符串"
+          }
+        },
+        "required": ["id"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:crazyrouter-unified-ai-gateway-ce6a1cd6",
+      "name": "Crazyrouter 模型搜索",
+      "description": "通过 Crazyrouter list_models 按关键词检索可访问的模型，返回模型对象引用。"
+    }
+  ]
+}

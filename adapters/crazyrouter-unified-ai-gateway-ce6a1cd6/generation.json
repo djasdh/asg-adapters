@@ -1,0 +1,18 @@
+{
+  "adapterId": "crazyrouter-unified-ai-gateway-ce6a1cd6",
+  "revision": "2940592ea84d75ae80237bccc02e38a454949e8b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5045,
+      "output": 3170,
+      "reasoning": 8860,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 89357
+}

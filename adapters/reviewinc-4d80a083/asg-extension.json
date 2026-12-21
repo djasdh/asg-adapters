@@ -1,0 +1,40 @@
+{
+  "id": "reviewinc-4d80a083",
+  "name": "ReviewInc",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "location",
+      "description": "ReviewInc 已授权公司下的地点，包含上游返回的地址、地点 ID 等字段。",
+      "ref_syntax": "reviewinc-4d80a083@location=<id>",
+      "examples": ["reviewinc-4d80a083@location=LOCATION_ID"],
+      "schema": {
+        "type": "object",
+        "description": "ReviewInc 地点记录，保留上游原始字段，字段名以上游实际返回为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "review",
+      "description": "ReviewInc 已授权公司下的评价记录，可通过上游返回的评价 ID 定位。",
+      "ref_syntax": "reviewinc-4d80a083@review=<id>",
+      "examples": ["reviewinc-4d80a083@review=REVIEW_ID"],
+      "schema": {
+        "type": "object",
+        "description": "ReviewInc 评价记录，保留上游原始字段，字段名以上游实际返回为准。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:reviewinc-4d80a083",
+      "name": "ReviewInc 地点与评价",
+      "description": "在已授权公司的地点和评价记录中做字面文本筛选，所有关键词均需出现在同一条记录的 JSON 文本中；不做语义检索或日期筛选。"
+    }
+  ]
+}

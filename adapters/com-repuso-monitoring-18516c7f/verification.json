@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "com-repuso-monitoring-18516c7f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:REPUSO_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:repuso_monitoring_get_api",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:repuso_monitoring_get_review",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "com-repuso-monitoring-18516c7f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "com-repuso-monitoring-18516c7f@api=123",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "com-repuso-monitoring-18516c7f@review=456",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "com-repuso-monitoring-18516c7f",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 830
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "ask-yi-a63f7612",
+  "revision": "b65ad150c72f403608b892dc92a9ca36cbf36b0a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5045,
+      "output": 1910,
+      "reasoning": 3931,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 41461
+}

@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ask-yi-a63f7612"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ask-yi-a63f7612"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ask-yi-a63f7612@hexagram=1",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ask-yi-a63f7612@reading=789987",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "ask-yi-a63f7612",
+  "reason": "检查失败",
+  "elapsedMs": 631
+}

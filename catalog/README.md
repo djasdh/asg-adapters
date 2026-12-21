@@ -1,4 +1,4 @@
-# 已生成 237 个适配器
+# 已生成 243 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -36,6 +36,7 @@
 - [truvek-a597faf2](../adapters/truvek-a597faf2/) · web · failed · email、law
 - [hasdata-bing-22ee0f95](../adapters/hasdata-bing-22ee0f95/) · web · untested · search-result
 - [google-flights-search-real-time-fare-75e27b43](../adapters/google-flights-search-real-time-fare-75e27b43/) · web · failed · flight、price
+- [com-repuso-monitoring-18516c7f](../adapters/com-repuso-monitoring-18516c7f/) · web · untested · api、review
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -54,6 +55,7 @@
 - [ai-4b388b4f](../adapters/ai-4b388b4f/) · chinese · failed · answer、law
 - [sansan0-trendradar-305224f4](../adapters/sansan0-trendradar-305224f4/) · chinese · failed · news、trend
 - [plain-freight-a16d639c](../adapters/plain-freight-a16d639c/) · chinese · partial · price、shipment
+- [ask-yi-a63f7612](../adapters/ask-yi-a63f7612/) · chinese · failed · hexagram、reading
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -94,6 +96,7 @@
 - [screenfire-626df305](../adapters/screenfire-626df305/) · multimedia · untested · overview、collection、product、screen
 - [flickdirect-movie-6d9ba27e](../adapters/flickdirect-movie-6d9ba27e/) · multimedia · partial · movie
 - [amazon-listing-image-and-video-amazo-ec8b8406](../adapters/amazon-listing-image-and-video-amazo-ec8b8406/) · multimedia · untested · guide
+- [crazyrouter-unified-ai-gateway-ce6a1cd6](../adapters/crazyrouter-unified-ai-gateway-ce6a1cd6/) · multimedia · failed · model
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -164,6 +167,7 @@
 - [al-jazeera-360-64a003d8](../adapters/al-jazeera-360-64a003d8/) · developer · passed · chat、podcast
 - [politicians-by-jev-c7946387](../adapters/politicians-by-jev-c7946387/) · developer · partial · politician、model、collection
 - [ebi-search-e0d3d48f](../adapters/ebi-search-e0d3d48f/) · developer · failed · database
+- [taskade-327445c9](../adapters/taskade-327445c9/) · developer · untested · project、task
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -210,6 +214,7 @@
 - [juegos-de-oferta-precios-de-juegos-64761f96](../adapters/juegos-de-oferta-precios-de-juegos-64761f96/) · commerce · failed · game、price、store
 - [sextanta-aso-dfda712d](../adapters/sextanta-aso-dfda712d/) · commerce · failed · search-result、store、review
 - [kilowatt-e-banane-7cf798a1](../adapters/kilowatt-e-banane-7cf798a1/) · commerce · failed · price、bill、alert
+- [walmart-by-kompy-9bc39360](../adapters/walmart-by-kompy-9bc39360/) · commerce · untested · product、price、review
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -237,3 +242,4 @@
 - [sparkflights-6656d058](../adapters/sparkflights-6656d058/) · geo · failed · route
 - [easygroupflights-9eb01889](../adapters/easygroupflights-9eb01889/) · geo · failed · flight
 - [weatherradar-ca-canada-weather-water-2a88ad37](../adapters/weatherradar-ca-canada-weather-water-2a88ad37/) · geo · failed · weather、alert、bill、log
+- [reviewinc-4d80a083](../adapters/reviewinc-4d80a083/) · geo · failed · location、review

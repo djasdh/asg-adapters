@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "walmart-by-kompy-9bc39360"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:KOMPY_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:walmart_by_kompy_product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:walmart_by_kompy_reviews",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:walmart_by_kompy_history_product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "walmart-by-kompy-9bc39360"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "walmart-by-kompy-9bc39360@product=306209462",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "walmart-by-kompy-9bc39360@price=306209462",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "walmart-by-kompy-9bc39360@review=306209462",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "walmart-by-kompy-9bc39360",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 727
+}

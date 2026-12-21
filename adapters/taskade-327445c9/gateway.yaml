@@ -1,0 +1,17 @@
+search:
+  sources:
+    taskade_read_project_327445c9:
+      type: mcp
+      adapter_only: true
+      tool: read_project
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@taskade/mcp-server@1.0.4"]
+        env:
+          TASKADE_API_KEY: env:TASKADE_API_KEY
+      timeout_ms: 30000
+extensions:
+  taskade-327445c9:
+    mcp_sources:
+      - taskade_read_project_327445c9

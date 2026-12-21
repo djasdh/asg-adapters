@@ -1,0 +1,50 @@
+{
+  "id": "walmart-by-kompy-9bc39360",
+  "name": "Walmart 商品数据（Kompy）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "product",
+      "description": "按 Walmart 商品 ID 读取商品详情，包括标题、价格、变体、卖家和库存状态等上游返回字段。",
+      "ref_syntax": "walmart-by-kompy-9bc39360@product=<walmart_item_id>",
+      "examples": [
+        "walmart-by-kompy-9bc39360@product=306209462"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Kompy 返回的商品详情对象，保留上游 data 结构；上游可能以 product 字段包裹商品主体。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "price",
+      "description": "按 Walmart 商品 ID 读取该商品维度的价格历史。",
+      "ref_syntax": "walmart-by-kompy-9bc39360@price=<walmart_item_id>",
+      "examples": [
+        "walmart-by-kompy-9bc39360@price=306209462"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Kompy 返回的商品价格历史对象，保留上游 data 结构；历史序列位于 price_history、history、prices、items 或 results 等数组字段之一。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "review",
+      "description": "按 Walmart 商品 ID 读取该商品的评价集合；单条评价没有独立地址，内嵌在该对象的数据中。",
+      "ref_syntax": "walmart-by-kompy-9bc39360@review=<walmart_item_id>",
+      "examples": [
+        "walmart-by-kompy-9bc39360@review=306209462"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Kompy 返回的商品评价对象，保留上游 data 结构；评价数组位于 reviews、items 或 results 字段之一。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}
