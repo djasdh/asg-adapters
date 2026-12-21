@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "tingdao-0221ec2f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "0247ff33602effaacca4b6c3d5256765199572bbae9a6a25093187b9ee37ab4d",
+    "index.mjs": "192cc4dd5a16b328c3031eb2c259ed58d2a1663987e9a07e90456cbe22dc5d27",
+    "gateway.yaml": "7685368edbe7bc4859d0f9e55cee1bdf245931f567a2e7db1e0a6eb8154dd4ea"
+  }
+}

@@ -1,0 +1,13 @@
+search:
+  sources:
+    tingdao_search_sermons:
+      type: mcp
+      adapter_only: true
+      tool: search_sermons
+      transport:
+        type: http
+        url: "https://tingdao-sync.joshlabs.app/mcp"
+      timeout_ms: 30000
+extensions:
+  tingdao-0221ec2f:
+    mcp_sources: [tingdao_search_sermons]

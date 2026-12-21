@@ -1,0 +1,18 @@
+{
+  "adapterId": "airlinemapper-dccb1de7",
+  "revision": "e3376dd7b990fadb9bf81d017593c0c63157092f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 15546,
+      "output": 4479,
+      "reasoning": 12217,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 106300
+}

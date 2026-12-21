@@ -1,4 +1,4 @@
-# 已生成 462 个适配器
+# 已生成 467 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -15,6 +15,7 @@
 - [ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb](../adapters/ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb/) · chinese · untested · user、video
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [aiboom-ai-studio-84a16679](../adapters/aiboom-ai-studio-84a16679/) · developer · untested · model
+- [airlinemapper-dccb1de7](../adapters/airlinemapper-dccb1de7/) · geo · failed · airport、route
 - [airnow-7f0fe732](../adapters/airnow-7f0fe732/) · environment · untested · air-quality、forecast
 - [al-jazeera-360-64a003d8](../adapters/al-jazeera-360-64a003d8/) · developer · passed · chat、podcast
 - [alert-invest-stock-screener-fa1fe31a](../adapters/alert-invest-stock-screener-fa1fe31a/) · finance · failed · stock、ranking、collection
@@ -43,6 +44,7 @@
 - [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
+- [bayselonarrend-openintegrations-3d385d78](../adapters/bayselonarrend-openintegrations-3d385d78/) · social · failed · method、library、catalog
 - [berthtime-cfe1e58e](../adapters/berthtime-cfe1e58e/) · environment · untested · shipment、shipments
 - [bibigpt-youtube-video-summarizer-99ff1352](../adapters/bibigpt-youtube-video-summarizer-99ff1352/) · multimedia · untested · video、chapter、transcript
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
@@ -226,6 +228,7 @@
 - [korea-filings-radar-verified-event-d-d9dbdccc](../adapters/korea-filings-radar-verified-event-d-d9dbdccc/) · entertainment · untested · filing、event、contract
 - [krelve-google-news-real-time-a7a0663c](../adapters/krelve-google-news-real-time-a7a0663c/) · news · untested · 
 - [kurokit-1e0250bd](../adapters/kurokit-1e0250bd/) · web · untested · event、collection、rss-feed、api
+- [langbot-6fc75e9f](../adapters/langbot-6fc75e9f/) · research · failed · book、paper、order
 - [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
 - [lastscanned-package-container-tracki-10727880](../adapters/lastscanned-package-container-tracki-10727880/) · geo · untested · package、carrier
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
@@ -378,6 +381,7 @@
 - [strictscore-71177fa7](../adapters/strictscore-71177fa7/) · finance · untested · coin、pillar、scenario、quantum、market、news
 - [structmint-automation-fonts-sitemap-cae3cf35](../adapters/structmint-automation-fonts-sitemap-cae3cf35/) · multimedia · untested · workflow
 - [substack-newsletter-archive-posts-rs-6ec8084f](../adapters/substack-newsletter-archive-posts-rs-6ec8084f/) · web · untested · newsletter、post、metric、rss-feed
+- [sunra-8fa324e3](../adapters/sunra-8fa324e3/) · multimedia · untested · model、catalogue、project、account、balance
 - [superbay-5d308aab](../adapters/superbay-5d308aab/) · other · untested · answer、chat、group
 - [supercraft-game-f5e64465](../adapters/supercraft-game-f5e64465/) · entertainment · untested · game
 - [suprsend-a9d85c48](../adapters/suprsend-a9d85c48/) · data · untested · user、workflow、notification
@@ -398,6 +402,7 @@
 - [tikdataapi-tiktok-data-ffb948c4](../adapters/tikdataapi-tiktok-data-ffb948c4/) · data · untested · profile、video、hashtag、comment
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [tilla-market-data-on-one-clock-95b03d97](../adapters/tilla-market-data-on-one-clock-95b03d97/) · finance · untested · market、quote、series
+- [tingdao-0221ec2f](../adapters/tingdao-0221ec2f/) · chinese · failed · 
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [topic-news-pr-distribution-8c02b882](../adapters/topic-news-pr-distribution-8c02b882/) · news · failed · news、pull-request
 - [transcriptmagic-92325f96](../adapters/transcriptmagic-92325f96/) · social · untested · transcript

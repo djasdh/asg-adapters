@@ -1,0 +1,38 @@
+search:
+  sources:
+    sunra_8fa324e3_run_command:
+      type: mcp
+      adapter_only: true
+      tool: run_command
+      transport:
+        type: http
+        url: "https://mcp.sunra.ai"
+        headers:
+          Authorization: "env:SUNRA_MCP_TOKEN"
+      timeout_ms: 60000
+    sunra_8fa324e3_get_account:
+      type: mcp
+      adapter_only: true
+      tool: get_account
+      transport:
+        type: http
+        url: "https://mcp.sunra.ai"
+        headers:
+          Authorization: "env:SUNRA_MCP_TOKEN"
+      timeout_ms: 30000
+    sunra_8fa324e3_get_balance:
+      type: mcp
+      adapter_only: true
+      tool: get_balance
+      transport:
+        type: http
+        url: "https://mcp.sunra.ai"
+        headers:
+          Authorization: "env:SUNRA_MCP_TOKEN"
+      timeout_ms: 30000
+extensions:
+  sunra-8fa324e3:
+    mcp_sources:
+      - sunra_8fa324e3_run_command
+      - sunra_8fa324e3_get_account
+      - sunra_8fa324e3_get_balance

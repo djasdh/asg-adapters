@@ -1,0 +1,33 @@
+search:
+  sources:
+    opi_docs_list_libraries:
+      type: mcp
+      adapter_only: true
+      tool: list_libraries
+      transport: { type: http, url: "https://en.openintegrations.dev/mcp" }
+      timeout_ms: 30000
+    opi_docs_list_library_methods:
+      type: mcp
+      adapter_only: true
+      tool: list_library_methods
+      transport: { type: http, url: "https://en.openintegrations.dev/mcp" }
+      timeout_ms: 30000
+    opi_docs_search_methods:
+      type: mcp
+      adapter_only: true
+      tool: search_methods
+      transport: { type: http, url: "https://en.openintegrations.dev/mcp" }
+      timeout_ms: 30000
+    opi_docs_get_method:
+      type: mcp
+      adapter_only: true
+      tool: get_method
+      transport: { type: http, url: "https://en.openintegrations.dev/mcp" }
+      timeout_ms: 30000
+extensions:
+  bayselonarrend-openintegrations-3d385d78:
+    mcp_sources:
+      - opi_docs_list_libraries
+      - opi_docs_list_library_methods
+      - opi_docs_search_methods
+      - opi_docs_get_method

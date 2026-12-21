@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "bayselonarrend-openintegrations-3d385d78",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "4c3c1aff9d9dce439ea45bc9bc84579ddbbf3c24ddb9944a14488b041af09fea",
+    "index.mjs": "c178cb58d8c8b00d1edd1461e9d283d3b95cc76109655ba71921047bd109fd36",
+    "gateway.yaml": "4c6e0aefbe6fcb5599b757754ca516bb59b824dd551f1c97d62d8541e828a192"
+  }
+}

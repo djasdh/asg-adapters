@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "airlinemapper-dccb1de7",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a83fba11da2d0a2138994dc05aee3f3ea58771ff2e76acbf028d63bcc9051fb5",
+    "index.mjs": "95ab552ce4ac117d4feb7541606ba72a44fed5bdfd11cd68022acd950b89e5c9",
+    "gateway.yaml": "a328dc460f6b50fda04e14bad05de0495b1ae5eb6a00393a77823226e7939fff"
+  }
+}

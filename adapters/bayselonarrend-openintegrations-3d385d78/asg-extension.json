@@ -1,0 +1,78 @@
+{
+  "id": "bayselonarrend-openintegrations-3d385d78",
+  "name": "OpenIntegrations 文档方法",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "method",
+      "description": "OpenIntegrations 文档中的一个集成方法，返回所属库、方法名、参数说明、示例、返回样例和文档地址",
+      "ref_syntax": "bayselonarrend-openintegrations-3d385d78@method=<库名>/<方法名>",
+      "examples": [
+        "bayselonarrend-openintegrations-3d385d78@method=Telegram/SendMessage"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "library": { "type": "string" },
+          "method": { "type": "string" },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "section": { "type": "string" },
+          "path": { "type": "string" },
+          "url": { "type": "string" }
+        },
+        "required": ["library", "method"]
+      }
+    },
+    {
+      "type": "library",
+      "description": "OpenIntegrations 的一个集成库及其方法目录，例如 Telegram、Google、PostgreSQL",
+      "ref_syntax": "bayselonarrend-openintegrations-3d385d78@library=<库名>",
+      "examples": [
+        "bayselonarrend-openintegrations-3d385d78@library=Telegram"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "library": { "type": "string" },
+          "methods": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        },
+        "required": ["library", "methods"]
+      }
+    },
+    {
+      "type": "catalog",
+      "description": "OpenIntegrations 文档索引总览，包含文档语言、站点地址和全部库列表",
+      "ref_syntax": "bayselonarrend-openintegrations-3d385d78@catalog=all",
+      "examples": [
+        "bayselonarrend-openintegrations-3d385d78@catalog=all"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "language": { "type": "string" },
+          "url": { "type": "string" },
+          "libraries": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        },
+        "required": ["libraries"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:bayselonarrend-openintegrations-3d385d78",
+      "name": "bayselonarrend-openintegrations-3d385d78",
+      "description": "按方法名、标题、库名或描述搜索 OpenIntegrations 文档方法"
+    }
+  ]
+}

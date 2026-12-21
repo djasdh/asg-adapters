@@ -1,0 +1,29 @@
+search:
+  sources:
+    langbot_sim_events:
+      type: mcp
+      adapter_only: true
+      tool: sim_events
+      transport: {type: http, url: "https://mcp.langbot.ai/mcp"}
+      timeout_ms: 30000
+    langbot_list_hosted_bots:
+      type: mcp
+      adapter_only: true
+      tool: list_hosted_bots
+      transport: {type: http, url: "https://mcp.langbot.ai/mcp"}
+      timeout_ms: 30000
+    langbot_bot_report:
+      type: mcp
+      adapter_only: true
+      tool: bot_report
+      transport: {type: http, url: "https://mcp.langbot.ai/mcp"}
+      timeout_ms: 30000
+    langbot_hosted_bot_trades:
+      type: mcp
+      adapter_only: true
+      tool: hosted_bot_trades
+      transport: {type: http, url: "https://mcp.langbot.ai/mcp"}
+      timeout_ms: 30000
+extensions:
+  langbot-6fc75e9f:
+    mcp_sources: [langbot_sim_events, langbot_list_hosted_bots, langbot_bot_report, langbot_hosted_bot_trades]

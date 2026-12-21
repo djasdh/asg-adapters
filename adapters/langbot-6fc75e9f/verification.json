@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "langbot-6fc75e9f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "langbot-6fc75e9f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "langbot-6fc75e9f@book=REPLACE_WITH_EVENT_ID",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "langbot-6fc75e9f@paper=REPLACE_WITH_BOT_ID",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "langbot-6fc75e9f@order=REPLACE_WITH_BOT_ID",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:langbot"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:langbot",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "langbot-6fc75e9f",
+  "version": "0.1.0",
+  "packageSha256": "ae77a1fdde861a310bd8f3af8b165e32f024e97c56cfa7577640bc1ea93f18ac",
+  "reason": "检查失败",
+  "elapsedMs": 639
+}

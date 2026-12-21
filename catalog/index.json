@@ -1025,6 +1025,70 @@
     ]
   },
   {
+    "adapterId": "airlinemapper-dccb1de7",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "leitmotif-systems/airlinemapper-plugins",
+    "url": "https://www.airlinemapper.com/api/mcp",
+    "objects": [
+      "airport",
+      "route"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "airlinemapper 航线与机场数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7ccd4973fe329710996c4cc113456718137c03715aab398a7107a18cac80662b",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "airlinemapper-dccb1de7",
+        "capability": {
+          "type": "airport",
+          "searchable": false,
+          "description": "IATA 机场记录，包含上游 lookup_airports 返回的坐标、城市、国家、洲和子区域等原始字段，并补充统一的大写 IATA 代码 code。",
+          "refSyntax": "airlinemapper-dccb1de7@airport=<IATA>",
+          "examples": [
+            "airlinemapper-dccb1de7@airport=LHR",
+            "airlinemapper-dccb1de7@airport=JFK"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "airlinemapper-dccb1de7",
+        "capability": {
+          "type": "route",
+          "searchable": false,
+          "description": "一条直飞或经停航线记录，由两个及以上 IATA 机场代码以连字符连接。读取时调用 measure_routes，返回上游给出的大圆距离、初始航向以及经停航线的直飞距离和绕行系数等原始字段，并补充规范化的大写 route。",
+          "refSyntax": "airlinemapper-dccb1de7@route=<IATA>-<IATA>[-<IATA>...]",
+          "examples": [
+            "airlinemapper-dccb1de7@route=LHR-JFK",
+            "airlinemapper-dccb1de7@route=JFK-FRA-SAW"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:airlinemapper-dccb1de7",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Lisbon",
+            "Heathrow",
+            "Japan"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "airnow-7f0fe732",
     "platforms": [
       "airnow",
@@ -2771,6 +2835,87 @@
           "examples": [
             "artificial intelligence",
             "Shopify store acquisition"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "bayselonarrend-openintegrations-3d385d78",
+    "platforms": [
+      "google",
+      "postgresql",
+      "telegram",
+      "vk",
+      "airtable"
+    ],
+    "domain": "social",
+    "repo": "Bayselonarrend/OpenIntegrations",
+    "objects": [
+      "method",
+      "library",
+      "catalog"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "OpenIntegrations 文档方法",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e69b4768518fba52a1dbc0ea20a8e7b77797885713e950ef445b1257c1229108",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "bayselonarrend-openintegrations-3d385d78",
+        "capability": {
+          "type": "method",
+          "searchable": false,
+          "description": "OpenIntegrations 文档中的一个集成方法，返回所属库、方法名、参数说明、示例、返回样例和文档地址",
+          "refSyntax": "bayselonarrend-openintegrations-3d385d78@method=<库名>/<方法名>",
+          "examples": [
+            "bayselonarrend-openintegrations-3d385d78@method=Telegram/SendMessage"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "bayselonarrend-openintegrations-3d385d78",
+        "capability": {
+          "type": "library",
+          "searchable": false,
+          "description": "OpenIntegrations 的一个集成库及其方法目录，例如 Telegram、Google、PostgreSQL",
+          "refSyntax": "bayselonarrend-openintegrations-3d385d78@library=<库名>",
+          "examples": [
+            "bayselonarrend-openintegrations-3d385d78@library=Telegram"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "bayselonarrend-openintegrations-3d385d78",
+        "capability": {
+          "type": "catalog",
+          "searchable": false,
+          "description": "OpenIntegrations 文档索引总览，包含文档语言、站点地址和全部库列表",
+          "refSyntax": "bayselonarrend-openintegrations-3d385d78@catalog=all",
+          "examples": [
+            "bayselonarrend-openintegrations-3d385d78@catalog=all"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:bayselonarrend-openintegrations-3d385d78",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Telegram SendMessage",
+            "PostgreSQL query",
+            "Google Drive upload"
           ]
         }
       }
@@ -13585,6 +13730,82 @@
     ]
   },
   {
+    "adapterId": "langbot-6fc75e9f",
+    "platforms": [],
+    "domain": "research",
+    "repo": "langbot-ai/claude-plugins",
+    "url": "https://mcp.langbot.ai/mcp",
+    "objects": [
+      "book",
+      "paper",
+      "order"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Langbot 预测市场",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ae77a1fdde861a310bd8f3af8b165e32f024e97c56cfa7577640bc1ea93f18ac",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "langbot-6fc75e9f",
+        "capability": {
+          "type": "book",
+          "searchable": false,
+          "description": "已记录订单簿的回放事件；数据来自 sim_events 返回的事件记录。",
+          "refSyntax": "langbot-6fc75e9f@book=<event_id>",
+          "examples": [
+            "langbot-6fc75e9f@book=REPLACE_WITH_EVENT_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "langbot-6fc75e9f",
+        "capability": {
+          "type": "paper",
+          "searchable": false,
+          "description": "托管机器人的只读报告。地址使用 bot_id；不推断机器人运行在纸面还是实盘。",
+          "refSyntax": "langbot-6fc75e9f@paper=<bot_id>",
+          "examples": [
+            "langbot-6fc75e9f@paper=REPLACE_WITH_BOT_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "langbot-6fc75e9f",
+        "capability": {
+          "type": "order",
+          "searchable": false,
+          "description": "某个托管机器人的订单、成交与持仓页；上游未提供单笔订单独立定位，因此以 bot_id 寻址整页结果。",
+          "refSyntax": "langbot-6fc75e9f@order=<bot_id>",
+          "examples": [
+            "langbot-6fc75e9f@order=REPLACE_WITH_BOT_ID"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:langbot",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Trump",
+            "NHL",
+            "Rangers"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "lanson-live-26e35689",
     "platforms": [
       "github"
@@ -23098,6 +23319,116 @@
     ]
   },
   {
+    "adapterId": "sunra-8fa324e3",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "sunra-ai/sunra-plugin",
+    "url": "https://mcp.sunra.ai",
+    "objects": [
+      "model",
+      "catalogue",
+      "project",
+      "account",
+      "balance"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Sunra",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "20a1434147363446b19ff937d29dddaade0dae0752c297d8ea1f58a73c070d4e",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SUNRA_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "sunra-8fa324e3",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "Sunra Director Studio 可用的视频或图片生成模型目录，或其中单个生成模型；不是已生成的 3D 媒体文件。",
+          "refSyntax": "sunra@model=director 或 sunra@model=director:<video|image>:<模型标识>",
+          "examples": [
+            "sunra@model=director"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sunra-8fa324e3",
+        "capability": {
+          "type": "catalogue",
+          "searchable": false,
+          "description": "Ad、Director 或 Shorts Studio 的目录对象，包含模型、默认项以及该 Studio 保存的角色、地点、道具、产品或头像等元素。",
+          "refSyntax": "sunra@catalogue=<ad|director|shorts>",
+          "examples": [
+            "sunra@catalogue=director",
+            "sunra@catalogue=ad",
+            "sunra@catalogue=shorts"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sunra-8fa324e3",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "指定 Studio 的项目列表页，或单个 Studio 项目；项目数据保留上游返回的 takes、文件、错误与项目链接等字段。",
+          "refSyntax": "sunra@project=<ad|director|shorts> 或 sunra@project=<ad|director|shorts>:<project_id>",
+          "examples": [
+            "sunra@project=ad",
+            "sunra@project=director",
+            "sunra@project=shorts"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sunra-8fa324e3",
+        "capability": {
+          "type": "account",
+          "searchable": false,
+          "description": "当前已授权的 Sunra 账户信息，并通过 links 指向余额对象。",
+          "refSyntax": "sunra@account=self",
+          "examples": [
+            "sunra@account=self"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sunra-8fa324e3",
+        "capability": {
+          "type": "balance",
+          "searchable": false,
+          "description": "当前已授权 Sunra 账户的可用积分余额。",
+          "refSyntax": "sunra@balance=self",
+          "examples": [
+            "sunra@balance=self"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:sunra",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "veo 视频模型",
+            "图片模型",
+            "nano banana"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "superbay-5d308aab",
     "platforms": [],
     "domain": "other",
@@ -24328,6 +24659,39 @@
             "bitcoin",
             "NVDA",
             "ethereum"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "tingdao-0221ec2f",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "JoshLabs-App/tingdao-mcp",
+    "url": "https://tingdao-sync.joshlabs.app/mcp",
+    "objects": [],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "TingDao 讲道搜索",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7e550703d8e05948616482847658f4c0fb78c0bbd49c5229ee0ea73ab3c461e7",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:tingdao-0221ec2f",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "恩典",
+            "饶恕",
+            "约翰福音 3:16"
           ]
         }
       }

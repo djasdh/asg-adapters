@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "airlinemapper-dccb1de7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "airlinemapper-dccb1de7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "airlinemapper-dccb1de7@airport=LHR",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "airlinemapper-dccb1de7@route=LHR-JFK",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:airlinemapper-dccb1de7"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:airlinemapper-dccb1de7",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "airlinemapper-dccb1de7",
+  "version": "0.1.0",
+  "packageSha256": "7ccd4973fe329710996c4cc113456718137c03715aab398a7107a18cac80662b",
+  "reason": "检查失败",
+  "elapsedMs": 662
+}
