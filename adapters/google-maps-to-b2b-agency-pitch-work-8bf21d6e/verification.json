@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "google-maps-to-b2b-agency-pitch-work-8bf21d6e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "google-maps-to-b2b-agency-pitch-work-8bf21d6e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "google-maps-to-b2b-agency-pitch-work-8bf21d6e@lead=omni.bahatechsoftware.com",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "google-maps-to-b2b-agency-pitch-work-8bf21d6e",
+  "version": "0.1.0",
+  "packageSha256": "f4389f6668df1cb65c60448e40b03c3e1765d38f0399f3ddc1ff153d1a7fc3a2",
+  "reason": "检查失败",
+  "elapsedMs": 624
+}

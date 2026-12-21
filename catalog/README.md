@@ -1,4 +1,4 @@
-# 已生成 390 个适配器
+# 已生成 395 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -83,6 +83,7 @@
 - [com-repuso-monitoring-18516c7f](../adapters/com-repuso-monitoring-18516c7f/) · web · untested · api、review
 - [com-stackscan-d1616921](../adapters/com-stackscan-d1616921/) · public · untested · company、techstack
 - [cometchat-docs-85d5c119](../adapters/cometchat-docs-85d5c119/) · productivity · partial · document
+- [comunicate-eu-a33c57f2](../adapters/comunicate-eu-a33c57f2/) · news · failed · news、price、release
 - [conduit-law-injury-settlement-calcul-a05ca786](../adapters/conduit-law-injury-settlement-calcul-a05ca786/) · public · untested · law、filing
 - [context7-upstash](../adapters/context7-upstash/) · developer · partial · documentation
 - [corenexis-25830f68](../adapters/corenexis-25830f68/) · web · untested · api、email
@@ -90,6 +91,7 @@
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · untested · climate、place
 - [crowdwisdom-trading-f2962d63](../adapters/crowdwisdom-trading-f2962d63/) · finance · failed · sentiment
 - [crypto-news-feed-86be28fc](../adapters/crypto-news-feed-86be28fc/) · finance · failed · news
+- [crypto-prices-5416c8c8](../adapters/crypto-prices-5416c8c8/) · finance · failed · crypto、trending
 - [crypto-swap-no-kyc-2bcd87dc](../adapters/crypto-swap-no-kyc-2bcd87dc/) · finance · partial · crypto、price
 - [cryptofeed402-92997296](../adapters/cryptofeed402-92997296/) · news · failed · news、feed
 - [cryptomarkets-exchange-listings-and-a18c064a](../adapters/cryptomarkets-exchange-listings-and-a18c064a/) · finance · failed · crypto
@@ -153,6 +155,7 @@
 - [good-nature-vibe-catalog-dec066b6](../adapters/good-nature-vibe-catalog-dec066b6/) · research · failed · product、knowledge、profile、contact
 - [google-business-profile-local-seo-ch-de8e35ca](../adapters/google-business-profile-local-seo-ch-de8e35ca/) · web · untested · profile、post、review
 - [google-maps-openscraper-3ff00d85](../adapters/google-maps-openscraper-3ff00d85/) · geo · untested · balance、runs、schedules
+- [google-maps-to-b2b-agency-pitch-work-8bf21d6e](../adapters/google-maps-to-b2b-agency-pitch-work-8bf21d6e/) · geo · failed · lead
 - [google-patents-prior-art-claims-0eab23f5](../adapters/google-patents-prior-art-claims-0eab23f5/) · web · untested · patent
 - [google-workspace-taylor](../adapters/google-workspace-taylor/) · productivity · untested · document、email、calendar
 - [got-a-plan-trip-planner-d47edf45](../adapters/got-a-plan-trip-planner-d47edf45/) · developer · untested · trip
@@ -199,6 +202,7 @@
 - [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [leonai-the-social-network-for-ai-age-56d3f647](../adapters/leonai-the-social-network-for-ai-age-56d3f647/) · social · partial · feed、challenge
+- [levelrail-973c2120](../adapters/levelrail-973c2120/) · developer · untested · database、databases、deployment、deployments
 - [lexapi-a6ef2851](../adapters/lexapi-a6ef2851/) · public · untested · law、citation、api
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
 - [lintelly-hr-deutschland-2aeef4f3](../adapters/lintelly-hr-deutschland-2aeef4f3/) · public · untested · contract、law
@@ -344,6 +348,7 @@
 - [truvana-tech-card-processing-and-pos-b4be506c](../adapters/truvana-tech-card-processing-and-pos-b4be506c/) · data · untested · law
 - [truvek-a597faf2](../adapters/truvek-a597faf2/) · web · failed · email、law
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
+- [ugooto-ugaeo-4d127475](../adapters/ugooto-ugaeo-4d127475/) · chinese · failed · platform、collection
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [user-stories-bot-9f7e13af](../adapters/user-stories-bot-9f7e13af/) · multimedia · untested · run、video、stories、collection
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation

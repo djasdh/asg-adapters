@@ -1,0 +1,18 @@
+{
+  "adapterId": "google-maps-to-b2b-agency-pitch-work-8bf21d6e",
+  "revision": "b5440c9bb91780b95b37443466c91714e004a41d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 13655,
+      "output": 3219,
+      "reasoning": 5578,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 39807
+}

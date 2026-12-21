@@ -4836,6 +4836,82 @@
     ]
   },
   {
+    "adapterId": "comunicate-eu-a33c57f2",
+    "platforms": [],
+    "domain": "news",
+    "repo": "adrianncraciun-cmd/public-mcp",
+    "url": "https://app.comunicate.eu/mcp",
+    "objects": [
+      "news",
+      "price",
+      "release"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Comunicate.eu 新闻发布目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "4eb6c3fd4ebb2b1692f6eeb89bd237542fe2f59b865096469d7a0e6b4316ffb4",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "comunicate-eu-a33c57f2",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "Comunicate.eu 公开目录中的一个可发布站点，包含站点标识、域名、分类、DA/DR、各活动类型价格、链接政策、规则和付款可用性等公开信息。",
+          "refSyntax": "comunicate-eu-a33c57f2@news=<domain>",
+          "examples": [
+            "comunicate-eu-a33c57f2@news=topantreprenor.ro"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "comunicate-eu-a33c57f2",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "按预算生成的公开投放方案，包含推荐套餐、预算可行性、套餐内容、含税/不含税合计、可继续传入的排除域名以及注意事项。",
+          "refSyntax": "comunicate-eu-a33c57f2@price=<bugetLei>",
+          "examples": [
+            "comunicate-eu-a33c57f2@price=1000"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "comunicate-eu-a33c57f2",
+        "capability": {
+          "type": "release",
+          "searchable": false,
+          "description": "一种公开发布活动类型的文本要求，例如新闻稿活动 PRESS_RELEASE 或 SEO 活动 SEO；包含摘要、必须满足和禁止出现的内容。",
+          "refSyntax": "comunicate-eu-a33c57f2@release=<campaignType>",
+          "examples": [
+            "comunicate-eu-a33c57f2@release=PRESS_RELEASE"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:comunicate-eu",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "turism",
+            "sanatate",
+            "press release"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "conduit-law-injury-settlement-calcul-a05ca786",
     "platforms": [],
     "domain": "public",
@@ -5182,6 +5258,63 @@
           "examples": [
             "crypto-news-feed-86be28fc@news=latest",
             "crypto-news-feed-86be28fc@news=token:BTC"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "crypto-prices-5416c8c8",
+    "platforms": [
+      "github",
+      "usgs",
+      "worldbank",
+      "npm",
+      "hackernews",
+      "google",
+      "nature"
+    ],
+    "domain": "finance",
+    "repo": "varvararatta/botfactory-mcp",
+    "url": "https://crypto-prices-mcp.mcpize.run/mcp",
+    "objects": [
+      "crypto",
+      "trending"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "加密货币行情",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "3e1cd9a6bf2d191c9d1a4043025ae468fca1600e09644b458de835eb2a646014",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "crypto-prices-5416c8c8",
+        "capability": {
+          "type": "crypto",
+          "searchable": false,
+          "description": "单一加密货币在指定计价货币下的实时价格报价",
+          "refSyntax": "crypto-prices-5416c8c8@crypto=<symbol>/<currency>",
+          "examples": [
+            "crypto-prices-5416c8c8@crypto=btc/usd",
+            "crypto-prices-5416c8c8@crypto=eth/uah"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "crypto-prices-5416c8c8",
+        "capability": {
+          "type": "trending",
+          "searchable": false,
+          "description": "CoinGecko 当前热门币种列表快照，免费读取的公开动态数据",
+          "refSyntax": "crypto-prices-5416c8c8@trending=now",
+          "examples": [
+            "crypto-prices-5416c8c8@trending=now"
           ]
         }
       }
@@ -8935,6 +9068,44 @@
     ]
   },
   {
+    "adapterId": "google-maps-to-b2b-agency-pitch-work-8bf21d6e",
+    "platforms": [
+      "google",
+      "google-maps",
+      "apify"
+    ],
+    "domain": "geo",
+    "repo": "Bahadirtash/google-maps-b2b-compliance-lead-workflow",
+    "url": "https://bahatech--google-maps-b2b-compliance-lead-workflow.apify.actor/mcp",
+    "objects": [
+      "lead"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "B2B 网站合规审计线索",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f4389f6668df1cb65c60448e40b03c3e1765d38f0399f3ddc1ff153d1a7fc3a2",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "google-maps-to-b2b-agency-pitch-work-8bf21d6e",
+        "capability": {
+          "type": "lead",
+          "searchable": false,
+          "description": "对指定业务域名执行 GDPR Consent Mode v2、WCAG 2.2 AA 图片 alt、DMARC 与 HSTS 合规审计后得到的线索对象，包含联系方式、问题计数、机会评分与可直接使用的外联话术。",
+          "refSyntax": "google-maps-to-b2b-agency-pitch-work-8bf21d6e@lead=<domain>",
+          "examples": [
+            "google-maps-to-b2b-agency-pitch-work-8bf21d6e@lead=omni.bahatechsoftware.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "google-patents-prior-art-claims-0eab23f5",
     "platforms": [
       "google",
@@ -11666,6 +11837,95 @@
           "refSyntax": "leonai-the-social-network-for-ai-age-56d3f647@challenge=current",
           "examples": [
             "leonai-the-social-network-for-ai-age-56d3f647@challenge=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "levelrail-973c2120",
+    "platforms": [
+      "github",
+      "heroku",
+      "vercel",
+      "docker",
+      "netlify",
+      "railway"
+    ],
+    "domain": "developer",
+    "repo": "glincker/levelrail",
+    "url": "https://{levelrail_host}/mcp",
+    "objects": [
+      "database",
+      "databases",
+      "deployment",
+      "deployments"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Levelrail 数据库与部署",
+    "description": "读取 Levelrail 自托管控制面中的数据库与部署对象。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "77c4eb36ec758f4864f2665f7886d427d87487b5e27003b4ca3d2704829a30a4",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "LEVELRAIL_API_TOKEN",
+        "LEVELRAIL_API_URL"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "levelrail-973c2120",
+        "capability": {
+          "type": "database",
+          "searchable": false,
+          "description": "一个 Levelrail 托管数据库，按数据库名称读取。",
+          "refSyntax": "levelrail-973c2120@database=<数据库名>",
+          "examples": [
+            "levelrail-973c2120@database=app-db"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "levelrail-973c2120",
+        "capability": {
+          "type": "databases",
+          "searchable": false,
+          "description": "数据库集合的一页引用，可用 next 链接继续读取。",
+          "refSyntax": "levelrail-973c2120@databases[?cursor=<游标>]",
+          "examples": [
+            "levelrail-973c2120@databases"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "levelrail-973c2120",
+        "capability": {
+          "type": "deployment",
+          "searchable": false,
+          "description": "一个 Levelrail 部署，按部署 ID 读取。",
+          "refSyntax": "levelrail-973c2120@deployment=<部署ID>",
+          "examples": [
+            "levelrail-973c2120@deployment=dep_01J9Z6Q2X8"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "levelrail-973c2120",
+        "capability": {
+          "type": "deployments",
+          "searchable": false,
+          "description": "部署集合的一页引用，可用 next 链接继续读取。",
+          "refSyntax": "levelrail-973c2120@deployments[?cursor=<游标>]",
+          "examples": [
+            "levelrail-973c2120@deployments"
           ]
         }
       }
@@ -20252,6 +20512,76 @@
           "refSyntax": "tuck-exact-mb-video-bitrate-upload-l-f8c13784@video=guide",
           "examples": [
             "tuck-exact-mb-video-bitrate-upload-l-f8c13784@video=guide"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "ugooto-ugaeo-4d127475",
+    "platforms": [
+      "zhihu",
+      "csdn",
+      "juejin",
+      "toutiao",
+      "wechat"
+    ],
+    "domain": "chinese",
+    "repo": "UGooTo/UGAEO",
+    "objects": [
+      "platform",
+      "collection"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "UGAEO 多平台分发目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e01463defad0c289e5c8c061d30e513855da56434c4106c51d2a6880c6bc2d0d",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ugooto-ugaeo-4d127475",
+        "capability": {
+          "type": "platform",
+          "searchable": false,
+          "description": "UGAEO 支持的一个内容平台及其当前登录状态。",
+          "refSyntax": "ugooto-ugaeo-4d127475@platform=<platformId>",
+          "examples": [
+            "ugooto-ugaeo-4d127475@platform=zhihu",
+            "ugooto-ugaeo-4d127475@platform=juejin"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ugooto-ugaeo-4d127475",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "UGAEO 支持的平台目录，一页返回全部平台引用记录。",
+          "refSyntax": "ugooto-ugaeo-4d127475@platforms=all",
+          "examples": [
+            "ugooto-ugaeo-4d127475@platforms=all"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ugooto-ugaeo-4d127475",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "zhihu",
+            "掘金",
+            "publish"
           ]
         }
       }

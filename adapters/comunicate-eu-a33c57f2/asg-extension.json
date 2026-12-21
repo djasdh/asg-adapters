@@ -1,0 +1,156 @@
+{
+  "id": "comunicate-eu-a33c57f2",
+  "name": "Comunicate.eu 新闻发布目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:comunicate-eu",
+      "name": "comunicate-eu",
+      "description": "按文本搜索 Comunicate.eu 公开目录中的新闻与内容发布站点，返回可继续读取的目录站点候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "news",
+      "description": "Comunicate.eu 公开目录中的一个可发布站点，包含站点标识、域名、分类、DA/DR、各活动类型价格、链接政策、规则和付款可用性等公开信息。",
+      "ref_syntax": "comunicate-eu-a33c57f2@news=<domain>",
+      "examples": [
+        "comunicate-eu-a33c57f2@news=topantreprenor.ro"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "niches": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "da": {
+            "type": "number"
+          },
+          "dr": {
+            "type": "number"
+          },
+          "priceCentsByCampaign": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number"
+            }
+          },
+          "linkPolicyByCampaign": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "maxLinksByCampaign": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer"
+            }
+          },
+          "conditionsByCampaign": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "refuzaTextAi": {
+            "type": "boolean"
+          },
+          "reguliGenerale": {
+            "type": "string"
+          },
+          "payment": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      }
+    },
+    {
+      "type": "price",
+      "description": "按预算生成的公开投放方案，包含推荐套餐、预算可行性、套餐内容、含税/不含税合计、可继续传入的排除域名以及注意事项。",
+      "ref_syntax": "comunicate-eu-a33c57f2@price=<bugetLei>",
+      "examples": [
+        "comunicate-eu-a33c57f2@price=1000"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "posibil": {
+            "type": "boolean"
+          },
+          "rezumat": {
+            "type": "string"
+          },
+          "pachete": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          },
+          "articoleMaxime": {
+            "type": "number"
+          },
+          "cotaTvaProcente": {
+            "type": "number"
+          },
+          "exclude": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "deRetinut": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "atentie": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "type": "release",
+      "description": "一种公开发布活动类型的文本要求，例如新闻稿活动 PRESS_RELEASE 或 SEO 活动 SEO；包含摘要、必须满足和禁止出现的内容。",
+      "ref_syntax": "comunicate-eu-a33c57f2@release=<campaignType>",
+      "examples": [
+        "comunicate-eu-a33c57f2@release=PRESS_RELEASE"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "rezumat": {
+            "type": "string"
+          },
+          "obligatoriu": {},
+          "interzis": {}
+        }
+      }
+    }
+  ]
+}

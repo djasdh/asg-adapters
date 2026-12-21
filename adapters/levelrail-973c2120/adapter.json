@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "levelrail-973c2120",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "LEVELRAIL_API_TOKEN",
+      "LEVELRAIL_API_URL"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "c3c12e2a49450688519698259932565112353cb19e5ab2e4229495297f0527d8",
+    "index.mjs": "85a9757667c26a9f4952cc249fe9364215ba7eeb4c8dbcd02fba87513c326ff7",
+    "gateway.yaml": "bf9c7b663ba0443fcd82d387c12fd773d1e9a8f984f77bb675721096e311db9d"
+  }
+}

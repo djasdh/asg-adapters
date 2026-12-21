@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "ugooto-ugaeo-4d127475",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "f832ff83dfe0e1039df1312ec6bd71e70c19075c8878eec5cd338cd6beda07db",
+    "index.mjs": "9ff58acf4e847a15891b65588979bba25700867ff9fd2a3a838729663c9484b2",
+    "gateway.yaml": "9dcbee3aca8d2c4372bfd5e1ec15c2eeeebfd9e57713d93c10ca4d545a078298"
+  }
+}

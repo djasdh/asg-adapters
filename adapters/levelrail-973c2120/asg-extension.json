@@ -1,0 +1,50 @@
+{
+  "id": "levelrail-973c2120",
+  "name": "Levelrail 数据库与部署",
+  "description": "读取 Levelrail 自托管控制面中的数据库与部署对象。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "database",
+      "description": "一个 Levelrail 托管数据库，按数据库名称读取。",
+      "ref_syntax": "levelrail-973c2120@database=<数据库名>",
+      "examples": ["levelrail-973c2120@database=app-db"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "databases",
+      "description": "数据库集合的一页引用，可用 next 链接继续读取。",
+      "ref_syntax": "levelrail-973c2120@databases[?cursor=<游标>]",
+      "examples": ["levelrail-973c2120@databases"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {"type": "array"}
+        }
+      }
+    },
+    {
+      "type": "deployment",
+      "description": "一个 Levelrail 部署，按部署 ID 读取。",
+      "ref_syntax": "levelrail-973c2120@deployment=<部署ID>",
+      "examples": ["levelrail-973c2120@deployment=dep_01J9Z6Q2X8"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "deployments",
+      "description": "部署集合的一页引用，可用 next 链接继续读取。",
+      "ref_syntax": "levelrail-973c2120@deployments[?cursor=<游标>]",
+      "examples": ["levelrail-973c2120@deployments"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {"type": "array"}
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+search:
+  sources:
+    crypto_prices_get_price:
+      type: mcp
+      adapter_only: true
+      tool: get_price
+      transport:
+        type: http
+        url: "https://crypto-prices-mcp.mcpize.run/mcp"
+      timeout_ms: 30000
+    crypto_prices_list_trending:
+      type: mcp
+      adapter_only: true
+      tool: list_trending
+      transport:
+        type: http
+        url: "https://crypto-prices-mcp.mcpize.run/mcp"
+      timeout_ms: 30000
+extensions:
+  crypto-prices-5416c8c8:
+    mcp_sources:
+      - crypto_prices_get_price
+      - crypto_prices_list_trending

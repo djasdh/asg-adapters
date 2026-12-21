@@ -1,0 +1,23 @@
+search:
+  sources:
+    ugaeo_list_platforms_src:
+      type: mcp
+      adapter_only: true
+      tool: list_platforms
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@ugaeo/mcp-server@2.12.0", "ugaeo-mcp"]
+      timeout_ms: 30000
+    ugaeo_check_auth_src:
+      type: mcp
+      adapter_only: true
+      tool: check_auth
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@ugaeo/mcp-server@2.12.0", "ugaeo-mcp"]
+      timeout_ms: 30000
+extensions:
+  ugooto-ugaeo-4d127475:
+    mcp_sources: [ugaeo_list_platforms_src, ugaeo_check_auth_src]
