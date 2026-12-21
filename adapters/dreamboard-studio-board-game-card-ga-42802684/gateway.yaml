@@ -1,0 +1,23 @@
+search:
+  sources:
+    dreamboard_studio_list_templates:
+      type: mcp
+      adapter_only: true
+      tool: list_templates
+      transport:
+        type: http
+        url: "https://api.dreamboard.games/mcp"
+      timeout_ms: 30000
+    dreamboard_studio_read_template:
+      type: mcp
+      adapter_only: true
+      tool: read_template
+      transport:
+        type: http
+        url: "https://api.dreamboard.games/mcp"
+      timeout_ms: 30000
+extensions:
+  dreamboard-studio-board-game-card-ga-42802684:
+    mcp_sources:
+      - dreamboard_studio_list_templates
+      - dreamboard_studio_read_template

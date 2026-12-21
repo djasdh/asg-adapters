@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49@ziwei_chart=date=1990-05-17&gender=female&time=08%3A30&asOf=2026-12-21",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49@daliuren_chart=dateTime=2026-02-18%2010%3A52&timeZone=America%2FNew_York",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49",
+  "reason": "检查失败",
+  "elapsedMs": 929
+}

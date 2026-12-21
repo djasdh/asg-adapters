@@ -1412,6 +1412,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "sixlycos/multifate-open",
+    "url": "https://multifate.com/mcp",
+    "objects": [
+      "ziwei_chart",
+      "daliuren_chart"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1825,6 +1837,22 @@
       "company"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "transcriptmagic-92325f96",
+    "platforms": [
+      "facebook",
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "domain": "social",
+    "repo": "TranscriptMagic/mcp-server",
+    "url": "https://mcp.transcriptmagic.com/mcp",
+    "objects": [
+      "transcript"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -2472,6 +2500,22 @@
     "repo": "ideagrasp/idea-grasp-marketplace",
     "url": "https://app.ideagrasp.io/mcp",
     "objects": [],
+    "status": "untested"
+  },
+  {
+    "adapterId": "rixl-media-cloud-5a8524d6",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "rixlhq/skills",
+    "url": "https://api.rixl.com/mcp",
+    "objects": [
+      "video",
+      "image",
+      "feed",
+      "subtitle",
+      "audio",
+      "music-track"
+    ],
     "status": "untested"
   },
   {
@@ -6041,6 +6085,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "colddata-5f9bd5af",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "ColdStack-dev/colddata-mcp",
+    "url": "https://data.coldstack.dev/mcp",
+    "objects": [
+      "dataset",
+      "collection"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -6173,6 +6231,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "sfw-64964615",
+    "platforms": [],
+    "domain": "public",
+    "repo": "sfwbot/sfwapi-mcp",
+    "url": "https://api.sfwapi.dev/mcp",
+    "objects": [
+      "image",
+      "gif",
+      "video",
+      "account"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6241,6 +6313,26 @@
     "status": "untested"
   },
   {
+    "adapterId": "pondlog-inaturalist-eba24cb5",
+    "platforms": [
+      "inaturalist",
+      "github",
+      "ebird",
+      "usgs",
+      "nature",
+      "noaa"
+    ],
+    "domain": "environment",
+    "repo": "andrewschristison/pondlog",
+    "objects": [
+      "observation",
+      "species",
+      "place",
+      "observation_list"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -6268,6 +6360,18 @@
       "game"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "dreamboard-studio-board-game-card-ga-42802684",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "dreamboard-games/board-game-design-mcp",
+    "url": "https://api.dreamboard.games/mcp",
+    "objects": [
+      "template",
+      "collection"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "wwai-bio-microscope-5eb07791",

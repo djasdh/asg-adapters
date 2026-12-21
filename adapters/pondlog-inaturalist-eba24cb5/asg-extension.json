@@ -1,0 +1,106 @@
+{
+  "id": "pondlog-inaturalist-eba24cb5",
+  "name": "Pondlog iNaturalist 自然观察",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "observation",
+      "description": "iNaturalist 单条自然观察记录，包含物种鉴定、地点描述、观察时间及关联分类单元。",
+      "ref_syntax": "pondlog-inaturalist-eba24cb5@observation=<id>",
+      "examples": [
+        "pondlog-inaturalist-eba24cb5@observation=123456789"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": {"type": "integer", "minimum": 1},
+          "species_guess": {"type": ["string", "null"]},
+          "observed_on": {"type": ["string", "null"]},
+          "place_guess": {"type": ["string", "null"]},
+          "latitude": {"type": ["number", "string", "null"]},
+          "longitude": {"type": ["number", "string", "null"]},
+          "taxon": {"type": "object"}
+        }
+      }
+    },
+    {
+      "type": "species",
+      "description": "iNaturalist 分类单元（物种及上级分类），包含学名、常用名、分类等级与父级分类。",
+      "ref_syntax": "pondlog-inaturalist-eba24cb5@species=<id>",
+      "examples": [
+        "pondlog-inaturalist-eba24cb5@species=3"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": {"type": "integer", "minimum": 1},
+          "name": {"type": ["string", "null"]},
+          "preferred_common_name": {"type": ["string", "null"]},
+          "rank": {"type": ["string", "null"]},
+          "parent_id": {"type": ["integer", "null"]}
+        }
+      }
+    },
+    {
+      "type": "place",
+      "description": "iNaturalist 地点，包含地名、显示名称与行政层级等信息。",
+      "ref_syntax": "pondlog-inaturalist-eba24cb5@place=<id>",
+      "examples": [
+        "pondlog-inaturalist-eba24cb5@place=12345"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": {"type": "integer", "minimum": 1},
+          "name": {"type": ["string", "null"]},
+          "display_name": {"type": ["string", "null"]},
+          "place_type": {"type": ["integer", "string", "null"]},
+          "admin_level": {"type": ["integer", "string", "null"]}
+        }
+      }
+    },
+    {
+      "type": "observation_list",
+      "description": "按分类单元或地点筛选的最新观察记录集合，支持 page 翻页。",
+      "ref_syntax": "pondlog-inaturalist-eba24cb5@observations=(taxon|place)=<id>[&page=<n>]",
+      "examples": [
+        "pondlog-inaturalist-eba24cb5@observations=taxon=3",
+        "pondlog-inaturalist-eba24cb5@observations=place=12345&page=2"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          },
+          "total": {"type": ["integer", "null"]},
+          "page": {"type": "integer"},
+          "page_size": {"type": "integer"}
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:pondlog-inaturalist-eba24cb5",
+      "name": "Pondlog iNaturalist 自然观察",
+      "description": "搜索 iNaturalist 的分类单元、地点和公开观察记录，返回可解析的物种、地点与观察引用。"
+    }
+  ]
+}

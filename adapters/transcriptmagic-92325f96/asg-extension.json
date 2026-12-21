@@ -1,0 +1,46 @@
+{
+  "id": "transcriptmagic-92325f96",
+  "name": "TranscriptMagic 转录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "transcript",
+      "description": "通过 TranscriptMagic 从公开视频、短视频、Twitch/Kick 片段或播客单集链接生成或读取转录文本。转录由账号额度计费，长内容会进入异步任务。",
+      "ref_syntax": "transcriptmagic-92325f96@transcript=<encodeURIComponent(公开页面链接)>",
+      "examples": [
+        "transcriptmagic-92325f96@transcript=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["source_url"],
+        "properties": {
+          "source_url": {
+            "type": "string",
+            "description": "解码后的原始页面链接"
+          },
+          "transcript": {
+            "type": "string",
+            "description": "转录正文；纯文本响应通常是带标题信息的文本"
+          },
+          "title": {
+            "type": "string",
+            "description": "上游返回的内容标题（若有）"
+          },
+          "creator": {
+            "type": "string",
+            "description": "上游返回的创作者（若有）"
+          },
+          "language": {
+            "type": "string",
+            "description": "转录语言（若有）"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}
