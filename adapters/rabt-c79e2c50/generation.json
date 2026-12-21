@@ -1,0 +1,18 @@
+{
+  "adapterId": "rabt-c79e2c50",
+  "revision": "f2a6a16c313d068a7d519f1e0ad17ab47604c9e8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2445,
+      "output": 917,
+      "reasoning": 3996,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 38438
+}

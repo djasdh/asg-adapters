@@ -1,0 +1,69 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "goenhance-c54786f9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "goenhance-c54786f9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "goenhance-c54786f9@model=gpt-image-2-5-flare"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "goenhance-c54786f9@models"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:goenhance-c54786f9",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "goenhance-c54786f9@models"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "goenhance-c54786f9@model=gpt-image-2-6-sunburst"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "goenhance-c54786f9@model=gpt-image-2-5-flare"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "goenhance-c54786f9@model=nano-banana-pro"
+    }
+  ],
+  "adapterId": "goenhance-c54786f9",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 1965
+}

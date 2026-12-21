@@ -1,0 +1,54 @@
+{
+  "id": "japan-financial-watch-570950a6",
+  "name": "日本金融观察",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:japan-financial-watch-570950a6",
+      "name": "日本上市公司精确查找",
+      "description": "按精确的日本上市公司名称、法人番号、EDINET 代码或覆盖的网站域名查找公司覆盖状态。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "通过 japan_finance_status 免费读取的日本上市公司覆盖与识别信息状态，包含上游返回的可用期间、页码及估价线索。",
+      "ref_syntax": "japan-financial-watch-570950a6@company=<公司标识>",
+      "examples": [
+        "japan-financial-watch-570950a6@company=1180301018771",
+        "japan-financial-watch-570950a6@company=corporate.kakaku.com",
+        "japan-financial-watch-570950a6@company=株式会社キーエンス"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "earnings",
+      "description": "针对日本上市公司某一决算指标、报告期和 EDINET 文档的免费状态摘要，用于确认覆盖、来源页码和后续估价；不是已购买的完整数值。",
+      "ref_syntax": "japan-financial-watch-570950a6@earnings=<code>/<docId>/<period>/<metric>",
+      "examples": [
+        "japan-financial-watch-570950a6@earnings=2371/S100ZBT9/2026-09/net_income",
+        "japan-financial-watch-570950a6@earnings=corporate.kakaku.com/S100ZBT9/2026-09/net_income"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "price",
+      "description": "通过 japan_finance_quote 免费读取的未签名估价对象；解析时先获取对应决算证据的 releaseId，再请求估价，不执行购买或签名。",
+      "ref_syntax": "japan-financial-watch-570950a6@price=<code>/<docId>/<period>/<metric>",
+      "examples": [
+        "japan-financial-watch-570950a6@price=2371/S100ZBT9/2026-09/net_income"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

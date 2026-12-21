@@ -1,0 +1,48 @@
+{
+  "id": "vr-org-vr-ar-xr-reader-7bdae2d1",
+  "name": "VR.org VR / AR / XR 阅读器",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "news",
+      "description": "VR.org 原创文章。既可用上游 slug 定位，也可用 latest 读取最新一篇原创文章；数据保留上游文章对象的字段。",
+      "ref_syntax": "vr-org-vr-ar-xr-reader-7bdae2d1@news=<slug|latest>",
+      "examples": [
+        "vr-org-vr-ar-xr-reader-7bdae2d1@news=latest"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "VR.org 原创文章对象，字段随上游响应保留。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "event",
+      "description": "VR.org 即将举办的 VR / AR / XR 行业活动。可用上游活动 ID、slug、活动页 slug 或适配器生成的稳定键定位，也可用 next 读取最近一场活动。",
+      "ref_syntax": "vr-org-vr-ar-xr-reader-7bdae2d1@event=<key|next>",
+      "examples": [
+        "vr-org-vr-ar-xr-reader-7bdae2d1@event=next"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "VR.org 活动对象，字段随上游响应保留。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:vr-org-vr-ar-xr-reader-7bdae2d1",
+      "name": "VR.org 原创与活动",
+      "description": "在 VR.org 返回的原创文章与 upcoming 活动中按关键词检索，结果为可解析的 news 或 event 引用。"
+    }
+  ]
+}

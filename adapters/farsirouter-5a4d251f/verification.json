@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "farsirouter-5a4d251f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "farsirouter-5a4d251f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "farsirouter-5a4d251f@model=claude-sonnet-4.6",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:farsirouter-5a4d251f",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "farsirouter-5a4d251f",
+  "reason": "检查失败",
+  "elapsedMs": 2123
+}

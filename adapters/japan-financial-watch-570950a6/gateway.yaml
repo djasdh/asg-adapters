@@ -1,0 +1,21 @@
+search:
+  sources:
+    jfw_status:
+      type: mcp
+      adapter_only: true
+      tool: japan_finance_status
+      transport:
+        type: http
+        url: https://x402-boj-macro-snapshot.vercel.app/mcp
+      timeout_ms: 30000
+    jfw_quote:
+      type: mcp
+      adapter_only: true
+      tool: japan_finance_quote
+      transport:
+        type: http
+        url: https://x402-boj-macro-snapshot.vercel.app/mcp
+      timeout_ms: 30000
+extensions:
+  japan-financial-watch-570950a6:
+    mcp_sources: [jfw_status, jfw_quote]

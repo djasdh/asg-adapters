@@ -1,0 +1,64 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "japan-financial-watch-570950a6"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "japan-financial-watch-570950a6"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "japan-financial-watch-570950a6@company=1180301018771"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "japan-financial-watch-570950a6@earnings=2371/S100ZBT9/2026-09/net_income"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "japan-financial-watch-570950a6@price=2371/S100ZBT9/2026-09/net_income",
+      "code": "OBJECT_INVALID_RESULT"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:japan-financial-watch-570950a6"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:japan-financial-watch-570950a6"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "japan-financial-watch-570950a6@company=%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%AD%E3%83%BC%E3%82%A8%E3%83%B3%E3%82%B9"
+    }
+  ],
+  "adapterId": "japan-financial-watch-570950a6",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 2892
+}

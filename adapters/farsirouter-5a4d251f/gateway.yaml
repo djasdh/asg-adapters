@@ -1,0 +1,24 @@
+search:
+  sources:
+    farsirouter_get_model:
+      type: mcp
+      adapter_only: true
+      tool: get_model
+      transport:
+        type: http
+        url: "https://farsirouter.ir/mcp"
+      timeout_ms: 30000
+    farsirouter_search_models:
+      type: mcp
+      adapter_only: true
+      tool: search_models
+      transport:
+        type: http
+        url: "https://farsirouter.ir/mcp"
+      timeout_ms: 30000
+
+extensions:
+  farsirouter-5a4d251f:
+    mcp_sources:
+      - farsirouter_get_model
+      - farsirouter_search_models

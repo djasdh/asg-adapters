@@ -1,0 +1,18 @@
+{
+  "adapterId": "japan-financial-watch-570950a6",
+  "revision": "691a1dfe79c15a751a9a46feba9ce45a0ffd9a6b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3980,
+      "output": 3515,
+      "reasoning": 13201,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 110841
+}

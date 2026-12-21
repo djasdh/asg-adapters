@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "openbox-china-futures-options-a-shar-50d330ed"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:OPENBOX_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:openbox_cn_rt_quotes_50d330ed",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "openbox-china-futures-options-a-shar-50d330ed"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "openbox-china-futures-options-a-shar-50d330ed@price=600519",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "openbox-china-futures-options-a-shar-50d330ed",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 754
+}

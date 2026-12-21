@@ -1,0 +1,81 @@
+{
+  "id": "apinoa-90839992",
+  "name": "apinoa 商品、社交帖子与搜索数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "product",
+      "description": "Amazon 商品搜索结果中的一条商品记录，按查询词与结果序号定位。",
+      "ref_syntax": "apinoa-90839992@product=amazon:<URL编码查询词>:<结果序号>",
+      "examples": [
+        "apinoa-90839992@product=amazon:trail%20running%20shoes:1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的商品记录，字段以上游为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "post",
+      "description": "TikTok 用户近期帖子列表中的一条帖子，按用户名与列表序号定位。",
+      "ref_syntax": "apinoa-90839992@post=tiktok:<用户名>:<帖子序号>",
+      "examples": [
+        "apinoa-90839992@post=tiktok:duolingo:1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的社交帖子记录，字段以上游为准。",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "帖子公开地址。"
+          },
+          "metrics": {
+            "type": "object",
+            "description": "帖子指标，例如 views。",
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "search-result",
+      "description": "Google 网页搜索结果中的一条记录，按查询词与结果序号定位。",
+      "ref_syntax": "apinoa-90839992@search-result=google:<URL编码查询词>:<结果序号>",
+      "examples": [
+        "apinoa-90839992@search-result=google:trail%20running%20shoes:1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的搜索结果记录，字段以上游为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "answer",
+      "description": "ChatGPT 针对指定提示词生成的 AI 回答，按提示词定位。",
+      "ref_syntax": "apinoa-90839992@answer=chatgpt:<URL编码提示词>",
+      "examples": [
+        "apinoa-90839992@answer=chatgpt:best%20running%20shoes%20for%20marathon"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的 AI 回答数据，字段以上游为准。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:apinoa-90839992",
+      "name": "apinoa",
+      "description": "通过 apinoa 查询 Google 网页搜索结果，返回可再次解析的 search-result 引用。"
+    }
+  ]
+}

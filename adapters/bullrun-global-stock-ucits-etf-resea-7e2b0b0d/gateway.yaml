@@ -1,0 +1,23 @@
+search:
+  sources:
+    bullrun_search_stocks_7e2b0b0d:
+      type: mcp
+      adapter_only: true
+      tool: search_stocks
+      transport:
+        type: http
+        url: "https://mcp.bull-run.org/research/mcp"
+      timeout_ms: 30000
+    bullrun_search_etfs_7e2b0b0d:
+      type: mcp
+      adapter_only: true
+      tool: search_etfs
+      transport:
+        type: http
+        url: "https://mcp.bull-run.org/research/mcp"
+      timeout_ms: 30000
+extensions:
+  bullrun-global-stock-ucits-etf-resea-7e2b0b0d:
+    mcp_sources:
+      - bullrun_search_stocks_7e2b0b0d
+      - bullrun_search_etfs_7e2b0b0d

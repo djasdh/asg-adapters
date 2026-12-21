@@ -1,0 +1,18 @@
+{
+  "adapterId": "openbox-china-futures-options-a-shar-50d330ed",
+  "revision": "d320e90e682a9e104f8da0803289bc18b6d31256",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3428,
+      "output": 1900,
+      "reasoning": 9051,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 139252
+}

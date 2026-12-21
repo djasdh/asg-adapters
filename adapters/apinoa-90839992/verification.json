@@ -1,0 +1,80 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "apinoa-90839992"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APINOA_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:apinoa_execute"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:apinoa_execute",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "apinoa-90839992"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apinoa-90839992@product=amazon:trail%20running%20shoes:1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apinoa-90839992@post=tiktok:duolingo:1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apinoa-90839992@search-result=google:trail%20running%20shoes:1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apinoa-90839992@answer=chatgpt:best%20running%20shoes%20for%20marathon",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:apinoa-90839992",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "apinoa-90839992",
+  "reason": "检查失败",
+  "elapsedMs": 729
+}

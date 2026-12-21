@@ -1,0 +1,13 @@
+search:
+  sources:
+    goenhance_list_models:
+      type: mcp
+      adapter_only: true
+      tool: list_models
+      transport:
+        type: http
+        url: "https://mcp.goenhance.ai/mcp"
+      timeout_ms: 30000
+extensions:
+  goenhance-c54786f9:
+    mcp_sources: [goenhance_list_models]

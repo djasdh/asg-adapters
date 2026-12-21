@@ -947,6 +947,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "openbox-china-futures-options-a-shar-50d330ed",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "openboxskill/openbox-mcp",
+    "url": "https://api.openboxskill.cn/mcp",
+    "objects": [
+      "price"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1208,6 +1221,19 @@
       "flight",
       "chat"
     ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "rabt-c79e2c50",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "whatsapp"
+    ],
+    "domain": "social",
+    "repo": "rabt-systems/rabt-mcp",
+    "url": "https://api.rabt.systems/mcp",
+    "objects": [],
     "status": "untested"
   },
   {
@@ -1634,6 +1660,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "goenhance-c54786f9",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "GoEnhanceAI/goenhance-mcp",
+    "url": "https://mcp.goenhance.ai/mcp",
+    "objects": [
+      "model",
+      "collection"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1997,6 +2035,18 @@
     "objects": [
       "paper",
       "citation"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "bullrun-global-stock-ucits-etf-resea-7e2b0b0d",
+    "platforms": [],
+    "domain": "research",
+    "repo": "ferinator/bullrun-mcp",
+    "url": "https://mcp.bull-run.org/mcp",
+    "objects": [
+      "etf",
+      "stock"
     ],
     "status": "failed"
   },
@@ -2448,6 +2498,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "japan-financial-watch-570950a6",
+    "platforms": [
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "andoseiryu-atlassupport/japan-financial-watch",
+    "url": "https://x402-boj-macro-snapshot.vercel.app/mcp",
+    "objects": [
+      "company",
+      "earnings",
+      "price"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -2858,6 +2923,26 @@
       "company",
       "email",
       "profile"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "apinoa-90839992",
+    "platforms": [
+      "amazon",
+      "google",
+      "openai",
+      "tiktok",
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "apinoahq/apinoa-mcp",
+    "url": "https://api.apinoa.com/mcp",
+    "objects": [
+      "product",
+      "post",
+      "search-result",
+      "answer"
     ],
     "status": "failed"
   },
@@ -3279,6 +3364,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "vr-org-vr-ar-xr-reader-7bdae2d1",
+    "platforms": [],
+    "domain": "news",
+    "repo": "evanatpizzarobot/vr-org-mcp",
+    "url": "https://vr.org/mcp",
+    "objects": [
+      "news",
+      "event"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -3650,6 +3747,17 @@
       "model"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "farsirouter-5a4d251f",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "farsirouter-ai/farsirouter-mcp",
+    "url": "https://farsirouter.ir/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "us-address-27b9bdbc",

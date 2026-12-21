@@ -1,0 +1,10 @@
+{
+  "id": "rabt-c79e2c50",
+  "name": "Rabt 客服收件箱",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": []
+}

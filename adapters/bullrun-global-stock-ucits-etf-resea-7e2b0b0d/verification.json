@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "bullrun-global-stock-ucits-etf-resea-7e2b0b0d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "bullrun-global-stock-ucits-etf-resea-7e2b0b0d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "bullrun-global-stock-ucits-etf-resea-7e2b0b0d@etf=IE00B5BMR087",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "bullrun-global-stock-ucits-etf-resea-7e2b0b0d@stock=AAPL",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:bullrun-global-stock-ucits-etf-resea-7e2b0b0d",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "bullrun-global-stock-ucits-etf-resea-7e2b0b0d",
+  "reason": "检查失败",
+  "elapsedMs": 756
+}
