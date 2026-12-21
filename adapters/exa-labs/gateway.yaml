@@ -1,0 +1,22 @@
+search:
+  sources:
+    exa_labs_search:
+      type: mcp
+      adapter_only: true
+      tool: web_search_exa
+      transport:
+        type: http
+        url: https://mcp.exa.ai/mcp
+      timeout_ms: 30000
+    exa_labs_fetch:
+      type: mcp
+      adapter_only: true
+      tool: web_fetch_exa
+      transport:
+        type: http
+        url: https://mcp.exa.ai/mcp
+      timeout_ms: 60000
+
+extensions:
+  exa-labs:
+    mcp_sources: [exa_labs_search, exa_labs_fetch]

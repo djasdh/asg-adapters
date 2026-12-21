@@ -1,0 +1,56 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "arxiv-blazickjp"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:arxiv_blazickjp_search_papers",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "arxiv-blazickjp"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "arxiv-blazickjp@paper=1706.03762",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:arxiv-blazickjp"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:arxiv-blazickjp",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "arxiv-blazickjp",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 620
+}

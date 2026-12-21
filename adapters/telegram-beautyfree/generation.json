@@ -1,0 +1,18 @@
+{
+  "adapterId": "telegram-beautyfree",
+  "revision": "f61b257a89b21a1f42a98bbefcbf7a24a83a53d8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4080,
+      "output": 2701,
+      "reasoning": 11563,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 94782
+}

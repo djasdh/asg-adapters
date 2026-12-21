@@ -1,0 +1,68 @@
+{
+  "id": "amazon-ludodelot",
+  "name": "Amazon Products（ludodelot 样例目录）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "product",
+      "description": "Amazon 商品记录。上游当前使用内置样例目录，并非实时 Amazon 商品接口。",
+      "ref_syntax": "amazon-ludodelot@product=<product_id>",
+      "examples": [
+        "amazon-ludodelot@product=kindle-paperwhite"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "上游商品 ID。"
+          },
+          "name": {
+            "type": "string",
+            "description": "商品名称。"
+          },
+          "price": {
+            "type": "number",
+            "description": "商品价格。"
+          },
+          "currency": {
+            "type": "string",
+            "description": "价格币种，例如 USD。"
+          },
+          "rating": {
+            "type": "number",
+            "description": "商品评分。"
+          },
+          "reviewCount": {
+            "type": "integer",
+            "description": "评价数量。"
+          },
+          "description": {
+            "type": "string",
+            "description": "商品说明。"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "price",
+          "currency",
+          "rating",
+          "reviewCount",
+          "description"
+        ]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:amazon-ludodelot",
+      "name": "amazon-ludodelot",
+      "description": "按关键词搜索上游内置的 Amazon 商品样例目录，返回可解析的 product 引用。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+search:
+  sources:
+    wechat_articles_jj_read_article:
+      type: mcp
+      adapter_only: true
+      tool: read_article
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "weixin-articles-mcp==0.1.0", "weixin-articles-mcp"]
+      timeout_ms: 120000
+extensions:
+  wechat-articles-jj:
+    mcp_sources:
+      - wechat_articles_jj_read_article

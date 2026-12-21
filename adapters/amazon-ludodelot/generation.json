@@ -1,0 +1,18 @@
+{
+  "adapterId": "amazon-ludodelot",
+  "revision": "5615c41e13390d2c510585698cc2aed33c70eb43",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2967,
+      "output": 2849,
+      "reasoning": 8963,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 75144
+}

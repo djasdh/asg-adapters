@@ -28,5 +28,107 @@
       "weather_archive"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "wechat-articles-jj",
+    "platforms": [
+      "wechat-official-account"
+    ],
+    "domain": "chinese",
+    "repo": "jj-cheng25/weixin-articles-mcp",
+    "objects": [
+      "article"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "telegram-beautyfree",
+    "platforms": [
+      "telegram"
+    ],
+    "domain": "social",
+    "repo": "beautyfree/mcp-telegram",
+    "objects": [
+      "dialog",
+      "message"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "exa-labs",
+    "platforms": [
+      "exa"
+    ],
+    "domain": "web",
+    "repo": "exa-labs/exa-mcp-server",
+    "url": "https://mcp.exa.ai/mcp",
+    "objects": [
+      "web-page"
+    ],
+    "status": "partial"
+  },
+  {
+    "adapterId": "github-official",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "github/github-mcp-server",
+    "objects": [
+      "repository",
+      "issue",
+      "commit"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "arxiv-blazickjp",
+    "platforms": [
+      "arxiv"
+    ],
+    "domain": "research",
+    "repo": "blazickjp/arxiv-mcp-server",
+    "objects": [
+      "paper"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "stock-scanner-wbsu",
+    "platforms": [
+      "stock-scanner"
+    ],
+    "domain": "finance",
+    "repo": "wbsu2003/stock-scanner-mcp",
+    "objects": [
+      "price"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "amazon-ludodelot",
+    "platforms": [
+      "amazon"
+    ],
+    "domain": "commerce",
+    "repo": "ludodelot/amazon-product-research-mcp",
+    "objects": [
+      "product"
+    ],
+    "status": "passed"
+  },
+  {
+    "adapterId": "google-workspace-taylor",
+    "platforms": [
+      "google-workspace"
+    ],
+    "domain": "productivity",
+    "repo": "taylorwilsdon/google_workspace_mcp",
+    "objects": [
+      "document",
+      "email",
+      "calendar"
+    ],
+    "status": "untested"
   }
 ]

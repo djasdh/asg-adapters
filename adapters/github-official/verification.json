@@ -1,0 +1,92 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "github-official"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:GITHUB_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:github_official_search_repositories",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:github_official_search_issues",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:github_official_issue_read",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:github_official_get_commit",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "github-official"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "github-official@repository=github/github-mcp-server",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "github-official@issue=github/github-mcp-server#1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "github-official@commit=github/github-mcp-server@ec4b2f8ab0275805b39c71c85f23b0e27254ffc4",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:github-official"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:github-official",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "github-official",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 955
+}

@@ -1,0 +1,81 @@
+{
+  "id": "google-workspace-taylor",
+  "name": "Google Workspace（Taylor Wilsdon）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "document",
+      "description": "Google 文档（Docs）正文，按文档 ID 读取；需要 OAuth 凭据并具备该文档读取权限。",
+      "ref_syntax": "google-workspace-taylor@document=<documentId>",
+      "examples": [
+        "google-workspace-taylor@document=1AbCdEfGhIjKlMnOpQrStUvWxYz0123456789AbCd"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Google 文档 ID"
+          },
+          "content": {
+            "type": "string",
+            "description": "上游 get_doc_content 返回的文档文本"
+          }
+        },
+        "required": ["id", "content"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "email",
+      "description": "Gmail 邮件，按邮件消息 ID 读取；需要 OAuth 凭据并具备该邮箱读取权限。",
+      "ref_syntax": "google-workspace-taylor@email=<messageId>",
+      "examples": [
+        "google-workspace-taylor@email=18f2a3b4c5d6e7f8"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Gmail 消息 ID"
+          },
+          "content": {
+            "type": "string",
+            "description": "上游 get_gmail_message_content 返回的邮件文本"
+          }
+        },
+        "required": ["id", "content"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "calendar",
+      "description": "Google 日历，按日历 ID 读取该日历的事件列表文本；primary 表示当前授权用户的主日历。需要 OAuth 凭据并具备日历读取权限。",
+      "ref_syntax": "google-workspace-taylor@calendar=<calendarId>",
+      "examples": [
+        "google-workspace-taylor@calendar=primary",
+        "google-workspace-taylor@calendar=team@example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Google 日历 ID，例如 primary 或日历邮箱"
+          },
+          "content": {
+            "type": "string",
+            "description": "上游 get_calendar_events 返回的日历事件文本"
+          }
+        },
+        "required": ["id", "content"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

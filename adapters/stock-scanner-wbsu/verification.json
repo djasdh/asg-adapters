@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "stock-scanner-wbsu"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "stock-scanner-wbsu"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "stock-scanner-wbsu@price=A:600795",
+      "code": "MCP_UPSTREAM"
+    }
+  ],
+  "adapterId": "stock-scanner-wbsu",
+  "reason": "检查失败",
+  "elapsedMs": 574
+}

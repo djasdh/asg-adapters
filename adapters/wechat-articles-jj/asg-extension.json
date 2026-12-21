@@ -1,0 +1,32 @@
+{
+  "id": "wechat-articles-jj",
+  "name": "微信公众号文章",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "article",
+      "description": "一篇通过公开链接访问的微信公众号文章，返回规范化后的文章 URL 与上游文本内容（元数据和正文）；图片、视频关键帧等二进制内容不包含在对象中。",
+      "ref_syntax": "wechat-articles-jj@article=<文章URL>",
+      "examples": [
+        "wechat-articles-jj@article=https://mp.weixin.qq.com/s/cexkyzQBRDG3uIF6g5cEbQ"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "content": {
+            "type": "string"
+          }
+        },
+        "required": ["url", "content"]
+      }
+    }
+  ]
+}

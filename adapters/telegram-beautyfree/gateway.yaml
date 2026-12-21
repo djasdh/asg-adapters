@@ -1,0 +1,30 @@
+search:
+  sources:
+    telegram_list_dialogs:
+      type: mcp
+      adapter_only: true
+      tool: list_dialogs
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-telegram@3.0.0"]
+        env:
+          TELEGRAM_API_ID: "env:TELEGRAM_API_ID"
+          TELEGRAM_API_HASH: "env:TELEGRAM_API_HASH"
+      timeout_ms: 30000
+    telegram_list_messages:
+      type: mcp
+      adapter_only: true
+      tool: list_messages
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-telegram@3.0.0"]
+        env:
+          TELEGRAM_API_ID: "env:TELEGRAM_API_ID"
+          TELEGRAM_API_HASH: "env:TELEGRAM_API_HASH"
+      timeout_ms: 30000
+
+extensions:
+  telegram-beautyfree:
+    mcp_sources: [telegram_list_dialogs, telegram_list_messages]

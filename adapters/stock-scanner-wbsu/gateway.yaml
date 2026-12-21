@@ -1,0 +1,14 @@
+search:
+  sources:
+    stock_scanner_wbsu_price:
+      type: mcp
+      adapter_only: true
+      tool: get_stock_price
+      transport:
+        type: http
+        url: "http://127.0.0.1:8000/mcp"
+      timeout_ms: 30000
+extensions:
+  stock-scanner-wbsu:
+    mcp_sources:
+      - stock_scanner_wbsu_price

@@ -1,0 +1,34 @@
+{
+  "id": "exa-labs",
+  "name": "Exa 网页搜索与抓取",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:exa-labs",
+      "name": "exa-labs",
+      "description": "通过 Exa 搜索网页并返回可引用的网页对象"
+    }
+  ],
+  "objects": [
+    {
+      "type": "web-page",
+      "description": "Exa 抓取的网页内容，可通过 Exa web_fetch_exa 读取",
+      "ref_syntax": "exa-labs@web-page=<URL 编码的 http(s) 地址>",
+      "examples": [
+        "exa-labs@web-page=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {"type": "string"},
+          "title": {"type": "string"},
+          "content": {"type": "string"}
+        }
+      }
+    }
+  ]
+}

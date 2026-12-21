@@ -1,0 +1,31 @@
+{
+  "id": "telegram-beautyfree",
+  "name": "Telegram（beautyfree）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "dialog",
+      "description": "Telegram 账号中的一个会话、群组、频道或 Saved Messages；地址中的 peer 使用上游支持的数值 ID、@用户名或字面量 me。",
+      "ref_syntax": "telegram-beautyfree@dialog=<peer>",
+      "examples": ["telegram-beautyfree@dialog=me"],
+      "schema": {
+        "type": "object",
+        "description": "上游 list_dialogs 返回的单个会话记录。"
+      }
+    },
+    {
+      "type": "message",
+      "description": "指定会话中的一条消息；由 peer 与消息 ID 定位，当前实现从该会话最近 100 条消息中读取。",
+      "ref_syntax": "telegram-beautyfree@message=<peer>:<messageId>",
+      "examples": ["telegram-beautyfree@message=me:1"],
+      "schema": {
+        "type": "object",
+        "description": "上游 list_messages 返回的单个消息记录。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "amazon-ludodelot"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:amazon_ludodelot_get_product"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:amazon_ludodelot_search_products"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "amazon-ludodelot"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "amazon-ludodelot@product=kindle-paperwhite"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:amazon-ludodelot"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:amazon-ludodelot"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "amazon-ludodelot@product=kindle-paperwhite"
+    }
+  ],
+  "adapterId": "amazon-ludodelot",
+  "elapsedMs": 14793
+}
