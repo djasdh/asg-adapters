@@ -1,0 +1,36 @@
+{
+  "id": "eli5-park-adventures-5dd42fd5",
+  "name": "ELI5 Park 科普条目",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "park",
+      "description": "ELI5 Park 中的科普主题/条目对象",
+      "ref_syntax": "eli5-park-adventures-5dd42fd5@park=<id>",
+      "examples": [
+        "eli5-park-adventures-5dd42fd5@park=science"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" },
+          "content": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:eli5-park",
+      "name": "ELI5 Park",
+      "description": "按关键词搜索 ELI5 Park 科普条目，返回可 fetch 的 park 候选"
+    }
+  ]
+}

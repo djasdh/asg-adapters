@@ -1,0 +1,53 @@
+{
+  "id": "everyinfra-5410ef6a",
+  "name": "EveryInfra 公共数据与视频字幕",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "EveryInfra 能力目录中的一个平台接口（platform/action），包含平台标识、动作标识和目录元数据；不是接口执行结果。",
+      "ref_syntax": "everyinfra-5410ef6a@api=<platform>/<action>",
+      "examples": [
+        "everyinfra-5410ef6a@api=xiaohongshu/search",
+        "everyinfra-5410ef6a@api=youtube/transcript"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "platform": { "type": "string", "description": "EveryInfra 平台 ID，例如 youtube、xiaohongshu。" },
+          "action": { "type": "string", "description": "平台动作 ID，例如 search、transcript。" },
+          "description": { "type": "string", "description": "能力目录中的说明。" }
+        },
+        "required": ["platform", "action"]
+      }
+    },
+    {
+      "type": "transcript",
+      "description": "指定公开视频或帖子 URL 的平台原生字幕/转写结果。读取时由适配器按平台映射到对应动作。",
+      "ref_syntax": "everyinfra-5410ef6a@transcript=<platform>:<URL 编码后的完整 http(s) URL>",
+      "examples": [
+        "everyinfra-5410ef6a@transcript=youtube:https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dk8MffCphXJY"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "platform": { "type": "string", "description": "视频平台 ID。" },
+          "url": { "type": "string", "description": "解码后的公开视频或帖子 URL。" },
+          "result": { "description": "EveryInfra 返回的字幕/转写载荷，保留上游结构。" }
+        },
+        "required": ["platform", "url", "result"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:everyinfra-5410ef6a",
+      "name": "everyinfra-5410ef6a",
+      "description": "按平台、动作或用途检索 EveryInfra 能力目录，返回可冷启动读取的 api 候选。"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# 已生成 492 个适配器
+# 已生成 500 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -141,6 +141,7 @@
 - [ecomdrive-afede7a8](../adapters/ecomdrive-afede7a8/) · commerce · untested · store、order、inventory
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [ekwo-os-open-source-accounting-ledge-40178b97](../adapters/ekwo-os-open-source-accounting-ledge-40178b97/) · developer · untested · book、user
+- [eli5-park-adventures-5dd42fd5](../adapters/eli5-park-adventures-5dd42fd5/) · research · failed · park
 - [elsinore-us-tiktok-shop-competitor-p-64c5d8db](../adapters/elsinore-us-tiktok-shop-competitor-p-64c5d8db/) · commerce · failed · alert、price、product
 - [em-mi-dos-itcmd-e-custas-brasil-7f4c2608](../adapters/em-mi-dos-itcmd-e-custas-brasil-7f4c2608/) · public · untested · answer、law、article
 - [emetzor-eu-compliance-domain-checks-5cb135ed](../adapters/emetzor-eu-compliance-domain-checks-5cb135ed/) · web · untested · email、feed、screenshot
@@ -150,6 +151,7 @@
 - [eurocompute-index-a23295cd](../adapters/eurocompute-index-a23295cd/) · finance · untested · api、carbon、model、stock
 - [event-escapes-799a9e83](../adapters/event-escapes-799a9e83/) · entertainment · untested · event
 - [every-law-firm-agent-72ac49f4](../adapters/every-law-firm-agent-72ac49f4/) · public · untested · task
+- [everyinfra-5410ef6a](../adapters/everyinfra-5410ef6a/) · multimedia · untested · api、transcript
 - [exa-labs](../adapters/exa-labs/) · web · partial · web-page
 - [exactjson-security-live-deterministi-a62eeeb7](../adapters/exactjson-security-live-deterministi-a62eeeb7/) · developer · failed · api
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · untested · account、items
@@ -218,6 +220,7 @@
 - [io-github-cyanheads-noaa-climate-b463ac30](../adapters/io-github-cyanheads-noaa-climate-b463ac30/) · environment · untested · collection、dataset、station、observation、storm、disaster
 - [io-github-invoicepdfs-6a889cc3](../adapters/io-github-invoicepdfs-6a889cc3/) · developer · untested · document
 - [io-github-khizarshabir1-portfolio-si-2f186f7d](../adapters/io-github-khizarshabir1-portfolio-si-2f186f7d/) · finance · failed · price、stock、portfolio
+- [io-github-sebastianbo-financial-data-7494431b](../adapters/io-github-sebastianbo-financial-data-7494431b/) · finance · untested · stock、earnings、filing
 - [io-github-uxjulie-climate-sustainabi-3d42131d](../adapters/io-github-uxjulie-climate-sustainabi-3d42131d/) · environment · untested · climate、carbon
 - [io-github-yl124915300-dot-civic-poli-99fd0746](../adapters/io-github-yl124915300-dot-civic-poli-99fd0746/) · public · untested · alert、form
 - [ireland-e264db23](../adapters/ireland-e264db23/) · geo · partial · law、map、weather
@@ -231,6 +234,7 @@
 - [jzoooooon-trendradar-d2744833](../adapters/jzoooooon-trendradar-d2744833/) · chinese · untested · news、headlines
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [kanto-labs-1dee0cab](../adapters/kanto-labs-1dee0cab/) · chinese · untested · video
+- [kildeverk-aad5b632](../adapters/kildeverk-aad5b632/) · geo · partial · law、weather、transit
 - [kilowatt-e-banane-7cf798a1](../adapters/kilowatt-e-banane-7cf798a1/) · commerce · failed · price、bill、alert
 - [kind-reply-32df81dc](../adapters/kind-reply-32df81dc/) · web · untested · plan
 - [kineticad-cnc-parts-ef4a990d](../adapters/kineticad-cnc-parts-ef4a990d/) · commerce · failed · file
@@ -273,6 +277,7 @@
 - [mending-sounds-ai-film-commercial-au-ba076787](../adapters/mending-sounds-ai-film-commercial-au-ba076787/) · multimedia · untested · movie、recipe、price
 - [merchgraph-421508d7](../adapters/merchgraph-421508d7/) · entertainment · untested · listing、price
 - [messagio-ef7004fa](../adapters/messagio-ef7004fa/) · productivity · untested · email
+- [meter-rides-3749e5da](../adapters/meter-rides-3749e5da/) · commerce · untested · fleet、booking、bookings
 - [microlink-by-usefulapi-2d14902a](../adapters/microlink-by-usefulapi-2d14902a/) · web · untested · web-page、screenshot、pdf
 - [modelrunner-36aab17a](../adapters/modelrunner-36aab17a/) · multimedia · untested · model
 - [moltter-42aa71b6](../adapters/moltter-42aa71b6/) · social · untested · post、comment、collection
@@ -325,6 +330,7 @@
 - [plain-freight-a16d639c](../adapters/plain-freight-a16d639c/) · chinese · partial · price、shipment
 - [plainprobe-data-via-apify-7a0c31e8](../adapters/plainprobe-data-via-apify-7a0c31e8/) · data · untested · company、pdf、transcript
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · untested · article、dataset、document
+- [planetscale-925fcd4a](../adapters/planetscale-925fcd4a/) · developer · untested · branch、database、schema
 - [pleosa-6899c471](../adapters/pleosa-6899c471/) · multimedia · untested · capability、account、collection
 - [pocketsflow-b3d3c292](../adapters/pocketsflow-b3d3c292/) · commerce · untested · order、product、collection
 - [podcast-search-by-listen-notes-aef1c5b4](../adapters/podcast-search-by-listen-notes-aef1c5b4/) · multimedia · untested · podcast、episode、transcript
@@ -395,6 +401,7 @@
 - [soundcloud-and-by-cotlet-d49e10fa](../adapters/soundcloud-and-by-cotlet-d49e10fa/) · multimedia · untested · api
 - [source-foshan-furniture-4f1113e9](../adapters/source-foshan-furniture-4f1113e9/) · chinese · untested · hs_lookup、cbm_estimate、visa_entry_check
 - [sparkflights-6656d058](../adapters/sparkflights-6656d058/) · geo · failed · route
+- [spdown-45083eeb](../adapters/spdown-45083eeb/) · chinese · failed · video、subtitle
 - [stock-research-3cb0439d](../adapters/stock-research-3cb0439d/) · finance · untested · stock、price、filing
 - [stock-scanner-wbsu](../adapters/stock-scanner-wbsu/) · finance · failed · price
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
@@ -458,6 +465,7 @@
 - [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide
 - [walmart-by-kompy-9bc39360](../adapters/walmart-by-kompy-9bc39360/) · commerce · untested · product、price、review
 - [wanjige-ai-15b75a83](../adapters/wanjige-ai-15b75a83/) · chinese · untested · weather、tax
+- [warpcloud-17b922f0](../adapters/warpcloud-17b922f0/) · social · failed · account、guide
 - [wavehouse-cloud-f9aed31c](../adapters/wavehouse-cloud-f9aed31c/) · developer · untested · project、api
 - [wealthnow-8880df1b](../adapters/wealthnow-8880df1b/) · finance · untested · stock、crypto
 - [weather-geo-intel-6e00d599](../adapters/weather-geo-intel-6e00d599/) · geo · partial · weather、alert、earthquake

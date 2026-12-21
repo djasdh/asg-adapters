@@ -1,0 +1,17 @@
+search:
+  sources:
+    warpcloud_account:
+      type: mcp
+      adapter_only: true
+      tool: account
+      transport: {type: http, url: "https://mcp.warpcloud.co/mcp"}
+      timeout_ms: 30000
+    warpcloud_guide:
+      type: mcp
+      adapter_only: true
+      tool: guide
+      transport: {type: http, url: "https://mcp.warpcloud.co/mcp"}
+      timeout_ms: 30000
+extensions:
+  warpcloud-17b922f0:
+    mcp_sources: [warpcloud_account, warpcloud_guide]

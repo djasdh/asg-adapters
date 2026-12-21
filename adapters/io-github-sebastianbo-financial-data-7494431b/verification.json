@@ -1,0 +1,114 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-sebastianbo-financial-data-7494431b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LICIAN_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:lician_get_earnings"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:lician_get_filings"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:lician_get_stock"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:lician_search_stocks"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lician_search_stocks",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lician_get_stock",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lician_get_earnings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lician_get_filings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-sebastianbo-financial-data-7494431b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-sebastianbo-financial-data-7494431b@stock=AAPL",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-sebastianbo-financial-data-7494431b@earnings=AAPL",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-sebastianbo-financial-data-7494431b@filing=AAPL",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:io-github-sebastianbo-financial-data-7494431b"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:io-github-sebastianbo-financial-data-7494431b",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "io-github-sebastianbo-financial-data-7494431b",
+  "version": "0.1.0",
+  "packageSha256": "40b8a480d249940bee24c354940a9fde681688edf744bdf7828fbf9bb8adf6ec",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 924
+}

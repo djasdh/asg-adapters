@@ -1,0 +1,17 @@
+search:
+  sources:
+    eli5_park_search:
+      type: mcp
+      adapter_only: true
+      tool: search_parks
+      transport: {type: http, url: "https://www.eli5park.com/mcp/"}
+      timeout_ms: 30000
+    eli5_park_get:
+      type: mcp
+      adapter_only: true
+      tool: get_park
+      transport: {type: http, url: "https://www.eli5park.com/mcp/"}
+      timeout_ms: 30000
+extensions:
+  eli5-park-adventures-5dd42fd5:
+    mcp_sources: [eli5_park_search, eli5_park_get]

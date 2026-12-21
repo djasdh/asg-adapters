@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "warpcloud-17b922f0"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "warpcloud-17b922f0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "warpcloud-17b922f0@account=self",
+      "code": "OBJECT_UNAVAILABLE"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "warpcloud-17b922f0@guide=status",
+      "code": "OBJECT_UNAVAILABLE"
+    }
+  ],
+  "adapterId": "warpcloud-17b922f0",
+  "version": "0.1.0",
+  "packageSha256": "0361dfebbb127f719501963980a9ba5a81917772736f7145621e53615c7b3356",
+  "reason": "检查失败",
+  "elapsedMs": 1091
+}

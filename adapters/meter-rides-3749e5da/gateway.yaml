@@ -1,0 +1,49 @@
+search:
+  sources:
+    meter_rides_get_fleet:
+      type: mcp
+      adapter_only: true
+      tool: get_fleet
+      transport:
+        type: http
+        url: "https://www.meterapp.co/api/mcp/rider"
+        headers:
+          Authorization: "env:METER_AUTHORIZATION"
+      timeout_ms: 30000
+    meter_rides_list_fleets:
+      type: mcp
+      adapter_only: true
+      tool: list_fleets
+      transport:
+        type: http
+        url: "https://www.meterapp.co/api/mcp/rider"
+        headers:
+          Authorization: "env:METER_AUTHORIZATION"
+      timeout_ms: 30000
+    meter_rides_get_booking:
+      type: mcp
+      adapter_only: true
+      tool: get_booking
+      transport:
+        type: http
+        url: "https://www.meterapp.co/api/mcp/rider"
+        headers:
+          Authorization: "env:METER_AUTHORIZATION"
+      timeout_ms: 30000
+    meter_rides_list_bookings:
+      type: mcp
+      adapter_only: true
+      tool: list_bookings
+      transport:
+        type: http
+        url: "https://www.meterapp.co/api/mcp/rider"
+        headers:
+          Authorization: "env:METER_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  meter-rides-3749e5da:
+    mcp_sources:
+      - meter_rides_get_fleet
+      - meter_rides_list_fleets
+      - meter_rides_get_booking
+      - meter_rides_list_bookings

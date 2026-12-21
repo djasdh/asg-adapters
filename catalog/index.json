@@ -8504,6 +8504,55 @@
     ]
   },
   {
+    "adapterId": "eli5-park-adventures-5dd42fd5",
+    "platforms": [
+      "science",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "pdhimal1/eli5",
+    "url": "https://www.eli5park.com/mcp/",
+    "objects": [
+      "park"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "ELI5 Park 科普条目",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "75b84994055bea8a68c5487ade4c32ebb4d8173bc0d1d29febc833a583af063f",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "eli5-park-adventures-5dd42fd5",
+        "capability": {
+          "type": "park",
+          "searchable": false,
+          "description": "ELI5 Park 中的科普主题/条目对象",
+          "refSyntax": "eli5-park-adventures-5dd42fd5@park=<id>",
+          "examples": [
+            "eli5-park-adventures-5dd42fd5@park=science"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:eli5-park",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "why is the sky blue"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "elsinore-us-tiktok-shop-competitor-p-64c5d8db",
     "platforms": [
       "tiktok"
@@ -9075,6 +9124,77 @@
             "intake call",
             "billing",
             "conflict check"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "everyinfra-5410ef6a",
+    "platforms": [
+      "amazon",
+      "claude",
+      "douyin",
+      "instagram",
+      "tiktok"
+    ],
+    "domain": "multimedia",
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://api.everyinfra.com/mcp",
+    "objects": [
+      "api",
+      "transcript"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "EveryInfra 公共数据与视频字幕",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "4f5497292f2086bc0818355b3d1868d352f9dbfe12a130c82c0ce5b6fa06a495",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "EVERYINFRA_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "everyinfra-5410ef6a",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "EveryInfra 能力目录中的一个平台接口（platform/action），包含平台标识、动作标识和目录元数据；不是接口执行结果。",
+          "refSyntax": "everyinfra-5410ef6a@api=<platform>/<action>",
+          "examples": [
+            "everyinfra-5410ef6a@api=xiaohongshu/search",
+            "everyinfra-5410ef6a@api=youtube/transcript"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "everyinfra-5410ef6a",
+        "capability": {
+          "type": "transcript",
+          "searchable": false,
+          "description": "指定公开视频或帖子 URL 的平台原生字幕/转写结果。读取时由适配器按平台映射到对应动作。",
+          "refSyntax": "everyinfra-5410ef6a@transcript=<platform>:<URL 编码后的完整 http(s) URL>",
+          "examples": [
+            "everyinfra-5410ef6a@transcript=youtube:https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dk8MffCphXJY"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:everyinfra-5410ef6a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "YouTube 视频字幕",
+            "小红书 笔记搜索",
+            "Amazon product search"
           ]
         }
       }
@@ -13237,6 +13357,92 @@
     ]
   },
   {
+    "adapterId": "io-github-sebastianbo-financial-data-7494431b",
+    "platforms": [
+      "github",
+      "sec-edgar"
+    ],
+    "domain": "finance",
+    "repo": "SebastianBO/lician-platform",
+    "url": "https://lician.com/api/mcp",
+    "objects": [
+      "stock",
+      "earnings",
+      "filing"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Lician 美股财务数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "40b8a480d249940bee24c354940a9fde681688edf744bdf7828fbf9bb8adf6ec",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "LICIAN_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "io-github-sebastianbo-financial-data-7494431b",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "美股标的数据，包括公司基础信息及上游返回的量化评级、卖空等扩展字段；地址使用股票代码",
+          "refSyntax": "io-github-sebastianbo-financial-data-7494431b@stock=<ticker>",
+          "examples": [
+            "io-github-sebastianbo-financial-data-7494431b@stock=AAPL",
+            "io-github-sebastianbo-financial-data-7494431b@stock=MSFT"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "io-github-sebastianbo-financial-data-7494431b",
+        "capability": {
+          "type": "earnings",
+          "searchable": false,
+          "description": "指定美股标的的 SEC 核验财报/每股收益数据；地址使用股票代码",
+          "refSyntax": "io-github-sebastianbo-financial-data-7494431b@earnings=<ticker>",
+          "examples": [
+            "io-github-sebastianbo-financial-data-7494431b@earnings=AAPL",
+            "io-github-sebastianbo-financial-data-7494431b@earnings=MSFT"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "io-github-sebastianbo-financial-data-7494431b",
+        "capability": {
+          "type": "filing",
+          "searchable": false,
+          "description": "指定美股标的的 SEC 备案集合页；可用 accession 过滤为单条备案地址",
+          "refSyntax": "io-github-sebastianbo-financial-data-7494431b@filing=<ticker>[/<accession>]",
+          "examples": [
+            "io-github-sebastianbo-financial-data-7494431b@filing=AAPL",
+            "io-github-sebastianbo-financial-data-7494431b@filing=MSFT"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:io-github-sebastianbo-financial-data-7494431b",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "AAPL",
+            "Apple",
+            "NVDA"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "io-github-uxjulie-climate-sustainabi-3d42131d",
     "platforms": [
       "github"
@@ -14073,6 +14279,83 @@
           "refSyntax": "kanto-labs-1dee0cab@video=<encodeURIComponent(公开 http/https 视频 URL)>",
           "examples": [
             "kanto-labs-1dee0cab@video=https%3A%2F%2Fmedia.w3.org%2F2010%2F05%2Fsintel%2Ftrailer.mp4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "kildeverk-aad5b632",
+    "platforms": [
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "Solvelangseth/Kildeverk",
+    "url": "https://kildeverk.fly.dev/mcp",
+    "objects": [
+      "law",
+      "weather",
+      "transit"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Kildeverk 挪威公共数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "6f6c6506e885a06ef7051f01236194bf7fea22efb424efb14e15d1780573141b",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "kildeverk-aad5b632",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "挪威法律法规文本对象，由 Kildeverk 的 law 工具集返回，并保留其来源与许可信息。",
+          "refSyntax": "kildeverk-aad5b632@law=<lovdata-id>",
+          "examples": [
+            "kildeverk-aad5b632@law=LOV-2005-05-20-28"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "kildeverk-aad5b632",
+        "capability": {
+          "type": "weather",
+          "searchable": false,
+          "description": "按经纬度读取指定地点的天气预报对象，由 Kildeverk 的 weather 工具集返回。",
+          "refSyntax": "kildeverk-aad5b632@weather=<lat>,<lon>",
+          "examples": [
+            "kildeverk-aad5b632@weather=59.91,10.75"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "kildeverk-aad5b632",
+        "capability": {
+          "type": "transit",
+          "searchable": false,
+          "description": "指定公共交通站点（StopPlace）的班次看板对象，各条班次作为行内记录保存在 data 中。",
+          "refSyntax": "kildeverk-aad5b632@transit=<stop-place-id>",
+          "examples": [
+            "kildeverk-aad5b632@transit=NSR:StopPlace:59872"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:kildeverk",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "straffeloven",
+            "Oslo S"
           ]
         }
       }
@@ -16555,6 +16838,84 @@
           "refSyntax": "messagio-ef7004fa@email=<base64url(composition JSON)>",
           "examples": [
             "messagio-ef7004fa@email=e30"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "meter-rides-3749e5da",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "MeterApp/meter-plugins",
+    "url": "https://www.meterapp.co/api/mcp/rider",
+    "objects": [
+      "fleet",
+      "booking",
+      "bookings"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Meter Rides 只读",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "6392069db5a7690760d191cd0b9e9141c33300b85763f4cc2b8741b1ec83c82a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "METER_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "meter-rides-3749e5da",
+        "capability": {
+          "type": "fleet",
+          "searchable": false,
+          "description": "Meter 车队详情，返回公开信息、服务区域、可预订车型及当前成员可见的设置。",
+          "refSyntax": "meter-rides-3749e5da@fleet=<uuid>",
+          "examples": [
+            "meter-rides-3749e5da@fleet=11111111-1111-4111-8111-111111111111"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "meter-rides-3749e5da",
+        "capability": {
+          "type": "booking",
+          "searchable": false,
+          "description": "一条预约（按行程时间安排的乘车或即时预约）的当前状态、时间、路线、乘客、司机、车型与预估金额。",
+          "refSyntax": "meter-rides-3749e5da@booking=<uuid>",
+          "examples": [
+            "meter-rides-3749e5da@booking=33333333-3333-4333-8333-333333333333"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "meter-rides-3749e5da",
+        "capability": {
+          "type": "bookings",
+          "searchable": false,
+          "description": "指定车队的一页预约引用集合，按上游游标继续翻页。",
+          "refSyntax": "meter-rides-3749e5da@bookings=fleet:<uuid>[&cursor=<opaque>]",
+          "examples": [
+            "meter-rides-3749e5da@bookings=fleet=11111111-1111-4111-8111-111111111111"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:meter-rides-3749e5da",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Austin",
+            "机场接送",
+            "USD"
           ]
         }
       }
@@ -19611,6 +19972,73 @@
             "MCP protocol revisions",
             "AGENTS.md",
             "RTX 3090 local LLM benchmarks"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "planetscale-925fcd4a",
+    "platforms": [
+      "planetscale",
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "planetscale/mcp-server",
+    "url": "https://mcp.pscale.dev/mcp/planetscale",
+    "objects": [
+      "branch",
+      "database",
+      "schema"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "PlanetScale 分支与查询可观测性",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a21185cac9e5553c98e6460353209580a8e290c122c33c3ffc4971276c077ccf",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "PLANETSCALE_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "planetscale-925fcd4a",
+        "capability": {
+          "type": "branch",
+          "searchable": false,
+          "description": "PlanetScale 数据库分支的运行状况摘要，读取该分支的基础设施指标快照。",
+          "refSyntax": "planetscale-925fcd4a@branch=<organization>/<database>/<branch>",
+          "examples": [
+            "planetscale-925fcd4a@branch=acme/shop/main"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "planetscale-925fcd4a",
+        "capability": {
+          "type": "database",
+          "searchable": false,
+          "description": "指定数据库分支上的查询性能概览，读取 PlanetScale Insights 聚合的查询模式及统计。",
+          "refSyntax": "planetscale-925fcd4a@database=<organization>/<database>/<branch>",
+          "examples": [
+            "planetscale-925fcd4a@database=acme/shop/main"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "planetscale-925fcd4a",
+        "capability": {
+          "type": "schema",
+          "searchable": false,
+          "description": "指定数据库分支的表结构目录，通过只读 SQL 读取 information_schema.tables 返回表和视图清单。",
+          "refSyntax": "planetscale-925fcd4a@schema=<organization>/<database>/<branch>",
+          "examples": [
+            "planetscale-925fcd4a@schema=acme/shop/main"
           ]
         }
       }
@@ -24349,6 +24777,55 @@
     ]
   },
   {
+    "adapterId": "spdown-45083eeb",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "lxmjdh001/SPDown",
+    "url": "https://spdown.com/api/mcp",
+    "objects": [
+      "video",
+      "subtitle"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "SPDown 视频信息与字幕",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "6b25713abacf3689308e65a927ec3986ac03259c1852eeab7c4c335553b35dd2",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "spdown-45083eeb",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "读取一条公开视频的作品信息读取任务。任务完成时 data 含平台、作者、配文与默认媒体格式；任务仍在处理中时返回任务快照，并通过 links.next 指向同一任务的后续读取。",
+          "refSyntax": "spdown-45083eeb@video=<URL 编码后的 HTTPS 公开作品链接>，或 spdown-45083eeb@video=job:<36 位十六进制任务 ID>",
+          "examples": [
+            "spdown-45083eeb@video=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "spdown-45083eeb",
+        "capability": {
+          "type": "subtitle",
+          "searchable": false,
+          "description": "读取一条公开视频的一页中文字幕。speech 表示普通话口播转写，ocr 表示画面下方中文字幕识别；一页最多 50 行，带 start、end 秒级时间与 text。存在后续页时通过 links.next 指向同一任务的下一页。任务仍在处理中时返回任务快照，并通过 links.next 指向同一任务的后续读取。",
+          "refSyntax": "spdown-45083eeb@subtitle=<speech|ocr>:<URL 编码后的 HTTPS 公开作品链接>，或 spdown-45083eeb@subtitle=job:<36 位十六进制任务 ID>:<speech|ocr>:<起始行偏移>",
+          "examples": [
+            "spdown-45083eeb@subtitle=speech:https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ",
+            "spdown-45083eeb@subtitle=ocr:https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "stock-research-3cb0439d",
     "platforms": [
       "sec-edgar",
@@ -28480,6 +28957,56 @@
           "refSyntax": "wanjige-ai-15b75a83@tax=<monthly_salary>",
           "examples": [
             "wanjige-ai-15b75a83@tax=20000"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "warpcloud-17b922f0",
+    "platforms": [],
+    "domain": "social",
+    "repo": "warpcloudco/warpcloud",
+    "url": "https://mcp.warpcloud.co/mcp",
+    "objects": [
+      "account",
+      "guide"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "WarpCloud",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0361dfebbb127f719501963980a9ba5a81917772736f7145621e53615c7b3356",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "warpcloud-17b922f0",
+        "capability": {
+          "type": "account",
+          "searchable": false,
+          "description": "当前已授权 WarpCloud 账户的读取结果，包括上游 account 工具实际返回的账号、套餐、用量、项目、应用、表单、密钥名称等概览信息。",
+          "refSyntax": "warpcloud-17b922f0@account=self",
+          "examples": [
+            "warpcloud-17b922f0@account=self"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "warpcloud-17b922f0",
+        "capability": {
+          "type": "guide",
+          "searchable": false,
+          "description": "WarpCloud 官方操作指南，通过上游 guide 工具按主题读取，例如构建应用、数据库、表单、分享链接、访问控制、状态与排障。",
+          "refSyntax": "warpcloud-17b922f0@guide=<topic>",
+          "examples": [
+            "warpcloud-17b922f0@guide=status",
+            "warpcloud-17b922f0@guide=build-app",
+            "warpcloud-17b922f0@guide=share"
           ]
         }
       }

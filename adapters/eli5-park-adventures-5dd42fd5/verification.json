@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "eli5-park-adventures-5dd42fd5"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "eli5-park-adventures-5dd42fd5"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "eli5-park-adventures-5dd42fd5@park=science",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:eli5-park"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:eli5-park",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "eli5-park-adventures-5dd42fd5",
+  "version": "0.1.0",
+  "packageSha256": "75b84994055bea8a68c5487ade4c32ebb4d8173bc0d1d29febc833a583af063f",
+  "reason": "检查失败",
+  "elapsedMs": 1325
+}

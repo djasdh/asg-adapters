@@ -1,0 +1,18 @@
+{
+  "adapterId": "spdown-45083eeb",
+  "revision": "5e04c01b41035d8d48f0bdb935dfee459494f539",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 8538,
+      "output": 6350,
+      "reasoning": 14126,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 87698
+}

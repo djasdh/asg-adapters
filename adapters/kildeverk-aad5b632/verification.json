@@ -1,0 +1,63 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "kildeverk-aad5b632"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "kildeverk-aad5b632"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "kildeverk-aad5b632@law=LOV-2005-05-20-28",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "kildeverk-aad5b632@weather=59.91,10.75"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "kildeverk-aad5b632@transit=NSR:StopPlace:59872",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:kildeverk"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:kildeverk",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "kildeverk-aad5b632",
+  "version": "0.1.0",
+  "packageSha256": "6f6c6506e885a06ef7051f01236194bf7fea22efb424efb14e15d1780573141b",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 4643
+}

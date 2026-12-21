@@ -1,0 +1,18 @@
+{
+  "adapterId": "meter-rides-3749e5da",
+  "revision": "6c0ef1e4c6307e3a53985088cd3045d007fe3e1f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 48363,
+      "output": 5077,
+      "reasoning": 10078,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 71969
+}

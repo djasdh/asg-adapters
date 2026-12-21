@@ -1,0 +1,67 @@
+{
+  "id": "planetscale-925fcd4a",
+  "name": "PlanetScale 分支与查询可观测性",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "branch",
+      "description": "PlanetScale 数据库分支的运行状况摘要，读取该分支的基础设施指标快照。",
+      "ref_syntax": "planetscale-925fcd4a@branch=<organization>/<database>/<branch>",
+      "examples": [
+        "planetscale-925fcd4a@branch=acme/shop/main"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_branch_metrics 返回的分支指标摘要对象。",
+        "properties": {
+          "organization": { "type": "string" },
+          "database": { "type": "string" },
+          "branch": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "database",
+      "description": "指定数据库分支上的查询性能概览，读取 PlanetScale Insights 聚合的查询模式及统计。",
+      "ref_syntax": "planetscale-925fcd4a@database=<organization>/<database>/<branch>",
+      "examples": [
+        "planetscale-925fcd4a@database=acme/shop/main"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_insights 在 sort_by=all 时返回的聚合查询洞察对象。",
+        "properties": {
+          "mode": { "type": "string" },
+          "metrics_queried": { "type": "array" },
+          "limit_per_metric": { "type": "number" },
+          "total_unique_queries": { "type": "number" },
+          "queries": { "type": "array" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "schema",
+      "description": "指定数据库分支的表结构目录，通过只读 SQL 读取 information_schema.tables 返回表和视图清单。",
+      "ref_syntax": "planetscale-925fcd4a@schema=<organization>/<database>/<branch>",
+      "examples": [
+        "planetscale-925fcd4a@schema=acme/shop/main"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "包含 organization、database、branch 标识以及 execute_read_query 原始查询结果。",
+        "properties": {
+          "organization": { "type": "string" },
+          "database": { "type": "string" },
+          "branch": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "planetscale-925fcd4a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "PLANETSCALE_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "12f219bd5520a96fef1e7fb835806182c10de8deaf0e0e942d50ad362e0938df",
+    "index.mjs": "dbac8ab720b99b164fa9fc46495f555b309043d78390066a2902fe490ac52bcd",
+    "gateway.yaml": "0f66c3657eea8778b1d43a93d0d0355cbae555cbe7723b360428a2324bb841d2"
+  }
+}

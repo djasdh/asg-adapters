@@ -1,0 +1,18 @@
+{
+  "adapterId": "kildeverk-aad5b632",
+  "revision": "d59717ea9ab011bad71ee9d8596c2e4e551a568d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4114,
+      "output": 5363,
+      "reasoning": 17953,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 94614
+}

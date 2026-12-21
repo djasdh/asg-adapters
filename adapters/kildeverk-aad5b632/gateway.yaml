@@ -1,0 +1,50 @@
+search:
+  sources:
+    kildeverk_weather_forecast:
+      type: mcp
+      adapter_only: true
+      tool: weather_forecast
+      transport:
+        type: http
+        url: "https://kildeverk.fly.dev/mcp?tools=weather"
+      timeout_ms: 30000
+    kildeverk_law_search:
+      type: mcp
+      adapter_only: true
+      tool: law_search
+      transport:
+        type: http
+        url: "https://kildeverk.fly.dev/mcp?tools=law"
+      timeout_ms: 30000
+    kildeverk_law_get:
+      type: mcp
+      adapter_only: true
+      tool: law_get
+      transport:
+        type: http
+        url: "https://kildeverk.fly.dev/mcp?tools=law"
+      timeout_ms: 30000
+    kildeverk_transit_search:
+      type: mcp
+      adapter_only: true
+      tool: transit_search
+      transport:
+        type: http
+        url: "https://kildeverk.fly.dev/mcp?tools=transport"
+      timeout_ms: 30000
+    kildeverk_transit_departures:
+      type: mcp
+      adapter_only: true
+      tool: transit_departures
+      transport:
+        type: http
+        url: "https://kildeverk.fly.dev/mcp?tools=transport"
+      timeout_ms: 30000
+extensions:
+  kildeverk-aad5b632:
+    mcp_sources:
+      - kildeverk_weather_forecast
+      - kildeverk_law_search
+      - kildeverk_law_get
+      - kildeverk_transit_search
+      - kildeverk_transit_departures
