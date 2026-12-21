@@ -1,0 +1,112 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "shj1995-creatorflow-194a7347"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CREATORFLOW_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cf_list_works",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cf_get_work",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cf_list_accounts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cf_get_account",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cf_list_templates",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cf_get_settings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "shj1995-creatorflow-194a7347"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "shj1995-creatorflow-194a7347@video=demo-work-1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "shj1995-creatorflow-194a7347@channel=acc-default",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "shj1995-creatorflow-194a7347@workflow=tpl-demo-1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "shj1995-creatorflow-194a7347@user=local",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:shj1995-creatorflow-194a7347"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:shj1995-creatorflow-194a7347",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "shj1995-creatorflow-194a7347",
+  "version": "0.1.0",
+  "packageSha256": "87b8944565cb23e0ecf48ec00a708b618d3dceda4605c853bae566a7873a647a",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 582
+}

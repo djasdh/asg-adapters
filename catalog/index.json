@@ -2975,6 +2975,46 @@
     ]
   },
   {
+    "adapterId": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2",
+    "platforms": [
+      "apify",
+      "github",
+      "excel"
+    ],
+    "domain": "multimedia",
+    "repo": "Pairishikesh/ai-income-engine",
+    "url": "https://mcp.apify.com/?tools=bloodvenom1331/data-to-chart-race-video",
+    "objects": [
+      "video"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Bar Chart Race Video Maker (CSV to MP4)",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e45b0d8fb2f57e5a54d7a633325dbf9aef5700bc395a95f6eea45ce9a6dd3a39",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "调用 Apify Actor bloodvenom1331/data-to-chart-race-video，按给定输入生成的柱状图竞赛视频运行结果，包含调用者输入与上游原始返回。",
+          "refSyntax": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2@video=<base64url(JSON actor input)>",
+          "examples": [
+            "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2@video=e30"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "bayselonarrend-openintegrations-3d385d78",
     "platforms": [
       "google",
@@ -15583,6 +15623,44 @@
     ]
   },
   {
+    "adapterId": "mapnetwork-61145eab",
+    "platforms": [
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "toruproject/mapnetwork-mcp",
+    "url": "https://mapnetwork.app/mcp",
+    "objects": [
+      "map"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "MapNetwork 日本风格地图",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "5e991e17c2e00a2686ea2683596b6ff5bdda62a8a7f53bc180010d4f86b779f1",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "mapnetwork-61145eab",
+        "capability": {
+          "type": "map",
+          "searchable": false,
+          "description": "日本境内地点、路线或多个标记的风格化地图。读取时由上游生成；返回生成状态、dataKey、PNG 图像（就绪时）以及下载、编辑器、3D 查看链接。",
+          "refSyntax": "mapnetwork-61145eab@map=place=<encodeURIComponent(地名)>；mapnetwork-61145eab@map=route=<encodeURIComponent(起点)>,<encodeURIComponent(终点)>,walking|driving；mapnetwork-61145eab@map=markers=<encodeURIComponent(标记1)>|<encodeURIComponent(标记2)>...；mapnetwork-61145eab@map=dataKey=<dataKey>（用于续读未完成地图）",
+          "examples": [
+            "mapnetwork-61145eab@map=place=Tokyo%20Station",
+            "mapnetwork-61145eab@map=route=Tokyo%20Station,Tokyo%20Tower,walking",
+            "mapnetwork-61145eab@map=markers=Tokyo%20Tower|Zojoji%20Temple"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "maps-agent-bfbb6675",
     "platforms": [
       "google",
@@ -18022,6 +18100,59 @@
     ]
   },
   {
+    "adapterId": "org-swapp1990-designforyou-designfor-54679483",
+    "platforms": [],
+    "domain": "social",
+    "repo": "swapp1990/designforyou-mcp",
+    "url": "https://designforyou.swapp1990.org/mcp/v2/",
+    "objects": [
+      "template"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "DesignForYou 模板目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f233459fa537434872cc01a9fd185928e6ff7b1db3fa4510476ae99f12824445",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "DESIGNFORYOU_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "org-swapp1990-designforyou-designfor-54679483",
+        "capability": {
+          "type": "template",
+          "searchable": false,
+          "description": "DesignForYou 模板目录中的一个设计模板。地址中的序号是该模板在 browse_templates 全量目录中的 1 起始位置；上游模板 ID 保留在 data.id 中。",
+          "refSyntax": "org-swapp1990-designforyou-designfor-54679483@template=<序号>",
+          "examples": [
+            "org-swapp1990-designforyou-designfor-54679483@template=1",
+            "org-swapp1990-designforyou-designfor-54679483@template=2",
+            "org-swapp1990-designforyou-designfor-54679483@template=3"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:designforyou",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "coffee shop logo",
+            "instagram sale post",
+            "meditation app screenshot",
+            "comic panel"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ortho-earth-3ff2db9c",
     "platforms": [
       "github"
@@ -19797,6 +19928,95 @@
           "refSyntax": "positionguard-d8c76076@location=<area_id>",
           "examples": [
             "positionguard-d8c76076@location=8a1d4e6f-2c3b-4f5a-9e7d-6b0c1d2e3f40"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "primitive-paper-ddd2197f",
+    "platforms": [],
+    "domain": "research",
+    "repo": "Primitivelabai/paper-plugin",
+    "url": "https://paper.primitiveai.com.au/mcp",
+    "objects": [
+      "paper",
+      "document",
+      "form",
+      "slide"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "primitive paper",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ae2cb08c4f7e27aa30d255eca617be90b21cfc4be182bb7ab478d1daae94fafd",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "primitive-paper-ddd2197f",
+        "capability": {
+          "type": "paper",
+          "searchable": false,
+          "description": "任意种类的 paper 条目，包括 document、sheet、slides、form、site、canvas、plan。",
+          "refSyntax": "primitive-paper-ddd2197f@paper=<kind>/<encoded-id>",
+          "examples": [
+            "primitive-paper-ddd2197f@paper=document/3f2a6c1e-8b4d-4f7a-9c2e-1d5b7a9f0e21"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "primitive-paper-ddd2197f",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "Markdown 文档对象。",
+          "refSyntax": "primitive-paper-ddd2197f@document=<encoded-id>",
+          "examples": [
+            "primitive-paper-ddd2197f@document=3f2a6c1e-8b4d-4f7a-9c2e-1d5b7a9f0e21"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "primitive-paper-ddd2197f",
+        "capability": {
+          "type": "form",
+          "searchable": false,
+          "description": "表单对象，仅读取表单本身，不读取表单答案。",
+          "refSyntax": "primitive-paper-ddd2197f@form=<encoded-id>",
+          "examples": [
+            "primitive-paper-ddd2197f@form=7c9e1a2b-4d6f-4a8b-9e0c-2f4d6a8b0c13"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "primitive-paper-ddd2197f",
+        "capability": {
+          "type": "slide",
+          "searchable": false,
+          "description": "幻灯片演示对象，上游 kind 为 slides。",
+          "refSyntax": "primitive-paper-ddd2197f@slide=<encoded-id>",
+          "examples": [
+            "primitive-paper-ddd2197f@slide=a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:primitive-paper-ddd2197f",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "house build plan",
+            "budget sheet"
           ]
         }
       }
@@ -22458,6 +22678,102 @@
           "refSyntax": "shiptrail-5cb13ba1@trend=current",
           "examples": [
             "shiptrail-5cb13ba1@trend=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "shj1995-creatorflow-194a7347",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "kuaishou",
+      "wechat",
+      "xiaohongshu"
+    ],
+    "domain": "chinese",
+    "repo": "shj1995/CreatorFlow",
+    "objects": [
+      "video",
+      "channel",
+      "workflow",
+      "user"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "CreatorFlow 创流",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "87b8944565cb23e0ecf48ec00a708b618d3dceda4605c853bae566a7873a647a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CREATORFLOW_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "shj1995-creatorflow-194a7347",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "CreatorFlow 视频作品：包含标题、简介、多平台资料、素材路径及各平台发布状态。",
+          "refSyntax": "shj1995-creatorflow-194a7347@video=<workId>",
+          "examples": [
+            "shj1995-creatorflow-194a7347@video=demo-work-1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shj1995-creatorflow-194a7347",
+        "capability": {
+          "type": "channel",
+          "searchable": false,
+          "description": "CreatorFlow 发布渠道账号：包含账号名称、是否默认账号、启用的平台以及独立 Chrome 资料目录配置。",
+          "refSyntax": "shj1995-creatorflow-194a7347@channel=<accountId>",
+          "examples": [
+            "shj1995-creatorflow-194a7347@channel=acc-default"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shj1995-creatorflow-194a7347",
+        "capability": {
+          "type": "workflow",
+          "searchable": false,
+          "description": "CreatorFlow 可复用发布工作流模板：预置默认平台、标签、简介尾部文案等发布资料。",
+          "refSyntax": "shj1995-creatorflow-194a7347@workflow=<templateId>",
+          "examples": [
+            "shj1995-creatorflow-194a7347@workflow=tpl-demo-1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shj1995-creatorflow-194a7347",
+        "capability": {
+          "type": "user",
+          "searchable": false,
+          "description": "当前本机 CreatorFlow 工作区用户/设置视图，仅提供固定的 local 读取入口。",
+          "refSyntax": "shj1995-creatorflow-194a7347@user=local",
+          "examples": [
+            "shj1995-creatorflow-194a7347@user=local"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:shj1995-creatorflow-194a7347",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "科普",
+            "默认账号"
           ]
         }
       }
@@ -25397,6 +25713,82 @@
           "examples": [
             "project update",
             "invoice"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "top-qtrade-services-d4100eeb",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "cloud1map/qtrade-agent-services",
+    "url": "https://api.qtrade.top/mcp",
+    "objects": [
+      "api",
+      "crypto",
+      "schema"
+    ],
+    "status": "passed",
+    "version": "0.1.0",
+    "name": "QTrade 加密分析与接口目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "74fe825bb7d99a7ab11ae61e59a735ae13e8bad8e349b22b305a6b04c2946251",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "top-qtrade-services-d4100eeb",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "QTrade 单个接口服务的完整公开说明，包括名称、描述、价格、状态、输入示例等目录信息。",
+          "refSyntax": "top-qtrade-services-d4100eeb@api=<service-id>",
+          "examples": [
+            "top-qtrade-services-d4100eeb@api=perp-carry"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "top-qtrade-services-d4100eeb",
+        "capability": {
+          "type": "crypto",
+          "searchable": false,
+          "description": "从 QTrade 接口说明中提取的加密分析服务业务概要，只包含该服务的名称、用途、标签、价格、状态与入口等元数据，不包含付费分析结果。",
+          "refSyntax": "top-qtrade-services-d4100eeb@crypto=<service-id>",
+          "examples": [
+            "top-qtrade-services-d4100eeb@crypto=market-funding-stress"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "top-qtrade-services-d4100eeb",
+        "capability": {
+          "type": "schema",
+          "searchable": false,
+          "description": "QTrade 单个接口的请求参数结构、字段说明与示例输入，用于组装调用该接口所需的请求。",
+          "refSyntax": "top-qtrade-services-d4100eeb@schema=<service-id>",
+          "examples": [
+            "top-qtrade-services-d4100eeb@schema=defi-protocol-health"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:top-qtrade-services-d4100eeb",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "BTC funding rate",
+            "DeFi protocol health",
+            "preflight risk"
           ]
         }
       }

@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:bar_chart_race_video_actor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2@video=e30",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2",
+  "version": "0.1.0",
+  "packageSha256": "e45b0d8fb2f57e5a54d7a633325dbf9aef5700bc395a95f6eea45ce9a6dd3a39",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 692
+}

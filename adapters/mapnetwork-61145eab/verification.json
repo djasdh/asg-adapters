@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "mapnetwork-61145eab"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "mapnetwork-61145eab"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "mapnetwork-61145eab@map=place=Tokyo%20Station",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "mapnetwork-61145eab",
+  "version": "0.1.0",
+  "packageSha256": "5e991e17c2e00a2686ea2683596b6ff5bdda62a8a7f53bc180010d4f86b779f1",
+  "reason": "检查失败",
+  "elapsedMs": 757
+}

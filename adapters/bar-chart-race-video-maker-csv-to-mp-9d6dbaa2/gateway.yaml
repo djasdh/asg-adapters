@@ -1,0 +1,15 @@
+search:
+  sources:
+    bar_chart_race_video_actor:
+      type: mcp
+      adapter_only: true
+      tool: bloodvenom1331--data-to-chart-race-video
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=bloodvenom1331/data-to-chart-race-video"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 600000
+extensions:
+  bar-chart-race-video-maker-csv-to-mp-9d6dbaa2:
+    mcp_sources: [bar_chart_race_video_actor]

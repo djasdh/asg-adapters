@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "435bbc1782e88f45e7b51081aae827d9652b296c230c66a09ab6af82ac48c990",
+    "index.mjs": "ca5e48badb4eb6e7516fa8b4e72958d4798d21c27267b341a6d181097cd158d1",
+    "gateway.yaml": "0e9c9a05ebdb3ee355683abb701e84fb31fa0d7e4b0c1c224901dce98d1a89de"
+  }
+}

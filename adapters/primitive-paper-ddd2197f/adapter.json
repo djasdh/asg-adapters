@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "primitive-paper-ddd2197f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "bee462e61277592359a1bd7eb5e955c74c4e51052e4515dc5130f658379ce088",
+    "index.mjs": "edb30dc5bd61799a6fd033bc4e33875c1f8272167f5b83f2ea43ff71fd534dab",
+    "gateway.yaml": "9a1b279bc7570f95dbc541a85ba05a3ee28bfc99c86f70f3901765c604648faf"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@api=perp-carry"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@crypto=market-funding-stress"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@schema=defi-protocol-health"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:top-qtrade-services-d4100eeb"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:top-qtrade-services-d4100eeb"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@api=market-funding-stress"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@api=perp-persistence"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@schema=perp-carry"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@api=market-funding-stress"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@schema=market-funding-stress"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "top-qtrade-services-d4100eeb@api=defi-protocol-health"
+    }
+  ],
+  "adapterId": "top-qtrade-services-d4100eeb",
+  "version": "0.1.0",
+  "packageSha256": "74fe825bb7d99a7ab11ae61e59a735ae13e8bad8e349b22b305a6b04c2946251",
+  "elapsedMs": 11217
+}

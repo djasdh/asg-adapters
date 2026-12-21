@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "top-qtrade-services-d4100eeb",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "7af789b80849c7b7f74bca9dcbaf51bb93bedb6133dc69c71f0e79322e3b9a4e",
+    "index.mjs": "7a35ade3c018b67c9c7c4a33d6423462e2c72875417752a8f7dcddd1c06523b2",
+    "gateway.yaml": "7303c8ef96517eb1c20f1d9b4ed7ba3a5d97488f6ab16aaf5a621f24aad93a5c"
+  }
+}

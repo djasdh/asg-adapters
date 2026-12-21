@@ -1,0 +1,41 @@
+search:
+  sources:
+    mapnetwork_generate_map:
+      type: mcp
+      adapter_only: true
+      tool: generate_map
+      transport:
+        type: http
+        url: "https://mapnetwork.app/mcp"
+      timeout_ms: 120000
+    mapnetwork_generate_markers_map:
+      type: mcp
+      adapter_only: true
+      tool: generate_markers_map
+      transport:
+        type: http
+        url: "https://mapnetwork.app/mcp"
+      timeout_ms: 120000
+    mapnetwork_generate_route_map:
+      type: mcp
+      adapter_only: true
+      tool: generate_route_map
+      transport:
+        type: http
+        url: "https://mapnetwork.app/mcp"
+      timeout_ms: 120000
+    mapnetwork_download_map:
+      type: mcp
+      adapter_only: true
+      tool: download_map
+      transport:
+        type: http
+        url: "https://mapnetwork.app/mcp"
+      timeout_ms: 120000
+extensions:
+  mapnetwork-61145eab:
+    mcp_sources:
+      - mapnetwork_generate_map
+      - mapnetwork_generate_markers_map
+      - mapnetwork_generate_route_map
+      - mapnetwork_download_map

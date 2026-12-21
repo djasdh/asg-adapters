@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "shj1995-creatorflow-194a7347",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CREATORFLOW_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "2286e8bc1769e8bc26bd537ae956a2e39003657715dd431bbe9b78ccbf0f92c4",
+    "index.mjs": "b2084a65da01fd630c2b9b2b9c04ed9f20316b09fe09126017f677967082b87f",
+    "gateway.yaml": "4b9e8fc54e1ad778b5d7cf1c3f2cab68d14d9f66a983fce44690598e728a5b4b"
+  }
+}

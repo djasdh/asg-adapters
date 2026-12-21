@@ -1,0 +1,70 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "primitive-paper-ddd2197f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "primitive-paper-ddd2197f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "primitive-paper-ddd2197f@paper=document/3f2a6c1e-8b4d-4f7a-9c2e-1d5b7a9f0e21",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "primitive-paper-ddd2197f@document=3f2a6c1e-8b4d-4f7a-9c2e-1d5b7a9f0e21",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "primitive-paper-ddd2197f@form=7c9e1a2b-4d6f-4a8b-9e0c-2f4d6a8b0c13",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "primitive-paper-ddd2197f@slide=a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:primitive-paper-ddd2197f"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:primitive-paper-ddd2197f",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "primitive-paper-ddd2197f",
+  "version": "0.1.0",
+  "packageSha256": "ae2cb08c4f7e27aa30d255eca617be90b21cfc4be182bb7ab478d1daae94fafd",
+  "reason": "检查失败",
+  "elapsedMs": 865
+}

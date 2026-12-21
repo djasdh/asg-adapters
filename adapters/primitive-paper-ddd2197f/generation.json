@@ -1,0 +1,18 @@
+{
+  "adapterId": "primitive-paper-ddd2197f",
+  "revision": "168f53cc7ada456a1136de2c55c7c8e63f9f762a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 10392,
+      "output": 3424,
+      "reasoning": 9030,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 70366
+}

@@ -1,0 +1,71 @@
+search:
+  sources:
+    cf_list_works:
+      type: mcp
+      adapter_only: true
+      tool: list_works
+      transport:
+        type: http
+        url: "http://127.0.0.1:28650/mcp"
+        headers:
+          Authorization: "env:CREATORFLOW_API_KEY"
+      timeout_ms: 30000
+    cf_get_work:
+      type: mcp
+      adapter_only: true
+      tool: get_work
+      transport:
+        type: http
+        url: "http://127.0.0.1:28650/mcp"
+        headers:
+          Authorization: "env:CREATORFLOW_API_KEY"
+      timeout_ms: 30000
+    cf_list_accounts:
+      type: mcp
+      adapter_only: true
+      tool: list_accounts
+      transport:
+        type: http
+        url: "http://127.0.0.1:28650/mcp"
+        headers:
+          Authorization: "env:CREATORFLOW_API_KEY"
+      timeout_ms: 30000
+    cf_get_account:
+      type: mcp
+      adapter_only: true
+      tool: get_account
+      transport:
+        type: http
+        url: "http://127.0.0.1:28650/mcp"
+        headers:
+          Authorization: "env:CREATORFLOW_API_KEY"
+      timeout_ms: 30000
+    cf_list_templates:
+      type: mcp
+      adapter_only: true
+      tool: list_templates
+      transport:
+        type: http
+        url: "http://127.0.0.1:28650/mcp"
+        headers:
+          Authorization: "env:CREATORFLOW_API_KEY"
+      timeout_ms: 30000
+    cf_get_settings:
+      type: mcp
+      adapter_only: true
+      tool: get_settings
+      transport:
+        type: http
+        url: "http://127.0.0.1:28650/mcp"
+        headers:
+          Authorization: "env:CREATORFLOW_API_KEY"
+      timeout_ms: 30000
+extensions:
+  shj1995-creatorflow-194a7347:
+    mcp_sources:
+      - cf_list_works
+      - cf_get_work
+      - cf_list_accounts
+      - cf_get_account
+      - cf_list_templates
+      - cf_get_settings

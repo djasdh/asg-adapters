@@ -1,0 +1,32 @@
+{
+  "id": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2",
+  "name": "Bar Chart Race Video Maker (CSV to MP4)",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "video",
+      "description": "调用 Apify Actor bloodvenom1331/data-to-chart-race-video，按给定输入生成的柱状图竞赛视频运行结果，包含调用者输入与上游原始返回。",
+      "ref_syntax": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2@video=<base64url(JSON actor input)>",
+      "examples": [
+        "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2@video=e30"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "object",
+            "description": "从地址中解码出的 Actor 输入对象，原样传给上游工具"
+          },
+          "result": {
+            "description": "上游工具返回的 structuredContent、JSON 文本或原始文本"
+          }
+        },
+        "required": ["input", "result"]
+      }
+    }
+  ]
+}

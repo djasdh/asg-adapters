@@ -1,4 +1,4 @@
-# 已生成 476 个适配器
+# 已生成 482 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -46,6 +46,7 @@
 - [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
+- [bar-chart-race-video-maker-csv-to-mp-9d6dbaa2](../adapters/bar-chart-race-video-maker-csv-to-mp-9d6dbaa2/) · multimedia · untested · video
 - [bayselonarrend-openintegrations-3d385d78](../adapters/bayselonarrend-openintegrations-3d385d78/) · social · failed · method、library、catalog
 - [berthtime-cfe1e58e](../adapters/berthtime-cfe1e58e/) · environment · untested · shipment、shipments
 - [beycom-onetool-5c782c8e](../adapters/beycom-onetool-5c782c8e/) · web · untested · model、database、file
@@ -257,6 +258,7 @@
 - [ludo-ai-game-assets-aa2a9eba](../adapters/ludo-ai-game-assets-aa2a9eba/) · entertainment · untested · job
 - [maglev-89db5456](../adapters/maglev-89db5456/) · finance · untested · tool
 - [mangagen-script-to-manga-comics-and-f4df1edd](../adapters/mangagen-script-to-manga-comics-and-f4df1edd/) · entertainment · untested · credit、pricing
+- [mapnetwork-61145eab](../adapters/mapnetwork-61145eab/) · geo · failed · map
 - [maps-agent-bfbb6675](../adapters/maps-agent-bfbb6675/) · geo · failed · term、page、ranking、ranking_plans、changelog
 - [market-news-b4ba7cb4](../adapters/market-news-b4ba7cb4/) · news · failed · news、coin、api
 - [markettrace-crypto-da78f8e2](../adapters/markettrace-crypto-da78f8e2/) · finance · untested · book
@@ -297,6 +299,7 @@
 - [openbox-china-futures-options-a-shar-50d330ed](../adapters/openbox-china-futures-options-a-shar-50d330ed/) · chinese · untested · price
 - [optimistfi-2115f945](../adapters/optimistfi-2115f945/) · research · failed · news、venue、stock
 - [orangescrum-62968cf5](../adapters/orangescrum-62968cf5/) · productivity · untested · project、release、task、user
+- [org-swapp1990-designforyou-designfor-54679483](../adapters/org-swapp1990-designforyou-designfor-54679483/) · social · untested · template
 - [ortho-earth-3ff2db9c](../adapters/ortho-earth-3ff2db9c/) · environment · untested · facts、setup、api、apps
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
 - [outbound-system-unlimited-b2b-data-f53dc1ea](../adapters/outbound-system-unlimited-b2b-data-f53dc1ea/) · data · untested · contact、email、database
@@ -327,6 +330,7 @@
 - [portofoliu-1491d36b](../adapters/portofoliu-1491d36b/) · research · untested · alert、note、price
 - [portugal-public-data-7a08edbd](../adapters/portugal-public-data-7a08edbd/) · data · untested · contract、transit、weather
 - [positionguard-d8c76076](../adapters/positionguard-d8c76076/) · public · untested · group、location
+- [primitive-paper-ddd2197f](../adapters/primitive-paper-ddd2197f/) · research · failed · paper、document、form、slide
 - [printful-a238cd3b](../adapters/printful-a238cd3b/) · commerce · untested · product、order、store
 - [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
 - [promptdata-ec820bce](../adapters/promptdata-ec820bce/) · other · untested · answer、citation
@@ -368,6 +372,7 @@
 - [shawarma-capital-equity-research-754697ef](../adapters/shawarma-capital-equity-research-754697ef/) · research · failed · stock、filing、form、subtitle
 - [shipmail-031a1732](../adapters/shipmail-031a1732/) · developer · untested · account、email、newsletter、webhook
 - [shiptrail-5cb13ba1](../adapters/shiptrail-5cb13ba1/) · geo · partial · place、shipment、trend
+- [shj1995-creatorflow-194a7347](../adapters/shj1995-creatorflow-194a7347/) · chinese · untested · video、channel、workflow、user
 - [shooster-holdings-9ee380f3](../adapters/shooster-holdings-9ee380f3/) · research · failed · portfolio
 - [shufa-9002c31e](../adapters/shufa-9002c31e/) · chinese · untested · word、character、dictionary、topic、exam
 - [sig-ai-ocean-407c8143](../adapters/sig-ai-ocean-407c8143/) · environment · untested · dataset、model
@@ -412,6 +417,7 @@
 - [tilla-market-data-on-one-clock-95b03d97](../adapters/tilla-market-data-on-one-clock-95b03d97/) · finance · untested · market、quote、series
 - [tingdao-0221ec2f](../adapters/tingdao-0221ec2f/) · chinese · failed · 
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
+- [top-qtrade-services-d4100eeb](../adapters/top-qtrade-services-d4100eeb/) · finance · passed · api、crypto、schema
 - [topic-news-pr-distribution-8c02b882](../adapters/topic-news-pr-distribution-8c02b882/) · news · failed · news、pull-request
 - [transcriptmagic-92325f96](../adapters/transcriptmagic-92325f96/) · social · untested · transcript
 - [transloadit-media-processing-70dcdcaf](../adapters/transloadit-media-processing-70dcdcaf/) · multimedia · partial · doc、robot、robot_catalog、template_catalog、profile
