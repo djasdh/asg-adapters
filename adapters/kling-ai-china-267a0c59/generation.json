@@ -1,0 +1,18 @@
+{
+  "adapterId": "kling-ai-china-267a0c59",
+  "revision": "478aa1a2248fcb44c8b41162e610b9b299edd3bf",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4585,
+      "output": 1574,
+      "reasoning": 3370,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 57940
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "io-github-abangdwie-calmlet-c0b654b0",
+  "revision": "9108a3c12b5eed61eecff0432c03a51a3d358b6a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3003,
+      "output": 2802,
+      "reasoning": 9808,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 148499
+}

@@ -1,0 +1,32 @@
+search:
+  sources:
+    calmlet_weather_current:
+      type: mcp
+      adapter_only: true
+      tool: weather_current
+      transport:
+        type: http
+        url: "https://mcp.kamajaya.xyz/mcp"
+      timeout_ms: 30000
+    calmlet_weather_forecast:
+      type: mcp
+      adapter_only: true
+      tool: weather_forecast
+      transport:
+        type: http
+        url: "https://mcp.kamajaya.xyz/mcp"
+      timeout_ms: 30000
+    calmlet_email_validate:
+      type: mcp
+      adapter_only: true
+      tool: email_validate
+      transport:
+        type: http
+        url: "https://mcp.kamajaya.xyz/mcp"
+      timeout_ms: 30000
+extensions:
+  io-github-abangdwie-calmlet-c0b654b0:
+    mcp_sources:
+      - calmlet_weather_current
+      - calmlet_weather_forecast
+      - calmlet_email_validate

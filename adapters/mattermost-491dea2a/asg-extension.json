@@ -1,0 +1,47 @@
+{
+  "id": "mattermost-491dea2a",
+  "name": "Mattermost 帖子",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:mattermost-491dea2a",
+      "name": "Mattermost 帖子搜索",
+      "description": "按关键词搜索当前 Mattermost 用户有权查看的帖子，仅返回帖子引用和单行摘要。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "post",
+      "description": "Mattermost 帖子，地址中的 ID 为 26 位小写字母或数字的帖子 ID。",
+      "ref_syntax": "mattermost-491dea2a@post=<post_id>",
+      "examples": ["mattermost-491dea2a@post=aaaaaaaaaaaaaaaaaaaaaaaaaa"],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]{26}$"},
+          "create_at": {"type": "integer"},
+          "update_at": {"type": "integer"},
+          "delete_at": {"type": "integer"},
+          "edit_at": {"type": "integer"},
+          "user_id": {"type": "string"},
+          "channel_id": {"type": "string"},
+          "root_id": {"type": "string"},
+          "original_id": {"type": "string"},
+          "message": {"type": "string"},
+          "type": {"type": "string"},
+          "props": {"type": "object"},
+          "hashtags": {"type": "string"},
+          "file_ids": {"type": "array", "items": {"type": "string"}},
+          "reply_count": {"type": "integer"},
+          "last_reply_at": {"type": "integer"}
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

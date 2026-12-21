@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-abangdwie-calmlet-c0b654b0"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-abangdwie-calmlet-c0b654b0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-abangdwie-calmlet-c0b654b0@weather=59.9139,10.7522",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-abangdwie-calmlet-c0b654b0@forecast=40.7128,-74.006",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-abangdwie-calmlet-c0b654b0@email=user@example.com",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "io-github-abangdwie-calmlet-c0b654b0",
+  "reason": "检查失败",
+  "elapsedMs": 618
+}

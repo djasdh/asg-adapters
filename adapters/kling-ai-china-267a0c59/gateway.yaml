@@ -1,0 +1,13 @@
+search:
+  sources:
+    kling_ai_china_who_am_i:
+      type: mcp
+      adapter_only: true
+      tool: who_am_i
+      transport:
+        type: http
+        url: "https://klingai.com/mcp/plugin"
+      timeout_ms: 30000
+extensions:
+  kling-ai-china-267a0c59:
+    mcp_sources: [kling_ai_china_who_am_i]

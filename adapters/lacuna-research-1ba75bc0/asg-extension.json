@@ -1,0 +1,110 @@
+{
+  "id": "lacuna-research-1ba75bc0",
+  "name": "Lacuna Research",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:lacuna-research-1ba75bc0",
+      "name": "Lacuna Research",
+      "description": "检索 Lacuna 机器学习研究图谱中的论文、研究方向、场馆、模型与研究地图。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "Lacuna 收录的机器学习论文，可读取标题、摘要、作者、版本与来源信息。",
+      "ref_syntax": "lacuna-research-1ba75bc0@paper=<paper-id>",
+      "examples": [
+        "lacuna-research-1ba75bc0@paper=art_15dcb323b0ad4ce28209944c81d9c45c"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "title": {"type": "string"},
+          "abstract": {"type": "string"},
+          "authors": {"type": "array"},
+          "year": {"type": ["integer", "string"]},
+          "url": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "route",
+      "description": "Lacuna 中组织论文与概念的研究方向或路线。",
+      "ref_syntax": "lacuna-research-1ba75bc0@route=<route-id>",
+      "examples": [
+        "lacuna-research-1ba75bc0@route=flash-attention"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "title": {"type": "string"},
+          "description": {"type": "string"},
+          "papers": {"type": "array"}
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "venue",
+      "description": "发表论文的会议或期刊场馆。",
+      "ref_syntax": "lacuna-research-1ba75bc0@venue=<venue-id>",
+      "examples": [
+        "lacuna-research-1ba75bc0@venue=neurips"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "year": {"type": ["integer", "string"]},
+          "papers": {"type": "array"}
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "model",
+      "description": "与论文或代码关联的机器学习模型。",
+      "ref_syntax": "lacuna-research-1ba75bc0@model=<model-id>",
+      "examples": [
+        "lacuna-research-1ba75bc0@model=bert-base-uncased"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "paper": {"type": "object"},
+          "url": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "map",
+      "description": "Lacuna 的机器学习研究地图或主题视图。",
+      "ref_syntax": "lacuna-research-1ba75bc0@map=<map-id>",
+      "examples": [
+        "lacuna-research-1ba75bc0@map=machine-learning"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "title": {"type": "string"},
+          "description": {"type": "string"},
+          "nodes": {"type": "array"}
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

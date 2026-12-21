@@ -1,4 +1,4 @@
-# 已生成 92 个适配器
+# 已生成 97 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -27,8 +27,10 @@
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
 - [checkchinatransit-china-24-240-hour-5a68f94d](../adapters/checkchinatransit-china-24-240-hour-5a68f94d/) · chinese · failed · transit、route
+- [kling-ai-china-267a0c59](../adapters/kling-ai-china-267a0c59/) · chinese · failed · user
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
+- [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -46,6 +48,7 @@
 - [hyperodds-b3e1842d](../adapters/hyperodds-b3e1842d/) · research · passed · stock
 - [christian-open-library-fcbd8de7](../adapters/christian-open-library-fcbd8de7/) · research · failed · passage
 - [amz666-amazon-research-bcc7e975](../adapters/amz666-amazon-research-bcc7e975/) · research · failed · product、review、trend
+- [lacuna-research-1ba75bc0](../adapters/lacuna-research-1ba75bc0/) · research · failed · paper、route、venue、model、map
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -56,6 +59,7 @@
 - [paw-pulse-81996d52](../adapters/paw-pulse-81996d52/) · finance · failed · monitor
 - [gridhub-electricity-market-data-1363202d](../adapters/gridhub-electricity-market-data-1363202d/) · finance · partial · carbon、price
 - [finquest-korea-stock-kospi-kosdaq-da-1041f964](../adapters/finquest-korea-stock-kospi-kosdaq-da-1041f964/) · finance · failed · stock、price
+- [alert-invest-stock-screener-fa1fe31a](../adapters/alert-invest-stock-screener-fa1fe31a/) · finance · failed · stock、ranking、collection
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -63,6 +67,7 @@
 - [packages-01035bb5](../adapters/packages-01035bb5/) · developer · failed · package、model
 - [io-github-mapbox-d8de52e9](../adapters/io-github-mapbox-d8de52e9/) · developer · failed · place、route
 - [exactjson-security-live-deterministi-a62eeeb7](../adapters/exactjson-security-live-deterministi-a62eeeb7/) · developer · failed · api
+- [io-github-abangdwie-calmlet-c0b654b0](../adapters/io-github-abangdwie-calmlet-c0b654b0/) · developer · failed · weather、forecast、email
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news

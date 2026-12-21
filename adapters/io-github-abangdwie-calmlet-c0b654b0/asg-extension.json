@@ -1,0 +1,44 @@
+{
+  "id": "io-github-abangdwie-calmlet-c0b654b0",
+  "name": "Calmlet 天气与邮箱校验",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "weather",
+      "description": "指定经纬度的当前天气，包含温度、风速、湿度、气压、云量、天气符号和降水等字段。",
+      "ref_syntax": "io-github-abangdwie-calmlet-c0b654b0@weather=<lat>,<lon>",
+      "examples": [
+        "io-github-abangdwie-calmlet-c0b654b0@weather=59.9139,10.7522"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "forecast",
+      "description": "指定经纬度的逐小时天气预报，最多覆盖未来 9 天，包含每日最低和最高气温、降水、天气符号及逐小时数据。",
+      "ref_syntax": "io-github-abangdwie-calmlet-c0b654b0@forecast=<lat>,<lon>",
+      "examples": [
+        "io-github-abangdwie-calmlet-c0b654b0@forecast=40.7128,-74.006"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "email",
+      "description": "单个邮箱地址的有效性校验结果。",
+      "ref_syntax": "io-github-abangdwie-calmlet-c0b654b0@email=<邮箱地址>",
+      "examples": [
+        "io-github-abangdwie-calmlet-c0b654b0@email=user@example.com"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

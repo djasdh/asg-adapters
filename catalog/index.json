@@ -432,6 +432,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "kling-ai-china-267a0c59",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "klingai-tech/claude-plugin-cn",
+    "url": "https://klingai.com/mcp/plugin",
+    "objects": [
+      "user"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -458,6 +471,20 @@
       "profile"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "mattermost-491dea2a",
+    "platforms": [
+      "mattermost",
+      "github"
+    ],
+    "domain": "social",
+    "repo": "mattermost/mattermost-plugin-agents",
+    "url": "https://{mattermost_host}/plugins/mattermost-ai/mcp-server/mcp",
+    "objects": [
+      "post"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -740,6 +767,23 @@
     "status": "failed"
   },
   {
+    "adapterId": "lacuna-research-1ba75bc0",
+    "platforms": [
+      "github"
+    ],
+    "domain": "research",
+    "repo": "tiptreesystems/lacuna-research-mcp",
+    "url": "https://lacuna.tiptreesystems.com/api/mcp",
+    "objects": [
+      "paper",
+      "route",
+      "venue",
+      "model",
+      "map"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -892,6 +936,21 @@
     "objects": [
       "stock",
       "price"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "alert-invest-stock-screener-fa1fe31a",
+    "platforms": [
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "AlertInvest/alert-invest-mcp",
+    "url": "https://app.alert-invest.com/api/mcp",
+    "objects": [
+      "stock",
+      "ranking",
+      "collection"
     ],
     "status": "failed"
   },
@@ -1076,6 +1135,23 @@
     "url": "https://exactjson.com/mcp/security",
     "objects": [
       "api"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "io-github-abangdwie-calmlet-c0b654b0",
+    "platforms": [
+      "github",
+      "sec-edgar",
+      "eurostat"
+    ],
+    "domain": "developer",
+    "repo": "abangdwie/calmlet-mcp-servers",
+    "url": "https://mcp.kamajaya.xyz/mcp",
+    "objects": [
+      "weather",
+      "forecast",
+      "email"
     ],
     "status": "failed"
   },

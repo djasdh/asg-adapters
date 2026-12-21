@@ -1,0 +1,33 @@
+search:
+  sources:
+    lacuna_research_1ba75bc0_search:
+      type: mcp
+      adapter_only: true
+      tool: search_lacuna
+      transport:
+        type: http
+        url: "https://lacuna.tiptreesystems.com/api/mcp"
+      timeout_ms: 45000
+    lacuna_research_1ba75bc0_get_resource:
+      type: mcp
+      adapter_only: true
+      tool: get_resource
+      transport:
+        type: http
+        url: "https://lacuna.tiptreesystems.com/api/mcp"
+      timeout_ms: 45000
+    lacuna_research_1ba75bc0_get_paper:
+      type: mcp
+      adapter_only: true
+      tool: get_paper
+      transport:
+        type: http
+        url: "https://lacuna.tiptreesystems.com/api/mcp"
+      timeout_ms: 45000
+
+extensions:
+  lacuna-research-1ba75bc0:
+    mcp_sources:
+      - lacuna_research_1ba75bc0_search
+      - lacuna_research_1ba75bc0_get_resource
+      - lacuna_research_1ba75bc0_get_paper
