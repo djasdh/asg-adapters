@@ -1,0 +1,40 @@
+{
+  "id": "letsfg-flights-hotels-9a9c0e23",
+  "name": "LetsFG 航班与酒店",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "flight_search",
+      "description": "按出发地、目的地和日期读取 LetsFG 航班报价；可附带报价 ID 以读取该次搜索结果中的指定报价。",
+      "ref_syntax": "letsfg-flights-hotels-9a9c0e23@flight_search=o=<出发IATA>&d=<到达IATA>&date=<YYYY-MM-DD>[&ret=<YYYY-MM-DD>][&adults=1][&children=0][&currency=EUR][&cabin=M][&id=<报价ID>]",
+      "examples": [
+        "letsfg-flights-hotels-9a9c0e23@flight_search=o=GDN&d=BER&date=2027-03-03"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "hotel_search",
+      "description": "按城市名、入住退房日期和人数读取 LetsFG 酒店报价；城市名到供应商城市 ID 的转换在适配器内部完成。",
+      "ref_syntax": "letsfg-flights-hotels-9a9c0e23@hotel_search=city=<城市名>&checkin=<YYYY-MM-DD>&checkout=<YYYY-MM-DD>[&adults=2][&children=0][&child_ages=<逗号分隔年龄>][&nationality=PL][&currency=USD][&limit=40]",
+      "examples": [
+        "letsfg-flights-hotels-9a9c0e23@hotel_search=city=Warsaw&checkin=2027-11-10&checkout=2027-11-12&adults=2&currency=USD"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:letsfg-flights-hotels-9a9c0e23",
+      "name": "LetsFG 航班搜索",
+      "description": "按 IATA 与日期搜索 LetsFG 实时航班报价"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "scrapemapsapi-ef4c1408",
+  "name": "ScrapeMapsAPI 地点与评论",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:scrapemapsapi-ef4c1408",
+      "name": "ScrapeMapsAPI 地点",
+      "description": "按文本查询 Google Maps 地点候选，返回可继续读取地点详情与评论的 place 引用"
+    }
+  ],
+  "objects": [
+    {
+      "type": "map",
+      "description": "一次地点搜索结果页：按查询、区域与分页游标定位的 place 引用集合。上游没有独立的地图实体，本对象封装 search_places 的真实结果，并保留后续页链接。",
+      "ref_syntax": "scrapemapsapi-ef4c1408@map=query=<URL编码查询>;language=<语言>;region=<国家代码>;lat=<纬度>;lng=<经度>;radius_km=<半径>;limit=<1-20>;cursor=<游标>",
+      "examples": [
+        "scrapemapsapi-ef4c1408@map=query=pizzeria%20in%20Naples;language=en;limit=5"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref", "text"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "place",
+      "description": "一个 Google Maps 地点的完整详情，包括地址、评分、营业时间、特色、照片与地点标识。",
+      "ref_syntax": "scrapemapsapi-ef4c1408@place=<URL编码的地点ID、CID、feature ID或Google Maps URL>",
+      "examples": [
+        "scrapemapsapi-ef4c1408@place=ChIJLU7jZClu5kcR4PcOOO6p3I0"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "local_name": {"type": "string"},
+          "categories": {"type": "array", "items": {"type": "string"}},
+          "rating": {"type": ["number", "null"]},
+          "review_count": {"type": ["integer", "null"]},
+          "status": {"type": "string"},
+          "address": {"type": "string"},
+          "location": {
+            "type": "object",
+            "properties": {
+              "lat": {"type": "number"},
+              "lng": {"type": "number"}
+            }
+          },
+          "plus_code": {"type": "string"},
+          "phone": {"type": "string"},
+          "website": {"type": "string"},
+          "opening_hours": {"type": "string"},
+          "timezone": {"type": "string"},
+          "description": {"type": "string"},
+          "features": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          },
+          "booking_links": {"type": "array", "items": {"type": "string"}},
+          "photos": {"type": "array", "items": {"type": "string"}},
+          "ids": {
+            "type": "object",
+            "properties": {
+              "place_id": {"type": "string"},
+              "cid": {"type": "string"},
+              "feature_id": {"type": "string"},
+              "google_maps_url": {"type": "string"}
+            }
+          }
+        },
+        "required": ["name"]
+      }
+    },
+    {
+      "type": "review",
+      "description": "一条评论对象。评论没有上游单条读取接口，因此通过所属地点评论页的游标和页内序号定位，读取时重新取得该页并选中对应条目。",
+      "ref_syntax": "scrapemapsapi-ef4c1408@review=place=<地点标识>;sort=<relevant|newest|highest|lowest>;language=<翻译目标语言>;original=<原始语言>;limit=<1-50>;cursor=<页游标>;index=<页内从1开始的序号>",
+      "examples": [
+        "scrapemapsapi-ef4c1408@review=place=ChIJLU7jZClu5kcR4PcOOO6p3I0;sort=relevant;language=en;limit=20;index=1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "rating": {"type": ["integer", "null"]},
+          "date": {"type": "string"},
+          "translated_from": {"type": "string"},
+          "text": {"type": "string"},
+          "details": {"type": "string"},
+          "owner_reply": {"type": "string"}
+        },
+        "required": ["date", "text"]
+      }
+    },
+    {
+      "type": "reviews",
+      "description": "某个地点的一页评论集合。支持排序、翻译语言、原始语言过滤与游标翻页；每行是可通过 review 引用单独读取的评论。",
+      "ref_syntax": "scrapemapsapi-ef4c1408@reviews=place=<地点标识>;sort=<relevant|newest|highest|lowest>;language=<翻译目标语言>;original=<原始语言>;limit=<1-50>;cursor=<页游标>",
+      "examples": [
+        "scrapemapsapi-ef4c1408@reviews=place=ChIJLU7jZClu5kcR4PcOOO6p3I0;sort=relevant;language=en;limit=20"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref", "text"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ]
+}

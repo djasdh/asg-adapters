@@ -1,0 +1,18 @@
+{
+  "adapterId": "bereshit-press-free-illustrated-tora-9b32c4fb",
+  "revision": "fc12aa6305077c6c2a0ab0337efc6ebd8f5c4c0b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 10126,
+      "output": 5258,
+      "reasoning": 17233,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 107343
+}

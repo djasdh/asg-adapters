@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "scrapemapsapi-ef4c1408",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "SCRAPEMAPSAPI_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "398177c2597d5f3de70545cb3931149b5e9915e0b10f19ed667186fabc84e12c",
+    "index.mjs": "3b58aed9b751bd51f4779c5a0c4d4d8b14460662bf0d5cfb6f93c50caf8a0fbf",
+    "gateway.yaml": "06cd0442680983b9041d10ecce28081c6df2f3966539b21bf0c065481a7cf884"
+  }
+}

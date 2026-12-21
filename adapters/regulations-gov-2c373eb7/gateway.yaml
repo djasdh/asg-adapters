@@ -1,0 +1,78 @@
+search:
+  sources:
+    regulations_gov_search_documents:
+      type: mcp
+      adapter_only: true
+      tool: search_documents
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "regulationsgov-mcp==2.0.16", "regulationsgov-mcp"]
+        env:
+          REGULATIONS_GOV_API_KEY: "env:REGULATIONS_GOV_API_KEY"
+      timeout_ms: 30000
+    regulations_gov_get_document_detail:
+      type: mcp
+      adapter_only: true
+      tool: get_document_detail
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "regulationsgov-mcp==2.0.16", "regulationsgov-mcp"]
+        env:
+          REGULATIONS_GOV_API_KEY: "env:REGULATIONS_GOV_API_KEY"
+      timeout_ms: 30000
+    regulations_gov_search_comments:
+      type: mcp
+      adapter_only: true
+      tool: search_comments
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "regulationsgov-mcp==2.0.16", "regulationsgov-mcp"]
+        env:
+          REGULATIONS_GOV_API_KEY: "env:REGULATIONS_GOV_API_KEY"
+      timeout_ms: 30000
+    regulations_gov_get_comment_detail:
+      type: mcp
+      adapter_only: true
+      tool: get_comment_detail
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "regulationsgov-mcp==2.0.16", "regulationsgov-mcp"]
+        env:
+          REGULATIONS_GOV_API_KEY: "env:REGULATIONS_GOV_API_KEY"
+      timeout_ms: 30000
+    regulations_gov_search_dockets:
+      type: mcp
+      adapter_only: true
+      tool: search_dockets
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "regulationsgov-mcp==2.0.16", "regulationsgov-mcp"]
+        env:
+          REGULATIONS_GOV_API_KEY: "env:REGULATIONS_GOV_API_KEY"
+      timeout_ms: 30000
+    regulations_gov_get_docket_detail:
+      type: mcp
+      adapter_only: true
+      tool: get_docket_detail
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "regulationsgov-mcp==2.0.16", "regulationsgov-mcp"]
+        env:
+          REGULATIONS_GOV_API_KEY: "env:REGULATIONS_GOV_API_KEY"
+      timeout_ms: 30000
+
+extensions:
+  regulations-gov-2c373eb7:
+    mcp_sources:
+      - regulations_gov_search_documents
+      - regulations_gov_get_document_detail
+      - regulations_gov_search_comments
+      - regulations_gov_get_comment_detail
+      - regulations_gov_search_dockets
+      - regulations_gov_get_docket_detail

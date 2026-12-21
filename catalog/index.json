@@ -988,6 +988,84 @@
     ]
   },
   {
+    "adapterId": "ai-reels-5b301b0b",
+    "platforms": [
+      "tiktok"
+    ],
+    "domain": "multimedia",
+    "repo": "ai-reels/ai-reels-marketplace",
+    "url": "https://aireels.co/mcp",
+    "objects": [
+      "short-video",
+      "image",
+      "video"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "AI Reels",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "8f44f426820ed90016557e96abd7832cfb45677d69625610e5d2d17f4f303911",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ai-reels-5b301b0b",
+        "capability": {
+          "type": "short-video",
+          "searchable": false,
+          "description": "AI Reels 成品短视频（Reel）。地址 short-video=library 返回账户作品库中的候选引用；short-video=<rel_id> 读取指定作品的完整状态与字段。集合项的 ref 可冷启动再次读取。",
+          "refSyntax": "ai-reels-5b301b0b@short-video=library 或 ai-reels-5b301b0b@short-video=<rel_id>",
+          "examples": [
+            "ai-reels-5b301b0b@short-video=library"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ai-reels-5b301b0b",
+        "capability": {
+          "type": "image",
+          "searchable": false,
+          "description": "AI Reels 素材库中的图片或 Logo 素材。image=library 返回素材库中的图片候选引用；image=<ast_id> 在素材库中精确查找该素材并返回其记录。",
+          "refSyntax": "ai-reels-5b301b0b@image=library 或 ai-reels-5b301b0b@image=<ast_id>",
+          "examples": [
+            "ai-reels-5b301b0b@image=library"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ai-reels-5b301b0b",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "通过 import_video 导入的长视频源（src_ 标识）。读取其处理状态与转录文本；转录未结束时顶层 links.next 指向下一段。地址中的 from 参数为转录起始秒数。",
+          "refSyntax": "ai-reels-5b301b0b@video=<src_id> 或 ai-reels-5b301b0b@video=<src_id>&from=<秒数>",
+          "examples": [
+            "ai-reels-5b301b0b@video=src_REPLACE_WITH_EXISTING_SOURCE_ID"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ai-reels-5b301b0b",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "product launch",
+            "podcast clip",
+            "bakery promo"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb",
     "platforms": [
       "bilibili"
@@ -3090,6 +3168,69 @@
             "Telegram SendMessage",
             "PostgreSQL query",
             "Google Drive upload"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "bereshit-press-free-illustrated-tora-9b32c4fb",
+    "platforms": [],
+    "domain": "news",
+    "repo": "gindialbert7-cyber/bereshit-mcp",
+    "url": "https://mcp.bereshitpress.com/mcp",
+    "objects": [
+      "book",
+      "illustration"
+    ],
+    "status": "passed",
+    "version": "0.1.0",
+    "name": "Bereshit Press 免费插图妥拉图书馆",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "239db3b67a96d862758ed3745616bbffd91f6a654c7b9ba166cfde4ae6782bb1",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "bereshit-press-free-illustrated-tora-9b32c4fb",
+        "capability": {
+          "type": "book",
+          "searchable": false,
+          "description": "Bereshit Press 开放书库中的一本书，包含书名、作者、分类、规范链接、可用内容与署名许可信息。",
+          "refSyntax": "bereshit-press-free-illustrated-tora-9b32c4fb@book=<book_id>",
+          "examples": [
+            "bereshit-press-free-illustrated-tora-9b32c4fb@book=mishnah-berakhot",
+            "bereshit-press-free-illustrated-tora-9b32c4fb@book=genesis"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "bereshit-press-free-illustrated-tora-9b32c4fb",
+        "capability": {
+          "type": "illustration",
+          "searchable": false,
+          "description": "Bereshit Press 开放书籍中某个章节/单元键下的一张教学插图，包含原图、缩略图、英文与希伯来文说明。",
+          "refSyntax": "bereshit-press-free-illustrated-tora-9b32c4fb@illustration=<book_id>/<chapter>:<unit>/<ordinal>",
+          "examples": [
+            "bereshit-press-free-illustrated-tora-9b32c4fb@illustration=genesis/1:1/1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:bereshit-press-free-illustrated-tora-9b32c4fb",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "mishnah berakhot",
+            "genesis",
+            "Torah"
           ]
         }
       }
@@ -5931,6 +6072,84 @@
           "examples": [
             "北京南 上海虹桥",
             "上海虹桥 北京南"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "cobolynk-aeb0cf7a",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "LineBundle/cobolynk-assistant",
+    "url": "https://mcp.cobolynk.com/mcp",
+    "objects": [
+      "earnings",
+      "order",
+      "product"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Cobolynk 店铺",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a755443a4ed96faede339f3030370f1424d8f37af30960a22f77b42b4db38327",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "COBOLYNK_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "cobolynk-aeb0cf7a",
+        "capability": {
+          "type": "earnings",
+          "searchable": false,
+          "description": "店铺收款汇总，读取上游 get-earnings 返回的今日收款信息。",
+          "refSyntax": "cobolynk-aeb0cf7a@earnings=today",
+          "examples": [
+            "cobolynk-aeb0cf7a@earnings=today"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "cobolynk-aeb0cf7a",
+        "capability": {
+          "type": "order",
+          "searchable": false,
+          "description": "单笔订单，按订单号通过上游 get-order 读取。",
+          "refSyntax": "cobolynk-aeb0cf7a@order=<order-number>",
+          "examples": [
+            "cobolynk-aeb0cf7a@order=1001"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "cobolynk-aeb0cf7a",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "单个商品，按商品 ID 通过上游 get-product 读取。",
+          "refSyntax": "cobolynk-aeb0cf7a@product=<product-id>",
+          "examples": [
+            "cobolynk-aeb0cf7a@product=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:cobolynk-aeb0cf7a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "今天有哪些订单",
+            "哪些商品库存不足",
+            "买家姓名或商品名称"
           ]
         }
       }
@@ -15322,6 +15541,77 @@
     ]
   },
   {
+    "adapterId": "letsfg-flights-hotels-9a9c0e23",
+    "platforms": [
+      "github",
+      "claude",
+      "here",
+      "openai"
+    ],
+    "domain": "developer",
+    "repo": "LetsFG/LetsFG",
+    "url": "https://letsfg.co/developers/api/mcp",
+    "objects": [
+      "flight_search",
+      "hotel_search"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "LetsFG 航班与酒店",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "395145f60bdf73d0479c2af4272f6991c9e5f6d3f921a1ece7c2eca17fb9a25d",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "LETSFG_API_KEY",
+        "LETSFG_BEARER_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "letsfg-flights-hotels-9a9c0e23",
+        "capability": {
+          "type": "flight_search",
+          "searchable": false,
+          "description": "按出发地、目的地和日期读取 LetsFG 航班报价；可附带报价 ID 以读取该次搜索结果中的指定报价。",
+          "refSyntax": "letsfg-flights-hotels-9a9c0e23@flight_search=o=<出发IATA>&d=<到达IATA>&date=<YYYY-MM-DD>[&ret=<YYYY-MM-DD>][&adults=1][&children=0][&currency=EUR][&cabin=M][&id=<报价ID>]",
+          "examples": [
+            "letsfg-flights-hotels-9a9c0e23@flight_search=o=GDN&d=BER&date=2027-03-03"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "letsfg-flights-hotels-9a9c0e23",
+        "capability": {
+          "type": "hotel_search",
+          "searchable": false,
+          "description": "按城市名、入住退房日期和人数读取 LetsFG 酒店报价；城市名到供应商城市 ID 的转换在适配器内部完成。",
+          "refSyntax": "letsfg-flights-hotels-9a9c0e23@hotel_search=city=<城市名>&checkin=<YYYY-MM-DD>&checkout=<YYYY-MM-DD>[&adults=2][&children=0][&child_ages=<逗号分隔年龄>][&nationality=PL][&currency=USD][&limit=40]",
+          "examples": [
+            "letsfg-flights-hotels-9a9c0e23@hotel_search=city=Warsaw&checkin=2027-11-10&checkout=2027-11-12&adults=2&currency=USD"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:letsfg-flights-hotels-9a9c0e23",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "GDN BER 2027-03-03",
+            "LON BCN 2027-04-01 2027-04-05"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "levea-autonomous-ai-video-editor-37-df527091",
     "platforms": [
       "instagram",
@@ -22369,6 +22659,88 @@
     ]
   },
   {
+    "adapterId": "regulations-gov-2c373eb7",
+    "platforms": [
+      "github"
+    ],
+    "domain": "social",
+    "repo": "1102tools-dev/federal-contracting-mcps",
+    "url": "https://regulations-gov.1102tools.com/mcp",
+    "objects": [
+      "regulation",
+      "comment",
+      "document"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Regulations.gov 规则制定与公众评论",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "6a4a4890d651254f4b66549e66d399dc7409f6ce2ef558ea3b1f10e823c6cdb0",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": [
+        "REGULATIONS_GOV_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "regulations-gov-2c373eb7",
+        "capability": {
+          "type": "regulation",
+          "searchable": false,
+          "description": "联邦规制案卷（Regulations.gov docket），包含案卷编号、标题、类型、机构、摘要与评论期元数据。",
+          "refSyntax": "regulations-gov-2c373eb7@regulation=<docketId>",
+          "examples": [
+            "regulations-gov-2c373eb7@regulation=FAR-2023-0008"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "regulations-gov-2c373eb7",
+        "capability": {
+          "type": "comment",
+          "searchable": false,
+          "description": "公众对规则文件提交的评论，包含评论编号、所属文件、评论正文、提交者或机构信息及发布时间。",
+          "refSyntax": "regulations-gov-2c373eb7@comment=<commentId>",
+          "examples": [
+            "regulations-gov-2c373eb7@comment=FAR-2023-0008-0023"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "regulations-gov-2c373eb7",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "Regulations.gov 规则文件，包含文件编号、标题、文件类型、所属案卷、机构、发布日期、评论截止日期、摘要与附件链接。",
+          "refSyntax": "regulations-gov-2c373eb7@document=<documentId>",
+          "examples": [
+            "regulations-gov-2c373eb7@document=FAR-2023-0008-0024"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:regulations-gov-2c373eb7",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "FAR cybersecurity proposed rule",
+            "small business size standards comments",
+            "rulemaking docket open for comment"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "relaycade-cac670ba",
     "platforms": [],
     "domain": "web",
@@ -23561,6 +23933,102 @@
             "scrapely-x-data-e8e07086@profile=elonmusk",
             "scrapely-x-data-e8e07086@profile=jack",
             "scrapely-x-data-e8e07086@profile=scrapely"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "scrapemapsapi-ef4c1408",
+    "platforms": [
+      "google",
+      "google-maps"
+    ],
+    "domain": "geo",
+    "repo": "scrapemapsapi/mcp-server",
+    "url": "https://api.scrapemapsapi.com/mcp",
+    "objects": [
+      "map",
+      "place",
+      "review",
+      "reviews"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "ScrapeMapsAPI 地点与评论",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "44de879e27d3ef1c68431f0eb6742937a128efb11439ed709ebb30137deaeeef",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "SCRAPEMAPSAPI_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "scrapemapsapi-ef4c1408",
+        "capability": {
+          "type": "map",
+          "searchable": false,
+          "description": "一次地点搜索结果页：按查询、区域与分页游标定位的 place 引用集合。上游没有独立的地图实体，本对象封装 search_places 的真实结果，并保留后续页链接。",
+          "refSyntax": "scrapemapsapi-ef4c1408@map=query=<URL编码查询>;language=<语言>;region=<国家代码>;lat=<纬度>;lng=<经度>;radius_km=<半径>;limit=<1-20>;cursor=<游标>",
+          "examples": [
+            "scrapemapsapi-ef4c1408@map=query=pizzeria%20in%20Naples;language=en;limit=5"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "scrapemapsapi-ef4c1408",
+        "capability": {
+          "type": "place",
+          "searchable": false,
+          "description": "一个 Google Maps 地点的完整详情，包括地址、评分、营业时间、特色、照片与地点标识。",
+          "refSyntax": "scrapemapsapi-ef4c1408@place=<URL编码的地点ID、CID、feature ID或Google Maps URL>",
+          "examples": [
+            "scrapemapsapi-ef4c1408@place=ChIJLU7jZClu5kcR4PcOOO6p3I0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "scrapemapsapi-ef4c1408",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "一条评论对象。评论没有上游单条读取接口，因此通过所属地点评论页的游标和页内序号定位，读取时重新取得该页并选中对应条目。",
+          "refSyntax": "scrapemapsapi-ef4c1408@review=place=<地点标识>;sort=<relevant|newest|highest|lowest>;language=<翻译目标语言>;original=<原始语言>;limit=<1-50>;cursor=<页游标>;index=<页内从1开始的序号>",
+          "examples": [
+            "scrapemapsapi-ef4c1408@review=place=ChIJLU7jZClu5kcR4PcOOO6p3I0;sort=relevant;language=en;limit=20;index=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "scrapemapsapi-ef4c1408",
+        "capability": {
+          "type": "reviews",
+          "searchable": false,
+          "description": "某个地点的一页评论集合。支持排序、翻译语言、原始语言过滤与游标翻页；每行是可通过 review 引用单独读取的评论。",
+          "refSyntax": "scrapemapsapi-ef4c1408@reviews=place=<地点标识>;sort=<relevant|newest|highest|lowest>;language=<翻译目标语言>;original=<原始语言>;limit=<1-50>;cursor=<页游标>",
+          "examples": [
+            "scrapemapsapi-ef4c1408@reviews=place=ChIJLU7jZClu5kcR4PcOOO6p3I0;sort=relevant;language=en;limit=20"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:scrapemapsapi-ef4c1408",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "pizzeria in Naples",
+            "coffee near 45.4642, 9.19"
           ]
         }
       }

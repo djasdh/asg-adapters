@@ -1,0 +1,29 @@
+search:
+  sources:
+    scrapemapsapi_search_places:
+      type: mcp
+      adapter_only: true
+      tool: search_places
+      transport: {type: stdio, command: npx, args: ['-y','scrapemapsapi-mcp@0.1.0'], env: {SCRAPEMAPSAPI_API_KEY: 'env:SCRAPEMAPSAPI_API_KEY'}}
+      timeout_ms: 60000
+    scrapemapsapi_get_place:
+      type: mcp
+      adapter_only: true
+      tool: get_place
+      transport: {type: stdio, command: npx, args: ['-y','scrapemapsapi-mcp@0.1.0'], env: {SCRAPEMAPSAPI_API_KEY: 'env:SCRAPEMAPSAPI_API_KEY'}}
+      timeout_ms: 60000
+    scrapemapsapi_get_reviews:
+      type: mcp
+      adapter_only: true
+      tool: get_reviews
+      transport: {type: stdio, command: npx, args: ['-y','scrapemapsapi-mcp@0.1.0'], env: {SCRAPEMAPSAPI_API_KEY: 'env:SCRAPEMAPSAPI_API_KEY'}}
+      timeout_ms: 60000
+    scrapemapsapi_resolve_place:
+      type: mcp
+      adapter_only: true
+      tool: resolve_place
+      transport: {type: stdio, command: npx, args: ['-y','scrapemapsapi-mcp@0.1.0'], env: {SCRAPEMAPSAPI_API_KEY: 'env:SCRAPEMAPSAPI_API_KEY'}}
+      timeout_ms: 60000
+extensions:
+  scrapemapsapi-ef4c1408:
+    mcp_sources: [scrapemapsapi_search_places, scrapemapsapi_get_place, scrapemapsapi_get_reviews, scrapemapsapi_resolve_place]

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "bereshit-press-free-illustrated-tora-9b32c4fb",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "6f20740b321ba5cbbc8012bf4fea06815f2df756a4166c746a05870558c00ff2",
+    "index.mjs": "9f74fc67652ecd8592e3a8fa71b3315bd749f06a7ba46664d3d9b24708a70ca0",
+    "gateway.yaml": "ef5ae22770ddf78339dab7fa6d2de8dd2b7ab09e462739971039179591136f1f"
+  }
+}

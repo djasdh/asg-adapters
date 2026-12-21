@@ -1,0 +1,158 @@
+{
+  "id": "bereshit-press-free-illustrated-tora-9b32c4fb",
+  "name": "Bereshit Press 免费插图妥拉图书馆",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:bereshit-press-free-illustrated-tora-9b32c4fb",
+      "name": "Bereshit Press 免费插图妥拉图书馆",
+      "description": "搜索 Bereshit Press 开放书库中的书籍，返回可直接读取的书籍候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "book",
+      "description": "Bereshit Press 开放书库中的一本书，包含书名、作者、分类、规范链接、可用内容与署名许可信息。",
+      "ref_syntax": "bereshit-press-free-illustrated-tora-9b32c4fb@book=<book_id>",
+      "examples": [
+        "bereshit-press-free-illustrated-tora-9b32c4fb@book=mishnah-berakhot",
+        "bereshit-press-free-illustrated-tora-9b32c4fb@book=genesis"
+      ],
+      "schema": {
+        "type": "object",
+        "required": [
+          "id",
+          "en",
+          "he",
+          "author",
+          "category",
+          "cats",
+          "era",
+          "url",
+          "availability",
+          "attribution"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "en": {
+            "type": "string"
+          },
+          "he": {
+            "type": "string"
+          },
+          "author": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "cats": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "era": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "availability": {
+            "type": "object",
+            "required": [
+              "text",
+              "elucidation",
+              "illustrations"
+            ],
+            "properties": {
+              "text": {
+                "type": "boolean"
+              },
+              "elucidation": {
+                "type": "boolean"
+              },
+              "illustrations": {
+                "type": "boolean"
+              }
+            }
+          },
+          "attribution": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "illustration",
+      "description": "Bereshit Press 开放书籍中某个章节/单元键下的一张教学插图，包含原图、缩略图、英文与希伯来文说明。",
+      "ref_syntax": "bereshit-press-free-illustrated-tora-9b32c4fb@illustration=<book_id>/<chapter>:<unit>/<ordinal>",
+      "examples": [
+        "bereshit-press-free-illustrated-tora-9b32c4fb@illustration=genesis/1:1/1"
+      ],
+      "schema": {
+        "type": "object",
+        "required": [
+          "book_id",
+          "key",
+          "ordinal",
+          "case",
+          "cases",
+          "img",
+          "thumb",
+          "cap_en",
+          "cap_he"
+        ],
+        "properties": {
+          "book_id": {
+            "type": "string"
+          },
+          "key": {
+            "type": "string"
+          },
+          "ordinal": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "case": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "img": {
+            "type": "string"
+          },
+          "thumb": {
+            "type": "string"
+          },
+          "cap_en": {
+            "type": "string"
+          },
+          "cap_he": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

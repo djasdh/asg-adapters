@@ -1,0 +1,18 @@
+{
+  "adapterId": "regulations-gov-2c373eb7",
+  "revision": "5709bb963d20abac9ffb4ab1f9f2b7062300318b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 53470,
+      "output": 5565,
+      "reasoning": 19666,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 144300
+}

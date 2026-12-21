@@ -1,0 +1,100 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "cobolynk-aeb0cf7a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:COBOLYNK_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cobolynk_aeb0cf7a_get_earnings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cobolynk_aeb0cf7a_list_orders",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cobolynk_aeb0cf7a_get_order",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cobolynk_aeb0cf7a_list_products",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:cobolynk_aeb0cf7a_get_product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "cobolynk-aeb0cf7a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "cobolynk-aeb0cf7a@earnings=today",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "cobolynk-aeb0cf7a@order=1001",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "cobolynk-aeb0cf7a@product=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:cobolynk-aeb0cf7a"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:cobolynk-aeb0cf7a",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "cobolynk-aeb0cf7a",
+  "version": "0.1.0",
+  "packageSha256": "a755443a4ed96faede339f3030370f1424d8f37af30960a22f77b42b4db38327",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 958
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "cobolynk-aeb0cf7a",
+  "revision": "2529819bd3c4404d07fbd32cd60f54903d0dd1ac",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 107,
+      "output": 5263,
+      "reasoning": 9338,
+      "cache": {
+        "read": 8960,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 137900
+}

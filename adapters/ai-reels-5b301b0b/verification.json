@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ai-reels-5b301b0b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ai-reels-5b301b0b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ai-reels-5b301b0b@short-video=library",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ai-reels-5b301b0b@image=library",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ai-reels-5b301b0b@video=src_REPLACE_WITH_EXISTING_SOURCE_ID",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:ai-reels-5b301b0b"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:ai-reels-5b301b0b",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "ai-reels-5b301b0b",
+  "version": "0.1.0",
+  "packageSha256": "8f44f426820ed90016557e96abd7832cfb45677d69625610e5d2d17f4f303911",
+  "reason": "检查失败",
+  "elapsedMs": 844
+}

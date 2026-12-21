@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "regulations-gov-2c373eb7",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": [
+      "REGULATIONS_GOV_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "459d17e25af225090a502b681cb55bc18f6cac47099f863893e8a188f1cd717a",
+    "index.mjs": "6c42bcff2f9ea348c834699b7a86e8236224ed36060c70f819eefea79fd6ac1c",
+    "gateway.yaml": "09c0343c7778d307710164697b9ada5a771e5a45a154ae6af11a12d1439b8d83"
+  }
+}

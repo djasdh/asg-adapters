@@ -1,4 +1,4 @@
-# 已生成 512 个适配器
+# 已生成 518 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -14,6 +14,7 @@
 - [ai-4b388b4f](../adapters/ai-4b388b4f/) · chinese · failed · answer、law
 - [ai-business-research-tenders-policie-55d978c8](../adapters/ai-business-research-tenders-policie-55d978c8/) · research · untested · tender、policy、datasheet、job、podcast
 - [ai-pricing-guru-3151bb54](../adapters/ai-pricing-guru-3151bb54/) · commerce · passed · model、price、catalog
+- [ai-reels-5b301b0b](../adapters/ai-reels-5b301b0b/) · multimedia · failed · short-video、image、video
 - [ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb](../adapters/ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb/) · chinese · untested · user、video
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [aiboom-ai-studio-84a16679](../adapters/aiboom-ai-studio-84a16679/) · developer · untested · model
@@ -48,6 +49,7 @@
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
 - [bar-chart-race-video-maker-csv-to-mp-9d6dbaa2](../adapters/bar-chart-race-video-maker-csv-to-mp-9d6dbaa2/) · multimedia · untested · video
 - [bayselonarrend-openintegrations-3d385d78](../adapters/bayselonarrend-openintegrations-3d385d78/) · social · failed · method、library、catalog
+- [bereshit-press-free-illustrated-tora-9b32c4fb](../adapters/bereshit-press-free-illustrated-tora-9b32c4fb/) · news · passed · book、illustration
 - [berthtime-cfe1e58e](../adapters/berthtime-cfe1e58e/) · environment · untested · shipment、shipments
 - [beycom-onetool-5c782c8e](../adapters/beycom-onetool-5c782c8e/) · web · untested · model、database、file
 - [bibigpt-youtube-video-summarizer-99ff1352](../adapters/bibigpt-youtube-video-summarizer-99ff1352/) · multimedia · untested · video、chapter、transcript
@@ -97,6 +99,7 @@
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
 - [cn-hotrank-115c6036](../adapters/cn-hotrank-115c6036/) · chinese · untested · trend
 - [cn-pianam-12306-train-9b083a56](../adapters/cn-pianam-12306-train-9b083a56/) · chinese · failed · ticket
+- [cobolynk-aeb0cf7a](../adapters/cobolynk-aeb0cf7a/) · commerce · untested · earnings、order、product
 - [codes-onv-onv-8cc5a489](../adapters/codes-onv-onv-8cc5a489/) · chinese · untested · transaction
 - [colddata-5f9bd5af](../adapters/colddata-5f9bd5af/) · data · untested · dataset、collection
 - [com-bykaranteli-44cf0671](../adapters/com-bykaranteli-44cf0671/) · finance · untested · crypto
@@ -251,6 +254,7 @@
 - [lastscanned-package-container-tracki-10727880](../adapters/lastscanned-package-container-tracki-10727880/) · geo · untested · package、carrier
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [leonai-the-social-network-for-ai-age-56d3f647](../adapters/leonai-the-social-network-for-ai-age-56d3f647/) · social · partial · feed、challenge
+- [letsfg-flights-hotels-9a9c0e23](../adapters/letsfg-flights-hotels-9a9c0e23/) · developer · untested · flight_search、hotel_search
 - [levea-autonomous-ai-video-editor-37-df527091](../adapters/levea-autonomous-ai-video-editor-37-df527091/) · multimedia · untested · video、subtitle
 - [levelrail-973c2120](../adapters/levelrail-973c2120/) · developer · untested · database、databases、deployment、deployments
 - [lexapi-a6ef2851](../adapters/lexapi-a6ef2851/) · public · untested · law、citation、api
@@ -364,6 +368,7 @@
 - [rdx-data-network-ae4e7364](../adapters/rdx-data-network-ae4e7364/) · data · untested · catalog、crypto
 - [reddit-buddy](../adapters/reddit-buddy/) · social · untested · post、comment
 - [regimeapi-quant-signals-89c9146c](../adapters/regimeapi-quant-signals-89c9146c/) · finance · passed · crypto、macro-data
+- [regulations-gov-2c373eb7](../adapters/regulations-gov-2c373eb7/) · social · untested · regulation、comment、document
 - [relaycade-cac670ba](../adapters/relaycade-cac670ba/) · web · partial · game、group、review
 - [release-and-data-qa-687fb40a](../adapters/release-and-data-qa-687fb40a/) · data · untested · answer、review
 - [renderdeck-7467365d](../adapters/renderdeck-7467365d/) · social · untested · collection、theme
@@ -383,6 +388,7 @@
 - [scigantic-9e428b35](../adapters/scigantic-9e428b35/) · research · partial · dataset、schema
 - [scrapebeaver-86e46b03](../adapters/scrapebeaver-86e46b03/) · web · untested · news、image、video
 - [scrapely-x-data-e8e07086](../adapters/scrapely-x-data-e8e07086/) · data · untested · profile
+- [scrapemapsapi-ef4c1408](../adapters/scrapemapsapi-ef4c1408/) · geo · untested · map、place、review、reviews
 - [screenfire-626df305](../adapters/screenfire-626df305/) · multimedia · untested · overview、collection、product、screen
 - [screenshot-scout-7ee4e063](../adapters/screenshot-scout-7ee4e063/) · web · untested · screenshot、image、pdf、webpage
 - [search1api-6a1682bd](../adapters/search1api-6a1682bd/) · geo · failed · news、article

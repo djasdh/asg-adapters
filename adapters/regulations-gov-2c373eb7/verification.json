@@ -1,0 +1,106 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "regulations-gov-2c373eb7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:REGULATIONS_GOV_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:regulations_gov_get_comment_detail",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:regulations_gov_get_docket_detail",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:regulations_gov_get_document_detail",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:regulations_gov_search_comments",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:regulations_gov_search_dockets",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:regulations_gov_search_documents",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "regulations-gov-2c373eb7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "regulations-gov-2c373eb7@regulation=FAR-2023-0008",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "regulations-gov-2c373eb7@comment=FAR-2023-0008-0023",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "regulations-gov-2c373eb7@document=FAR-2023-0008-0024",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:regulations-gov-2c373eb7"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:regulations-gov-2c373eb7",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "regulations-gov-2c373eb7",
+  "version": "0.1.0",
+  "packageSha256": "6a4a4890d651254f4b66549e66d399dc7409f6ce2ef558ea3b1f10e823c6cdb0",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 602
+}

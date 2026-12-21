@@ -1,0 +1,23 @@
+search:
+  sources:
+    bereshit_search_library:
+      type: mcp
+      adapter_only: true
+      tool: search_library
+      transport: {type: http, url: "https://mcp.bereshitpress.com/mcp"}
+      timeout_ms: 30000
+    bereshit_lookup_book:
+      type: mcp
+      adapter_only: true
+      tool: lookup_book
+      transport: {type: http, url: "https://mcp.bereshitpress.com/mcp"}
+      timeout_ms: 30000
+    bereshit_get_illustrations:
+      type: mcp
+      adapter_only: true
+      tool: get_illustrations
+      transport: {type: http, url: "https://mcp.bereshitpress.com/mcp"}
+      timeout_ms: 30000
+extensions:
+  bereshit-press-free-illustrated-tora-9b32c4fb:
+    mcp_sources: [bereshit_search_library, bereshit_lookup_book, bereshit_get_illustrations]

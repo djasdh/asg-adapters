@@ -1,0 +1,45 @@
+{
+  "id": "cobolynk-aeb0cf7a",
+  "name": "Cobolynk 店铺",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "earnings",
+      "description": "店铺收款汇总，读取上游 get-earnings 返回的今日收款信息。",
+      "ref_syntax": "cobolynk-aeb0cf7a@earnings=today",
+      "examples": ["cobolynk-aeb0cf7a@earnings=today"],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "order",
+      "description": "单笔订单，按订单号通过上游 get-order 读取。",
+      "ref_syntax": "cobolynk-aeb0cf7a@order=<order-number>",
+      "examples": ["cobolynk-aeb0cf7a@order=1001"],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "product",
+      "description": "单个商品，按商品 ID 通过上游 get-product 读取。",
+      "ref_syntax": "cobolynk-aeb0cf7a@product=<product-id>",
+      "examples": ["cobolynk-aeb0cf7a@product=1"],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:cobolynk-aeb0cf7a",
+      "name": "Cobolynk 订单与商品",
+      "description": "按关键词检索当前店铺的订单和商品，返回可继续读取的订单或商品引用。"
+    }
+  ]
+}
