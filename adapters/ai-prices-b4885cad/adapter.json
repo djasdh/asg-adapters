@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "ai-prices-b4885cad",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "75cd5544dbe1641c28fdd133a5d6a12ec7d7c23a9590fe6d3f8411f77906c6a5",
+    "index.mjs": "91cba6e59126abff9ce1cc6ae38dfaec5adf8d67ca4945972697563c7137dacd",
+    "gateway.yaml": "4251f5d67020c558a3ff9c7857c771186fdc0e67c2b4b5f3959d4d9073a2d450"
+  }
+}

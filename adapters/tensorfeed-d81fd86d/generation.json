@@ -1,0 +1,18 @@
+{
+  "adapterId": "tensorfeed-d81fd86d",
+  "revision": "f90df9344022356cdf800731176560a48c383818",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 38284,
+      "output": 5858,
+      "reasoning": 34421,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 236527
+}

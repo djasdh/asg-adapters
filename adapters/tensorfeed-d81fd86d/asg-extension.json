@@ -1,0 +1,82 @@
+{
+  "id": "tensorfeed-d81fd86d",
+  "name": "TensorFeed AI 模型与新闻",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:tensorfeed",
+      "name": "TensorFeed AI 模型与新闻",
+      "description": "按关键词检索 TensorFeed 免费公开的 AI 模型目录和最新 AI 新闻，返回无需前置搜索即可直接读取的候选引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "model",
+      "description": "TensorFeed 免费模型定价目录中的一个模型：提供方、模型名、每百万 token 输入与输出价格、上下文窗口及发布日期。",
+      "ref_syntax": "tensorfeed-d81fd86d@model=<provider>/<model>",
+      "examples": [
+        "tensorfeed-d81fd86d@model=Anthropic/Claude%20Sonnet%204.6"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "provider": { "type": "string" },
+          "name": { "type": "string" },
+          "inputPricePerMillionUSD": { "type": "number" },
+          "outputPricePerMillionUSD": { "type": "number" },
+          "contextWindow": { "type": ["integer", "null"] },
+          "contextWindowRaw": { "type": "string" },
+          "released": { "type": "string" }
+        },
+        "required": [
+          "provider",
+          "name",
+          "inputPricePerMillionUSD",
+          "outputPricePerMillionUSD",
+          "contextWindowRaw",
+          "released"
+        ]
+      }
+    },
+    {
+      "type": "news",
+      "description": "TensorFeed 最新 AI 新闻。news=latest 返回一页新闻列表，文章行内放在 data.articles 中；news=article?url=... 返回指定 URL 的单篇文章。",
+      "ref_syntax": "tensorfeed-d81fd86d@news=latest[?category=<category>&limit=<1-50>] | tensorfeed-d81fd86d@news=article?url=<encoded-url>",
+      "examples": [
+        "tensorfeed-d81fd86d@news=latest",
+        "tensorfeed-d81fd86d@news=latest?category=openai&limit=5"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "kind": { "type": "string", "enum": ["feed", "article"] },
+          "category": { "type": ["string", "null"] },
+          "limit": { "type": "integer", "minimum": 1, "maximum": 50 },
+          "articles": {
+            "type": "array",
+            "items": { "$ref": "#/definitions/article" }
+          },
+          "article": { "$ref": "#/definitions/article" }
+        },
+        "definitions": {
+          "article": {
+            "type": "object",
+            "properties": {
+              "title": { "type": "string" },
+              "source": { "type": "string" },
+              "url": { "type": "string" },
+              "snippet": { "type": "string" },
+              "publishedAt": { "type": "string" }
+            },
+            "required": ["title", "source", "url", "snippet", "publishedAt"]
+          }
+        },
+        "required": ["kind"]
+      }
+    }
+  ]
+}

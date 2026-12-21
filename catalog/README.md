@@ -1,4 +1,4 @@
-# 已生成 532 个适配器
+# 已生成 536 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -14,6 +14,7 @@
 - [agentrooms-4e295351](../adapters/agentrooms-4e295351/) · productivity · untested · account、inbox、room、note、file
 - [ai-4b388b4f](../adapters/ai-4b388b4f/) · chinese · failed · answer、law
 - [ai-business-research-tenders-policie-55d978c8](../adapters/ai-business-research-tenders-policie-55d978c8/) · research · untested · tender、policy、datasheet、job、podcast
+- [ai-prices-b4885cad](../adapters/ai-prices-b4885cad/) · commerce · partial · model
 - [ai-pricing-guru-3151bb54](../adapters/ai-pricing-guru-3151bb54/) · commerce · passed · model、price、catalog
 - [ai-reels-5b301b0b](../adapters/ai-reels-5b301b0b/) · multimedia · failed · short-video、image、video
 - [ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb](../adapters/ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb/) · chinese · untested · user、video
@@ -257,6 +258,7 @@
 - [kineticad-cnc-parts-ef4a990d](../adapters/kineticad-cnc-parts-ef4a990d/) · commerce · failed · file
 - [kling-ai-china-267a0c59](../adapters/kling-ai-china-267a0c59/) · chinese · failed · user
 - [korea-filings-radar-verified-event-d-d9dbdccc](../adapters/korea-filings-radar-verified-event-d-d9dbdccc/) · entertainment · untested · filing、event、contract
+- [koru-ee96860c](../adapters/koru-ee96860c/) · productivity · untested · document、note、file
 - [krelve-google-news-real-time-a7a0663c](../adapters/krelve-google-news-real-time-a7a0663c/) · news · untested · 
 - [kurokit-1e0250bd](../adapters/kurokit-1e0250bd/) · web · untested · event、collection、rss-feed、api
 - [langbot-6fc75e9f](../adapters/langbot-6fc75e9f/) · research · failed · book、paper、order
@@ -284,6 +286,7 @@
 - [lotsbusiness-5455e216](../adapters/lotsbusiness-5455e216/) · web · untested · profile、listing、email
 - [ludo-ai-game-assets-aa2a9eba](../adapters/ludo-ai-game-assets-aa2a9eba/) · entertainment · untested · job
 - [lustro-cz-bfef9b3d](../adapters/lustro-cz-bfef9b3d/) · finance · untested · company、contract
+- [magic-master-audio-mastering-32c4d4e3](../adapters/magic-master-audio-mastering-32c4d4e3/) · multimedia · failed · preset、presets、pricing、service-info、limits
 - [maglev-89db5456](../adapters/maglev-89db5456/) · finance · untested · tool
 - [mangagen-script-to-manga-comics-and-f4df1edd](../adapters/mangagen-script-to-manga-comics-and-f4df1edd/) · entertainment · untested · credit、pricing
 - [mapnetwork-61145eab](../adapters/mapnetwork-61145eab/) · geo · failed · map
@@ -457,6 +460,7 @@
 - [telefindr-global-telegram-search-osi-bea52ebd](../adapters/telefindr-global-telegram-search-osi-bea52ebd/) · social · failed · channel、group、file
 - [telegram-beautyfree](../adapters/telegram-beautyfree/) · social · untested · dialog、message
 - [telegram-public-channel-messages-5a02b814](../adapters/telegram-public-channel-messages-5a02b814/) · social · passed · channel
+- [tensorfeed-d81fd86d](../adapters/tensorfeed-d81fd86d/) · news · failed · model、news
 - [the-infxl-angle-12e22efc](../adapters/the-infxl-angle-12e22efc/) · finance · failed · sample-brief、company、brief、collection、account
 - [the-valuation-street-4ec12fb0](../adapters/the-valuation-street-4ec12fb0/) · finance · untested · sheet
 - [tikdataapi-tiktok-data-ffb948c4](../adapters/tikdataapi-tiktok-data-ffb948c4/) · data · untested · profile、video、hashtag、comment

@@ -1,0 +1,18 @@
+{
+  "adapterId": "ai-prices-b4885cad",
+  "revision": "cfeebbcf188a469d54a102324e9e96c4da3ce3a1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 18855,
+      "output": 4735,
+      "reasoning": 19883,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 136961
+}

@@ -1,0 +1,49 @@
+search:
+  sources:
+    koru_ee_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: http
+        url: https://mcp.koru.do/mcp
+        headers:
+          Authorization: env:KORU_MCP_TOKEN
+      timeout_ms: 30000
+    koru_ee_document:
+      type: mcp
+      adapter_only: true
+      tool: get_document
+      transport:
+        type: http
+        url: https://mcp.koru.do/mcp
+        headers:
+          Authorization: env:KORU_MCP_TOKEN
+      timeout_ms: 30000
+    koru_ee_note:
+      type: mcp
+      adapter_only: true
+      tool: get_note
+      transport:
+        type: http
+        url: https://mcp.koru.do/mcp
+        headers:
+          Authorization: env:KORU_MCP_TOKEN
+      timeout_ms: 30000
+    koru_ee_file:
+      type: mcp
+      adapter_only: true
+      tool: get_file
+      transport:
+        type: http
+        url: https://mcp.koru.do/mcp
+        headers:
+          Authorization: env:KORU_MCP_TOKEN
+      timeout_ms: 30000
+extensions:
+  koru-ee96860c:
+    mcp_sources:
+      - koru_ee_search
+      - koru_ee_document
+      - koru_ee_note
+      - koru_ee_file

@@ -1,0 +1,93 @@
+{
+  "id": "magic-master-audio-mastering-32c4d4e3",
+  "name": "Magic Master 母带预设与公开信息",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:magic-master-audio-mastering-32c4d4e3",
+      "name": "magic-master-audio-mastering-32c4d4e3",
+      "description": "按预设键、名称或目标 LUFS 搜索 Magic Master 母带预设，返回可直接读取的预设引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "preset",
+      "description": "单个母带预设，包含预设键、名称与目标响度等上游返回字段。",
+      "ref_syntax": "magic-master-audio-mastering-32c4d4e3@preset=<key>",
+      "examples": [
+        "magic-master-audio-mastering-32c4d4e3@preset=standard",
+        "magic-master-audio-mastering-32c4d4e3@preset=podcast",
+        "magic-master-audio-mastering-32c4d4e3@preset=edm"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "presets",
+      "description": "全部母带预设的集合页，data.items 为可直接解析的 preset 引用记录。",
+      "ref_syntax": "magic-master-audio-mastering-32c4d4e3@presets=all",
+      "examples": [
+        "magic-master-audio-mastering-32c4d4e3@presets=all"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "pricing",
+      "description": "当前 Token 套餐与价格信息，直接来自 get_pricing。",
+      "ref_syntax": "magic-master-audio-mastering-32c4d4e3@pricing=current",
+      "examples": [
+        "magic-master-audio-mastering-32c4d4e3@pricing=current"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "service-info",
+      "description": "Magic Master 服务说明、免费与计费边界及规则入口，直接来自 get_service_info。",
+      "ref_syntax": "magic-master-audio-mastering-32c4d4e3@service-info=current",
+      "examples": [
+        "magic-master-audio-mastering-32c4d4e3@service-info=current"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "limits",
+      "description": "当前调用环境的 Token 余额、免费额度、上传上限与 PRO 模块可用性，直接来自 check_limits。",
+      "ref_syntax": "magic-master-audio-mastering-32c4d4e3@limits=current",
+      "examples": [
+        "magic-master-audio-mastering-32c4d4e3@limits=current"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

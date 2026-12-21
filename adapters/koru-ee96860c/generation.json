@@ -1,0 +1,18 @@
+{
+  "adapterId": "koru-ee96860c",
+  "revision": "0a19c03693a3db2508a9f1f4104c86866f36b100",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 52671,
+      "output": 3439,
+      "reasoning": 7746,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 78472
+}

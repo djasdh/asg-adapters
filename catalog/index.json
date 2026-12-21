@@ -958,6 +958,59 @@
     ]
   },
   {
+    "adapterId": "ai-prices-b4885cad",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "Liutasil501/ai-api-prices",
+    "url": "https://aiselect.online/api/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "AI API 价格",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "279724ccf40ecd34c7615c49bf7daeb49098fbaf5442289a8abff6ae47172043",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ai-prices-b4885cad",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "一个 AI 模型在全部已定价供应商处的标准美元列表价，按最便宜报价到最贵排序，覆盖文本、图像、视频、语音、搜索与嵌入模型。",
+          "refSyntax": "ai-prices-b4885cad@model=<category>/<encodeURIComponent(model-name)>",
+          "examples": [
+            "ai-prices-b4885cad@model=text/gpt-oss-120b",
+            "ai-prices-b4885cad@model=image/dall-e-3"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ai-prices-b4885cad",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "gpt-oss",
+            "claude sonnet",
+            "flux"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ai-pricing-guru-3151bb54",
     "platforms": [],
     "domain": "commerce",
@@ -15676,6 +15729,89 @@
     ]
   },
   {
+    "adapterId": "koru-ee96860c",
+    "platforms": [
+      "evernote",
+      "notion",
+      "obsidian",
+      "digitalocean"
+    ],
+    "domain": "productivity",
+    "repo": "koruworks/mono",
+    "url": "https://mcp.koru.do/mcp",
+    "objects": [
+      "document",
+      "note",
+      "file"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Koru 笔记、文档与文件",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d46cbcbf54c38c284de88970cc4fd85226ea6040b81fbaa161a4079767ffb32e",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "KORU_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "koru-ee96860c",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "Koru 文档对象",
+          "refSyntax": "koru-ee96860c@document=<id>",
+          "examples": [
+            "koru-ee96860c@document=11111111-1111-1111-1111-111111111111"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "koru-ee96860c",
+        "capability": {
+          "type": "note",
+          "searchable": false,
+          "description": "Koru 笔记对象",
+          "refSyntax": "koru-ee96860c@note=<id>",
+          "examples": [
+            "koru-ee96860c@note=22222222-2222-2222-2222-222222222222"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "koru-ee96860c",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "Koru 文件对象",
+          "refSyntax": "koru-ee96860c@file=<id>",
+          "examples": [
+            "koru-ee96860c@file=33333333-3333-3333-3333-333333333333"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:koru-ee96860c",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "项目会议纪要",
+            "产品需求文档",
+            "Koru 文件"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "krelve-google-news-real-time-a7a0663c",
     "platforms": [
       "google",
@@ -17358,6 +17494,112 @@
           "examples": [
             "Alza",
             "27082440"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "magic-master-audio-mastering-32c4d4e3",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "denisok-ai/magicmaster-mcp",
+    "url": "https://magicmaster.pro/mcp",
+    "objects": [
+      "preset",
+      "presets",
+      "pricing",
+      "service-info",
+      "limits"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Magic Master 母带预设与公开信息",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "5202f4860832d16ee38bc7340541727f641fd5fbe213d95ade671e1e76585a0f",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "magic-master-audio-mastering-32c4d4e3",
+        "capability": {
+          "type": "preset",
+          "searchable": false,
+          "description": "单个母带预设，包含预设键、名称与目标响度等上游返回字段。",
+          "refSyntax": "magic-master-audio-mastering-32c4d4e3@preset=<key>",
+          "examples": [
+            "magic-master-audio-mastering-32c4d4e3@preset=standard",
+            "magic-master-audio-mastering-32c4d4e3@preset=podcast",
+            "magic-master-audio-mastering-32c4d4e3@preset=edm"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "magic-master-audio-mastering-32c4d4e3",
+        "capability": {
+          "type": "presets",
+          "searchable": false,
+          "description": "全部母带预设的集合页，data.items 为可直接解析的 preset 引用记录。",
+          "refSyntax": "magic-master-audio-mastering-32c4d4e3@presets=all",
+          "examples": [
+            "magic-master-audio-mastering-32c4d4e3@presets=all"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "magic-master-audio-mastering-32c4d4e3",
+        "capability": {
+          "type": "pricing",
+          "searchable": false,
+          "description": "当前 Token 套餐与价格信息，直接来自 get_pricing。",
+          "refSyntax": "magic-master-audio-mastering-32c4d4e3@pricing=current",
+          "examples": [
+            "magic-master-audio-mastering-32c4d4e3@pricing=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "magic-master-audio-mastering-32c4d4e3",
+        "capability": {
+          "type": "service-info",
+          "searchable": false,
+          "description": "Magic Master 服务说明、免费与计费边界及规则入口，直接来自 get_service_info。",
+          "refSyntax": "magic-master-audio-mastering-32c4d4e3@service-info=current",
+          "examples": [
+            "magic-master-audio-mastering-32c4d4e3@service-info=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "magic-master-audio-mastering-32c4d4e3",
+        "capability": {
+          "type": "limits",
+          "searchable": false,
+          "description": "当前调用环境的 Token 余额、免费额度、上传上限与 PRO 模块可用性，直接来自 check_limits。",
+          "refSyntax": "magic-master-audio-mastering-32c4d4e3@limits=current",
+          "examples": [
+            "magic-master-audio-mastering-32c4d4e3@limits=current"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:magic-master-audio-mastering-32c4d4e3",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "podcast",
+            "edm",
+            "-14 LUFS"
           ]
         }
       }
@@ -28449,6 +28691,70 @@
           "refSyntax": "telegram-public-channel-messages-5a02b814@channel=<username>",
           "examples": [
             "telegram-public-channel-messages-5a02b814@channel=telegram"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "tensorfeed-d81fd86d",
+    "platforms": [],
+    "domain": "news",
+    "repo": "RipperMercs/tensorfeed-mcp",
+    "url": "https://mcp.tensorfeed.ai/mcp",
+    "objects": [
+      "model",
+      "news"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "TensorFeed AI 模型与新闻",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "11e1f21d29aa1d5dea8690bad0c67bdef749d2818ff19492af4e83d35d3a3f05",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "tensorfeed-d81fd86d",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "TensorFeed 免费模型定价目录中的一个模型：提供方、模型名、每百万 token 输入与输出价格、上下文窗口及发布日期。",
+          "refSyntax": "tensorfeed-d81fd86d@model=<provider>/<model>",
+          "examples": [
+            "tensorfeed-d81fd86d@model=Anthropic/Claude%20Sonnet%204.6"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "tensorfeed-d81fd86d",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "TensorFeed 最新 AI 新闻。news=latest 返回一页新闻列表，文章行内放在 data.articles 中；news=article?url=... 返回指定 URL 的单篇文章。",
+          "refSyntax": "tensorfeed-d81fd86d@news=latest[?category=<category>&limit=<1-50>] | tensorfeed-d81fd86d@news=article?url=<encoded-url>",
+          "examples": [
+            "tensorfeed-d81fd86d@news=latest",
+            "tensorfeed-d81fd86d@news=latest?category=openai&limit=5"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:tensorfeed",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Claude Sonnet",
+            "OpenAI"
           ]
         }
       }
