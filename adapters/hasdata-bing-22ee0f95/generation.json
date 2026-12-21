@@ -1,0 +1,18 @@
+{
+  "adapterId": "hasdata-bing-22ee0f95",
+  "revision": "8c5600a211d1c9ab1f26ed1b692184a193b5aee3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4212,
+      "output": 2360,
+      "reasoning": 5706,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 53432
+}

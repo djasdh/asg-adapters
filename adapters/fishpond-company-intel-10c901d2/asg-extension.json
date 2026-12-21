@@ -1,0 +1,52 @@
+{
+  "id": "fishpond-company-intel-10c901d2",
+  "name": "Fishpond 公司情报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "按公司官网域名汇总的公司档案，包含网站公司档案与公开联系方式，并提供二者各自的可寻址引用。",
+      "ref_syntax": "fishpond-company-intel-10c901d2@company=<域名>",
+      "examples": ["fishpond-company-intel-10c901d2@company=apify.com"],
+      "schema": {
+        "type": "object",
+        "required": ["website", "profile", "contacts"],
+        "properties": {
+          "website": { "type": "string" },
+          "profile": { "type": "object" },
+          "contacts": { "type": "object" }
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "description": "从公司官网提取的结构化公司档案，例如名称、简介、标识、成立年份、所在地、社交链接与技术栈。",
+      "ref_syntax": "fishpond-company-intel-10c901d2@profile=<域名>",
+      "examples": ["fishpond-company-intel-10c901d2@profile=apify.com"],
+      "schema": {
+        "type": "object",
+        "required": ["website"],
+        "properties": {
+          "website": { "type": "string" }
+        }
+      }
+    },
+    {
+      "type": "contact",
+      "description": "从公司官网提取的公开联系方式集合，例如角色邮箱、电话、社交链接、联系页面与联系表单。",
+      "ref_syntax": "fishpond-company-intel-10c901d2@contact=<域名>",
+      "examples": ["fishpond-company-intel-10c901d2@contact=apify.com"],
+      "schema": {
+        "type": "object",
+        "required": ["website"],
+        "properties": {
+          "website": { "type": "string" }
+        }
+      }
+    }
+  ]
+}

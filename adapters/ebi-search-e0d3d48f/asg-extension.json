@@ -1,0 +1,63 @@
+{
+  "id": "ebi-search-e0d3d48f",
+  "name": "EBI Search 数据库",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "database",
+      "description": "EMBL-EBI EBI Search 的检索域（数据库），例如 uniprot、interpro。对象包含域标识和该域声明支持的可检索字段。",
+      "ref_syntax": "ebi-search-e0d3d48f@database=<domain>",
+      "examples": [
+        "ebi-search-e0d3d48f@database=uniprot",
+        "ebi-search-e0d3d48f@database=interpro"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string",
+            "description": "EBI Search 域标识，如 uniprot"
+          },
+          "name": {
+            "type": "string",
+            "description": "上游返回的域名称（若提供）"
+          },
+          "description": {
+            "type": "string",
+            "description": "上游返回的域说明（若提供）"
+          },
+          "fields": {
+            "type": "array",
+            "description": "该域可检索的字段",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "description": "字段名，如 TAXONOMY"
+                },
+                "description": {
+                  "type": "string",
+                  "description": "字段含义（若上游提供）"
+                }
+              },
+              "required": ["name"]
+            }
+          }
+        },
+        "required": ["domain", "fields"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:ebi-search-e0d3d48f",
+      "name": "EBI Search 数据库",
+      "description": "按关键词查找有结果的 EMBL-EBI EBI Search 数据库域，并返回可直接读取的 database 引用。"
+    }
+  ]
+}

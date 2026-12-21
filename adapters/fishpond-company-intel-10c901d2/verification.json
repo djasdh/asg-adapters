@@ -1,0 +1,69 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "fishpond-company-intel-10c901d2"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fishpond_company_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fishpond_contact_details",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "fishpond-company-intel-10c901d2"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "fishpond-company-intel-10c901d2@company=apify.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "fishpond-company-intel-10c901d2@profile=apify.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "fishpond-company-intel-10c901d2@contact=apify.com",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "fishpond-company-intel-10c901d2",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 625
+}

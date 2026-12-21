@@ -1,0 +1,25 @@
+search:
+  sources:
+    fishpond_company_profile:
+      type: mcp
+      adapter_only: true
+      tool: website-company-profile
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=agent-ready/website-company-profile,agent-ready/company-jobs,agent-ready/website-contact-details,agent-ready/business-registry-check"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+    fishpond_contact_details:
+      type: mcp
+      adapter_only: true
+      tool: website-contact-details
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=agent-ready/website-company-profile,agent-ready/company-jobs,agent-ready/website-contact-details,agent-ready/business-registry-check"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+extensions:
+  fishpond-company-intel-10c901d2:
+    mcp_sources: [fishpond_company_profile, fishpond_contact_details]

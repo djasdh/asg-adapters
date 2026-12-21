@@ -1,4 +1,4 @@
-# 已生成 228 个适配器
+# 已生成 232 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -34,6 +34,7 @@
 - [webextract-9416a94a](../adapters/webextract-9416a94a/) · web · failed · product、table、web-page
 - [apick-b2b-356eb698](../adapters/apick-b2b-356eb698/) · web · untested · package、email
 - [truvek-a597faf2](../adapters/truvek-a597faf2/) · web · failed · email、law
+- [hasdata-bing-22ee0f95](../adapters/hasdata-bing-22ee0f95/) · web · untested · search-result
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -139,6 +140,7 @@
 - [robosystems-bridge-953f4594](../adapters/robosystems-bridge-953f4594/) · finance · untested · graph、collection
 - [pops4-filing-boards-1463402e](../adapters/pops4-filing-boards-1463402e/) · finance · failed · company
 - [the-infxl-angle-12e22efc](../adapters/the-infxl-angle-12e22efc/) · finance · failed · sample-brief、company、brief、collection、account
+- [fishpond-company-intel-10c901d2](../adapters/fishpond-company-intel-10c901d2/) · finance · untested · company、profile、contact
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -157,6 +159,7 @@
 - [myleadtech-hvac-4b4cfd3e](../adapters/myleadtech-hvac-4b4cfd3e/) · developer · failed · answer、model
 - [al-jazeera-360-64a003d8](../adapters/al-jazeera-360-64a003d8/) · developer · passed · chat、podcast
 - [politicians-by-jev-c7946387](../adapters/politicians-by-jev-c7946387/) · developer · partial · politician、model、collection
+- [ebi-search-e0d3d48f](../adapters/ebi-search-e0d3d48f/) · developer · failed · database
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -179,6 +182,7 @@
 - [scoopkit-9c90654e](../adapters/scoopkit-9c90654e/) · news · failed · event、collection
 - [gnews-6d27b089](../adapters/gnews-6d27b089/) · news · untested · news、headlines
 - [hamir-e755d09c](../adapters/hamir-e755d09c/) · news · failed · article
+- [rss-and-news-feeds-for-agents-32a52a2b](../adapters/rss-and-news-feeds-for-agents-32a52a2b/) · news · failed · feed、rss-feed、news
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task

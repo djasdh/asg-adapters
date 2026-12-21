@@ -540,6 +540,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "hasdata-bing-22ee0f95",
+    "platforms": [
+      "bing",
+      "claude",
+      "azure"
+    ],
+    "domain": "web",
+    "repo": "HasData/bing-mcp",
+    "url": "https://mcp.hasdata.com/mcp?apis=bing",
+    "objects": [
+      "search-result"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -2057,6 +2072,22 @@
     "status": "failed"
   },
   {
+    "adapterId": "fishpond-company-intel-10c901d2",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "Pixelmaker2026/fishpond-tools",
+    "url": "https://mcp.apify.com/?tools=agent-ready/website-company-profile,agent-ready/company-jobs,agent-ready/website-contact-details,agent-ready/business-registry-check",
+    "objects": [
+      "company",
+      "profile",
+      "contact"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -2415,6 +2446,20 @@
     "status": "partial"
   },
   {
+    "adapterId": "ebi-search-e0d3d48f",
+    "platforms": [
+      "github",
+      "chembl"
+    ],
+    "domain": "developer",
+    "repo": "ebi-wp/ebisearch-mcp",
+    "url": "https://www.ebi.ac.uk/ebisearch/mcp",
+    "objects": [
+      "database"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -2733,6 +2778,22 @@
     "url": "https://hamir.app/mcp",
     "objects": [
       "article"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "rss-and-news-feeds-for-agents-32a52a2b",
+    "platforms": [
+      "rss",
+      "github"
+    ],
+    "domain": "news",
+    "repo": "ux-xd/rss-feed-mcp",
+    "url": "https://rssfeedmcp.dev/mcp",
+    "objects": [
+      "feed",
+      "rss-feed",
+      "news"
     ],
     "status": "failed"
   },

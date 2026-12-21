@@ -1,0 +1,18 @@
+{
+  "adapterId": "fishpond-company-intel-10c901d2",
+  "revision": "f6c9e4e3438479302551ef5537f30a5854189717",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3597,
+      "output": 2577,
+      "reasoning": 9008,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 85641
+}
