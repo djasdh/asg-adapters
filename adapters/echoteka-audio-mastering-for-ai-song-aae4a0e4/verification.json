@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "echoteka-audio-mastering-for-ai-song-aae4a0e4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "echoteka-audio-mastering-for-ai-song-aae4a0e4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "echoteka-audio-mastering-for-ai-song-aae4a0e4@service=info",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "echoteka-audio-mastering-for-ai-song-aae4a0e4@limits=current",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "echoteka-audio-mastering-for-ai-song-aae4a0e4@presets=all",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "echoteka-audio-mastering-for-ai-song-aae4a0e4",
+  "reason": "检查失败",
+  "elapsedMs": 982
+}

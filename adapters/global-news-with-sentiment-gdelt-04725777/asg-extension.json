@@ -1,0 +1,46 @@
+{
+  "id": "global-news-with-sentiment-gdelt-04725777",
+  "name": "GDELT 全球新闻与情感",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "一篇来自 GDELT 全球新闻数据集的新闻文章，包含标题、来源、时间、情感及人物/公司/地点等可用字段。",
+      "ref_syntax": "global-news-with-sentiment-gdelt-04725777@news=<encodeURIComponent(url)>;<encodeURIComponent(query)>;<encodeURIComponent(title)>",
+      "examples": [
+        "global-news-with-sentiment-gdelt-04725777@news=https%3A%2F%2Fexample.com%2Fnews%2Fclimate;climate%20change;Climate%20change%20coverage"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "description": "新闻规范化 ID，当前使用文章 URL。" },
+          "url": { "type": "string", "description": "文章原始 URL。" },
+          "title": { "type": "string", "description": "文章标题；上游缺失时回退为 URL。" },
+          "domain": { "type": ["string", "null"], "description": "来源域名。" },
+          "language": { "type": ["string", "null"], "description": "文章语言。" },
+          "sourceCountry": { "type": ["string", "null"], "description": "来源国家。" },
+          "seenDate": { "type": ["string", "null"], "description": "上游给出的发现/发布时间原文。" },
+          "imageUrl": { "type": ["string", "null"], "description": "文章配图 URL。" },
+          "sentiment": { "type": ["string", "null"], "description": "情感标签，如 positive/negative/neutral。" },
+          "sentimentScore": { "type": ["number", "null"], "description": "情感数值。" },
+          "tone": { "type": ["number", "null"], "description": "语调数值。" },
+          "people": { "type": "array", "items": { "type": "string" }, "description": "文中人物。" },
+          "companies": { "type": "array", "items": { "type": "string" }, "description": "文中公司/组织。" },
+          "places": { "type": "array", "items": { "type": "string" }, "description": "文中地点。" }
+        },
+        "required": ["id", "url", "title", "people", "companies", "places"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:global-news-with-sentiment-gdelt-04725777",
+      "name": "GDELT 全球新闻与情感",
+      "description": "按关键词检索 GDELT 全球新闻，返回带情感与实体信息的新闻引用。需要 Apify 凭据。"
+    }
+  ]
+}

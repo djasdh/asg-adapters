@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "global-news-with-sentiment-gdelt-04725777"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gn_gdelt_news_actor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "global-news-with-sentiment-gdelt-04725777"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "global-news-with-sentiment-gdelt-04725777@news=https%3A%2F%2Fexample.com%2Fnews%2Fclimate;climate%20change;Climate%20change%20coverage",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:global-news-with-sentiment-gdelt-04725777",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "global-news-with-sentiment-gdelt-04725777",
+  "reason": "检查失败",
+  "elapsedMs": 618
+}

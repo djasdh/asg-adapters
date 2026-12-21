@@ -403,6 +403,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "google-patents-prior-art-claims-0eab23f5",
+    "platforms": [
+      "google",
+      "apify",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "RilaFish/google-patents-prior-art-mcp",
+    "url": "https://mcp.apify.com/?tools=rilafish/google-patents-prior-art-mcp",
+    "objects": [
+      "patent"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -500,6 +515,19 @@
     "status": "partial"
   },
   {
+    "adapterId": "hsk-chinese-vocabulary-09195bc8",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "kuibinlin/hsk-mcp-server",
+    "url": "https://hsk-mcp.linsnotes.com/mcp",
+    "objects": [
+      "order"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -561,6 +589,20 @@
     "url": "https://matchmaker-live.fly.dev/mcp",
     "objects": [
       "profile"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "qusou-telegram-search-intelligence-8d2f764a",
+    "platforms": [
+      "telegram"
+    ],
+    "domain": "social",
+    "repo": "wygogogo19/awesome-telegram-chinese-channels",
+    "url": "https://qusou.app/mcp",
+    "objects": [
+      "channel",
+      "trend"
     ],
     "status": "failed"
   },
@@ -755,6 +797,19 @@
       "model",
       "api",
       "video"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "echoteka-audio-mastering-for-ai-song-aae4a0e4",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "Echoteka/echoteka-mcp",
+    "url": "https://echoteka.ai/mcp",
+    "objects": [
+      "service",
+      "limits",
+      "presets"
     ],
     "status": "failed"
   },
@@ -1632,6 +1687,22 @@
     "status": "failed"
   },
   {
+    "adapterId": "global-news-with-sentiment-gdelt-04725777",
+    "platforms": [
+      "gdelt",
+      "apify",
+      "github",
+      "line"
+    ],
+    "domain": "news",
+    "repo": "richiedc95/richie-data",
+    "url": "https://mcp.apify.com?tools=richiedc95/global-news-scraper",
+    "objects": [
+      "news"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -1956,6 +2027,17 @@
       "place",
       "weather"
     ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "oceanir-1235e8c5",
+    "platforms": [
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "Oceanir/oceanir-mcp",
+    "url": "https://mcp.oceanir.ai",
+    "objects": [],
     "status": "untested"
   }
 ]

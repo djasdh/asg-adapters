@@ -1,0 +1,18 @@
+{
+  "adapterId": "google-patents-prior-art-claims-0eab23f5",
+  "revision": "906184e803bfa9dc5d466b984f5b53aaaf506b91",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3998,
+      "output": 3623,
+      "reasoning": 7738,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 133585
+}

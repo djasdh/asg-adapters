@@ -1,0 +1,27 @@
+search:
+  sources:
+    gp_patents_prior_art_search:
+      type: mcp
+      adapter_only: true
+      tool: search_google_patents
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=rilafish/google-patents-prior-art-mcp"
+        headers:
+          Authorization: "env:APIFY_AUTH_HEADER"
+      timeout_ms: 120000
+    gp_patents_prior_art_lookup:
+      type: mcp
+      adapter_only: true
+      tool: lookup_patents_by_number
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=rilafish/google-patents-prior-art-mcp"
+        headers:
+          Authorization: "env:APIFY_AUTH_HEADER"
+      timeout_ms: 120000
+extensions:
+  google-patents-prior-art-claims-0eab23f5:
+    mcp_sources:
+      - gp_patents_prior_art_search
+      - gp_patents_prior_art_lookup

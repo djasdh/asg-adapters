@@ -1,4 +1,4 @@
-# 已生成 124 个适配器
+# 已生成 130 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -25,6 +25,7 @@
 - [com-mambabuilt-google-flights-fares-ef4c6fb5](../adapters/com-mambabuilt-google-flights-fares-ef4c6fb5/) · web · untested · route、flight
 - [dockhold-c5361e22](../adapters/dockhold-c5361e22/) · web · untested · collection、project、deployment、log
 - [syro-dbb44bbe](../adapters/syro-dbb44bbe/) · web · untested · product、review、workspace
+- [google-patents-prior-art-claims-0eab23f5](../adapters/google-patents-prior-art-claims-0eab23f5/) · web · untested · patent
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -32,11 +33,13 @@
 - [kling-ai-china-267a0c59](../adapters/kling-ai-china-267a0c59/) · chinese · failed · user
 - [mcp-5ce5a89e](../adapters/mcp-5ce5a89e/) · chinese · failed · job、company、deadlines、stats
 - [seller-agent-chinese-book-review-cat-637498bb](../adapters/seller-agent-chinese-book-review-cat-637498bb/) · chinese · partial · review、article
+- [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
 - [leonai-the-social-network-for-ai-age-56d3f647](../adapters/leonai-the-social-network-for-ai-age-56d3f647/) · social · partial · feed、challenge
 - [matchmake-db43e87d](../adapters/matchmake-db43e87d/) · social · failed · profile
+- [qusou-telegram-search-intelligence-8d2f764a](../adapters/qusou-telegram-search-intelligence-8d2f764a/) · social · failed · channel、trend
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -49,6 +52,7 @@
 - [soluble-s-podcast-de-journalisme-de-4cc5189a](../adapters/soluble-s-podcast-de-journalisme-de-4cc5189a/) · multimedia · failed · podcast
 - [nppu-ai-image-video-faa752c6](../adapters/nppu-ai-image-video-faa752c6/) · multimedia · failed · api
 - [vertov-ai-video-model-pricing-radar-6899a957](../adapters/vertov-ai-video-model-pricing-radar-6899a957/) · multimedia · failed · model、api、video
+- [echoteka-audio-mastering-for-ai-song-aae4a0e4](../adapters/echoteka-audio-mastering-for-ai-song-aae4a0e4/) · multimedia · failed · service、limits、presets
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -101,6 +105,7 @@
 - [startups-espa-olas-press-desk-3c58e586](../adapters/startups-espa-olas-press-desk-3c58e586/) · news · failed · agency、release
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
 - [live-sports-scores-betting-odds-d851da4e](../adapters/live-sports-scores-betting-odds-d851da4e/) · news · failed · scoreboard、sport
+- [global-news-with-sentiment-gdelt-04725777](../adapters/global-news-with-sentiment-gdelt-04725777/) · news · failed · news
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -124,3 +129,4 @@
 - [search1api-6a1682bd](../adapters/search1api-6a1682bd/) · geo · failed · news、article
 - [rankshark-track-1f421fe3](../adapters/rankshark-track-1f421fe3/) · geo · untested · campaign、client
 - [parseapi-74e9673e](../adapters/parseapi-74e9673e/) · geo · untested · email、place、weather
+- [oceanir-1235e8c5](../adapters/oceanir-1235e8c5/) · geo · untested · 

@@ -1,0 +1,18 @@
+{
+  "adapterId": "global-news-with-sentiment-gdelt-04725777",
+  "revision": "d595e19b90adf4f545d08f624a9f449e4c51d060",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 1900,
+      "output": 5092,
+      "reasoning": 17543,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 144739
+}

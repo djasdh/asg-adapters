@@ -1,0 +1,15 @@
+search:
+  sources:
+    hsk_chinese_vocabulary_09195bc8_how_to_write:
+      type: mcp
+      adapter_only: true
+      tool: hsk_how_to_write
+      transport:
+        type: http
+        url: "https://hsk-mcp.linsnotes.com/mcp"
+      timeout_ms: 30000
+
+extensions:
+  hsk-chinese-vocabulary-09195bc8:
+    mcp_sources:
+      - hsk_chinese_vocabulary_09195bc8_how_to_write
