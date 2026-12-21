@@ -1,0 +1,18 @@
+{
+  "adapterId": "restaurantdoctorai-d428ced9",
+  "revision": "1f6fb246ccbf9fa14c8570a0d6bc489b35bf882c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3151,
+      "output": 1260,
+      "reasoning": 4942,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 78624
+}

@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "movie-scene-map-18e33504"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "movie-scene-map-18e33504"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "production@title=Inception",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "location@place=Paris",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:movie-scene-map-18e33504",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "movie-scene-map-18e33504",
+  "reason": "检查失败",
+  "elapsedMs": 970
+}

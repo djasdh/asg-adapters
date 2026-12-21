@@ -1,0 +1,38 @@
+{
+  "id": "movie-scene-map-18e33504",
+  "name": "Movie Scene Map 影视取景地与故事发生地",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "production",
+      "description": "可独立寻址的影视、游戏、动漫或漫画作品条目，包含其拍摄地或故事发生地记录及来源信息。",
+      "ref_syntax": "production@title=<URL 编码的作品标题>",
+      "examples": ["production@title=Inception"],
+      "schema": {
+        "type": "object",
+        "description": "上游 where_was_it_filmed 返回的作品取景或设定地点对象。"
+      }
+    },
+    {
+      "type": "location",
+      "description": "可独立寻址的拍摄地点或故事发生地点，包含在该地记录的作品及证据信息。",
+      "ref_syntax": "location@place=<URL 编码的地点名称>",
+      "examples": ["location@place=Paris"],
+      "schema": {
+        "type": "object",
+        "description": "上游 what_was_filmed_here 返回的地点关联作品对象。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:movie-scene-map-18e33504",
+      "name": "movie_scene_map",
+      "description": "按名称搜索 Movie Scene Map 中的作品与地点，返回可直接解析的作品或地点引用。"
+    }
+  ]
+}

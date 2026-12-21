@@ -1,0 +1,35 @@
+search:
+  sources:
+    clearly_workspace_catalog:
+      type: mcp
+      adapter_only: true
+      tool: clearly_catalog
+      transport:
+        type: http
+        url: "https://relay.clearly.sh/mcp"
+        headers:
+          Authorization: "env:CLEARLY_ACCESS_TOKEN"
+      timeout_ms: 30000
+    clearly_workspace_read:
+      type: mcp
+      adapter_only: true
+      tool: clearly_read
+      transport:
+        type: http
+        url: "https://relay.clearly.sh/mcp"
+        headers:
+          Authorization: "env:CLEARLY_ACCESS_TOKEN"
+      timeout_ms: 30000
+    clearly_workspace_grep:
+      type: mcp
+      adapter_only: true
+      tool: clearly_grep
+      transport:
+        type: http
+        url: "https://relay.clearly.sh/mcp"
+        headers:
+          Authorization: "env:CLEARLY_ACCESS_TOKEN"
+      timeout_ms: 30000
+extensions:
+  clearly-workspace-0f3150cd:
+    mcp_sources: [clearly_workspace_catalog, clearly_workspace_read, clearly_workspace_grep]

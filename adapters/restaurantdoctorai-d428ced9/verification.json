@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "restaurantdoctorai-d428ced9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "restaurantdoctorai-d428ced9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "restaurantdoctorai-d428ced9@recipe=%7B%22servings%22%3A8%2C%22ingredients%22%3A%5B%7B%22name%22%3A%22ground%20beef%22%2C%22quantity%22%3A5%2C%22unit%22%3A%22lb%22%2C%22price%22%3A28%7D%5D%7D",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "restaurantdoctorai-d428ced9",
+  "reason": "检查失败",
+  "elapsedMs": 869
+}

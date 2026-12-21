@@ -1,0 +1,60 @@
+{
+  "id": "clearly-workspace-0f3150cd",
+  "name": "Clearly Workspace",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "workspace",
+      "description": "当前凭据所绑定工作区的根目录目录清单。",
+      "ref_syntax": "clearly-workspace-0f3150cd@workspace=~",
+      "examples": ["clearly-workspace-0f3150cd@workspace=~"],
+      "schema": {
+        "type": "object",
+        "required": ["path", "catalog"],
+        "properties": {
+          "path": { "type": "string", "const": "~" },
+          "catalog": {}
+        }
+      }
+    },
+    {
+      "type": "task",
+      "description": "工作区中按虚拟路径寻址的任务或文本条目。路径需来自工作区目录清单或搜索的实际结果。",
+      "ref_syntax": "clearly-workspace-0f3150cd@task=<workspace-path>",
+      "examples": ["clearly-workspace-0f3150cd@task=~/tasks/example.md"],
+      "schema": {
+        "type": "object",
+        "required": ["path", "document"],
+        "properties": {
+          "path": { "type": "string" },
+          "document": {}
+        }
+      }
+    },
+    {
+      "type": "music-track",
+      "description": "工作区中按虚拟路径寻址的音乐曲目文件。路径需来自工作区目录清单或实际工作区内容。",
+      "ref_syntax": "clearly-workspace-0f3150cd@music-track=<workspace-path>",
+      "examples": ["clearly-workspace-0f3150cd@music-track=~/music/example.mp3"],
+      "schema": {
+        "type": "object",
+        "required": ["path", "document"],
+        "properties": {
+          "path": { "type": "string" },
+          "document": {}
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:clearly-workspace-0f3150cd",
+      "name": "Clearly Workspace 内容搜索",
+      "description": "通过 Clearly 的 clearly_grep 在已授权工作区中搜索文本内容，并返回按虚拟路径定位的任务条目。"
+    }
+  ]
+}

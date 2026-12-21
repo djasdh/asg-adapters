@@ -1,0 +1,22 @@
+{
+  "id": "restaurantdoctorai-d428ced9",
+  "name": "RestaurantDoctorAI 配方成本",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "recipe",
+      "description": "RestaurantDoctorAI 配方成本草稿：根据配方参数调用上游只读工具，返回食材成本、每份成本等计价结果。",
+      "ref_syntax": "restaurantdoctorai-d428ced9@recipe=<URL 编码的 JSON 配方参数对象>",
+      "examples": [
+        "restaurantdoctorai-d428ced9@recipe=%7B%22servings%22%3A8%2C%22ingredients%22%3A%5B%7B%22name%22%3A%22ground%20beef%22%2C%22quantity%22%3A5%2C%22unit%22%3A%22lb%22%2C%22price%22%3A28%7D%5D%7D"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

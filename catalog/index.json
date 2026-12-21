@@ -833,6 +833,17 @@
     "status": "passed"
   },
   {
+    "adapterId": "restaurantdoctorai-d428ced9",
+    "platforms": [],
+    "domain": "web",
+    "repo": "FelixNovaNexus/restaurantdoctorai-mcp",
+    "url": "https://restaurantdoctorai.com/api/mcp",
+    "objects": [
+      "recipe"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1851,6 +1862,23 @@
     "url": "https://mcp.transcriptmagic.com/mcp",
     "objects": [
       "transcript"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "alerthub-ffe90a7e",
+    "platforms": [
+      "slack",
+      "telegram",
+      "whatsapp",
+      "github"
+    ],
+    "domain": "social",
+    "repo": "alerthubio/mcp-server",
+    "url": "https://alerthub.io/mcp",
+    "objects": [
+      "alert",
+      "channel"
     ],
     "status": "untested"
   },
@@ -5955,6 +5983,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "clearly-workspace-0f3150cd",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "clearly-sh/clearly",
+    "url": "https://relay.clearly.sh/mcp",
+    "objects": [
+      "workspace",
+      "task",
+      "music-track"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6097,6 +6138,19 @@
       "collection"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "suprsend-a9d85c48",
+    "platforms": [],
+    "domain": "data",
+    "repo": "suprsend/mcp",
+    "url": "https://mcp.suprsend.com/mcp",
+    "objects": [
+      "user",
+      "workflow",
+      "notification"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "flowleap-patent-ai-d77a4652",
@@ -6245,6 +6299,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "yangsik-law-9d5553df",
+    "platforms": [],
+    "domain": "public",
+    "repo": "patrol-jev/yangsik-law-mcp",
+    "url": "https://patrol.ai.kr/yangsik/law/mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6370,6 +6435,20 @@
     "objects": [
       "template",
       "collection"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "movie-scene-map-18e33504",
+    "platforms": [
+      "wikidata"
+    ],
+    "domain": "entertainment",
+    "repo": "Flightmussy/moviescenemap-mcp",
+    "url": "https://moviescenemap.com/mcp",
+    "objects": [
+      "production",
+      "location"
     ],
     "status": "failed"
   },

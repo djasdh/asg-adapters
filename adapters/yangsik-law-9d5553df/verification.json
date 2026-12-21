@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "yangsik-law-9d5553df"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "yangsik-law-9d5553df"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "yangsik-law-9d5553df@document=44CM7Y-Q6riw66y86rSA66as67KV44CNIOygnDk5OeyhsA",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "yangsik-law-9d5553df",
+  "reason": "检查失败",
+  "elapsedMs": 837
+}

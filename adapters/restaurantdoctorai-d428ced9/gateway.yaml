@@ -1,0 +1,13 @@
+search:
+  sources:
+    restaurantdoctorai_cost_recipe:
+      type: mcp
+      adapter_only: true
+      tool: restaurantdoctor_cost_recipe
+      transport:
+        type: http
+        url: "https://restaurantdoctorai.com/api/mcp"
+      timeout_ms: 60000
+extensions:
+  restaurantdoctorai-d428ced9:
+    mcp_sources: [restaurantdoctorai_cost_recipe]

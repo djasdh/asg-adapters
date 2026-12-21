@@ -1,0 +1,86 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "clearly-workspace-0f3150cd"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CLEARLY_ACCESS_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:clearly_workspace_catalog",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:clearly_workspace_read",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:clearly_workspace_grep",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "clearly-workspace-0f3150cd"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "clearly-workspace-0f3150cd@workspace=~",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "clearly-workspace-0f3150cd@task=~/tasks/example.md",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "clearly-workspace-0f3150cd@music-track=~/music/example.mp3",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:clearly-workspace-0f3150cd"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:clearly-workspace-0f3150cd",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "clearly-workspace-0f3150cd",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 531
+}
