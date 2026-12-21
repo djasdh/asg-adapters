@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "com-sfxmint-sounds-532ed91c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "com-sfxmint-sounds-532ed91c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-sfxmint-sounds-532ed91c@sound=ui-click-30",
+      "code": "OBJECT_UNAVAILABLE"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-sfxmint-sounds-532ed91c@set=retro-game",
+      "code": "OBJECT_UNAVAILABLE"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:com-sfxmint-sounds-532ed91c"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:com-sfxmint-sounds-532ed91c",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "com-sfxmint-sounds-532ed91c",
+  "version": "0.1.0",
+  "packageSha256": "6ff6553197e7d509be043a806914d45c4ead17aa7e13feb4cde98a62f36369bd",
+  "reason": "检查失败",
+  "elapsedMs": 644
+}

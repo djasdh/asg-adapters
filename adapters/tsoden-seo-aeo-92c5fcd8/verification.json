@@ -1,0 +1,94 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "tsoden-seo-aeo-92c5fcd8"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:TSODEN_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:tsoden_seo_aeo_92c5fcd8_list_clients",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:tsoden_seo_aeo_92c5fcd8_get_account",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:tsoden_seo_aeo_92c5fcd8_get_answer_engine_visibility",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:tsoden_seo_aeo_92c5fcd8_get_top_movers",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "tsoden-seo-aeo-92c5fcd8"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "tsoden-seo-aeo-92c5fcd8@search-result=domain:serp.tsoden.ai;keyword=rank%20tracker",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "tsoden-seo-aeo-92c5fcd8@answer=serp.tsoden.ai",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "tsoden-seo-aeo-92c5fcd8@user=account",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:tsoden-projects"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:tsoden-projects",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "tsoden-seo-aeo-92c5fcd8",
+  "version": "0.1.0",
+  "packageSha256": "d6c0fc124e61e10d028fc9290e25c36fa69f29992790644bd0a4b3de417b586b",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 927
+}

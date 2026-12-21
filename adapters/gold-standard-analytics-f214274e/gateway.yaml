@@ -1,0 +1,38 @@
+search:
+  sources:
+    gsa_catalog_list:
+      type: mcp
+      adapter_only: true
+      tool: gsa.catalog.list
+      transport:
+        type: http
+        url: "https://www.goldstandardanalytics.com/api/mcp"
+        headers:
+          Authorization: "env:GOLD_STANDARD_ANALYTICS_AUTHORIZATION"
+      timeout_ms: 30000
+    gsa_order_get:
+      type: mcp
+      adapter_only: true
+      tool: gsa.order.get
+      transport:
+        type: http
+        url: "https://www.goldstandardanalytics.com/api/mcp"
+        headers:
+          Authorization: "env:GOLD_STANDARD_ANALYTICS_AUTHORIZATION"
+      timeout_ms: 30000
+    gsa_order_list:
+      type: mcp
+      adapter_only: true
+      tool: gsa.order.list
+      transport:
+        type: http
+        url: "https://www.goldstandardanalytics.com/api/mcp"
+        headers:
+          Authorization: "env:GOLD_STANDARD_ANALYTICS_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  gold-standard-analytics-f214274e:
+    mcp_sources:
+      - gsa_catalog_list
+      - gsa_order_get
+      - gsa_order_list

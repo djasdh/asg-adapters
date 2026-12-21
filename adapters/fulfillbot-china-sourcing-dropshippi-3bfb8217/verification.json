@@ -1,0 +1,196 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:FULFILLBOT_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_requests_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_request_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_quotes_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_quote_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_purchase_orders_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_purchase_order_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_products_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_product_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_inventory_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_orders_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_order_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_shipments_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_shipment_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_wallet_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:fb_wallet_ledger_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@overview",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@shipping?country=US&weightKg=1",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@help?query=Shopify",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@request",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@quote",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@purchase_order",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@product",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@inventory",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "fulfillbot-china-sourcing-dropshippi-3bfb8217@order",
+      "code": "EXAMPLE_LIMIT"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:fulfillbot-help"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:fulfillbot-help",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+  "version": "0.1.0",
+  "packageSha256": "abed6e01932d2b43a0598f2a86885ecd75bec20e6b256d8648c9e6109ef7b3c9",
+  "reason": "检查失败",
+  "elapsedMs": 953
+}

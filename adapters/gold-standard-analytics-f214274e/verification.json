@@ -1,0 +1,88 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "gold-standard-analytics-f214274e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:GOLD_STANDARD_ANALYTICS_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gsa_catalog_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gsa_order_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gsa_order_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "gold-standard-analytics-f214274e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gold-standard-analytics-f214274e@price=category=Supplements",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gold-standard-analytics-f214274e@order=reference=GSA-000000",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gold-standard-analytics-f214274e@orders=scope=recent",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:gold-standard-analytics-f214274e"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:gold-standard-analytics-f214274e",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "gold-standard-analytics-f214274e",
+  "version": "0.1.0",
+  "packageSha256": "1b45d12816770c800b8a957c1c806e25caa0a0381c2ee00b1c2b062deeb426b6",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 688
+}

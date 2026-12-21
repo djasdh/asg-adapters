@@ -1,0 +1,32 @@
+search:
+  sources:
+    ato_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "ato-mcp@2.3.2"]
+      timeout_ms: 60000
+    ato_get_chunks:
+      type: mcp
+      adapter_only: true
+      tool: get_chunks
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "ato-mcp@2.3.2"]
+      timeout_ms: 60000
+    ato_get_doc:
+      type: mcp
+      adapter_only: true
+      tool: get_doc
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "ato-mcp@2.3.2"]
+      timeout_ms: 60000
+extensions:
+  australian-tax-1e021fe8:
+    mcp_sources: [ato_search, ato_get_chunks, ato_get_doc]

@@ -1,0 +1,62 @@
+{
+  "id": "gold-standard-analytics-f214274e",
+  "name": "Gold Standard Analytics 检测价目与订单",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:gold-standard-analytics-f214274e",
+      "name": "gold-standard-analytics-f214274e",
+      "display_name": "Gold Standard Analytics 检测项目与价格",
+      "description": "按关键词搜索 Gold Standard Analytics 的检测项目、套餐和价目目录，返回可继续读取的价目引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "price",
+      "description": "Gold Standard Analytics 检测项目、套餐与价目目录切片。地址中的 category 与 query 作为 gsa.catalog.list 的筛选条件，返回匹配的目录页。",
+      "ref_syntax": "gold-standard-analytics-f214274e@price=category=<category>&query=<query>",
+      "examples": [
+        "gold-standard-analytics-f214274e@price=category=Supplements",
+        "gold-standard-analytics-f214274e@price=query=purity"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "order",
+      "description": "Gold Standard Analytics 实验室检测订单。按订单号、客户参考号或内部 reference 冷启动读取，需要 orders:read 权限。",
+      "ref_syntax": "gold-standard-analytics-f214274e@order=reference=<order-reference>",
+      "examples": [
+        "gold-standard-analytics-f214274e@order=reference=GSA-000000"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "collection",
+      "description": "当前账号最近的检测订单集合，元素为可解析的 order 引用。",
+      "ref_syntax": "gold-standard-analytics-f214274e@orders=scope=recent",
+      "examples": [
+        "gold-standard-analytics-f214274e@orders=scope=recent"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  ]
+}

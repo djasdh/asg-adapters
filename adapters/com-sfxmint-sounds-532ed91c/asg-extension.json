@@ -1,0 +1,40 @@
+{
+  "id": "com-sfxmint-sounds-532ed91c",
+  "name": "SFXMint 免费 CC0 音效",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:com-sfxmint-sounds-532ed91c",
+      "name": "SFXMint 音效搜索",
+      "description": "按描述搜索 SFXMint 的免费 CC0 音效，返回可继续读取的音效引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "sound",
+      "description": "SFXMint 库中的单个音效，含描述、声学测量和许可等元数据。",
+      "ref_syntax": "com-sfxmint-sounds-532ed91c@sound=<id>",
+      "examples": [
+        "com-sfxmint-sounds-532ed91c@sound=ui-click-30"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "set",
+      "description": "按事件和风格组织的音效集，返回该集合的候选音效。",
+      "ref_syntax": "com-sfxmint-sounds-532ed91c@set=<id>",
+      "examples": [
+        "com-sfxmint-sounds-532ed91c@set=retro-game"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

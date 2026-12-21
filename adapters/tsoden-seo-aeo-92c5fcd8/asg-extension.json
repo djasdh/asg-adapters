@@ -1,0 +1,54 @@
+{
+  "id": "tsoden-seo-aeo-92c5fcd8",
+  "name": "Tsoden SEO 与 AEO 账户",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "search-result",
+      "description": "项目最近两次已完成排名检查之间发生变动的关键词条目，来源于 get_top_movers；不是任意关键词的实时排名。",
+      "ref_syntax": "tsoden-seo-aeo-92c5fcd8@search-result=domain:<项目域名>;keyword:<关键词>",
+      "examples": [
+        "tsoden-seo-aeo-92c5fcd8@search-result=domain:serp.tsoden.ai;keyword=rank%20tracker"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_top_movers 中与指定关键词完全匹配的原始条目。"
+      }
+    },
+    {
+      "type": "answer",
+      "description": "指定项目的 AI 回答引擎可见性概览，来源于 get_answer_engine_visibility，包括各引擎的提及与引用表现。",
+      "ref_syntax": "tsoden-seo-aeo-92c5fcd8@answer=<项目域名或项目名称，URL 编码>",
+      "examples": [
+        "tsoden-seo-aeo-92c5fcd8@answer=serp.tsoden.ai"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_answer_engine_visibility 的原始返回内容。"
+      }
+    },
+    {
+      "type": "user",
+      "description": "当前 OAuth 授权对应的 Tsoden 账户、套餐及本期剩余用量，来源于 get_account。",
+      "ref_syntax": "tsoden-seo-aeo-92c5fcd8@user=account",
+      "examples": [
+        "tsoden-seo-aeo-92c5fcd8@user=account"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_account 的原始返回内容。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:tsoden-projects",
+      "name": "Tsoden 已连接项目",
+      "description": "按项目名称或域名筛选当前 Tsoden 账户中的项目，返回可用于读取 answer 对象的候选引用；不读取排名、回答明细或账户用量。"
+    }
+  ]
+}

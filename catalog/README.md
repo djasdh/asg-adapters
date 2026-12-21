@@ -1,4 +1,4 @@
-# 已生成 636 个适配器
+# 已生成 642 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -51,6 +51,7 @@
 - [astraeye-labs-c9a144d6](../adapters/astraeye-labs-c9a144d6/) · finance · untested · stock、crypto
 - [atlassian-browser-sso-1249daf7](../adapters/atlassian-browser-sso-1249daf7/) · web · untested · auth
 - [aureum-technology-website-7d631bc4](../adapters/aureum-technology-website-7d631bc4/) · web · untested · company、contact、price
+- [australian-tax-1e021fe8](../adapters/australian-tax-1e021fe8/) · public · failed · answer、document
 - [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix
 - [autorag-dazzi-cec3dcf3](../adapters/autorag-dazzi-cec3dcf3/) · developer · untested · file
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
@@ -134,6 +135,7 @@
 - [com-pontofato-pontofato-00f654dc](../adapters/com-pontofato-pontofato-00f654dc/) · geo · failed · address、company、location
 - [com-prominara-prominara-f42a3c30](../adapters/com-prominara-prominara-f42a3c30/) · geo · failed · site、site-list
 - [com-repuso-monitoring-18516c7f](../adapters/com-repuso-monitoring-18516c7f/) · web · untested · api、review
+- [com-sfxmint-sounds-532ed91c](../adapters/com-sfxmint-sounds-532ed91c/) · entertainment · failed · sound、set
 - [com-stackscan-d1616921](../adapters/com-stackscan-d1616921/) · public · untested · company、techstack
 - [cometchat-docs-85d5c119](../adapters/cometchat-docs-85d5c119/) · productivity · partial · document
 - [company-jobs-8-ats-incl-workday-e0753778](../adapters/company-jobs-8-ats-incl-workday-e0753778/) · finance · untested · company
@@ -210,6 +212,7 @@
 - [formsfort-e2d86531](../adapters/formsfort-e2d86531/) · web · failed · form
 - [freepost-460f175d](../adapters/freepost-460f175d/) · chinese · untested · post
 - [frenchie-fbd36036](../adapters/frenchie-fbd36036/) · developer · untested · file、image、transcript
+- [fulfillbot-china-sourcing-dropshippi-3bfb8217](../adapters/fulfillbot-china-sourcing-dropshippi-3bfb8217/) · chinese · failed · overview、shipping_estimate、help、sourcing_request、quote、purchase_order、product、inventory、dropshipping_order、shipment、wallet、wallet_ledger
 - [fyi-carbon-carbon-fyi-e434ff73](../adapters/fyi-carbon-carbon-fyi-e434ff73/) · environment · failed · carbon、news、price
 - [gallery-magazine-f0286a50](../adapters/gallery-magazine-f0286a50/) · news · failed · article、issue、articles、issues
 - [game-industry-library-28ec2836](../adapters/game-industry-library-28ec2836/) · entertainment · untested · article、filing、game
@@ -226,6 +229,7 @@
 - [gmaps-lead-finder-267c001f](../adapters/gmaps-lead-finder-267c001f/) · web · untested · map、review、image
 - [gmapsscraper-216c330d](../adapters/gmapsscraper-216c330d/) · geo · failed · place、map、email
 - [gnews-6d27b089](../adapters/gnews-6d27b089/) · news · untested · news、headlines
+- [gold-standard-analytics-f214274e](../adapters/gold-standard-analytics-f214274e/) · data · untested · price、order、collection
 - [golviva-59739af2](../adapters/golviva-59739af2/) · news · untested · table、news
 - [good-earth-da53da55](../adapters/good-earth-da53da55/) · environment · untested · service
 - [good-nature-vibe-catalog-dec066b6](../adapters/good-nature-vibe-catalog-dec066b6/) · research · failed · product、knowledge、profile、contact
@@ -355,6 +359,7 @@
 - [mending-sounds-ai-film-commercial-au-ba076787](../adapters/mending-sounds-ai-film-commercial-au-ba076787/) · multimedia · untested · movie、recipe、price
 - [merchgraph-421508d7](../adapters/merchgraph-421508d7/) · entertainment · untested · listing、price
 - [mercoa-by-usefulapi-2542150c](../adapters/mercoa-by-usefulapi-2542150c/) · news · failed · bill、transaction
+- [meridian-pmo-1ad949a4](../adapters/meridian-pmo-1ad949a4/) · other · untested · project
 - [messagio-ef7004fa](../adapters/messagio-ef7004fa/) · productivity · untested · email
 - [meter-rides-3749e5da](../adapters/meter-rides-3749e5da/) · commerce · untested · fleet、booking、bookings
 - [microlink-by-usefulapi-2d14902a](../adapters/microlink-by-usefulapi-2d14902a/) · web · untested · web-page、screenshot、pdf
@@ -559,6 +564,7 @@
 - [trustydata-ca7ea771](../adapters/trustydata-ca7ea771/) · geo · failed · address、company
 - [truvana-tech-card-processing-and-pos-b4be506c](../adapters/truvana-tech-card-processing-and-pos-b4be506c/) · data · untested · law
 - [truvek-a597faf2](../adapters/truvek-a597faf2/) · web · failed · email、law
+- [tsoden-seo-aeo-92c5fcd8](../adapters/tsoden-seo-aeo-92c5fcd8/) · web · untested · search-result、answer、user
 - [ttech-2a3ca34a](../adapters/ttech-2a3ca34a/) · multimedia · untested · video、channel、playlist、transcript、comments
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
 - [twitch-streams-channels-vod-chat-dfbc6c74](../adapters/twitch-streams-channels-vod-chat-dfbc6c74/) · social · untested · game-streams、vod-chat

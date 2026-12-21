@@ -1,0 +1,15 @@
+search:
+  sources:
+    meridian_projects:
+      type: mcp
+      adapter_only: true
+      tool: list_projects
+      transport:
+        type: http
+        url: https://www.meridian4pm.com/api/mcp
+        headers:
+          Authorization: env:MERIDIAN_MCP_AUTHORIZATION
+      timeout_ms: 30000
+extensions:
+  meridian-pmo-1ad949a4:
+    mcp_sources: [meridian_projects]

@@ -1,0 +1,18 @@
+{
+  "adapterId": "australian-tax-1e021fe8",
+  "revision": "63cd6a093d8678622d83c6a14cd1c49add9d3f71",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 26401,
+      "output": 5636,
+      "reasoning": 11300,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 94128
+}

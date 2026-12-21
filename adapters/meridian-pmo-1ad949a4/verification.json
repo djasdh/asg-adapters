@@ -1,0 +1,64 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "meridian-pmo-1ad949a4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MERIDIAN_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:meridian_projects",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "meridian-pmo-1ad949a4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "meridian-pmo-1ad949a4@project=123",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:meridian-pmo-1ad949a4"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:meridian-pmo-1ad949a4",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "meridian-pmo-1ad949a4",
+  "version": "0.1.0",
+  "packageSha256": "02a15d33c6589810e164d43d1c25b893d674df25263118d9c6f1be796cf22424",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 637
+}

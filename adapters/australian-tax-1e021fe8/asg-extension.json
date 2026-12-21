@@ -1,0 +1,137 @@
+{
+  "id": "australian-tax-1e021fe8",
+  "name": "澳大利亚税务资料（Australian Tax MCP）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:australian-tax-1e021fe8",
+      "name": "澳大利亚税务资料检索",
+      "description": "检索 ATO 指南、ITAA 1997、ITAA 1936、GST Act 与 ATO 公共裁定中的相关段落，返回可继续读取的 answer 候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "answer",
+      "description": "检索命中的税务资料段落（chunk），包含所属文档元数据和段落原文；通过 links.document 指向完整文档。",
+      "ref_syntax": "australian-tax-1e021fe8@answer=<chunk_id>",
+      "examples": [
+        "australian-tax-1e021fe8@answer=legis:c2004a05138/40-25#0"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["chunk_id", "doc_id", "text"],
+        "properties": {
+          "chunk_id": {
+            "type": "string",
+            "description": "段落标识，格式为 <doc_id>#<ord>"
+          },
+          "doc_id": {
+            "type": "string",
+            "description": "所属文档标识"
+          },
+          "ord": {
+            "type": "integer",
+            "description": "段落序号"
+          },
+          "text": {
+            "type": "string",
+            "description": "段落原文"
+          },
+          "heading_path": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "标题路径"
+          },
+          "title": {
+            "type": "string",
+            "description": "所属文档标题"
+          },
+          "url": {
+            "type": "string",
+            "description": "来源网址"
+          },
+          "doc_type": {
+            "type": "string",
+            "description": "文档类型"
+          },
+          "published_at": {
+            "type": ["string", "null"],
+            "description": "来源文档最后发布时间"
+          },
+          "doc_status": {
+            "type": "string",
+            "description": "非现行文档状态，例如 withdrawn"
+          },
+          "income_years": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "段落涉及的所得年度"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "document",
+      "description": "ATO 税务资料完整文档，包括指南、立法条文或公共裁定。",
+      "ref_syntax": "australian-tax-1e021fe8@document=<doc_id>",
+      "examples": [
+        "australian-tax-1e021fe8@document=legis:c2004a05138/8-1"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["doc", "text", "chunk_count", "truncated", "anchors"],
+        "properties": {
+          "doc": {
+            "type": "object",
+            "description": "文档元数据，包含 doc_id、source、url、title、jurisdiction、doc_type、effective_from、effective_to、published_at、metadata 等字段。",
+            "properties": {
+              "doc_id": { "type": "string" },
+              "source": { "type": "string" },
+              "url": { "type": "string" },
+              "title": { "type": "string" },
+              "jurisdiction": { "type": ["string", "null"] },
+              "doc_type": { "type": "string" },
+              "effective_from": { "type": ["string", "null"] },
+              "effective_to": { "type": ["string", "null"] },
+              "published_at": { "type": ["string", "null"] },
+              "metadata": { "type": "object" }
+            },
+            "additionalProperties": true
+          },
+          "text": {
+            "type": "string",
+            "description": "按阅读顺序排列的全文；过长时可能被截断"
+          },
+          "chunk_count": {
+            "type": "integer",
+            "description": "文档在语料库中的段落总数"
+          },
+          "truncated": {
+            "type": "boolean",
+            "description": "全文是否因长度被截断"
+          },
+          "anchors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "anchor_id": { "type": "string" },
+                "doc_id": { "type": "string" },
+                "anchor_name": { "type": "string" },
+                "chunk_id": { "type": "string" }
+              },
+              "additionalProperties": true
+            },
+            "description": "文档内部章节锚点"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

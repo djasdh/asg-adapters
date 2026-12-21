@@ -3332,6 +3332,70 @@
     ]
   },
   {
+    "adapterId": "australian-tax-1e021fe8",
+    "platforms": [],
+    "domain": "public",
+    "repo": "william-laverty/ato-mcp",
+    "url": "https://api.ato-mcp.com.au/mcp",
+    "objects": [
+      "answer",
+      "document"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "澳大利亚税务资料（Australian Tax MCP）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "87d79873cb90b33a3d98f68f7c5facc6a77b59ff8b41fa006d477500d750bb63",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "australian-tax-1e021fe8",
+        "capability": {
+          "type": "answer",
+          "searchable": false,
+          "description": "检索命中的税务资料段落（chunk），包含所属文档元数据和段落原文；通过 links.document 指向完整文档。",
+          "refSyntax": "australian-tax-1e021fe8@answer=<chunk_id>",
+          "examples": [
+            "australian-tax-1e021fe8@answer=legis:c2004a05138/40-25#0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "australian-tax-1e021fe8",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "ATO 税务资料完整文档，包括指南、立法条文或公共裁定。",
+          "refSyntax": "australian-tax-1e021fe8@document=<doc_id>",
+          "examples": [
+            "australian-tax-1e021fe8@document=legis:c2004a05138/8-1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:australian-tax-1e021fe8",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "working from home fixed rate method",
+            "TR 2021/1",
+            "instant asset write-off"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "automatic-qa-32c8db18",
     "platforms": [],
     "domain": "geo",
@@ -8262,6 +8326,68 @@
     ]
   },
   {
+    "adapterId": "com-sfxmint-sounds-532ed91c",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "sfxmint/sfxmint-mcp",
+    "url": "https://sfxmint.com/mcp?ref=registry",
+    "objects": [
+      "sound",
+      "set"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "SFXMint 免费 CC0 音效",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "6ff6553197e7d509be043a806914d45c4ead17aa7e13feb4cde98a62f36369bd",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "com-sfxmint-sounds-532ed91c",
+        "capability": {
+          "type": "sound",
+          "searchable": false,
+          "description": "SFXMint 库中的单个音效，含描述、声学测量和许可等元数据。",
+          "refSyntax": "com-sfxmint-sounds-532ed91c@sound=<id>",
+          "examples": [
+            "com-sfxmint-sounds-532ed91c@sound=ui-click-30"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "com-sfxmint-sounds-532ed91c",
+        "capability": {
+          "type": "set",
+          "searchable": false,
+          "description": "按事件和风格组织的音效集，返回该集合的候选音效。",
+          "refSyntax": "com-sfxmint-sounds-532ed91c@set=<id>",
+          "examples": [
+            "com-sfxmint-sounds-532ed91c@set=retro-game"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:com-sfxmint-sounds-532ed91c",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "short soft click for a UI button",
+            "retro game coin pickup",
+            "gentle error notification chime"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "com-stackscan-d1616921",
     "platforms": [
       "who"
@@ -12883,6 +13009,210 @@
     ]
   },
   {
+    "adapterId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "fulfillbot/product-sourcing-fulfillment",
+    "url": "https://api.fulfillbot.com/mcp",
+    "objects": [
+      "overview",
+      "shipping_estimate",
+      "help",
+      "sourcing_request",
+      "quote",
+      "purchase_order",
+      "product",
+      "inventory",
+      "dropshipping_order",
+      "shipment",
+      "wallet",
+      "wallet_ledger"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Fulfillbot 中国采购与履约",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "abed6e01932d2b43a0598f2a86885ecd75bec20e6b256d8648c9e6109ef7b3c9",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "FULFILLBOT_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "overview",
+          "searchable": false,
+          "description": "Fulfillbot 服务概览与计费说明，无需账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@overview",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@overview"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "shipping_estimate",
+          "searchable": false,
+          "description": "按目的国家和重量估算可用运输渠道与时效，无需账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@shipping?country=US&weightKg=1",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@shipping?country=US&weightKg=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "help",
+          "searchable": false,
+          "description": "帮助中心文章集合，按查询词检索，无需账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@help?query=关键词",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@help?query=Shopify"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "sourcing_request",
+          "searchable": false,
+          "description": "采购或补货请求；地址不带标识时列出请求，带标识时读取指定请求，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@request 或 fulfillbot-china-sourcing-dropshippi-3bfb8217@request=<id>",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@request"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "quote",
+          "searchable": false,
+          "description": "供应商报价；地址不带标识时列出报价，带标识时读取指定报价，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@quote 或 fulfillbot-china-sourcing-dropshippi-3bfb8217@quote=<id>",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@quote"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "purchase_order",
+          "searchable": false,
+          "description": "采购订单；地址不带标识时列出采购订单，带标识时读取指定采购订单，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@purchase_order 或 fulfillbot-china-sourcing-dropshippi-3bfb8217@purchase_order=<id>",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@purchase_order"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "账户产品；地址不带标识时列出产品，带标识时读取指定产品，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@product 或 fulfillbot-china-sourcing-dropshippi-3bfb8217@product=<id>",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@product"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "inventory",
+          "searchable": false,
+          "description": "账户库存列表快照，行内包含库存记录，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@inventory",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@inventory"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "dropshipping_order",
+          "searchable": false,
+          "description": "代发订单；地址不带标识时列出订单，带标识时读取指定订单，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@order 或 fulfillbot-china-sourcing-dropshippi-3bfb8217@order=<id>",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@order"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "shipment",
+          "searchable": false,
+          "description": "从库存发出的整批货件；地址不带标识时列出货件，带标识时读取指定货件，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@shipment 或 fulfillbot-china-sourcing-dropshippi-3bfb8217@shipment=<id>",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@shipment"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "wallet",
+          "searchable": false,
+          "description": "账户钱包余额，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@wallet",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@wallet"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+        "capability": {
+          "type": "wallet_ledger",
+          "searchable": false,
+          "description": "账户钱包流水快照，行内包含流水记录，需要账户",
+          "refSyntax": "fulfillbot-china-sourcing-dropshippi-3bfb8217@wallet-ledger",
+          "examples": [
+            "fulfillbot-china-sourcing-dropshippi-3bfb8217@wallet-ledger"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:fulfillbot-help",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "如何连接 Shopify 店铺",
+            "Fulfillbot 如何收费",
+            "如何充值钱包"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "fyi-carbon-carbon-fyi-e434ff73",
     "platforms": [],
     "domain": "environment",
@@ -13844,6 +14174,84 @@
           "examples": [
             "climate change",
             "artificial intelligence"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "gold-standard-analytics-f214274e",
+    "platforms": [],
+    "domain": "data",
+    "repo": "goldstandardanalytics/Lab-Testing-MCP-Lab-Ordering-for-Agents",
+    "url": "https://www.goldstandardanalytics.com/api/mcp",
+    "objects": [
+      "price",
+      "order",
+      "collection"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Gold Standard Analytics 检测价目与订单",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1b45d12816770c800b8a957c1c806e25caa0a0381c2ee00b1c2b062deeb426b6",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "GOLD_STANDARD_ANALYTICS_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "gold-standard-analytics-f214274e",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "Gold Standard Analytics 检测项目、套餐与价目目录切片。地址中的 category 与 query 作为 gsa.catalog.list 的筛选条件，返回匹配的目录页。",
+          "refSyntax": "gold-standard-analytics-f214274e@price=category=<category>&query=<query>",
+          "examples": [
+            "gold-standard-analytics-f214274e@price=category=Supplements",
+            "gold-standard-analytics-f214274e@price=query=purity"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gold-standard-analytics-f214274e",
+        "capability": {
+          "type": "order",
+          "searchable": false,
+          "description": "Gold Standard Analytics 实验室检测订单。按订单号、客户参考号或内部 reference 冷启动读取，需要 orders:read 权限。",
+          "refSyntax": "gold-standard-analytics-f214274e@order=reference=<order-reference>",
+          "examples": [
+            "gold-standard-analytics-f214274e@order=reference=GSA-000000"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gold-standard-analytics-f214274e",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "当前账号最近的检测订单集合，元素为可解析的 order 引用。",
+          "refSyntax": "gold-standard-analytics-f214274e@orders=scope=recent",
+          "examples": [
+            "gold-standard-analytics-f214274e@orders=scope=recent"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:gold-standard-analytics-f214274e",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "purity testing supplements",
+            "heavy metals testing"
           ]
         }
       }
@@ -21984,6 +22392,55 @@
           "refSyntax": "mercoa-by-usefulapi-2542150c@transaction=<transactionId>",
           "examples": [
             "mercoa-by-usefulapi-2542150c@transaction=1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "meridian-pmo-1ad949a4",
+    "platforms": [],
+    "domain": "other",
+    "repo": "meridian4pm/meridian-mcp",
+    "url": "https://www.meridian4pm.com/api/mcp",
+    "objects": [
+      "project"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Meridian PMO 项目查询",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "02a15d33c6589810e164d43d1c25b893d674df25263118d9c6f1be796cf22424",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "MERIDIAN_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "meridian-pmo-1ad949a4",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "Meridian PMO 中的一个项目",
+          "refSyntax": "meridian-pmo-1ad949a4@project=<project-id>",
+          "examples": [
+            "meridian-pmo-1ad949a4@project=123"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:meridian-pmo-1ad949a4",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "客户门户 改版",
+            "website redesign"
           ]
         }
       }
@@ -35273,6 +35730,85 @@
           "refSyntax": "truvek-a597faf2@law=<rule_id>",
           "examples": [
             "truvek-a597faf2@law=unsubscribe_missing"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "tsoden-seo-aeo-92c5fcd8",
+    "platforms": [
+      "google"
+    ],
+    "domain": "web",
+    "repo": "notformal/tsoden-ai-plugins",
+    "url": "https://serp.tsoden.ai/mcp",
+    "objects": [
+      "search-result",
+      "answer",
+      "user"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Tsoden SEO 与 AEO 账户",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d6c0fc124e61e10d028fc9290e25c36fa69f29992790644bd0a4b3de417b586b",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "TSODEN_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "tsoden-seo-aeo-92c5fcd8",
+        "capability": {
+          "type": "search-result",
+          "searchable": false,
+          "description": "项目最近两次已完成排名检查之间发生变动的关键词条目，来源于 get_top_movers；不是任意关键词的实时排名。",
+          "refSyntax": "tsoden-seo-aeo-92c5fcd8@search-result=domain:<项目域名>;keyword:<关键词>",
+          "examples": [
+            "tsoden-seo-aeo-92c5fcd8@search-result=domain:serp.tsoden.ai;keyword=rank%20tracker"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "tsoden-seo-aeo-92c5fcd8",
+        "capability": {
+          "type": "answer",
+          "searchable": false,
+          "description": "指定项目的 AI 回答引擎可见性概览，来源于 get_answer_engine_visibility，包括各引擎的提及与引用表现。",
+          "refSyntax": "tsoden-seo-aeo-92c5fcd8@answer=<项目域名或项目名称，URL 编码>",
+          "examples": [
+            "tsoden-seo-aeo-92c5fcd8@answer=serp.tsoden.ai"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "tsoden-seo-aeo-92c5fcd8",
+        "capability": {
+          "type": "user",
+          "searchable": false,
+          "description": "当前 OAuth 授权对应的 Tsoden 账户、套餐及本期剩余用量，来源于 get_account。",
+          "refSyntax": "tsoden-seo-aeo-92c5fcd8@user=account",
+          "examples": [
+            "tsoden-seo-aeo-92c5fcd8@user=account"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:tsoden-projects",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "tsoden",
+            "serp.tsoden.ai"
           ]
         }
       }

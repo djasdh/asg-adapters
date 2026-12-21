@@ -1,0 +1,18 @@
+{
+  "adapterId": "tsoden-seo-aeo-92c5fcd8",
+  "revision": "952c97d88c5cb6c0b5a8601c74a5bdf6ba98072c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 15866,
+      "output": 4998,
+      "reasoning": 11208,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 69416
+}

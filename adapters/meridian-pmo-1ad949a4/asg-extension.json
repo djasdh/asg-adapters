@@ -1,0 +1,27 @@
+{
+  "id": "meridian-pmo-1ad949a4",
+  "name": "Meridian PMO 项目查询",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "project",
+      "description": "Meridian PMO 中的一个项目",
+      "ref_syntax": "meridian-pmo-1ad949a4@project=<project-id>",
+      "examples": ["meridian-pmo-1ad949a4@project=123"],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:meridian-pmo-1ad949a4",
+      "name": "meridian-pmo-1ad949a4",
+      "description": "按名称、描述或项目标识查找 Meridian PMO 项目"
+    }
+  ]
+}

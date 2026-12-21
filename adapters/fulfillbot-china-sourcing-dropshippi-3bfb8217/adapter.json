@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "fulfillbot-china-sourcing-dropshippi-3bfb8217",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "FULFILLBOT_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "242f43975f71f3f3a23cdf0678293e84a3c85e258ba9f2c377ec624a6cd53d11",
+    "index.mjs": "eee929dc84824e0321dd6bf9f4407546741456dd2b42e116d215305c0bb611fa",
+    "gateway.yaml": "03197c2a84a77dbe2140f44dad091f702c13cdf6a3ce75860070272d7e197c07"
+  }
+}

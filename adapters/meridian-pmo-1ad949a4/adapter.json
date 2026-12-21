@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "meridian-pmo-1ad949a4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MERIDIAN_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f990a162ba477d0178dceac72dbc02bb4936a72d59f83baeb53253f44fe130a3",
+    "index.mjs": "989348992eacd59f1a3a4214a16169ca3918fd7c052187a93b636703bdb9579c",
+    "gateway.yaml": "4caea03812fb229239a03e411ae4cdcb521fa34c9587a9da82a4ba1223599a5a"
+  }
+}
