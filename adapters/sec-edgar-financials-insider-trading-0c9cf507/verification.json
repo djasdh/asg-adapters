@@ -1,0 +1,70 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "sec-edgar-financials-insider-trading-0c9cf507"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:RAPIDAPI_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sec_edgar_form_filings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sec_edgar_form_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "sec-edgar-financials-insider-trading-0c9cf507"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "sec-edgar-financials-insider-trading-0c9cf507@form=NVDA/0001045810-25-000023",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:sec-edgar-financials-insider-trading-0c9cf507"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:sec-edgar-financials-insider-trading-0c9cf507",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "sec-edgar-financials-insider-trading-0c9cf507",
+  "version": "0.1.0",
+  "packageSha256": "9b00f15d638d71f573f4c617888d5b1009bd9ba09f0a379c131cce4963851dcd",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 991
+}

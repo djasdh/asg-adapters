@@ -1,0 +1,18 @@
+{
+  "adapterId": "levea-autonomous-ai-video-editor-37-df527091",
+  "revision": "d9954ef8497060ede19f199b5c9557ca7e51f9d2",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 51525,
+      "output": 5235,
+      "reasoning": 18119,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 154821
+}

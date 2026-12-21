@@ -1,0 +1,18 @@
+{
+  "adapterId": "lastscanned-package-container-tracki-10727880",
+  "revision": "eeea478fee1c5ff6d819c7af0fa6b368a69d99fc",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 23331,
+      "output": 4949,
+      "reasoning": 11908,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 74294
+}

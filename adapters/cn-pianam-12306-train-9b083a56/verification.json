@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "cn-pianam-12306-train-9b083a56"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "cn-pianam-12306-train-9b083a56"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "cn-pianam-12306-train-9b083a56@ticket=北京南,上海虹桥,next,G1",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:cn-pianam-12306-train-9b083a56"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:cn-pianam-12306-train-9b083a56",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "cn-pianam-12306-train-9b083a56",
+  "version": "0.1.0",
+  "packageSha256": "8f647dd7031c7735d7b01c290671ca258f7eb40438d41f2249bc0c13a4fc2416",
+  "reason": "检查失败",
+  "elapsedMs": 3065
+}

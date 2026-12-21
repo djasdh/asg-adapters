@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "sec-edgar-financials-insider-trading-0c9cf507",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "RAPIDAPI_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "34a89c28ce3429f0a137461e669f5db2efa890a6b8fcbbc1a50d81b961c13a16",
+    "index.mjs": "6d0056a9d4d0bfa6495f464990b0ee969763cd67226e469b33bd73674ec25032",
+    "gateway.yaml": "7212e18a29982f31818b2d299c573fa7edd80d23f3eafb0a786edeb49e34835b"
+  }
+}

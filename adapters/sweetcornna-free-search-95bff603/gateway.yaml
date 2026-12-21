@@ -1,0 +1,24 @@
+search:
+  sources:
+    free_search_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: stdio
+        command: uvx
+        args: ["free-search-mcp==1.0.1"]
+      timeout_ms: 30000
+    free_search_exec:
+      type: mcp
+      adapter_only: true
+      tool: exec
+      transport:
+        type: stdio
+        command: uvx
+        args: ["free-search-mcp==1.0.1"]
+      timeout_ms: 60000
+
+extensions:
+  sweetcornna-free-search-95bff603:
+    mcp_sources: [free_search_search, free_search_exec]

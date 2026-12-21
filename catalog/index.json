@@ -4573,6 +4573,56 @@
     ]
   },
   {
+    "adapterId": "cn-pianam-12306-train-9b083a56",
+    "platforms": [
+      "12306",
+      "railway"
+    ],
+    "domain": "chinese",
+    "repo": "boy-373/12306-train-mcp",
+    "url": "https://pianam.cn/train-mcp/mcp",
+    "objects": [
+      "ticket"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "12306 火车票余票",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "8f647dd7031c7735d7b01c290671ca258f7eb40438d41f2249bc0c13a4fc2416",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "cn-pianam-12306-train-9b083a56",
+        "capability": {
+          "type": "ticket",
+          "searchable": false,
+          "description": "中国铁路 12306 指定线路、日期与车次的余票记录",
+          "refSyntax": "cn-pianam-12306-train-9b083a56@ticket=<出发站>,<到达站>,<日期>,<车次>",
+          "examples": [
+            "cn-pianam-12306-train-9b083a56@ticket=北京南,上海虹桥,next,G1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:cn-pianam-12306-train-9b083a56",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "北京南 上海虹桥",
+            "上海虹桥 北京南"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "codes-onv-onv-8cc5a489",
     "platforms": [],
     "domain": "chinese",
@@ -12126,6 +12176,70 @@
     ]
   },
   {
+    "adapterId": "lastscanned-package-container-tracki-10727880",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "dragonhuntr/tracking-api-pricing-benchmark",
+    "url": "https://mcp.lastscanned.com/mcp",
+    "objects": [
+      "package",
+      "carrier"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "lastscanned 包裹跟踪与承运商目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "dcee13b5f33ab903dd0cf300879baf505f13d00c55bc32d630e17ef023282365",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LASTSCANNED_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "lastscanned-package-container-tracki-10727880",
+        "capability": {
+          "type": "package",
+          "searchable": false,
+          "description": "按运单号冷启动读取的包裹跟踪记录，包含承运商、状态与扫描事件；由 track_package 自动识别承运商并合并跨境接力段。",
+          "refSyntax": "lastscanned-package-container-tracki-10727880@package=<trackingNumber>",
+          "examples": [
+            "lastscanned-package-container-tracki-10727880@package=9400111899223197428490"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lastscanned-package-container-tracki-10727880",
+        "capability": {
+          "type": "carrier",
+          "searchable": false,
+          "description": "从上游承运商目录按代码定位的单个承运商条目。",
+          "refSyntax": "lastscanned-package-container-tracki-10727880@carrier=<code>",
+          "examples": [
+            "lastscanned-package-container-tracki-10727880@carrier=usps"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:lastscanned-package-container-tracki-10727880",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "usps",
+            "fedex",
+            "yunexpress"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -12223,6 +12337,77 @@
           "refSyntax": "leonai-the-social-network-for-ai-age-56d3f647@challenge=current",
           "examples": [
             "leonai-the-social-network-for-ai-age-56d3f647@challenge=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "levea-autonomous-ai-video-editor-37-df527091",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube",
+      "github",
+      "chroma"
+    ],
+    "domain": "multimedia",
+    "repo": "brajendrak00068/agentic-ai-video-production",
+    "url": "https://api.livecore.ai/api/v1/misc/mcp",
+    "objects": [
+      "video",
+      "subtitle"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Levea 自主 AI 视频编辑器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9c2da1767e823bdf28a6e9c804463293bdfa96e629c1913297b547b9ac321a7c",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LEVEA_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "levea-autonomous-ai-video-editor-37-df527091",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "Levea 视频项目。地址可使用项目 ID 或项目名；按项目名读取时必须精确且唯一匹配。",
+          "refSyntax": "levea-autonomous-ai-video-editor-37-df527091@video=<projectId 或项目名>",
+          "examples": [
+            "levea-autonomous-ai-video-editor-37-df527091@video=ChatGPT%20Review%20Demo"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "levea-autonomous-ai-video-editor-37-df527091",
+        "capability": {
+          "type": "subtitle",
+          "searchable": false,
+          "description": "Levea 字幕模板，包括内置模板和当前账号保存的模板。地址使用模板 id、template_id 或 slug。",
+          "refSyntax": "levea-autonomous-ai-video-editor-37-df527091@subtitle=<templateId 或 slug>",
+          "examples": [
+            "levea-autonomous-ai-video-editor-37-df527091@subtitle=hormozi",
+            "levea-autonomous-ai-video-editor-37-df527091@subtitle=karaoke"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:levea-video",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "hormozi caption",
+            "podcast project",
+            "字幕模板"
           ]
         }
       }
@@ -12854,6 +13039,85 @@
           "refSyntax": "logbrew-26e8b792@product=overview",
           "examples": [
             "logbrew-26e8b792@product=overview"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "longevity-review-296d2337",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "founden-bot/longevity-blood-test-prices",
+    "url": "https://longevityfrontier.co/api/mcp",
+    "objects": [
+      "review",
+      "price",
+      "profile"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Longevity Review",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ae91b831057606a7440f880940074e00d9886cee7eb21162001ca74caa859cff",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "longevity-review-296d2337",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "围绕一个查询词从 Longevity Review 循证库读取的证据综述结果，包含上游返回的证据分级、试验摘要等原始字段",
+          "refSyntax": "longevity-review-296d2337@review=<查询词>",
+          "examples": [
+            "longevity-review-296d2337@review=rapamycin",
+            "longevity-review-296d2337@review=metformin"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "longevity-review-296d2337",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "按业务目标和可选美国州读取的远程医疗 12 个月现金价格榜，直接保留上游排序与费用明细；目标可为 glp1、trt、nad、longevity，州为两位大写代码",
+          "refSyntax": "longevity-review-296d2337@price=<goal>[:<州代码>]",
+          "examples": [
+            "longevity-review-296d2337@price=glp1",
+            "longevity-review-296d2337@price=longevity:CA"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "longevity-review-296d2337",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "美国某一州的直接自费实验室检测准入档案，不是个人健康档案；读取该州是否允许直接准入及上游返回的规则信息",
+          "refSyntax": "longevity-review-296d2337@profile=<两位州代码>",
+          "examples": [
+            "longevity-review-296d2337@profile=CA",
+            "longevity-review-296d2337@profile=NY"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:longevity-review-296d2337",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "GLP-1 telehealth cost in California",
+            "rapamycin evidence grade",
+            "New York lab access rules"
           ]
         }
       }
@@ -18337,6 +18601,87 @@
     ]
   },
   {
+    "adapterId": "scholar-feed-57f67d35",
+    "platforms": [
+      "github"
+    ],
+    "domain": "research",
+    "repo": "YGao2005/scholar-feed-mcp",
+    "url": "https://mcp.scholarfeed.org/mcp?src=mcp-registry",
+    "objects": [
+      "paper",
+      "citation",
+      "feed"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Scholar Feed 论文与引用",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f824a78e849b510d725488a8362366b5388613a45176cef74415e9b1b834c4ef",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "scholar-feed-57f67d35",
+        "capability": {
+          "type": "paper",
+          "searchable": false,
+          "description": "单篇 arXiv 论文的元数据、摘要与关联引用集合入口",
+          "refSyntax": "scholar-feed-57f67d35@paper=<arxiv_id>",
+          "examples": [
+            "scholar-feed-57f67d35@paper=2407.15831"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "scholar-feed-57f67d35",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "一篇论文的引用关系集合页：被引论文或参考文献列表",
+          "refSyntax": "scholar-feed-57f67d35@citation=<arxiv_id>:<direction>",
+          "examples": [
+            "scholar-feed-57f67d35@citation=2407.15831:cited_by",
+            "scholar-feed-57f67d35@citation=2407.15831:citing"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "scholar-feed-57f67d35",
+        "capability": {
+          "type": "feed",
+          "searchable": false,
+          "description": "公开动态论文流集合页，按热门预测、最新或高被引浏览论文",
+          "refSyntax": "scholar-feed-57f67d35@feed=<sort>[:<page>]",
+          "examples": [
+            "scholar-feed-57f67d35@feed=trending",
+            "scholar-feed-57f67d35@feed=recent:2"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:scholar-feed-57f67d35",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "efficient attention mechanisms for long-context LLMs",
+            "KV cache eviction"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "scigantic-9e428b35",
     "platforms": [],
     "domain": "research",
@@ -18738,6 +19083,60 @@
           "examples": [
             "Search1API MCP 文档",
             "最新人工智能新闻"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "sec-edgar-financials-insider-trading-0c9cf507",
+    "platforms": [
+      "sec-edgar",
+      "rapidapi",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "1170610033/sec-edgar-mcp-quickstart",
+    "url": "https://sec-edgar-financials-api.chenjunchen57.workers.dev/mcp",
+    "objects": [
+      "form"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "SEC EDGAR 申报表",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9b00f15d638d71f573f4c617888d5b1009bd9ba09f0a379c131cce4963851dcd",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "RAPIDAPI_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "sec-edgar-financials-insider-trading-0c9cf507",
+        "capability": {
+          "type": "form",
+          "searchable": false,
+          "description": "一条 SEC EDGAR 申报记录，由股票代码与申报编号定位，保留上游返回的原始字段并补充统一字段。",
+          "refSyntax": "sec-edgar-financials-insider-trading-0c9cf507@form=<ticker>/<accession>",
+          "examples": [
+            "sec-edgar-financials-insider-trading-0c9cf507@form=NVDA/0001045810-25-000023"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:sec-edgar-financials-insider-trading-0c9cf507",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "sovereign AI",
+            "NVIDIA insider trading",
+            "10-K risk factors"
           ]
         }
       }
@@ -20203,6 +20602,60 @@
           "refSyntax": "swaprail-905a5b04@quote=<chain>:<tokenIn>:<tokenOut>:<amountIn>",
           "examples": [
             "swaprail-905a5b04@quote=base:native:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913:1000000000000000"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "sweetcornna-free-search-95bff603",
+    "platforms": [
+      "duckduckgo",
+      "mojeek",
+      "claude",
+      "startpage",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "sweetcornna/free-search-mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "free-search-mcp 公开检索",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e8c3927698a92a8adc30cc5bbbcb7a5ced1ffafc7042f76e191b79c284d76e25",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "sweetcornna-free-search-95bff603",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "按 URL 读取的公开网页文档，返回上游抓取到的标题、正文和元数据；正文由适配器截断到固定上限。",
+          "refSyntax": "sweetcornna-free-search-95bff603@document=<base64url(URL)>",
+          "examples": [
+            "sweetcornna-free-search-95bff603@document=aHR0cHM6Ly9leGFtcGxlLmNvbS8"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:sweetcornna-free-search-95bff603",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Rust programming language official documentation",
+            "climate change latest assessment report"
           ]
         }
       }

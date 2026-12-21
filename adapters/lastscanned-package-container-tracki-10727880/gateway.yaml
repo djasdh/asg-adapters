@@ -1,0 +1,25 @@
+search:
+  sources:
+    lastscanned_track_package:
+      type: mcp
+      adapter_only: true
+      tool: track_package
+      transport:
+        type: http
+        url: https://mcp.lastscanned.com/mcp
+        headers:
+          Authorization: "env:LASTSCANNED_AUTHORIZATION"
+      timeout_ms: 30000
+    lastscanned_list_carriers:
+      type: mcp
+      adapter_only: true
+      tool: list_carriers
+      transport:
+        type: http
+        url: https://mcp.lastscanned.com/mcp
+        headers:
+          Authorization: "env:LASTSCANNED_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  lastscanned-package-container-tracki-10727880:
+    mcp_sources: [lastscanned_track_package, lastscanned_list_carriers]

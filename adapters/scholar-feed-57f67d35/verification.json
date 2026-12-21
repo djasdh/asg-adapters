@@ -1,0 +1,117 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "scholar-feed-57f67d35"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:scholar_feed_get_citations"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:scholar_feed_get_paper"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:scholar_feed_search_papers"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "scholar-feed-57f67d35"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "scholar-feed-57f67d35@paper=2407.15831"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "scholar-feed-57f67d35@citation=2407.15831:cited_by",
+      "code": "OBJECT_INVALID_RESULT"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "scholar-feed-57f67d35@feed=trending",
+      "code": "OBJECT_INVALID_RESULT"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:scholar-feed-57f67d35"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:scholar-feed-57f67d35"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "scholar-feed-57f67d35@paper=2404.07143"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "scholar-feed-57f67d35@paper=2502.14477"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "scholar-feed-57f67d35@paper=2509.24663",
+      "code": "CANDIDATE_LIMIT"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "failed",
+      "ref": "scholar-feed-57f67d35@citation=2407.15831:cited_by",
+      "code": "OBJECT_INVALID_RESULT"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "failed",
+      "ref": "scholar-feed-57f67d35@citation=2407.15831:citing",
+      "code": "OBJECT_INVALID_RESULT"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "failed",
+      "ref": "scholar-feed-57f67d35@citation=2404.07143:cited_by",
+      "code": "OBJECT_INVALID_RESULT"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "failed",
+      "ref": "scholar-feed-57f67d35@citation=2404.07143:citing",
+      "code": "OBJECT_INVALID_RESULT"
+    }
+  ],
+  "adapterId": "scholar-feed-57f67d35",
+  "version": "0.1.0",
+  "packageSha256": "f824a78e849b510d725488a8362366b5388613a45176cef74415e9b1b834c4ef",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 6836
+}

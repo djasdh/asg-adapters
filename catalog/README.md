@@ -1,4 +1,4 @@
-# 已生成 411 个适配器
+# 已生成 418 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -78,6 +78,7 @@
 - [clipswarm-clipswarm-ai-b3c21772](../adapters/clipswarm-clipswarm-ai-b3c21772/) · social · untested · jobs
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
 - [cn-hotrank-115c6036](../adapters/cn-hotrank-115c6036/) · chinese · untested · trend
+- [cn-pianam-12306-train-9b083a56](../adapters/cn-pianam-12306-train-9b083a56/) · chinese · failed · ticket
 - [codes-onv-onv-8cc5a489](../adapters/codes-onv-onv-8cc5a489/) · chinese · untested · transaction
 - [colddata-5f9bd5af](../adapters/colddata-5f9bd5af/) · data · untested · dataset、collection
 - [com-bykaranteli-44cf0671](../adapters/com-bykaranteli-44cf0671/) · finance · untested · crypto
@@ -206,8 +207,10 @@
 - [krelve-google-news-real-time-a7a0663c](../adapters/krelve-google-news-real-time-a7a0663c/) · news · untested · 
 - [kurokit-1e0250bd](../adapters/kurokit-1e0250bd/) · web · untested · event、collection、rss-feed、api
 - [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
+- [lastscanned-package-container-tracki-10727880](../adapters/lastscanned-package-container-tracki-10727880/) · geo · untested · package、carrier
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [leonai-the-social-network-for-ai-age-56d3f647](../adapters/leonai-the-social-network-for-ai-age-56d3f647/) · social · partial · feed、challenge
+- [levea-autonomous-ai-video-editor-37-df527091](../adapters/levea-autonomous-ai-video-editor-37-df527091/) · multimedia · untested · video、subtitle
 - [levelrail-973c2120](../adapters/levelrail-973c2120/) · developer · untested · database、databases、deployment、deployments
 - [lexapi-a6ef2851](../adapters/lexapi-a6ef2851/) · public · untested · law、citation、api
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
@@ -219,6 +222,7 @@
 - [local-store-hours-map-conflict-holid-7aca2c79](../adapters/local-store-hours-map-conflict-holid-7aca2c79/) · commerce · untested · store_hours
 - [locl-hva-skjer-i-norske-byer-5560d395](../adapters/locl-hva-skjer-i-norske-byer-5560d395/) · geo · failed · event、place、venue
 - [logbrew-26e8b792](../adapters/logbrew-26e8b792/) · commerce · untested · issue、log、product
+- [longevity-review-296d2337](../adapters/longevity-review-296d2337/) · commerce · failed · review、price、profile
 - [ludo-ai-game-assets-aa2a9eba](../adapters/ludo-ai-game-assets-aa2a9eba/) · entertainment · untested · job
 - [maglev-89db5456](../adapters/maglev-89db5456/) · finance · untested · tool
 - [mangagen-script-to-manga-comics-and-f4df1edd](../adapters/mangagen-script-to-manga-comics-and-f4df1edd/) · entertainment · untested · credit、pricing
@@ -310,12 +314,14 @@
 - [ryujin-labs-f08d2f3e](../adapters/ryujin-labs-f08d2f3e/) · news · failed · event、news
 - [safetocall-contract-change-check-not-8f4138ec](../adapters/safetocall-contract-change-check-not-8f4138ec/) · public · untested · contract
 - [safety-65f534ed](../adapters/safety-65f534ed/) · other · untested · guide、contract、kit_catalog、search
+- [scholar-feed-57f67d35](../adapters/scholar-feed-57f67d35/) · research · partial · paper、citation、feed
 - [scigantic-9e428b35](../adapters/scigantic-9e428b35/) · research · partial · dataset、schema
 - [scrapebeaver-86e46b03](../adapters/scrapebeaver-86e46b03/) · web · untested · news、image、video
 - [scrapely-x-data-e8e07086](../adapters/scrapely-x-data-e8e07086/) · data · untested · profile
 - [screenfire-626df305](../adapters/screenfire-626df305/) · multimedia · untested · overview、collection、product、screen
 - [screenshot-scout-7ee4e063](../adapters/screenshot-scout-7ee4e063/) · web · untested · screenshot、image、pdf、webpage
 - [search1api-6a1682bd](../adapters/search1api-6a1682bd/) · geo · failed · news、article
+- [sec-edgar-financials-insider-trading-0c9cf507](../adapters/sec-edgar-financials-insider-trading-0c9cf507/) · finance · untested · form
 - [sec-form-d-watch-new-funding-rounds-e6d9d3ee](../adapters/sec-form-d-watch-new-funding-rounds-e6d9d3ee/) · finance · untested · form
 - [sfw-64964615](../adapters/sfw-64964615/) · public · untested · image、gif、video、account
 - [shapers-f553c757](../adapters/shapers-f553c757/) · research · untested · profile
@@ -340,6 +346,7 @@
 - [supercraft-game-f5e64465](../adapters/supercraft-game-f5e64465/) · entertainment · untested · game
 - [suprsend-a9d85c48](../adapters/suprsend-a9d85c48/) · data · untested · user、workflow、notification
 - [swaprail-905a5b04](../adapters/swaprail-905a5b04/) · commerce · passed · quote
+- [sweetcornna-free-search-95bff603](../adapters/sweetcornna-free-search-95bff603/) · web · untested · document
 - [syncdate-7effff22](../adapters/syncdate-7effff22/) · web · failed · event
 - [synthcue-programmable-audio-ad14c3b7](../adapters/synthcue-programmable-audio-ad14c3b7/) · multimedia · untested · voice_catalog、credit_balance
 - [syro-dbb44bbe](../adapters/syro-dbb44bbe/) · web · untested · product、review、workspace

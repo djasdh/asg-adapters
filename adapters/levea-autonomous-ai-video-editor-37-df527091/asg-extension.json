@@ -1,0 +1,45 @@
+{
+  "id": "levea-autonomous-ai-video-editor-37-df527091",
+  "name": "Levea 自主 AI 视频编辑器",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "video",
+      "description": "Levea 视频项目。地址可使用项目 ID 或项目名；按项目名读取时必须精确且唯一匹配。",
+      "ref_syntax": "levea-autonomous-ai-video-editor-37-df527091@video=<projectId 或项目名>",
+      "examples": [
+        "levea-autonomous-ai-video-editor-37-df527091@video=ChatGPT%20Review%20Demo"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_project 的结构化结果，通常包含项目记录及图层索引。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "subtitle",
+      "description": "Levea 字幕模板，包括内置模板和当前账号保存的模板。地址使用模板 id、template_id 或 slug。",
+      "ref_syntax": "levea-autonomous-ai-video-editor-37-df527091@subtitle=<templateId 或 slug>",
+      "examples": [
+        "levea-autonomous-ai-video-editor-37-df527091@subtitle=hormozi",
+        "levea-autonomous-ai-video-editor-37-df527091@subtitle=karaoke"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 list_caption_templates 返回的单个模板记录。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:levea-video",
+      "name": "Levea 项目与字幕模板",
+      "description": "按关键词搜索当前账号的 Levea 视频项目和可用字幕模板，返回可直接解析的对象引用。"
+    }
+  ]
+}

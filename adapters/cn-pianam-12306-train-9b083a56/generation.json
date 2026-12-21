@@ -1,0 +1,18 @@
+{
+  "adapterId": "cn-pianam-12306-train-9b083a56",
+  "revision": "aab857d6dc9e4cd04c02b54a893033556ec0e407",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 28031,
+      "output": 3612,
+      "reasoning": 25811,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 163591
+}

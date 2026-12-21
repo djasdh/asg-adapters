@@ -1,0 +1,32 @@
+search:
+  sources:
+    longevity_review_lookup_evidence:
+      type: mcp
+      adapter_only: true
+      tool: lookup_longevity_evidence
+      transport:
+        type: http
+        url: "https://longevityfrontier.co/api/mcp"
+      timeout_ms: 30000
+    longevity_review_compare_telehealth:
+      type: mcp
+      adapter_only: true
+      tool: compare_longevity_telehealth
+      transport:
+        type: http
+        url: "https://longevityfrontier.co/api/mcp"
+      timeout_ms: 30000
+    longevity_review_state_access:
+      type: mcp
+      adapter_only: true
+      tool: check_state_lab_access
+      transport:
+        type: http
+        url: "https://longevityfrontier.co/api/mcp"
+      timeout_ms: 30000
+extensions:
+  longevity-review-296d2337:
+    mcp_sources:
+      - longevity_review_lookup_evidence
+      - longevity_review_compare_telehealth
+      - longevity_review_state_access

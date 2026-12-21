@@ -1,0 +1,52 @@
+{
+  "id": "sweetcornna-free-search-95bff603",
+  "name": "free-search-mcp 公开检索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "document",
+      "description": "按 URL 读取的公开网页文档，返回上游抓取到的标题、正文和元数据；正文由适配器截断到固定上限。",
+      "ref_syntax": "sweetcornna-free-search-95bff603@document=<base64url(URL)>",
+      "examples": [
+        "sweetcornna-free-search-95bff603@document=aHR0cHM6Ly9leGFtcGxlLmNvbS8"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "文档的 http(s) URL"
+          },
+          "title": {
+            "type": "string",
+            "description": "页面标题"
+          },
+          "content": {
+            "type": "string",
+            "description": "上游提取的正文，最多保留 12000 个字符"
+          },
+          "content_truncated": {
+            "type": "boolean",
+            "description": "正文是否被适配器截断"
+          },
+          "published_date": {
+            "type": "string",
+            "description": "上游给出的发布日期（若存在）"
+          }
+        },
+        "required": ["url"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:sweetcornna-free-search-95bff603",
+      "name": "free-search-mcp 网络搜索",
+      "description": "通过 free-search-mcp 的公开多引擎搜索返回网页文档候选"
+    }
+  ]
+}

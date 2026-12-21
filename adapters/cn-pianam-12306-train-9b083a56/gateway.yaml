@@ -1,0 +1,13 @@
+search:
+  sources:
+    ticket_query:
+      type: mcp
+      adapter_only: true
+      tool: query_train_tickets
+      transport:
+        type: http
+        url: "https://mcp.pianam.cn/train-mcp/mcp"
+      timeout_ms: 30000
+extensions:
+  cn-pianam-12306-train-9b083a56:
+    mcp_sources: [ticket_query]
