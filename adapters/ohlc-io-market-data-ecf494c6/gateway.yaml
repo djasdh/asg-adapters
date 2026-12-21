@@ -1,0 +1,15 @@
+search:
+  sources:
+    ohlc_io_get_eod_prices:
+      type: mcp
+      adapter_only: true
+      tool: get_eod_prices
+      transport:
+        type: http
+        url: "https://api.ohlc.io/mcp"
+        headers:
+          Authorization: "env:OHLC_IO_API_KEY"
+      timeout_ms: 30000
+extensions:
+  ohlc-io-market-data-ecf494c6:
+    mcp_sources: [ohlc_io_get_eod_prices]

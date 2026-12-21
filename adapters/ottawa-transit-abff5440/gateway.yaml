@@ -1,0 +1,32 @@
+search:
+  sources:
+    ottawa_transit_departures:
+      type: mcp
+      adapter_only: true
+      tool: next_departures
+      transport:
+        type: http
+        url: "https://ottawa-trip-planner.fly.dev/mcp"
+      timeout_ms: 30000
+    ottawa_road_events:
+      type: mcp
+      adapter_only: true
+      tool: road_events
+      transport:
+        type: http
+        url: "https://ottawa-trip-planner.fly.dev/mcp"
+      timeout_ms: 30000
+    ottawa_park_and_ride:
+      type: mcp
+      adapter_only: true
+      tool: park_and_ride
+      transport:
+        type: http
+        url: "https://ottawa-trip-planner.fly.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  ottawa-transit-abff5440:
+    mcp_sources:
+      - ottawa_transit_departures
+      - ottawa_road_events
+      - ottawa_park_and_ride

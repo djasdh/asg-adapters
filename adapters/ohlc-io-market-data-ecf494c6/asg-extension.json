@@ -1,0 +1,24 @@
+{
+  "id": "ohlc-io-market-data-ecf494c6",
+  "name": "OHLC.io 市场数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "candle",
+      "description": "某只股票在指定日期区间内的日线/末日 K 线序列（来自 OHLC.io 的 get_eod_prices）。价格有延迟，日线为收盘后数据，不代表实时行情。",
+      "ref_syntax": "ohlc-io-market-data-ecf494c6@candle=<交易所:代码>/<起始日YYYY-MM-DD>/<结束日YYYY-MM-DD>",
+      "examples": [
+        "ohlc-io-market-data-ecf494c6@candle=XNAS:AAPL/2026-09-01/2026-09-30"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "OHLC.io get_eod_prices 返回的 K 线数据，通常包含日期、开高低收与成交量等字段；字段名以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

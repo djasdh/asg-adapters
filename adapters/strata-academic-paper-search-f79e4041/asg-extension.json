@@ -1,0 +1,66 @@
+{
+  "id": "strata-academic-paper-search-f79e4041",
+  "name": "Strata 学术论文",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "学术论文元数据（标题、作者、年份、发表 venue、被引次数、DOI、摘要）。支持用 DOI 或 OpenAlex Work ID 冷启动定位。",
+      "ref_syntax": "strata-academic-paper-search-f79e4041@paper=<DOI 或 OpenAlex Work ID>",
+      "examples": [
+        "strata-academic-paper-search-f79e4041@paper=10.1038/nature14539"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "规范化 DOI 或 OpenAlex Work ID"
+          },
+          "title": {
+            "type": ["string", "null"]
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "year": {
+            "type": ["integer", "null"]
+          },
+          "venue": {
+            "type": ["string", "null"]
+          },
+          "citations": {
+            "type": ["integer", "null"]
+          },
+          "doi": {
+            "type": ["string", "null"]
+          },
+          "openalex_id": {
+            "type": ["string", "null"]
+          },
+          "abstract": {
+            "type": ["string", "null"]
+          },
+          "url": {
+            "type": ["string", "null"]
+          }
+        },
+        "required": ["id", "authors"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:strata-academic-paper-search-f79e4041",
+      "name": "Strata 学术论文",
+      "description": "按标题、作者、主题、DOI 等检索 2.5 亿篇以上学术论文，返回可定位的论文引用。"
+    }
+  ]
+}

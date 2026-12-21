@@ -1,0 +1,14 @@
+search:
+  sources:
+    strata_academic_paper_search_f79e4041_search_academic_papers:
+      type: mcp
+      adapter_only: true
+      tool: search_academic_papers
+      transport:
+        type: http
+        url: "https://strataagent.pythonanywhere.com/mcp/papers"
+      timeout_ms: 30000
+extensions:
+  strata_academic_paper_search_f79e4041:
+    mcp_sources:
+      - strata_academic_paper_search_f79e4041_search_academic_papers

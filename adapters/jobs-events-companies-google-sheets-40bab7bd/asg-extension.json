@@ -1,0 +1,42 @@
+{
+  "id": "jobs-events-companies-google-sheets-40bab7bd",
+  "name": "Apify Extractly Space 论文与注册公司",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "学术论文记录，来自 OpenAlex、Crossref、arXiv、PubMed 的合并检索结果。",
+      "ref_syntax": "jobs-events-companies-google-sheets-40bab7bd@paper=<URL 编码的 DOI>",
+      "examples": [
+        "jobs-events-companies-google-sheets-40bab7bd@paper=10.1038%2Fnature14539"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "company",
+      "description": "官方公司注册记录，来自英国、法国、挪威、芬兰、捷克注册处及 GLEIF。",
+      "ref_syntax": "jobs-events-companies-google-sheets-40bab7bd@company=<URL 编码的 lei:<LEI> 或 reg:<注册号>>",
+      "examples": [
+        "jobs-events-companies-google-sheets-40bab7bd@company=lei%3AHWUPKR0MPOU8FGXBT394"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:jobs-events-companies-google-sheets-40bab7bd",
+      "name": "Extractly Space",
+      "description": "同时检索合并学术论文和官方注册公司。"
+    }
+  ]
+}

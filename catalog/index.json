@@ -231,6 +231,28 @@
     "status": "failed"
   },
   {
+    "adapterId": "jobs-events-companies-google-sheets-40bab7bd",
+    "platforms": [
+      "apify",
+      "google",
+      "google-sheets",
+      "steam",
+      "github",
+      "arxiv",
+      "crossref",
+      "doi",
+      "openalex"
+    ],
+    "domain": "web",
+    "repo": "spase-scu/extractlyspace-mcp",
+    "url": "https://mcp.apify.com?tools=extractlyspace/company-jobs-scraper,extractlyspace/german-jobs-scraper,extractlyspace/luma-events-scraper,extractlyspace/steam-games-scraper,extractlyspace/academic-papers-search,extractlyspace/google-sheets-sync,extractlyspace/company-registry-search",
+    "objects": [
+      "paper",
+      "company"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -307,6 +329,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "strata-academic-paper-search-f79e4041",
+    "platforms": [
+      "doi",
+      "wikipedia",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "qhuanwrites/strata-mcp",
+    "url": "https://strataagent.pythonanywhere.com/mcp/papers",
+    "objects": [
+      "paper"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -349,6 +386,17 @@
     "url": "https://kalshieye.com/mcp",
     "objects": [
       "book"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "ohlc-io-market-data-ecf494c6",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "ohlc-io/ohlc-mcp",
+    "url": "https://api.ohlc.io/mcp",
+    "objects": [
+      "candle"
     ],
     "status": "untested"
   },
@@ -545,6 +593,21 @@
     "objects": [
       "map",
       "map_list"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "ottawa-transit-abff5440",
+    "platforms": [
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "henrylee746/ottawamcp",
+    "url": "https://ottawa-trip-planner.fly.dev/mcp",
+    "objects": [
+      "transit",
+      "event",
+      "park"
     ],
     "status": "failed"
   }

@@ -1,0 +1,48 @@
+{
+  "id": "ottawa-transit-abff5440",
+  "name": "渥太华交通与道路",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "transit",
+      "description": "OC Transpo 某个站点的下一班车与当日时刻表信息，包含站点、线路和提醒等上游原始结果。",
+      "ref_syntax": "ottawa-transit-abff5440@transit=stop:<4位站点编号>",
+      "examples": [
+        "ottawa-transit-abff5440@transit=stop:3011",
+        "ottawa-transit-abff5440@transit=stop:3009"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 next_departures 工具返回的站点发车信息"
+      }
+    },
+    {
+      "type": "event",
+      "description": "给定坐标附近的道路施工、活动与事件快照，事件列表内嵌在结果中，不表示单个可独立寻址的事件。",
+      "ref_syntax": "ottawa-transit-abff5440@event=near:<纬度>,<经度>",
+      "examples": [
+        "ottawa-transit-abff5440@event=near:45.4215,-75.6972"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 road_events 工具返回的附近道路事件"
+      }
+    },
+    {
+      "type": "park",
+      "description": "给定坐标附近的 Park & Ride 停车场快照，停车场列表内嵌在结果中，不表示单个可独立寻址的停车场。",
+      "ref_syntax": "ottawa-transit-abff5440@park=near:<纬度>,<经度>",
+      "examples": [
+        "ottawa-transit-abff5440@park=near:45.4215,-75.6972"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 park_and_ride 工具返回的附近停车场"
+      }
+    }
+  ]
+}

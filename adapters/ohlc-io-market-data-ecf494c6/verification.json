@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ohlc-io-market-data-ecf494c6"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:OHLC_IO_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ohlc_io_get_eod_prices",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ohlc-io-market-data-ecf494c6"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ohlc-io-market-data-ecf494c6@candle=XNAS:AAPL/2026-09-01/2026-09-30",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "ohlc-io-market-data-ecf494c6",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 634
+}
