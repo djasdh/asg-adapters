@@ -1,0 +1,92 @@
+{
+  "id": "china-medical-care-66132448",
+  "name": "中国医疗关怀",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:china-medical-care-66132448",
+      "name": "中国医疗关怀指南",
+      "description": "检索《Treating in China》患者指南，返回可再次读取的指南命中候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "hospital-directory",
+      "description": "按城市、专科、区域和精准肿瘤病房条件读取的 3A 合作医院目录切片，结果行内嵌在 data 中。",
+      "ref_syntax": "china-medical-care-66132448@hospital-directory[?city=<城市>&specialty=<专科>&region=<区域>&has_precision_ward=<true|false>&limit=<数量>]",
+      "examples": [
+        "china-medical-care-66132448@hospital-directory?limit=5",
+        "china-medical-care-66132448@hospital-directory?city=Beijing&specialty=oncology&limit=10"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "lookup_partner_hospitals 的原始结构化结果，包含医院目录及可能的筛选元数据。"
+      }
+    },
+    {
+      "type": "cost-benchmark",
+      "description": "读取 2026 年中国四档医疗费用基准，可按术式、类别和城市筛选。",
+      "ref_syntax": "china-medical-care-66132448@cost-benchmark[?procedure=<术式>&category=<类别>&city=<城市>]",
+      "examples": [
+        "china-medical-care-66132448@cost-benchmark",
+        "china-medical-care-66132448@cost-benchmark?city=Beijing"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "estimate_china_4tier_medical_cost 的原始结构化结果，包含四档费用区间及来源说明。"
+      }
+    },
+    {
+      "type": "precision-platforms",
+      "description": "读取四个精准肿瘤模型平台的完整说明，包括体外、体内及免疫重建模型。",
+      "ref_syntax": "china-medical-care-66132448@precision-platforms",
+      "examples": [
+        "china-medical-care-66132448@precision-platforms"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_precision_oncology_platforms 的原始结构化结果。"
+      }
+    },
+    {
+      "type": "guide-toc",
+      "description": "读取《Treating in China》完整目录，包括部、章、节条目。",
+      "ref_syntax": "china-medical-care-66132448@guide-toc",
+      "examples": [
+        "china-medical-care-66132448@guide-toc"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "list_guide_sections 的原始结构化结果。"
+      }
+    },
+    {
+      "type": "guide-hit",
+      "description": "按检索词、名次和检索数量定位一条指南搜索命中。读取时重新执行同一搜索并返回该名次的原始命中记录。",
+      "ref_syntax": "china-medical-care-66132448@guide-hit?query=<关键词>&rank=<序号>&k=<数量>",
+      "examples": [
+        "china-medical-care-66132448@guide-hit?query=visa&rank=0&k=5"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "search_guide 返回的单条命中记录，保留上游原始字段、摘要和来源链接。"
+      }
+    },
+    {
+      "type": "freshness",
+      "description": "读取各内容模块的最后核验时间和复核状态。",
+      "ref_syntax": "china-medical-care-66132448@freshness",
+      "examples": [
+        "china-medical-care-66132448@freshness"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_content_freshness 的原始结构化结果。"
+      }
+    }
+  ]
+}

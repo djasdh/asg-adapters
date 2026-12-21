@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "lebanese-legislation-dc3e06ea",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "24920fff9cdd34ac02278e9cd8df8cea350c8abdce940565f361ec5db24f081f",
+    "index.mjs": "db3502bab94ac395c08dabaff677a759ad2f18ea8d4282532b67ee01f66f8907",
+    "gateway.yaml": "67574a90d936cfee4395bb2c40ef9428f4239fc7f40c904f2ecb9e8f89533a2c"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "filexflow-file-converter-7d82347a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "filexflow-file-converter-7d82347a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "filexflow-file-converter-7d82347a@conversion=1"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:filexflow-file-converter-7d82347a"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:filexflow-file-converter-7d82347a"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "filexflow-file-converter-7d82347a@conversion=1"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "filexflow-file-converter-7d82347a@conversion=2"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "filexflow-file-converter-7d82347a@conversion=31",
+      "code": "CANDIDATE_LIMIT"
+    }
+  ],
+  "adapterId": "filexflow-file-converter-7d82347a",
+  "version": "0.1.0",
+  "packageSha256": "00e98b47cc53887ba00a13a5dcad065ba66247db704eda01875040ab24ce0f6f",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 1972
+}

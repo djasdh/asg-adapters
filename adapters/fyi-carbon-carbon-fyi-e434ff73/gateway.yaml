@@ -1,0 +1,29 @@
+search:
+  sources:
+    fyi_carbon:
+      type: mcp
+      adapter_only: true
+      tool: carbon
+      transport:
+        type: http
+        url: https://www.carbon.fyi/api/mcp
+      timeout_ms: 30000
+    fyi_news:
+      type: mcp
+      adapter_only: true
+      tool: news
+      transport:
+        type: http
+        url: https://www.carbon.fyi/api/mcp
+      timeout_ms: 30000
+    fyi_price:
+      type: mcp
+      adapter_only: true
+      tool: price
+      transport:
+        type: http
+        url: https://www.carbon.fyi/api/mcp
+      timeout_ms: 30000
+extensions:
+  fyi-carbon-carbon-fyi-e434ff73:
+    mcp_sources: [fyi_carbon, fyi_news, fyi_price]

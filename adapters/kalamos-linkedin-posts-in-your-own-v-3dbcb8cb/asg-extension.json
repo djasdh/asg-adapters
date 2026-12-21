@@ -1,0 +1,44 @@
+{
+  "id": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb",
+  "name": "Kalamos LinkedIn 帖子与评论",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "post",
+      "description": "通过 LinkedIn 帖子链接读取的帖子全文与图片信息，数据来自 Kalamos 的 fetch_post。",
+      "ref_syntax": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb@post=url=<encodeURIComponent(LinkedIn 帖子链接)>",
+      "examples": [
+        "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb@post=url=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fexample_activity-0000000000000000000-ABCD"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "comment",
+      "description": "通过 LinkedIn 评论链接读取的指定评论及其所在讨论上下文，数据来自 Kalamos 的 fetch_post_comments。",
+      "ref_syntax": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb@comment=url=<encodeURIComponent(LinkedIn 评论链接)>",
+      "examples": [
+        "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb@comment=url=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fupdate%2Furn%3Ali%3Acomment%3A(activity%3A0000000000000000000%2C0000000000000000000)%2F"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:kalamos-linkedin-posts",
+      "name": "Kalamos LinkedIn 帖子搜索",
+      "description": "按关键词搜索 LinkedIn 帖子，返回可继续读取的帖子候选；每条候选只含作者、摘要和链接。"
+    }
+  ]
+}

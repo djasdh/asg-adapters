@@ -1,0 +1,51 @@
+{
+  "id": "drop-36fd7ce4",
+  "name": "DROP",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "deployment",
+      "description": "DROP 自托管 PaaS 中一个应用的部署与运行状态",
+      "ref_syntax": "drop-36fd7ce4@deployment=<appName>",
+      "examples": ["drop-36fd7ce4@deployment=myapp"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "kind": { "type": "string", "const": "deployment" },
+          "app": { "type": "string" },
+          "status": { "type": "string" },
+          "url": { "type": "string" },
+          "text": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "log",
+      "description": "应用的运行日志，或某次部署的构建日志",
+      "ref_syntax": "drop-36fd7ce4@log=app:<appName> 或 drop-36fd7ce4@log=deploy:<deployId>",
+      "examples": ["drop-36fd7ce4@log=app:myapp"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "kind": { "type": "string", "enum": ["runtime", "build"] },
+          "app": { "type": "string" },
+          "deploy_id": { "type": "string" },
+          "text": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:drop-36fd7ce4",
+      "name": "DROP 应用部署",
+      "description": "按应用名或状态摘要搜索 DROP 实例中的应用部署候选"
+    }
+  ]
+}

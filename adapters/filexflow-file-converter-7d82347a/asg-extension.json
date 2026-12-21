@@ -1,0 +1,43 @@
+{
+  "id": "filexflow-file-converter-7d82347a",
+  "name": "FilexFlow 文件转换目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "conversion",
+      "description": "FilexFlow 上游转换目录中的一项转换定义，包含转换标识、输入输出格式、可用选项和价格；它不是转换任务结果，也不是文件本身。",
+      "ref_syntax": "filexflow-file-converter-7d82347a@conversion=<n>",
+      "examples": [
+        "filexflow-file-converter-7d82347a@conversion=1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "一项转换定义。ordinal 是本次读取时在转换目录中的 1 起始位置，total 是目录条目总数，其余字段保留上游条目内容。",
+        "properties": {
+          "ordinal": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "该转换在本次目录读取结果中的 1 起始位置"
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "本次读取到的转换目录条目总数"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:filexflow-file-converter-7d82347a",
+      "name": "FilexFlow 文件转换目录",
+      "description": "按关键词检索 FilexFlow 的转换定义目录，返回可冷启动读取的 conversion 候选。"
+    }
+  ]
+}

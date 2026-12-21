@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "fyi-carbon-carbon-fyi-e434ff73",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "c0dcd8c6ad159b684e61d0c860837a1ebd98bf16a118dc3614bcf270ab27e318",
+    "index.mjs": "679b391260b4b53868782e63a1469a69c0524fde60a1220a5636f9e44b3ae241",
+    "gateway.yaml": "d74b3e8c9e1e317acb13291aea5bf0be69e8b7747cf8b1706009334a8da9b736"
+  }
+}

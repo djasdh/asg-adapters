@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lebanese-legislation-dc3e06ea"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lebanese-legislation-dc3e06ea"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "lebanese-legislation-dc3e06ea@law=1",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "lebanese-legislation-dc3e06ea@article=1/1",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "lebanese-legislation-dc3e06ea@issue=1",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:lebanese-legislation"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:lebanese-legislation",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "lebanese-legislation-dc3e06ea",
+  "version": "0.1.0",
+  "packageSha256": "d25ffcd46e0b988914ce98e322b26ebb28c6430e6b2308345c4b017ab8bf845d",
+  "reason": "检查失败",
+  "elapsedMs": 690
+}

@@ -1,0 +1,38 @@
+search:
+  sources:
+    kalamos_linkedin_search_posts:
+      type: mcp
+      adapter_only: true
+      tool: search_posts
+      transport:
+        type: http
+        url: "https://mcp.kalamos.so"
+        headers:
+          Authorization: "env:KALAMOS_AUTHORIZATION"
+      timeout_ms: 30000
+    kalamos_linkedin_fetch_post:
+      type: mcp
+      adapter_only: true
+      tool: fetch_post
+      transport:
+        type: http
+        url: "https://mcp.kalamos.so"
+        headers:
+          Authorization: "env:KALAMOS_AUTHORIZATION"
+      timeout_ms: 30000
+    kalamos_linkedin_fetch_post_comments:
+      type: mcp
+      adapter_only: true
+      tool: fetch_post_comments
+      transport:
+        type: http
+        url: "https://mcp.kalamos.so"
+        headers:
+          Authorization: "env:KALAMOS_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  kalamos-linkedin-posts-in-your-own-v-3dbcb8cb:
+    mcp_sources:
+      - kalamos_linkedin_search_posts
+      - kalamos_linkedin_fetch_post
+      - kalamos_linkedin_fetch_post_comments

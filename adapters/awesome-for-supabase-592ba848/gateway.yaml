@@ -1,0 +1,41 @@
+search:
+  sources:
+    awesome_supabase_search_issues:
+      type: mcp
+      adapter_only: true
+      tool: searchIssues
+      transport:
+        type: http
+        url: "https://supabase.awesome-mcp.xyz/mcp/env:AWESOME_MCP_CONNECTION_ID"
+      timeout_ms: 30000
+    awesome_supabase_get_issue:
+      type: mcp
+      adapter_only: true
+      tool: getIssue
+      transport:
+        type: http
+        url: "https://supabase.awesome-mcp.xyz/mcp/env:AWESOME_MCP_CONNECTION_ID"
+      timeout_ms: 30000
+    awesome_supabase_get_pull_request:
+      type: mcp
+      adapter_only: true
+      tool: getPullRequest
+      transport:
+        type: http
+        url: "https://supabase.awesome-mcp.xyz/mcp/env:AWESOME_MCP_CONNECTION_ID"
+      timeout_ms: 30000
+    awesome_supabase_get_file_contents:
+      type: mcp
+      adapter_only: true
+      tool: getFileContents
+      transport:
+        type: http
+        url: "https://supabase.awesome-mcp.xyz/mcp/env:AWESOME_MCP_CONNECTION_ID"
+      timeout_ms: 30000
+extensions:
+  awesome-for-supabase-592ba848:
+    mcp_sources:
+      - awesome_supabase_search_issues
+      - awesome_supabase_get_issue
+      - awesome_supabase_get_pull_request
+      - awesome_supabase_get_file_contents

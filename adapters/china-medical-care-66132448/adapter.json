@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "china-medical-care-66132448",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "27451eef14942f2771a738e2a34286fd3e061b4f379a56f873f58efe5a886d32",
+    "index.mjs": "ac74f982383b933e6544935b60cb99a0fd13f791daeb525d19ef65bbe48daef6",
+    "gateway.yaml": "74ae4da8f805bff0691f49ba1097938779dc8ee7ec2e7aab59da030a960d9ef9"
+  }
+}

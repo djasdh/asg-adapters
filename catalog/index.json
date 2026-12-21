@@ -3521,6 +3521,91 @@
     ]
   },
   {
+    "adapterId": "awesome-for-supabase-592ba848",
+    "platforms": [
+      "supabase",
+      "slack",
+      "github",
+      "clickup",
+      "google",
+      "google-calendar",
+      "google-sheets",
+      "google-drive",
+      "gmail",
+      "pinecone"
+    ],
+    "domain": "data",
+    "repo": "boarlabsxyz/awesome-mcp",
+    "url": "https://supabase.awesome-mcp.xyz/mcp/{connection_id}",
+    "objects": [
+      "issue",
+      "pull-request",
+      "file"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Awesome MCP 只读适配器（GitHub 问题、拉取请求与文件）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b37029537fce64c47b41cac2b98032892b7827bad54dd24bab3930bb94140843",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "awesome-for-supabase-592ba848",
+        "capability": {
+          "type": "issue",
+          "searchable": false,
+          "description": "GitHub 仓库中的单个 issue，通过仓库与 issue 编号直接定位。",
+          "refSyntax": "awesome-for-supabase-592ba848@issue=<owner>/<repo>#<number>",
+          "examples": [
+            "awesome-for-supabase-592ba848@issue=microsoft/vscode#1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "awesome-for-supabase-592ba848",
+        "capability": {
+          "type": "pull-request",
+          "searchable": false,
+          "description": "GitHub 仓库中的单个拉取请求，通过仓库与编号直接定位。",
+          "refSyntax": "awesome-for-supabase-592ba848@pull-request=<owner>/<repo>#<number>",
+          "examples": [
+            "awesome-for-supabase-592ba848@pull-request=microsoft/vscode#1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "awesome-for-supabase-592ba848",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "GitHub 仓库中的文件或目录内容，可指定 Git ref。",
+          "refSyntax": "awesome-for-supabase-592ba848@file=<owner>/<repo>/<path>?ref=<ref>",
+          "examples": [
+            "awesome-for-supabase-592ba848@file=microsoft/vscode/README.md?ref=main"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:awesome-for-supabase-592ba848",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "repo:microsoft/vscode is:issue is:open"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "b2b-lead-ats-jobs-shopify-google-new-0bda459d",
     "platforms": [
       "apify",
@@ -5664,6 +5749,126 @@
             "china-macro-849efd14@rate=shibor",
             "china-macro-849efd14@rate=shibor&days=30",
             "china-macro-849efd14@rate=yield_curve&periods=20"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "china-medical-care-66132448",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "ChinaMedicalCare/chinamedical-mcp",
+    "url": "https://www.chinamedical.care/mcp",
+    "objects": [
+      "hospital-directory",
+      "cost-benchmark",
+      "precision-platforms",
+      "guide-toc",
+      "guide-hit",
+      "freshness"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "中国医疗关怀",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0b170ad9e4355786f82a8a2e1ab9b552d62b4876fcf3364d54e32134438fb6ee",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "china-medical-care-66132448",
+        "capability": {
+          "type": "hospital-directory",
+          "searchable": false,
+          "description": "按城市、专科、区域和精准肿瘤病房条件读取的 3A 合作医院目录切片，结果行内嵌在 data 中。",
+          "refSyntax": "china-medical-care-66132448@hospital-directory[?city=<城市>&specialty=<专科>&region=<区域>&has_precision_ward=<true|false>&limit=<数量>]",
+          "examples": [
+            "china-medical-care-66132448@hospital-directory?limit=5",
+            "china-medical-care-66132448@hospital-directory?city=Beijing&specialty=oncology&limit=10"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-medical-care-66132448",
+        "capability": {
+          "type": "cost-benchmark",
+          "searchable": false,
+          "description": "读取 2026 年中国四档医疗费用基准，可按术式、类别和城市筛选。",
+          "refSyntax": "china-medical-care-66132448@cost-benchmark[?procedure=<术式>&category=<类别>&city=<城市>]",
+          "examples": [
+            "china-medical-care-66132448@cost-benchmark",
+            "china-medical-care-66132448@cost-benchmark?city=Beijing"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-medical-care-66132448",
+        "capability": {
+          "type": "precision-platforms",
+          "searchable": false,
+          "description": "读取四个精准肿瘤模型平台的完整说明，包括体外、体内及免疫重建模型。",
+          "refSyntax": "china-medical-care-66132448@precision-platforms",
+          "examples": [
+            "china-medical-care-66132448@precision-platforms"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-medical-care-66132448",
+        "capability": {
+          "type": "guide-toc",
+          "searchable": false,
+          "description": "读取《Treating in China》完整目录，包括部、章、节条目。",
+          "refSyntax": "china-medical-care-66132448@guide-toc",
+          "examples": [
+            "china-medical-care-66132448@guide-toc"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-medical-care-66132448",
+        "capability": {
+          "type": "guide-hit",
+          "searchable": false,
+          "description": "按检索词、名次和检索数量定位一条指南搜索命中。读取时重新执行同一搜索并返回该名次的原始命中记录。",
+          "refSyntax": "china-medical-care-66132448@guide-hit?query=<关键词>&rank=<序号>&k=<数量>",
+          "examples": [
+            "china-medical-care-66132448@guide-hit?query=visa&rank=0&k=5"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-medical-care-66132448",
+        "capability": {
+          "type": "freshness",
+          "searchable": false,
+          "description": "读取各内容模块的最后核验时间和复核状态。",
+          "refSyntax": "china-medical-care-66132448@freshness",
+          "examples": [
+            "china-medical-care-66132448@freshness"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:china-medical-care-66132448",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "来华就医签证 S1 S2",
+            "CAR-T 治疗流程",
+            "PET-CT 检查准备"
           ]
         }
       }
@@ -9526,6 +9731,71 @@
     ]
   },
   {
+    "adapterId": "drop-36fd7ce4",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "JulesNsenda/drop",
+    "url": "https://{drop_host}/api/v1/mcp",
+    "objects": [
+      "deployment",
+      "log"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "DROP",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "39a3828338cfa25b70cf3300624df46bfd17a2944e1f9dfb47526d0fa282327c",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "DROP_ACCESS_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "drop-36fd7ce4",
+        "capability": {
+          "type": "deployment",
+          "searchable": false,
+          "description": "DROP 自托管 PaaS 中一个应用的部署与运行状态",
+          "refSyntax": "drop-36fd7ce4@deployment=<appName>",
+          "examples": [
+            "drop-36fd7ce4@deployment=myapp"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "drop-36fd7ce4",
+        "capability": {
+          "type": "log",
+          "searchable": false,
+          "description": "应用的运行日志，或某次部署的构建日志",
+          "refSyntax": "drop-36fd7ce4@log=app:<appName> 或 drop-36fd7ce4@log=deploy:<deployId>",
+          "examples": [
+            "drop-36fd7ce4@log=app:myapp"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:drop-36fd7ce4",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "myapp",
+            "running"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "dusk-reborn-rpg-b3bbd30d",
     "platforms": [],
     "domain": "web",
@@ -11097,6 +11367,56 @@
     ]
   },
   {
+    "adapterId": "filexflow-file-converter-7d82347a",
+    "platforms": [
+      "excel"
+    ],
+    "domain": "productivity",
+    "repo": "FilexFlowIt/filexflow-mcp",
+    "url": "https://filexflow.com/mcp/",
+    "objects": [
+      "conversion"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "FilexFlow 文件转换目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "00e98b47cc53887ba00a13a5dcad065ba66247db704eda01875040ab24ce0f6f",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "filexflow-file-converter-7d82347a",
+        "capability": {
+          "type": "conversion",
+          "searchable": false,
+          "description": "FilexFlow 上游转换目录中的一项转换定义，包含转换标识、输入输出格式、可用选项和价格；它不是转换任务结果，也不是文件本身。",
+          "refSyntax": "filexflow-file-converter-7d82347a@conversion=<n>",
+          "examples": [
+            "filexflow-file-converter-7d82347a@conversion=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:filexflow-file-converter-7d82347a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "pdf to word",
+            "compress pdf",
+            "image to pdf"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "filingfeed-sec-edgar-xbrl-us-regulat-1147ec85",
     "platforms": [
       "sec-edgar",
@@ -11922,6 +12242,82 @@
           "refSyntax": "frenchie-fbd36036@transcript=<URL 编码的 HTTPS 音频或视频地址>",
           "examples": [
             "frenchie-fbd36036@transcript=https%3A%2F%2Fexample.com%2Finterview.mp3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "fyi-carbon-carbon-fyi-e434ff73",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "Carbonmark/carbon.fyi-new",
+    "url": "https://www.carbon.fyi/api/mcp",
+    "objects": [
+      "carbon",
+      "news",
+      "price"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Carbon.fyi 自愿碳市场数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "577c2d47707814e17c2b2336aa7691c93a5f36a2749b7bff37a7ff7cf2e002c4",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "fyi-carbon-carbon-fyi-e434ff73",
+        "capability": {
+          "type": "carbon",
+          "searchable": false,
+          "description": "碳信用项目或碳市场记录；可读取候选集合，或按记录标识读取单个对象",
+          "refSyntax": "fyi-carbon-carbon-fyi-e434ff73@carbon=<all|id>",
+          "examples": [
+            "fyi-carbon-carbon-fyi-e434ff73@carbon=all"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fyi-carbon-carbon-fyi-e434ff73",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "自愿碳市场新闻；读取最新一页新闻引用，或按新闻标识读取单篇内容",
+          "refSyntax": "fyi-carbon-carbon-fyi-e434ff73@news=<latest|id>",
+          "examples": [
+            "fyi-carbon-carbon-fyi-e434ff73@news=latest"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "fyi-carbon-carbon-fyi-e434ff73",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "公开碳价数据；读取最新一页价格引用，或按价格记录标识读取单条记录",
+          "refSyntax": "fyi-carbon-carbon-fyi-e434ff73@price=<latest|id>",
+          "examples": [
+            "fyi-carbon-carbon-fyi-e434ff73@price=latest"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:fyi-carbon-carbon-fyi-e434ff73",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "renewable energy carbon credits",
+            "cookstove carbon project",
+            "nature based carbon credits"
           ]
         }
       }
@@ -14814,6 +15210,70 @@
     ]
   },
   {
+    "adapterId": "imzala-net-hukuk-ve-mevzuat-c2a9c6cb",
+    "platforms": [],
+    "domain": "research",
+    "repo": "asimokat/imzala-eklenti",
+    "url": "https://mcp.imzala.net/mcp",
+    "objects": [
+      "citation",
+      "law"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "imzala.net 土耳其判例与立法",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b31d15efa2a426637843c01a464a609a6651bc0d7203bce6ad7a0638ccb8abe9",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "IMZALA_ANAHTAR"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "imzala-net-hukuk-ve-mevzuat-c2a9c6cb",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "土耳其法院或监管机构决定。可用官方案号/决定号（如 2023/1532|2024/250）或上游 documentId（doc:<id>）直接读取。",
+          "refSyntax": "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@citation=<esas>|<karar> 或 imzala-net-hukuk-ve-mevzuat-c2a9c6cb@citation=doc:<documentId>",
+          "examples": [
+            "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@citation=2023/1532|2024/250"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "imzala-net-hukuk-ve-mevzuat-c2a9c6cb",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "土耳其法律、法令或规章。可读取整部法律的目录/分页文本，或以 /条文 读取指定条文；条文中空格可用百分号编码。",
+          "refSyntax": "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@law=<法律编号>[/<条文>]",
+          "examples": [
+            "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@law=4721/1",
+            "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@law=6098"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:imzala-hukuk",
+        "capability": {
+          "category": "legal",
+          "requiresQuery": true,
+          "examples": [
+            "belirsiz alacak ıslah",
+            "TBK 344 kira artışı",
+            "5237 sayılı Kanun"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "inaturalist-1bf004be",
     "platforms": [
       "inaturalist",
@@ -16650,6 +17110,71 @@
     ]
   },
   {
+    "adapterId": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb",
+    "platforms": [
+      "linkedin",
+      "stackoverflow"
+    ],
+    "domain": "social",
+    "repo": "kalamos-so/linkedin-mcp-server",
+    "url": "https://mcp.kalamos.so",
+    "objects": [
+      "post",
+      "comment"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Kalamos LinkedIn 帖子与评论",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b135267226d2e828490fb17845071b37a53f0c58697a79f0072b3e58bd23fd44",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "KALAMOS_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "通过 LinkedIn 帖子链接读取的帖子全文与图片信息，数据来自 Kalamos 的 fetch_post。",
+          "refSyntax": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb@post=url=<encodeURIComponent(LinkedIn 帖子链接)>",
+          "examples": [
+            "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb@post=url=https%3A%2F%2Fwww.linkedin.com%2Fposts%2Fexample_activity-0000000000000000000-ABCD"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb",
+        "capability": {
+          "type": "comment",
+          "searchable": false,
+          "description": "通过 LinkedIn 评论链接读取的指定评论及其所在讨论上下文，数据来自 Kalamos 的 fetch_post_comments。",
+          "refSyntax": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb@comment=url=<encodeURIComponent(LinkedIn 评论链接)>",
+          "examples": [
+            "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb@comment=url=https%3A%2F%2Fwww.linkedin.com%2Ffeed%2Fupdate%2Furn%3Ali%3Acomment%3A(activity%3A0000000000000000000%2C0000000000000000000)%2F"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:kalamos-linkedin-posts",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "bootstrapped SaaS founder lessons"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "kalshi-eye-ba9d40e5",
     "platforms": [
       "coinbase",
@@ -17560,6 +18085,82 @@
             "usps",
             "fedex",
             "yunexpress"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "lebanese-legislation-dc3e06ea",
+    "platforms": [],
+    "domain": "public",
+    "repo": "taktekhq/lebanese-legislation",
+    "url": "https://lebaneselegislation.com/mcp",
+    "objects": [
+      "law",
+      "article",
+      "issue"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "黎巴嫩立法",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d25ffcd46e0b988914ce98e322b26ebb28c6430e6b2308345c4b017ab8bf845d",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "lebanese-legislation-dc3e06ea",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "黎巴嫩法律文本的元数据、目录与修订信息。",
+          "refSyntax": "lebanese-legislation-dc3e06ea@law=<id>",
+          "examples": [
+            "lebanese-legislation-dc3e06ea@law=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lebanese-legislation-dc3e06ea",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "指定法律下某一条文的原文、版本与变更信息。",
+          "refSyntax": "lebanese-legislation-dc3e06ea@article=<lawId>/<number>",
+          "examples": [
+            "lebanese-legislation-dc3e06ea@article=1/1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lebanese-legislation-dc3e06ea",
+        "capability": {
+          "type": "issue",
+          "searchable": false,
+          "description": "黎巴嫩官方公报的一期，包含期号、日期与内容目录。",
+          "refSyntax": "lebanese-legislation-dc3e06ea@issue=<id>",
+          "examples": [
+            "lebanese-legislation-dc3e06ea@issue=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:lebanese-legislation",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Law 321/2023 article 73",
+            "code of obligations article 1",
+            "Official Gazette 2023"
           ]
         }
       }
@@ -23904,6 +24505,60 @@
           "examples": [
             "pocketsflow-b3d3c292@collection=orders",
             "pocketsflow-b3d3c292@collection=products"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "podcast-rss-apple-itunes-show-guest-968106cf",
+    "platforms": [
+      "rss",
+      "apify",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "allengoldon/podcast-rss-intel-mcp",
+    "url": "https://mcp.apify.com?actors=devpulse_labs/podcast-rss-intel-mcp",
+    "objects": [
+      "podcast"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "播客 RSS 与 Apple iTunes 情报",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "94551cb53a37005b7ee84b490b7dd4cdbd01a7158b36ee5a7acb809d38b38cdc",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "podcast-rss-apple-itunes-show-guest-968106cf",
+        "capability": {
+          "type": "podcast",
+          "searchable": false,
+          "description": "通过公开 RSS 2.0 / Atom Feed URL 读取并解析的播客节目情报，包含节目元数据、更新节奏、主题标签、近期单集与公开嘉宾提及。",
+          "refSyntax": "podcast-rss-apple-itunes-show-guest-968106cf@podcast=feed=<encodeURIComponent(feed URL)>",
+          "examples": [
+            "podcast-rss-apple-itunes-show-guest-968106cf@podcast=feed=https%3A%2F%2Fapi.substack.com%2Ffeed%2Fpodcast%2F1084089.rss"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:podcast-rss-apple-itunes-show-guest-968106cf",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "artificial intelligence",
+            "venture capital",
+            "cybersecurity"
           ]
         }
       }
@@ -32955,6 +33610,56 @@
           "examples": [
             "bitcoin lang:en since:2026-11-01",
             "AI agents from:OpenAI"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "ucsc-genome-browser-reference-genomi-19791ca1",
+    "platforms": [
+      "github"
+    ],
+    "domain": "web",
+    "repo": "theluckystrike/ucsc-genome-browser-api-mcp",
+    "url": "https://ucsc-genome-browser-api-mcp.lipmichal.workers.dev/mcp",
+    "objects": [
+      "genome"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "UCSC 参考基因组",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9887fa7b9ba3e58c5478fbbc431a9eaeac8e2e1d1f4539989088e0c47a293d2c",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ucsc-genome-browser-reference-genomi-19791ca1",
+        "capability": {
+          "type": "genome",
+          "searchable": false,
+          "description": "UCSC Genome Browser 的参考基因组装配。",
+          "refSyntax": "ucsc-genome-browser-reference-genomi-19791ca1@genome=<id>",
+          "examples": [
+            "ucsc-genome-browser-reference-genomi-19791ca1@genome=hg38"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ucsc-genome-browser-reference-genomi-19791ca1",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "human",
+            "hg38",
+            "mouse"
           ]
         }
       }

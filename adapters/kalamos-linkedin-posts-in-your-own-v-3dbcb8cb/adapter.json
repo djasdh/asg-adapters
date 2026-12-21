@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "KALAMOS_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "b0be6a4bf2f1fe4b14378b154d309b88ba06f779059493aa41c15ea392749711",
+    "index.mjs": "5add71c483206e0b245856d0fdedaa7f893a044e14f6e52526a59363d9694c69",
+    "gateway.yaml": "ae464c19006ec5501e7b46bca0b936e194e89774ca67ef07120dbf36853ae990"
+  }
+}

@@ -1,0 +1,49 @@
+search:
+  sources:
+    drop_36fd7ce4_list_apps:
+      type: mcp
+      adapter_only: true
+      tool: list_apps
+      transport:
+        type: http
+        url: https://drop.example.com/api/v1/mcp
+        headers:
+          Authorization: env:DROP_ACCESS_TOKEN
+      timeout_ms: 30000
+    drop_36fd7ce4_app_status:
+      type: mcp
+      adapter_only: true
+      tool: app_status
+      transport:
+        type: http
+        url: https://drop.example.com/api/v1/mcp
+        headers:
+          Authorization: env:DROP_ACCESS_TOKEN
+      timeout_ms: 30000
+    drop_36fd7ce4_app_logs:
+      type: mcp
+      adapter_only: true
+      tool: app_logs
+      transport:
+        type: http
+        url: https://drop.example.com/api/v1/mcp
+        headers:
+          Authorization: env:DROP_ACCESS_TOKEN
+      timeout_ms: 30000
+    drop_36fd7ce4_get_deploy_logs:
+      type: mcp
+      adapter_only: true
+      tool: get_deploy_logs
+      transport:
+        type: http
+        url: https://drop.example.com/api/v1/mcp
+        headers:
+          Authorization: env:DROP_ACCESS_TOKEN
+      timeout_ms: 30000
+extensions:
+  drop-36fd7ce4:
+    mcp_sources:
+      - drop_36fd7ce4_list_apps
+      - drop_36fd7ce4_app_status
+      - drop_36fd7ce4_app_logs
+      - drop_36fd7ce4_get_deploy_logs

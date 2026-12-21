@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "filexflow-file-converter-7d82347a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "462aa85f9daf6bc9e927f1184bbfc29007f90f89725c779eb82c63cee5148fce",
+    "index.mjs": "788134d28e3caf84c736fa894b0d9bc2eb354c95daf029a82033bc6735c5bef0",
+    "gateway.yaml": "3f2754b710edb7566ae612733ae5da61993fa78bf2f7b0be66c9556cb100841e"
+  }
+}

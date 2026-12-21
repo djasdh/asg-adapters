@@ -1,0 +1,25 @@
+search:
+  sources:
+    podcast_intel_search_podcasts_and_rss:
+      type: mcp
+      adapter_only: true
+      tool: search_podcasts_and_rss
+      transport:
+        type: http
+        url: "https://mcp.apify.com?actors=devpulse_labs/podcast-rss-intel-mcp"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 30000
+    podcast_intel_inspect_podcast_rss_feeds:
+      type: mcp
+      adapter_only: true
+      tool: inspect_podcast_rss_feeds
+      transport:
+        type: http
+        url: "https://mcp.apify.com?actors=devpulse_labs/podcast-rss-intel-mcp"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  podcast-rss-apple-itunes-show-guest-968106cf:
+    mcp_sources: [podcast_intel_search_podcasts_and_rss, podcast_intel_inspect_podcast_rss_feeds]

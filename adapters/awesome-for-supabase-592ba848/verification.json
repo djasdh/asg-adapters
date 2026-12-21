@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "awesome-for-supabase-592ba848"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "awesome-for-supabase-592ba848"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "awesome-for-supabase-592ba848@issue=microsoft/vscode#1",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "awesome-for-supabase-592ba848@pull-request=microsoft/vscode#1",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "awesome-for-supabase-592ba848@file=microsoft/vscode/README.md?ref=main",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:awesome-for-supabase-592ba848"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:awesome-for-supabase-592ba848",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "awesome-for-supabase-592ba848",
+  "version": "0.1.0",
+  "packageSha256": "b37029537fce64c47b41cac2b98032892b7827bad54dd24bab3930bb94140843",
+  "reason": "检查失败",
+  "elapsedMs": 1108
+}

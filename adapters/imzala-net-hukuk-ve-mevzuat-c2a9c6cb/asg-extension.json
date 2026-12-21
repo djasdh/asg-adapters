@@ -1,0 +1,43 @@
+{
+  "id": "imzala-net-hukuk-ve-mevzuat-c2a9c6cb",
+  "name": "imzala.net 土耳其判例与立法",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:imzala-hukuk",
+      "name": "imzala-hukuk",
+      "description": "检索 imzala.net 土耳其判例、法院决定与立法；返回可继续读取的 citation 或 law 引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "citation",
+      "description": "土耳其法院或监管机构决定。可用官方案号/决定号（如 2023/1532|2024/250）或上游 documentId（doc:<id>）直接读取。",
+      "ref_syntax": "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@citation=<esas>|<karar> 或 imzala-net-hukuk-ve-mevzuat-c2a9c6cb@citation=doc:<documentId>",
+      "examples": [
+        "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@citation=2023/1532|2024/250"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "law",
+      "description": "土耳其法律、法令或规章。可读取整部法律的目录/分页文本，或以 /条文 读取指定条文；条文中空格可用百分号编码。",
+      "ref_syntax": "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@law=<法律编号>[/<条文>]",
+      "examples": [
+        "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@law=4721/1",
+        "imzala-net-hukuk-ve-mevzuat-c2a9c6cb@law=6098"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

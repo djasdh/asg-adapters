@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ucsc-genome-browser-reference-genomi-19791ca1"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ucsc-genome-browser-reference-genomi-19791ca1"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ucsc-genome-browser-reference-genomi-19791ca1@genome=hg38",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:ucsc-genome-browser-reference-genomi-19791ca1"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:ucsc-genome-browser-reference-genomi-19791ca1",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "ucsc-genome-browser-reference-genomi-19791ca1",
+  "version": "0.1.0",
+  "packageSha256": "9887fa7b9ba3e58c5478fbbc431a9eaeac8e2e1d1f4539989088e0c47a293d2c",
+  "reason": "检查失败",
+  "elapsedMs": 971
+}

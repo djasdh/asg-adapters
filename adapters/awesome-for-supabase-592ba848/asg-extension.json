@@ -1,0 +1,65 @@
+{
+  "id": "awesome-for-supabase-592ba848",
+  "name": "Awesome MCP 只读适配器（GitHub 问题、拉取请求与文件）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "issue",
+      "description": "GitHub 仓库中的单个 issue，通过仓库与 issue 编号直接定位。",
+      "ref_syntax": "awesome-for-supabase-592ba848@issue=<owner>/<repo>#<number>",
+      "examples": ["awesome-for-supabase-592ba848@issue=microsoft/vscode#1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "repository": { "type": "string" },
+          "number": { "type": "integer" },
+          "text": { "type": "string" }
+        },
+        "required": ["repository", "number", "text"]
+      }
+    },
+    {
+      "type": "pull-request",
+      "description": "GitHub 仓库中的单个拉取请求，通过仓库与编号直接定位。",
+      "ref_syntax": "awesome-for-supabase-592ba848@pull-request=<owner>/<repo>#<number>",
+      "examples": ["awesome-for-supabase-592ba848@pull-request=microsoft/vscode#1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "repository": { "type": "string" },
+          "number": { "type": "integer" },
+          "text": { "type": "string" }
+        },
+        "required": ["repository", "number", "text"]
+      }
+    },
+    {
+      "type": "file",
+      "description": "GitHub 仓库中的文件或目录内容，可指定 Git ref。",
+      "ref_syntax": "awesome-for-supabase-592ba848@file=<owner>/<repo>/<path>?ref=<ref>",
+      "examples": ["awesome-for-supabase-592ba848@file=microsoft/vscode/README.md?ref=main"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "repository": { "type": "string" },
+          "path": { "type": "string" },
+          "ref": { "type": ["string", "null"] },
+          "text": { "type": "string" }
+        },
+        "required": ["repository", "path", "text"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:awesome-for-supabase-592ba848",
+      "name": "awesome-for-supabase-592ba848",
+      "displayName": "Awesome MCP GitHub 问题与拉取请求",
+      "description": "按 GitHub 搜索语法查找问题与拉取请求，返回可直接读取的候选引用。"
+    }
+  ]
+}

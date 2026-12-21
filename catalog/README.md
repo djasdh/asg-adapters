@@ -1,4 +1,4 @@
-# 已生成 593 个适配器
+# 已生成 603 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -54,6 +54,7 @@
 - [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix
 - [autorag-dazzi-cec3dcf3](../adapters/autorag-dazzi-cec3dcf3/) · developer · untested · file
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
+- [awesome-for-supabase-592ba848](../adapters/awesome-for-supabase-592ba848/) · data · failed · issue、pull-request、file
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
 - [b2b-website-lead-contact-tech-stack-e75289e2](../adapters/b2b-website-lead-contact-tech-stack-e75289e2/) · web · failed · company、email
 - [bar-chart-race-video-maker-csv-to-mp-9d6dbaa2](../adapters/bar-chart-race-video-maker-csv-to-mp-9d6dbaa2/) · multimedia · untested · video
@@ -90,6 +91,7 @@
 - [china-company-registry-uscc-lookup-d8b9e119](../adapters/china-company-registry-uscc-lookup-d8b9e119/) · chinese · untested · company
 - [china-law-50ca84c0](../adapters/china-law-50ca84c0/) · chinese · untested · law、citation
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
+- [china-medical-care-66132448](../adapters/china-medical-care-66132448/) · chinese · partial · hospital-directory、cost-benchmark、precision-platforms、guide-toc、guide-hit、freshness
 - [china-policysignal-227a79d4](../adapters/china-policysignal-227a79d4/) · chinese · failed · article、document
 - [china-tax-knowledge-base-284154bc](../adapters/china-tax-knowledge-base-284154bc/) · chinese · untested · document、law、price
 - [china-workday-calendar-3fc06275](../adapters/china-workday-calendar-3fc06275/) · chinese · passed · package、vulnerability
@@ -156,6 +158,7 @@
 - [dos-legal-core-vietnamese-law-75110adf](../adapters/dos-legal-core-vietnamese-law-75110adf/) · public · untested · law、citation
 - [drawever-4ac9abce](../adapters/drawever-4ac9abce/) · multimedia · partial · voice、account
 - [dronebundle-36979948](../adapters/dronebundle-36979948/) · social · untested · project、flight、chat
+- [drop-36fd7ce4](../adapters/drop-36fd7ce4/) · developer · untested · deployment、log
 - [dusk-reborn-rpg-b3bbd30d](../adapters/dusk-reborn-rpg-b3bbd30d/) · web · untested · form、price
 - [earth-and-hound-c69ce841](../adapters/earth-and-hound-c69ce841/) · environment · untested · guideline、fireworks_watch、acoustic_status
 - [easygroupflights-9eb01889](../adapters/easygroupflights-9eb01889/) · geo · failed · flight
@@ -181,6 +184,7 @@
 - [feedkeeper-cloud-news-podcasts-youtu-627f11a1](../adapters/feedkeeper-cloud-news-podcasts-youtu-627f11a1/) · news · untested · rss-feed、news、podcast
 - [feedwe-twitter-943cdd8f](../adapters/feedwe-twitter-943cdd8f/) · social · untested · channel、video、feed
 - [fetter-e9f1b8cb](../adapters/fetter-e9f1b8cb/) · developer · passed · package、vulnerability
+- [filexflow-file-converter-7d82347a](../adapters/filexflow-file-converter-7d82347a/) · productivity · partial · conversion
 - [filingfeed-sec-edgar-xbrl-us-regulat-1147ec85](../adapters/filingfeed-sec-edgar-xbrl-us-regulat-1147ec85/) · finance · failed · filing、financials、regulation
 - [filltrace-0055653c](../adapters/filltrace-0055653c/) · commerce · failed · book、order、price
 - [finatic-portfolio-062cf498](../adapters/finatic-portfolio-062cf498/) · finance · passed · document
@@ -195,6 +199,7 @@
 - [formsfort-e2d86531](../adapters/formsfort-e2d86531/) · web · failed · form
 - [freepost-460f175d](../adapters/freepost-460f175d/) · chinese · untested · post
 - [frenchie-fbd36036](../adapters/frenchie-fbd36036/) · developer · untested · file、image、transcript
+- [fyi-carbon-carbon-fyi-e434ff73](../adapters/fyi-carbon-carbon-fyi-e434ff73/) · environment · failed · carbon、news、price
 - [gallery-magazine-f0286a50](../adapters/gallery-magazine-f0286a50/) · news · failed · article、issue、articles、issues
 - [game-industry-library-28ec2836](../adapters/game-industry-library-28ec2836/) · entertainment · untested · article、filing、game
 - [gate-news-4d994295](../adapters/gate-news-4d994295/) · news · failed · news、event
@@ -241,6 +246,7 @@
 - [hyperodds-b3e1842d](../adapters/hyperodds-b3e1842d/) · research · passed · stock
 - [igdataapi-public-instagram-data-f97c1f3c](../adapters/igdataapi-public-instagram-data-f97c1f3c/) · data · untested · profile、post、short-video、comment
 - [impressum-check-5-ddg-bf78e3b4](../adapters/impressum-check-5-ddg-bf78e3b4/) · web · failed · check、pflichtangaben、pflichtfeld
+- [imzala-net-hukuk-ve-mevzuat-c2a9c6cb](../adapters/imzala-net-hukuk-ve-mevzuat-c2a9c6cb/) · research · untested · citation、law
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [indonesian-news-153b2edf](../adapters/indonesian-news-153b2edf/) · news · untested · news、article
 - [inferindex-7da44f95](../adapters/inferindex-7da44f95/) · developer · failed · model、price
@@ -269,6 +275,7 @@
 - [jurimetriaes-jues-22d34f51](../adapters/jurimetriaes-jues-22d34f51/) · research · untested · citation、law、profile
 - [jurixia-de98a3b9](../adapters/jurixia-de98a3b9/) · research · untested · law、citation
 - [jzoooooon-trendradar-d2744833](../adapters/jzoooooon-trendradar-d2744833/) · chinese · untested · news、headlines
+- [kalamos-linkedin-posts-in-your-own-v-3dbcb8cb](../adapters/kalamos-linkedin-posts-in-your-own-v-3dbcb8cb/) · social · untested · post、comment
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [kanto-labs-1dee0cab](../adapters/kanto-labs-1dee0cab/) · chinese · untested · video
 - [kildeverk-aad5b632](../adapters/kildeverk-aad5b632/) · geo · partial · law、weather、transit
@@ -285,6 +292,7 @@
 - [langbot-6fc75e9f](../adapters/langbot-6fc75e9f/) · research · failed · book、paper、order
 - [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
 - [lastscanned-package-container-tracki-10727880](../adapters/lastscanned-package-container-tracki-10727880/) · geo · untested · package、carrier
+- [lebanese-legislation-dc3e06ea](../adapters/lebanese-legislation-dc3e06ea/) · public · failed · law、article、issue
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [leonai-the-social-network-for-ai-age-56d3f647](../adapters/leonai-the-social-network-for-ai-age-56d3f647/) · social · partial · feed、challenge
 - [letsbot-8f7965e9](../adapters/letsbot-8f7965e9/) · social · untested · store
@@ -391,6 +399,7 @@
 - [pleosa-6899c471](../adapters/pleosa-6899c471/) · multimedia · untested · capability、account、collection
 - [pocket-archive-a4f93d7e](../adapters/pocket-archive-a4f93d7e/) · productivity · untested · contract、document
 - [pocketsflow-b3d3c292](../adapters/pocketsflow-b3d3c292/) · commerce · untested · order、product、collection
+- [podcast-rss-apple-itunes-show-guest-968106cf](../adapters/podcast-rss-apple-itunes-show-guest-968106cf/) · multimedia · untested · podcast
 - [podcast-search-by-listen-notes-aef1c5b4](../adapters/podcast-search-by-listen-notes-aef1c5b4/) · multimedia · untested · podcast、episode、transcript
 - [pok-mon-tcg-bf1b84b8](../adapters/pok-mon-tcg-bf1b84b8/) · chinese · untested · card、price、reference
 - [polylark-2b9b4a0e](../adapters/polylark-2b9b4a0e/) · multimedia · failed · catalog、balance
@@ -525,6 +534,7 @@
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
 - [twitch-streams-channels-vod-chat-dfbc6c74](../adapters/twitch-streams-channels-vod-chat-dfbc6c74/) · social · untested · game-streams、vod-chat
 - [twitter-scraper-x-tweets-x-posts-pro-9eebbdd0](../adapters/twitter-scraper-x-tweets-x-posts-pro-9eebbdd0/) · web · untested · post、profile、user、follower
+- [ucsc-genome-browser-reference-genomi-19791ca1](../adapters/ucsc-genome-browser-reference-genomi-19791ca1/) · web · failed · genome
 - [ugooto-ugaeo-4d127475](../adapters/ugooto-ugaeo-4d127475/) · chinese · failed · platform、collection
 - [uier-6761a5b0](../adapters/uier-6761a5b0/) · social · untested · file、files、thread、threads
 - [uk-companies-house-leads-92d74387](../adapters/uk-companies-house-leads-92d74387/) · developer · untested · lead

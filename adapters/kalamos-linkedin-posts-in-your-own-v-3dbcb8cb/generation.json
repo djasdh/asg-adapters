@@ -1,0 +1,18 @@
+{
+  "adapterId": "kalamos-linkedin-posts-in-your-own-v-3dbcb8cb",
+  "revision": "8a842ef43cf8d442f9ff76c775390c55f3dfe382",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 18141,
+      "output": 4362,
+      "reasoning": 10187,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 61934
+}

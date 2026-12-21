@@ -1,0 +1,51 @@
+{
+  "id": "fyi-carbon-carbon-fyi-e434ff73",
+  "name": "Carbon.fyi 自愿碳市场数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:fyi-carbon-carbon-fyi-e434ff73",
+      "name": "fyi-carbon-carbon-fyi-e434ff73",
+      "description": "按关键词检索 Carbon.fyi 的碳信用与自愿碳市场候选记录"
+    }
+  ],
+  "objects": [
+    {
+      "type": "carbon",
+      "description": "碳信用项目或碳市场记录；可读取候选集合，或按记录标识读取单个对象",
+      "ref_syntax": "fyi-carbon-carbon-fyi-e434ff73@carbon=<all|id>",
+      "examples": [
+        "fyi-carbon-carbon-fyi-e434ff73@carbon=all"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "news",
+      "description": "自愿碳市场新闻；读取最新一页新闻引用，或按新闻标识读取单篇内容",
+      "ref_syntax": "fyi-carbon-carbon-fyi-e434ff73@news=<latest|id>",
+      "examples": [
+        "fyi-carbon-carbon-fyi-e434ff73@news=latest"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "price",
+      "description": "公开碳价数据；读取最新一页价格引用，或按价格记录标识读取单条记录",
+      "ref_syntax": "fyi-carbon-carbon-fyi-e434ff73@price=<latest|id>",
+      "examples": [
+        "fyi-carbon-carbon-fyi-e434ff73@price=latest"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

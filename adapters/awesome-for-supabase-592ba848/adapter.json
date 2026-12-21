@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "awesome-for-supabase-592ba848",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "e434424f85fc8d983f81de6970390bb77ffe345c8054bb91db045e2dfe216f48",
+    "index.mjs": "5a1799faf4854486b9b0835a9fba4eb2623a3e1991c646e4b9a510875b08cfc0",
+    "gateway.yaml": "7b2b37e04ecece2dae6be1c1754fea8ddabd8a12d53f44dffa26308939e0d5f8"
+  }
+}

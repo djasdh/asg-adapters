@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "fyi-carbon-carbon-fyi-e434ff73"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "fyi-carbon-carbon-fyi-e434ff73"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fyi-carbon-carbon-fyi-e434ff73@carbon=all",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fyi-carbon-carbon-fyi-e434ff73@news=latest",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fyi-carbon-carbon-fyi-e434ff73@price=latest",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:fyi-carbon-carbon-fyi-e434ff73"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:fyi-carbon-carbon-fyi-e434ff73",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "fyi-carbon-carbon-fyi-e434ff73",
+  "version": "0.1.0",
+  "packageSha256": "577c2d47707814e17c2b2336aa7691c93a5f36a2749b7bff37a7ff7cf2e002c4",
+  "reason": "检查失败",
+  "elapsedMs": 1628
+}

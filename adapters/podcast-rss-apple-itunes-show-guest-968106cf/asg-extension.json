@@ -1,0 +1,73 @@
+{
+  "id": "podcast-rss-apple-itunes-show-guest-968106cf",
+  "name": "播客 RSS 与 Apple iTunes 情报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "podcast",
+      "description": "通过公开 RSS 2.0 / Atom Feed URL 读取并解析的播客节目情报，包含节目元数据、更新节奏、主题标签、近期单集与公开嘉宾提及。",
+      "ref_syntax": "podcast-rss-apple-itunes-show-guest-968106cf@podcast=feed=<encodeURIComponent(feed URL)>",
+      "examples": [
+        "podcast-rss-apple-itunes-show-guest-968106cf@podcast=feed=https%3A%2F%2Fapi.substack.com%2Ffeed%2Fpodcast%2F1084089.rss"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["show_title", "feed_url"],
+        "properties": {
+          "itunes_id": {"type": ["integer", "null"]},
+          "show_title": {"type": "string"},
+          "publisher_name": {"type": "string"},
+          "description": {"type": "string"},
+          "primary_genre": {"type": "string"},
+          "genres": {"type": "array", "items": {"type": "string"}},
+          "language": {"type": "string"},
+          "country": {"type": "string"},
+          "explicit_rating": {"type": "string"},
+          "feed_url": {"type": "string"},
+          "feed_format": {"type": "string"},
+          "feed_parsed": {"type": "boolean"},
+          "total_episodes": {"type": "integer"},
+          "latest_episode_at": {"type": ["string", "null"]},
+          "days_since_last_episode": {"type": ["integer", "null"]},
+          "avg_cadence_days": {"type": ["number", "null"]},
+          "episodes_last_30d": {"type": "integer"},
+          "episodes_last_90d": {"type": "integer"},
+          "avg_episode_duration_min": {"type": ["number", "null"]},
+          "activity_tier": {"type": "string"},
+          "activity_score": {"type": "number"},
+          "priority_score": {"type": "number"},
+          "topic_tags": {"type": "array", "items": {"type": "string"}},
+          "recent_guests": {"type": "array", "items": {"type": "string"}},
+          "recent_episodes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {"type": "string"},
+                "published_at": {"type": ["string", "null"]},
+                "duration_seconds": {"type": ["integer", "null"]},
+                "duration_formatted": {"type": ["string", "null"]},
+                "summary": {"type": "string"},
+                "episode_url": {"type": "string"},
+                "episode_type": {"type": "string"},
+                "topic_tags": {"type": "array", "items": {"type": "string"}},
+                "guest_mentions": {"type": "array", "items": {"type": "string"}}
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:podcast-rss-apple-itunes-show-guest-968106cf",
+      "name": "播客 RSS 与 Apple iTunes 情报",
+      "description": "按关键词搜索 Apple iTunes 播客目录，返回可继续读取 RSS/Atom Feed 的播客候选。"
+    }
+  ]
+}

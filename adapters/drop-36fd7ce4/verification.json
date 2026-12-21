@@ -1,0 +1,88 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "drop-36fd7ce4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:DROP_ACCESS_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:drop_36fd7ce4_list_apps",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:drop_36fd7ce4_app_status",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:drop_36fd7ce4_app_logs",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:drop_36fd7ce4_get_deploy_logs",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "drop-36fd7ce4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "drop-36fd7ce4@deployment=myapp",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "drop-36fd7ce4@log=app:myapp",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:drop-36fd7ce4"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:drop-36fd7ce4",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "drop-36fd7ce4",
+  "version": "0.1.0",
+  "packageSha256": "39a3828338cfa25b70cf3300624df46bfd17a2944e1f9dfb47526d0fa282327c",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 699
+}

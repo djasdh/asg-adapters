@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "drop-36fd7ce4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "DROP_ACCESS_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "85ea5f6edd869771874ef516e27d17c5f8fd24e0e8f16b30e647e5b6d1df91b3",
+    "index.mjs": "7a810aa0384d36ab318a825b3b671ae94b1f9d8c789bd73bc5a8e407037ff5a4",
+    "gateway.yaml": "f4a7f556b160f89958e7b18a015e4f3e7b6dc6c933db670aa31ec688c7a995bd"
+  }
+}
