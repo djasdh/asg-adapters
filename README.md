@@ -4,7 +4,21 @@
 
 **[浏览适配器](catalog/README.md) · [机器目录](catalog/index.json) · [不兼容报告](catalog/incompatible.json) · [仓库描述](repository.json) · [首批选材](batches/001/selection.jsonl) · [运行进度](batches/001/report.md) · [Actions](https://github.com/djasdh/asg-adapters/actions)**
 
+## 适配器只提供业务原子能力
+
+一次调用只完成调用者指定的一项搜索或读取。**判断是否原子，看要不要替调用者做下一步业务选择，不看调用了几次 MCP。** 当前工厂只生成 MCP 适配器，沿用 Extension V2 的 `services` 与 `ctx.mcp.call`。平台特有的标识转换和必要调用顺序写在适配器的 `index.mjs` 里，ASG 只负责分发与调用。
+
+| 调用者要什么 | 适配器负责 | 留给 Agent 的 Python 脚本 |
+| --- | --- | --- |
+| 读取指定视频的字幕 | 如上游直接接受 BV 号，就直接读；如必须转换标识，就在本次读取内完成 | 要不要继续读评论、分析或导出 |
+| 按应用名读取部署状态 | 唯一定位应用 ID 后读取状态；可用 `links` 指向日志 | 是否继续读取日志、如何排查问题 |
+| 按关键词找对象 | 返回候选 `ref`；不能把模糊搜索第一名当成精确对象 | 选哪个、读几个、如何筛选或合并 |
+
+验收时从已知 `ref` 直接读取，不要求先搜索或先打开父对象。示例必须返回自己声明的业务类型；其他对象通过引用单独读取。测试可以模拟 MCP，检查传参、必要调用顺序和失败时是否停止；模拟结果不计入真实业务验收。
+
 ## V1 静态仓库
+
+以下三文件要求适用于本工厂生成的 MCP 包。ASG 的通用仓库协议也支持第三方发布 HTTP、CLI 等实现；不使用 MCP 的包只需在 `adapter.json.files` 中声明 `asg-extension.json` 和 `index.mjs`。
 
 本仓库按 [ASG Adapter Repository Protocol V1](https://github.com/djasdh/agent_search_gateway/blob/dev/docs/adapter-repository-contract.md) 组织静态元数据与索引，供 ASG 0.7.0 消费；包内统一声明 `gateway_min: "0.7.0"`。仓库根目录布局：
 
@@ -53,6 +67,7 @@ ASG_GATEWAY_ROOT=/path/to/agent_search_gateway npm run rebuild
 - 子进程只暴露锁定可读路径（沙箱内网关 `dist`/`scripts`、只读 `node_modules` 与仅含 manifest 和 `index.mjs` 的暂存目录），环境变量仅保留非敏感最小集合；Node 26 权限模型默认禁止写文件、网络、派生子进程、worker/native addon。权限模型是“安全带”而非完整沙箱（例如已有 fd 等限制），因此不将其宣传为绝对安全边界。
 - 校验过程不执行任何上游调用或模型调用。
 - `publish.mjs` 与 `rebuild.mjs` 都先完成全部预检：任何同 `adapterId`/`version` 的索引或已有 `adapter.json` 摘要变化都会在写入前拒绝；写入使用校验阶段捕获的同一批原始字节/摘要，避免校验后重读导致摘要漂移。探测工具或系统性失败时拒绝清空既有索引。
+- 业务验收报告以 `adapterId`、`version`、`packageSha256` 绑定受测包。`verify_only` 写入前还会比对本轮结构校验产物、磁盘包和现有索引，身份不符则拒写。重建时只保留同一包已记录的验收状态；换包且没有匹配报告时为 `untested`。报告文件本身不参与包摘要。
 
 ### 首批存量迁移
 

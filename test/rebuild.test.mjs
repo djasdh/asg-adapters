@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
+import { parse } from 'yaml';
 import { rebuild } from '../factory/rebuild.mjs';
-import { sha256Hex } from '../factory/repository.mjs';
+import { buildAdapterJson, deriveRequires, sha256Hex } from '../factory/repository.mjs';
 import { findGatewayRoot, supportsIsolatedValidation } from '../factory/validation.mjs';
 
 let gatewayRoot = null;
@@ -41,8 +42,26 @@ function writePackage(root, id, { gateway, status, extra = {} }) {
     'index.mjs': 'export async function resolve() { return { type: "item", data: {} }; }\n',
     'gateway.yaml': gateway,
     'README.md': `# ${id}\n原始说明\n`,
-    'verification.json': `${JSON.stringify({ adapterId: id, status, checks: [] }, null, 2)}\n`,
   };
+  const adapter = buildAdapterJson({
+    id,
+    version: manifest.version,
+    requires: deriveRequires(parse(gateway)),
+    files: Object.fromEntries(
+      ['asg-extension.json', 'index.mjs', 'gateway.yaml'].map((name) => [name, files[name]]),
+    ),
+  });
+  files['verification.json'] = `${JSON.stringify(
+    {
+      adapterId: id,
+      version: manifest.version,
+      packageSha256: adapter.packageSha256,
+      status,
+      checks: [],
+    },
+    null,
+    2,
+  )}\n`;
   for (const [name, content] of Object.entries(files)) writeFileSync(join(dir, name), content);
   for (const [name, content] of Object.entries(extra)) writeFileSync(join(dir, name), content);
   return files;

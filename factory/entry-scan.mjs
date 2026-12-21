@@ -4,6 +4,7 @@ import { isBuiltin } from 'node:module';
 
 const ID_START = /[A-Za-z_$\u0080-\uffff]/;
 const ID_PART = /[A-Za-z0-9_$\u0080-\uffff]/;
+const LINE_BREAK = /[\r\n\u2028\u2029]/;
 const ESCAPES = { n: '\n', r: '\r', t: '\t', b: '\b', f: '\f', v: '\v', 0: '\0' };
 const REGEX_KEYWORDS = new Set([
   'return', 'throw', 'case', 'delete', 'void', 'typeof', 'in', 'of', 'yield', 'await',
@@ -153,10 +154,17 @@ function tokenize(source) {
   const tokens = [];
   let index = 0;
   let previous = null;
+  let lineBreakBefore = false;
   while (index < source.length) {
+    const start = index;
     const { token, next } = readToken(source, index, previous);
     index = next;
-    if (!token) continue;
+    if (!token) {
+      if (LINE_BREAK.test(source.slice(start, index))) lineBreakBefore = true;
+      continue;
+    }
+    token.lineBreakBefore = lineBreakBefore;
+    lineBreakBefore = false;
     tokens.push(token);
     previous = token;
   }
@@ -179,42 +187,100 @@ function checkSpecifier(specifier, violations) {
   );
 }
 
-function firstImportSpecifier(tokens, start) {
-  for (let index = start + 1; index < tokens.length; index += 1) {
-    const current = tokens[index];
-    if (current.type === 'string') return current;
-    if (current.value === ';' || current.value === 'import' || current.value === 'export') return null;
-  }
-  return null;
+function isPunct(token, value) {
+  return token?.type === 'punct' && token.value === value;
 }
 
-function isExportFromToken(token) {
-  return token.type === 'id' && token.value === 'from';
+function firstImportSpecifier(tokens, start) {
+  const next = tokens[start + 1];
+  if (next?.type === 'string') return next;
+  return findFromSpecifier(tokens, start + 1);
 }
 
 function isStatementBoundary(token) {
-  return token.value === ';' || token.value === 'import' || token.value === 'export';
+  if (isPunct(token, ';')) return true;
+  return token.type === 'id' && (token.value === 'import' || token.value === 'export');
 }
 
-function firstExportSpecifier(tokens, start) {
-  for (let index = start + 1; index < tokens.length; index += 1) {
-    const current = tokens[index];
-    if (isExportFromToken(current)) {
-      const next = tokens[index + 1];
-      return next?.type === 'string' ? next : null;
+function isMemberAccess(tokens, index) {
+  const previous = tokens[index - 1];
+  if (isPunct(previous, '#')) return true;
+  if (!isPunct(previous, '.')) return false;
+  return !isPunct(tokens[index - 2], '.');
+}
+
+function isPropertyKey(tokens, index) {
+  const previous = tokens[index - 1];
+  if (!isPunct(tokens[index + 1], ':')) return false;
+  if (!previous) return true;
+  if (previous.type !== 'punct') return false;
+  return previous.value === '{' || previous.value === ',' || previous.value === ';' || previous.value === '}';
+}
+
+function matchingParenIndex(tokens, openIndex) {
+  let depth = 0;
+  for (let index = openIndex; index < tokens.length; index += 1) {
+    if (isPunct(tokens[index], '(')) depth += 1;
+    if (isPunct(tokens[index], ')')) {
+      depth -= 1;
+      if (depth === 0) return index;
     }
+  }
+  return -1;
+}
+
+function isFunctionName(tokens, index) {
+  const previous = tokens[index - 1];
+  if (previous?.type === 'id' && previous.value === 'function') return true;
+  const beforeStar = tokens[index - 2];
+  return isPunct(previous, '*') && beforeStar?.type === 'id' && beforeStar.value === 'function';
+}
+
+function isMethodDefinition(tokens, index) {
+  if (!isPunct(tokens[index + 1], '(')) return false;
+  if (isFunctionName(tokens, index)) return false;
+  const close = matchingParenIndex(tokens, index + 1);
+  const body = close >= 0 ? tokens[close + 1] : null;
+  return isPunct(body, '{') && !body.lineBreakBefore;
+}
+
+function isLiteralPropertyContext(tokens, index) {
+  return isPropertyKey(tokens, index) || isMethodDefinition(tokens, index);
+}
+
+function isImportExportPropertyContext(tokens, index) {
+  if (isMemberAccess(tokens, index) || isLiteralPropertyContext(tokens, index)) return true;
+  return isPunct(tokens[index + 1], '=');
+}
+
+function isModuleFrom(tokens, index) {
+  const current = tokens[index];
+  if (current.type !== 'id' || current.value !== 'from') return false;
+  if (isMemberAccess(tokens, index)) return false;
+  return tokens[index + 1]?.type === 'string';
+}
+
+function findFromSpecifier(tokens, start) {
+  let depth = 0;
+  for (let index = start; index < tokens.length; index += 1) {
+    const current = tokens[index];
+    if (isPunct(current, '{')) depth += 1;
+    if (isPunct(current, '}')) depth = Math.max(0, depth - 1);
+    if (depth > 0) continue;
     if (isStatementBoundary(current)) return null;
+    if (isModuleFrom(tokens, index)) return tokens[index + 1];
   }
   return null;
 }
 
 function checkImportToken(tokens, index, violations) {
+  if (isImportExportPropertyContext(tokens, index)) return;
   const next = tokens[index + 1];
-  if (next?.value === '.') {
+  if (isPunct(next, '.')) {
     violations.push(violation('ENTRY_IMPORT_META', '入口禁止使用 import.meta 访问本地路径'));
     return;
   }
-  if (next?.value === '(') {
+  if (isPunct(next, '(')) {
     violations.push(violation('ENTRY_DYNAMIC_IMPORT', '入口禁止动态 import()'));
     return;
   }
@@ -223,18 +289,21 @@ function checkImportToken(tokens, index, violations) {
 }
 
 function checkExportToken(tokens, index, violations) {
-  const specifier = firstExportSpecifier(tokens, index);
+  if (isImportExportPropertyContext(tokens, index)) return;
+  const specifier = findFromSpecifier(tokens, index + 1);
   if (specifier) checkSpecifier(specifier.value, violations);
 }
 
 function checkRequireToken(token, tokens, index, violations) {
   if (token.value !== 'require') return;
-  if (tokens[index + 1]?.value !== '(') return;
+  if (!isPunct(tokens[index + 1], '(')) return;
+  if (isLiteralPropertyContext(tokens, index)) return;
   violations.push(violation('ENTRY_REQUIRE', '入口禁止使用 require()'));
 }
 
-function checkDynamicModuleToken(token, violations) {
+function checkDynamicModuleToken(token, tokens, index, violations) {
   if (!['createRequire', 'getBuiltinModule'].includes(token.value)) return;
+  if (isLiteralPropertyContext(tokens, index)) return;
   violations.push(violation('ENTRY_DYNAMIC_MODULE', `入口禁止使用 ${token.value} 动态加载模块`));
 }
 
@@ -242,7 +311,7 @@ function checkIdentifierToken(token, tokens, index, violations) {
   if (token.value === 'import') checkImportToken(tokens, index, violations);
   if (token.value === 'export') checkExportToken(tokens, index, violations);
   checkRequireToken(token, tokens, index, violations);
-  checkDynamicModuleToken(token, violations);
+  checkDynamicModuleToken(token, tokens, index, violations);
 }
 
 function uniqueViolations(violations) {

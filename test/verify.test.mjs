@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
 import test from 'node:test';
 import {assemble} from '../factory/check.mjs';
+import {buildProbeScript} from '../factory/verify/probe.mjs';
 import {finalizeReport} from '../factory/verify/report.mjs';
 import {bindUpstream} from '../factory/verify/setup.mjs';
 
@@ -29,4 +31,26 @@ test('清单与发现成功不等于业务验收通过',()=>{
   assert.equal(finalizeReport(report,20).status,'failed');
   report.checks.push({kind:'object-resolve',status:'passed'});
   assert.equal(finalizeReport(report,30).status,'partial');
+});
+
+test('独立读取示例须命中声明的对象类型，不能用父对象冒充字幕',()=>{
+  const probe=buildProbeScript({
+    plugin_id:'demo',expected_objects:['video.subtitle','video','video.comments'],
+    expect_objects:true,expect_search:false,max_object_examples:2,
+  });
+  const fixture=`
+def discover(plugin, **kwargs):
+    return [dict(tool='object', sourceId=plugin, capability=dict(type=t, examples=[plugin+'@'+t+'=1']))
+            for t in ('video.subtitle', 'video', 'video.comments')]
+
+def fetch(ref):
+    return dict(ref=ref, type='video', data={'id': 1})
+`;
+  const output=execFileSync(process.env.ASG_PYTHON || 'python3',['-c',fixture+probe],{encoding:'utf8'});
+  const {checks}=JSON.parse(output);
+  assert.deepEqual(checks.filter(c=>c.kind==='object-resolve'),[
+    {kind:'object-resolve',status:'failed',ref:'demo@video.subtitle=1',code:'OBJECT_TYPE_MISMATCH'},
+    {kind:'object-resolve',status:'passed',ref:'demo@video=1'},
+    {kind:'object-resolve',status:'untested',ref:'demo@video.comments=1',code:'EXAMPLE_LIMIT'},
+  ]);
 });

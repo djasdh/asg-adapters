@@ -15,12 +15,12 @@ import {
   catalogIndexText,
   catalogReadmeText,
   isPlainObject,
-  normalizeStatus,
   repositoryJsonText,
   versionConflicts,
   sha256Hex,
   writeIfChanged,
 } from './repository.mjs';
+import { evaluateVerification } from './verification-identity.mjs';
 import { createValidationContext, validatePackageAsync } from './validation.mjs';
 
 const REPORT_FILE = 'catalog/incompatible.json';
@@ -70,10 +70,18 @@ function listAdapterIds(root) {
     .sort();
 }
 
-function verificationStatus(dir, oldEntry) {
+function verificationStatus(dir, result, oldEntry) {
   const report = safeJson(join(dir, 'verification.json'));
-  const status = isPlainObject(report) ? normalizeStatus(report.status, null) : null;
-  return status ?? normalizeStatus(oldEntry?.status, 'untested');
+  const identity = {
+    id: result.adapterId,
+    version: result.manifest.version,
+    packageSha256: result.packageSha256,
+  };
+  return evaluateVerification({
+    identity,
+    report: isPlainObject(report) ? report : undefined,
+    oldEntry,
+  }).status;
 }
 
 async function validateOne(root, id, context) {
@@ -154,7 +162,7 @@ function entryFor(root, id, result, oldEntry) {
     repo: oldEntry.repo,
     url: oldEntry.url,
     objects: result.manifest.objects,
-    status: verificationStatus(dir, oldEntry),
+    status: verificationStatus(dir, result, oldEntry),
     version: result.manifest.version,
     name: result.manifest.name,
     description: result.manifest.description ?? oldEntry.description,

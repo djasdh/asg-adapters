@@ -14,6 +14,7 @@ import { VerifyError, errorCode } from "./verify/errors.mjs";
 import { addCheck, createReport, finalizeReport, writeReport } from "./verify/report.mjs";
 import { isCommandAvailable, loadAdapterManifest, prepareWorkspace } from "./verify/setup.mjs";
 import { buildProbeConfig, runRuntimeProbe } from "./verify/runtime.mjs";
+import { packageIdentityForDirectory } from "./verification-identity.mjs";
 
 const USAGE = "用法: node factory/verify.mjs <adapterDir> <outputJsonPath>";
 
@@ -81,6 +82,7 @@ async function runVerification(adapterDir, report) {
     return;
   }
   report.adapterId = manifest.id;
+  Object.assign(report, packageIdentityForDirectory(adapterDir, manifest));
   addCheck(report, { kind: "manifest", ref: manifest.id, status: "passed" });
   const early = findMissingManifest(manifest);
   if (early) {

@@ -167,7 +167,7 @@ class LinkFollower:
             self.queue.append((obj, depth + 1))
 
 
-def do_resolve(kind, value, display_ref):
+def do_resolve(kind, value, display_ref, expected_type=None):
     skip_reason = CONFIG.get("skip_calls_reason")
     if skip_reason:
         record(kind, "untested", display_ref, skip_reason)
@@ -180,6 +180,9 @@ def do_resolve(kind, value, display_ref):
         return None
     if not valid_object(obj, display_ref):
         record(kind, "failed", display_ref, "OBJECT_INVALID_RESULT")
+        return None
+    if expected_type is not None and obj["type"] != expected_type:
+        record(kind, "failed", display_ref, "OBJECT_TYPE_MISMATCH")
         return None
     record(kind, "passed", display_ref)
     return obj
@@ -227,7 +230,7 @@ def collect_object_examples(by_type):
         if not valid:
             record("object-resolve", "untested", obj_type, "NO_EXAMPLE")
             continue
-        examples.extend(valid[: CONFIG["max_examples_per_type"]])
+        examples.extend((obj_type, ref) for ref in valid[: CONFIG["max_examples_per_type"]])
     return examples
 
 
@@ -237,12 +240,12 @@ def run_object_phase(follower):
         return
     examples = collect_object_examples(by_type)
     limit = CONFIG["max_object_examples"]
-    for example in examples[:limit]:
-        obj = do_resolve("object-resolve", example, example)
+    for obj_type, example in examples[:limit]:
+        obj = do_resolve("object-resolve", example, example, obj_type)
         if obj is not None:
             follower.enqueue(obj)
     if len(examples) > limit:
-        record("object-resolve", "untested", examples[limit], "EXAMPLE_LIMIT")
+        record("object-resolve", "untested", examples[limit][1], "EXAMPLE_LIMIT")
 
 
 def is_our_search_item(item, wanted, excluded):

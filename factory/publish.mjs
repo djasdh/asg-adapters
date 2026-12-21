@@ -12,12 +12,12 @@ import {
   isPlainObject,
   isPlainString,
   normalizeRequires,
-  normalizeStatus,
   repositoryJsonText,
   sha256Hex,
   versionConflicts,
   writeIfChanged,
 } from './repository.mjs';
+import { evaluateVerification, matchingVerificationStatus } from './verification-identity.mjs';
 
 const FS = { readFileSync, writeFileSync };
 const PAUSED_REASONS = new Set(['quota', 'model_auth']);
@@ -292,31 +292,29 @@ function pausedPlan(id, gen) {
   return { id, kind: 'progress', result: progressResult(id, result, gen) };
 }
 
-function packagePlan(id, task, dir, gen, result, validated, verification, oldCatalog) {
+function packageWrites(validated, verificationApplicable) {
+  const writes = {
+    ...validated.files,
+    'adapter.json': validated.adapterJson.bytes,
+    ...validated.optionalFiles,
+  };
+  if (!verificationApplicable) delete writes['verification.json'];
+  return writes;
+}
+
+function packagePlan(id, task, gen, result, validated, verificationDecision, oldCatalog) {
   const version = validated.manifest.version;
   const oldEntry = oldCatalog.get(id);
   const existing = existingAdapterInfo(`adapters/${id}`);
   const conflicts = versionConflicts(id, version, validated.adapterJson.packageSha256, oldEntry, existing);
-  const entry = buildEntry(
-    id,
-    validated,
-    task,
-    oldEntry,
-    normalizeStatus(verification?.status, 'untested'),
-  );
+  const entry = buildEntry(id, validated, task, oldEntry, verificationDecision.status);
   return {
     id,
     kind: 'package',
     result: progressResult(id, result, gen),
     entry,
     conflicts,
-    writes: {
-      'asg-extension.json': validated.files['asg-extension.json'],
-      'index.mjs': validated.files['index.mjs'],
-      'gateway.yaml': validated.files['gateway.yaml'],
-      'adapter.json': validated.adapterJson.bytes,
-      ...validated.optionalFiles,
-    },
+    writes: packageWrites(validated, verificationDecision.applicable),
   };
 }
 
@@ -336,6 +334,14 @@ function missingArtifactPlan(id, progressEntry) {
   return pausedPlan(id, { reason: 'missing_artifact' });
 }
 
+function verifiedIdentity(validated) {
+  return {
+    id: validated.manifest.id,
+    version: validated.manifest.version,
+    packageSha256: validated.adapterJson.packageSha256,
+  };
+}
+
 function planNormalTask(task, dir, oldCatalog, progressEntry) {
   const id = task.adapterId;
   const rawGeneration = optional(`${dir}/generation.json`);
@@ -344,34 +350,72 @@ function planNormalTask(task, dir, oldCatalog, progressEntry) {
   if (PAUSED_REASONS.has(gen.reason)) return pausedPlan(id, gen);
   const report = optional(`${dir}/validation.json`);
   const validated = validateReportFiles(report, id, dir);
-  const verification = validated.ok
-    ? parseOptionalJsonBytes(validated.optionalFiles['verification.json'])
-    : optional(`${dir}/verification.json`);
-  const valid = gen.adapterId === id && validated.ok;
-  const result = resultOf(gen, valid, verification);
-  if (result.state !== 'generated') return { id, kind: 'progress', result: progressResult(id, result, gen) };
-  return packagePlan(id, task, dir, gen, result, validated, verification, oldCatalog);
+  if (gen.adapterId !== id || !validated.ok) {
+    return { id, kind: 'progress', result: progressResult(id, resultOf(gen, false), gen) };
+  }
+  const decision = evaluateVerification({
+    identity: verifiedIdentity(validated),
+    report: parseOptionalJsonBytes(validated.optionalFiles['verification.json']),
+    oldEntry: oldCatalog.get(id),
+  });
+  return packagePlan(id, task, gen, resultOf(gen, true, decision), validated, decision, oldCatalog);
 }
 
-function planVerifyOnly(id, task, dir, progressEntry, oldCatalog) {
-  const raw = existsSync(`${dir}/verification.json`) ? readFileSync(`${dir}/verification.json`) : null;
-  if (!raw) return { id, kind: 'progress', result: { ...progressEntry, adapterId: id, state: 'failed', reason: 'verification_missing' } };
+function readVerifyOnlyValidation(dir, id) {
+  const path = `${dir}/validation.json`;
+  if (!existsSync(path)) throw Error('VERIFY_ONLY 缺少 validation.json，拒绝写入');
   let report;
   try {
-    report = JSON.parse(raw.toString('utf8'));
+    report = JSON.parse(readFileSync(path, 'utf8'));
   } catch {
-    throw Error('验收报告不是合法 JSON');
+    throw Error('VERIFY_ONLY validation.json 不是合法 JSON');
   }
-  if (report.adapterId !== id) throw Error('验收报告与本轮目标不匹配');
-  const status = normalizeStatus(report.status, 'untested');
+  const validated = validateReportFiles(report, id, dir);
+  if (!validated.ok) throw Error(`VERIFY_ONLY validation.json 无效：${validated.error}`);
+  return validated;
+}
+
+function diskFile(id, name) {
+  try {
+    return readFileSync(`adapters/${id}/${name}`);
+  } catch {
+    throw Error(`VERIFY_ONLY 现有包缺少或无法读取：${name}`);
+  }
+}
+
+function checkVerifyOnlyDisk(id, oldEntry, validated) {
+  const expectedSha = validated.adapterJson.packageSha256;
+  if (oldEntry.version !== validated.manifest.version || oldEntry.packageSha256 !== expectedSha) {
+    throw Error('VERIFY_ONLY 既有索引与已验证包不一致，拒绝写入');
+  }
+  if (sha256Hex(diskFile(id, 'adapter.json')) !== expectedSha) {
+    throw Error('VERIFY_ONLY 现有 adapter.json 与已验证包不一致，拒绝写入');
+  }
+  for (const name of INSTALL_FILES) {
+    if (sha256Hex(diskFile(id, name)) !== validated.adapterJson.adapter.files[name]) {
+      throw Error(`VERIFY_ONLY 现有包与已验证包不一致：${name}`);
+    }
+  }
+}
+
+function planVerifyOnly(id, dir, progressEntry, oldCatalog) {
+  if (!existsSync(`${dir}/verification.json`)) {
+    return { id, kind: 'progress', result: { ...progressEntry, adapterId: id, state: 'failed', reason: 'verification_missing' } };
+  }
   const oldEntry = oldCatalog.get(id);
-  const updatedEntry = oldEntry ? { ...oldEntry, status } : undefined;
+  if (!oldEntry) throw Error('VERIFY_ONLY 目标不在既有索引中，拒绝写入');
+  const validated = readVerifyOnlyValidation(dir, id);
+  const raw = validated.optionalFiles['verification.json'];
+  const report = parseOptionalJsonBytes(raw);
+  checkVerifyOnlyDisk(id, oldEntry, validated);
+  const status = matchingVerificationStatus(report, verifiedIdentity(validated));
+  if (status === null) throw Error('验收报告缺少有效状态或包身份不匹配，拒绝写入');
   return {
     id,
     kind: 'verify-only',
-    result: { ...progressEntry, adapterId: id, state: 'generated', verification: report.status },
+    result: { ...progressEntry, adapterId: id, state: 'generated', verification: status },
     verificationBytes: raw,
-    entry: updatedEntry,
+    entry: { ...oldEntry, status },
   };
 }
 
@@ -381,7 +425,7 @@ function planTasks(ids, list, progress, oldCatalog, verifyOnly) {
     const task = list.find((item) => item.adapterId === id);
     const dir = artifactDir(id);
     if (task && verifyOnly === id) {
-      const item = planVerifyOnly(id, task, dir, progress.get(id), oldCatalog);
+      const item = planVerifyOnly(id, dir, progress.get(id), oldCatalog);
       plans.push(item);
       progress.set(id, item.result);
       continue;
@@ -413,22 +457,10 @@ function applyPlanWrites(plans) {
 function updateCatalog(catalog, plans) {
   let changed = false;
   for (const item of plans) {
-    if (item.kind === 'package') {
-      const before = JSON.stringify(catalog.get(item.id));
-      const after = JSON.stringify(item.entry);
-      if (before !== after) {
-        catalog.set(item.id, item.entry);
-        changed = true;
-      }
-    }
-    if (item.kind === 'verify-only' && item.entry) {
-      const before = JSON.stringify(catalog.get(item.id));
-      const after = JSON.stringify(item.entry);
-      if (before !== after) {
-        catalog.set(item.id, item.entry);
-        changed = true;
-      }
-    }
+    if (item.kind === 'progress') continue;
+    if (JSON.stringify(catalog.get(item.id)) === JSON.stringify(item.entry)) continue;
+    catalog.set(item.id, item.entry);
+    changed = true;
   }
   return changed;
 }

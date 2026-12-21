@@ -16,6 +16,8 @@ export async function resolve(address, {signal,version},ctx) {
 ```
 按上游真实响应解析和验证，失败抛错，可带 code 如 OBJECT_NOT_FOUND、OBJECT_AUTH_REQUIRED。对象可返回顶层 links:{关系名:{ref,text?,version?}}。type 为 collection 时 data.items 是引用记录数组，翻页 links.next/prev；无独立地址的行内嵌在专用对象的 data 中。不要生成不可解析的引用。
 
+每个对象的 examples 必须能直接读到该 type。一个业务能力可以用多个私有工具：例如按应用名读部署状态，只有上游必须使用内部 ID 时才先精确定位应用，再读部署状态。找不到唯一目标就停止，不把近似匹配的第一项当成指定应用。日志是另一个对象，只给 links.log，不能顺便读日志。示例仅解释职责，工具名、参数和返回值必须以上游证据为准。
+
 gateway.yaml 示例（使用独特键名，仅小写字母数字下划线开头字母；每个原生工具单独绑定一个实例，全部放入对应 mcp_sources；必须填真实启动方式，已提供固定 npm package 时 command 为 npx，args 为 ["-y","包名@版本"] 或 ["-y","-p","包名@版本","实际命令"]，可用 stdio env；远端用 {type: http, url: "https://...", headers: {Authorization: "env:KEY"}}。密钥只能用 env:NAME 占位，不要 YAML 锚点）：
 ```yaml
 search:
@@ -42,4 +44,4 @@ export const engine={id:'gateway.search:demo',group:'gateway.search',name:'demo'
 ```
 搜索运行时身份约束（必须逐字满足，不能用别名冒充）：`engine.group` 只能为 `gateway.search`（本场景）；`engine.id` 必须严格等于 `` `${engine.group}:${engine.name}` ``，即固定为 `gateway.search:<engine.name>`；`engine.name` 是冒号后的精确名称（不能包含冒号、空格或换行），不能写成 `gateway.search:<adapterId>` 却在 `engine.name` 放另一个短名。若任务 adapterId 是 `my-adapter`，可以取 `name:"my-adapter", id:"gateway.search:my-adapter"`，也可以取 `name:"my", id:"gateway.search:my"`，但 `id` 与 `name` 必须始终一致。声明了 `manifest.search_engines` 时，其中 `id` 必须与导出的 `engine.id` 相同。错误示例（会被网关加载器拒绝）：`{id:"gateway.search:my-adapter", group:"gateway.search", name:"my"}`。私有 `gateway.yaml` 的 `extensions` 键也必须严格为 manifest 的 `adapterId`（不能把连字符改成下划线），并包含非空、无重复且属于 `search.sources` 的 `mcp_sources`。
 
-真实实现处理错误并返回 {ok:false,latencyMs,error:{kind:'api',message:'失败原因'}}。仅能返回公开 URL 且结果为 structuredContent 的简单搜索可以只交付 search.sources.<id>（type:mcp, transport, tool, categories:[general], input:{query:关键词路径,limit:可选数量路径}, output:{items:结果数组路径,ref:结果内URL路径,text:结果内正文路径}），不要 adapter_only。
+真实实现处理错误并返回 {ok:false,latencyMs,error:{kind:'api',message:'失败原因'}}。仅提供搜索也要交付 V2 manifest 和 index.mjs；上游来源仍使用私有 adapter_only 绑定。

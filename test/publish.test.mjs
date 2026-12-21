@@ -54,9 +54,18 @@ function writeFixture(root) {
   writeFileSync(join(dir, 'index.mjs'), 'export async function resolve() { return { type: "item", data: {} }; }\n');
   writeFileSync(join(dir, 'gateway.yaml'), gateway);
   writeFileSync(join(dir, 'generation.json'), `${JSON.stringify({ adapterId: 'beta', revision: 'abc' })}\n`);
-  writeFileSync(join(dir, 'verification.json'), `${JSON.stringify({ adapterId: 'beta', status: 'passed', checks: [] })}\n`);
   const validation = validatePackage(dir, 'beta', { validateExistingAdapter: false });
   assert.equal(validation.ok, true, JSON.stringify(validation.errors));
+  writeFileSync(
+    join(dir, 'verification.json'),
+    `${JSON.stringify({
+      adapterId: 'beta',
+      version: validation.manifest.version,
+      packageSha256: validation.packageSha256,
+      status: 'passed',
+      checks: [],
+    })}\n`,
+  );
   writeFileSync(join(dir, 'validation.json'), `${JSON.stringify(validationReport(validation), null, 2)}\n`);
 }
 
