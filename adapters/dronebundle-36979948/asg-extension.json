@@ -1,0 +1,56 @@
+{
+  "id": "dronebundle-36979948",
+  "name": "DroneBundle 项目、飞行与项目讨论",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "project",
+      "description": "DroneBundle 工作区中的项目，可按项目 ID 独立读取。",
+      "ref_syntax": "dronebundle-36979948@project=<projectId>",
+      "examples": [
+        "dronebundle-36979948@project=1"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "flight",
+      "description": "DroneBundle 中的飞行记录，可按飞行 ID 独立读取；上游返回关联项目字段时附带项目链接。",
+      "ref_syntax": "dronebundle-36979948@flight=<flightId>",
+      "examples": [
+        "dronebundle-36979948@flight=1"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "chat",
+      "description": "项目讨论，以项目 ID 寻址，内容来自项目的讨论读取工具，并关联回所属项目。",
+      "ref_syntax": "dronebundle-36979948@chat=<projectId>",
+      "examples": [
+        "dronebundle-36979948@chat=1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "messages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

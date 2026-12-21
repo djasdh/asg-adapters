@@ -1,0 +1,18 @@
+{
+  "adapterId": "llm-prices-8ccc2604",
+  "revision": "f8bc0272ad60d0d1103a17f34800dc043271a97c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2390,
+      "output": 1460,
+      "reasoning": 2726,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 31036
+}

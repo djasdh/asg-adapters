@@ -934,6 +934,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "chinese-ad-copy-compliance-checker-1bb8a59d",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "xmg221221/cn-compliance-mcp",
+    "url": "https://buxianliu.com/mcp-http",
+    "objects": [
+      "law"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1181,6 +1194,19 @@
     "url": "https://papergarden.ai/mcp",
     "objects": [
       "book"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "dronebundle-36979948",
+    "platforms": [],
+    "domain": "social",
+    "repo": "DroneBundle/dronebundle-mcp",
+    "url": "https://api.dronebundle.com/v1/mcp",
+    "objects": [
+      "project",
+      "flight",
+      "chat"
     ],
     "status": "untested"
   },
@@ -2409,6 +2435,19 @@
     "status": "passed"
   },
   {
+    "adapterId": "vectorial-data-market-news-macro-eve-b51efe33",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "vectorialdata/vectorial-data-mcp",
+    "url": "https://vectorialdata.com/api/mcp?via=registry",
+    "objects": [
+      "news",
+      "event",
+      "stock"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3225,6 +3264,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "market-news-b4ba7cb4",
+    "platforms": [
+      "newsapi"
+    ],
+    "domain": "news",
+    "repo": "takashidoyle/crypto-news-x402-examples",
+    "url": "https://goat-lighthouse.site/mcp",
+    "objects": [
+      "news",
+      "coin",
+      "api"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -3583,6 +3637,19 @@
       "user"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "llm-prices-8ccc2604",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "redwoo/llm-api-prices-mcp",
+    "url": "https://llmapiprice.com/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "us-address-27b9bdbc",

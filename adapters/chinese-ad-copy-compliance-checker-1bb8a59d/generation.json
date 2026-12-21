@@ -1,0 +1,18 @@
+{
+  "adapterId": "chinese-ad-copy-compliance-checker-1bb8a59d",
+  "revision": "9a04d4a54f5b449e94b5c7814bc7acd247bfa525",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4922,
+      "output": 3650,
+      "reasoning": 10725,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 179562
+}

@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "vectorial-data-market-news-macro-eve-b51efe33"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "vectorial-data-market-news-macro-eve-b51efe33"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vectorial-data-market-news-macro-eve-b51efe33@news=latest",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vectorial-data-market-news-macro-eve-b51efe33@event=latest",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vectorial-data-market-news-macro-eve-b51efe33@stock=ticker=NVDA",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "vectorial-data-market-news-macro-eve-b51efe33",
+  "reason": "检查失败",
+  "elapsedMs": 928
+}

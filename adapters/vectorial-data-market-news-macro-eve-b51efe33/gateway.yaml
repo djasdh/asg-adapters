@@ -1,0 +1,50 @@
+search:
+  sources:
+    vectorial_data_list_market_news:
+      type: mcp
+      adapter_only: true
+      tool: list_market_news
+      transport:
+        type: http
+        url: "https://vectorialdata.com/api/mcp?via=registry"
+      timeout_ms: 30000
+    vectorial_data_get_market_news:
+      type: mcp
+      adapter_only: true
+      tool: get_market_news
+      transport:
+        type: http
+        url: "https://vectorialdata.com/api/mcp?via=registry"
+      timeout_ms: 30000
+    vectorial_data_list_economic_events:
+      type: mcp
+      adapter_only: true
+      tool: list_economic_events
+      transport:
+        type: http
+        url: "https://vectorialdata.com/api/mcp?via=registry"
+      timeout_ms: 30000
+    vectorial_data_get_economic_event:
+      type: mcp
+      adapter_only: true
+      tool: get_economic_event
+      transport:
+        type: http
+        url: "https://vectorialdata.com/api/mcp?via=registry"
+      timeout_ms: 30000
+    vectorial_data_get_stock_research:
+      type: mcp
+      adapter_only: true
+      tool: get_stock_research
+      transport:
+        type: http
+        url: "https://vectorialdata.com/api/mcp?via=registry"
+      timeout_ms: 30000
+extensions:
+  vectorial-data-market-news-macro-eve-b51efe33:
+    mcp_sources:
+      - vectorial_data_list_market_news
+      - vectorial_data_get_market_news
+      - vectorial_data_list_economic_events
+      - vectorial_data_get_economic_event
+      - vectorial_data_get_stock_research

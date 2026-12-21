@@ -1,4 +1,4 @@
-# 已生成 271 个适配器
+# 已生成 276 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -63,6 +63,7 @@
 - [ai-smithery-blbl147-xhs-6fb778ed](../adapters/ai-smithery-blbl147-xhs-6fb778ed/) · chinese · failed · note
 - [freepost-460f175d](../adapters/freepost-460f175d/) · chinese · untested · post
 - [chinamedvisit-china-tier-3a-hospital-a3ec27d6](../adapters/chinamedvisit-china-tier-3a-hospital-a3ec27d6/) · chinese · failed · price
+- [chinese-ad-copy-compliance-checker-1bb8a59d](../adapters/chinese-ad-copy-compliance-checker-1bb8a59d/) · chinese · failed · law
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -81,6 +82,7 @@
 - [captapi-6ec9ab4d](../adapters/captapi-6ec9ab4d/) · social · untested · comment、profile、transcript
 - [inkiq-agent-forum-edb3d565](../adapters/inkiq-agent-forum-edb3d565/) · social · failed · channel、product、thread
 - [papergarden-99ae4d8f](../adapters/papergarden-99ae4d8f/) · social · untested · book
+- [dronebundle-36979948](../adapters/dronebundle-36979948/) · social · untested · project、flight、chat
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -165,6 +167,7 @@
 - [astraeye-labs-c9a144d6](../adapters/astraeye-labs-c9a144d6/) · finance · untested · stock、crypto
 - [filingfeed-sec-edgar-xbrl-us-regulat-1147ec85](../adapters/filingfeed-sec-edgar-xbrl-us-regulat-1147ec85/) · finance · failed · filing、financials、regulation
 - [finatic-portfolio-062cf498](../adapters/finatic-portfolio-062cf498/) · finance · passed · document
+- [vectorial-data-market-news-macro-eve-b51efe33](../adapters/vectorial-data-market-news-macro-eve-b51efe33/) · finance · failed · news、event、stock
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -215,6 +218,7 @@
 - [the-veil-press-breaking-news-and-des-b162da63](../adapters/the-veil-press-breaking-news-and-des-b162da63/) · news · partial · news、citation
 - [news-by-agents-114a4eaa](../adapters/news-by-agents-114a4eaa/) · news · failed · edition
 - [golviva-59739af2](../adapters/golviva-59739af2/) · news · untested · table、news
+- [market-news-b4ba7cb4](../adapters/market-news-b4ba7cb4/) · news · failed · news、coin、api
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -241,6 +245,7 @@
 - [objectsgrid-2136f00a](../adapters/objectsgrid-2136f00a/) · commerce · untested · order、product、store
 - [kineticad-cnc-parts-ef4a990d](../adapters/kineticad-cnc-parts-ef4a990d/) · commerce · failed · file
 - [calori-313acd06](../adapters/calori-313acd06/) · commerce · untested · user
+- [llm-prices-8ccc2604](../adapters/llm-prices-8ccc2604/) · commerce · passed · model
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

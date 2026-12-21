@@ -1,0 +1,47 @@
+{
+  "id": "market-news-b4ba7cb4",
+  "name": "Market News API",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "免费延迟新闻样本中的一篇市场新闻，返回原始新闻记录；地址令牌由文章 URL、ID 或内容摘要生成。",
+      "ref_syntax": "market-news-b4ba7cb4@news=<encodeURIComponent(locator)>",
+      "examples": [
+        "market-news-b4ba7cb4@news=u%3Ahttps%3A%2F%2Fgoat-lighthouse.site%2Fjournal%2Fbitcoin-news-api-ai-agents"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "coin",
+      "description": "上游免费接口公布的支持币种或新闻代码，返回该代码的原始条目。",
+      "ref_syntax": "market-news-b4ba7cb4@coin=<ticker>",
+      "examples": [
+        "market-news-b4ba7cb4@coin=BTC"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "api",
+      "description": "Market News API 免费目录中的工具条目，按工具名称寻址。",
+      "ref_syntax": "market-news-b4ba7cb4@api=<tool_name>",
+      "examples": [
+        "market-news-b4ba7cb4@api=news_sample",
+        "market-news-b4ba7cb4@api=list_supported_coins",
+        "market-news-b4ba7cb4@api=market_catalogue"
+      ],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:market-news-b4ba7cb4",
+      "name": "Market News API 免费样本",
+      "description": "读取 news_sample 的免费延迟新闻样本，按关键词过滤标题和摘要，返回可寻址的 news 引用。"
+    }
+  ]
+}

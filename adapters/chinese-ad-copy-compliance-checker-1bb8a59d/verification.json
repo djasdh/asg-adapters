@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "chinese-ad-copy-compliance-checker-1bb8a59d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "chinese-ad-copy-compliance-checker-1bb8a59d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "chinese-ad-copy-compliance-checker-1bb8a59d@law=platform:xiaohongshu",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:chinese-ad-copy-compliance-checker-1bb8a59d",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "chinese-ad-copy-compliance-checker-1bb8a59d",
+  "reason": "检查失败",
+  "elapsedMs": 756
+}

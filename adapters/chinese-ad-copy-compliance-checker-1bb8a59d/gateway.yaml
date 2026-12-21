@@ -1,0 +1,32 @@
+search:
+  sources:
+    cn_ad_compliance_platform_rules:
+      type: mcp
+      adapter_only: true
+      tool: get_platform_rules
+      transport:
+        type: http
+        url: "https://buxianliu.com/mcp-http"
+      timeout_ms: 30000
+    cn_ad_compliance_banned_words:
+      type: mcp
+      adapter_only: true
+      tool: list_banned_words
+      transport:
+        type: http
+        url: "https://buxianliu.com/mcp-http"
+      timeout_ms: 30000
+    cn_ad_compliance_explain_violation:
+      type: mcp
+      adapter_only: true
+      tool: explain_violation
+      transport:
+        type: http
+        url: "https://buxianliu.com/mcp-http"
+      timeout_ms: 30000
+extensions:
+  chinese-ad-copy-compliance-checker-1bb8a59d:
+    mcp_sources:
+      - cn_ad_compliance_platform_rules
+      - cn_ad_compliance_banned_words
+      - cn_ad_compliance_explain_violation

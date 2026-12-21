@@ -1,0 +1,18 @@
+{
+  "adapterId": "dronebundle-36979948",
+  "revision": "0fedadcd973aa386da869e0823f3df36a028fc89",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3272,
+      "output": 2844,
+      "reasoning": 3746,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 77609
+}

@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "dronebundle-36979948"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "dronebundle-36979948"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "dronebundle-36979948@project=1",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "dronebundle-36979948@flight=1",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "dronebundle-36979948@chat=1",
+      "code": "OBJECT_AUTH_REQUIRED"
+    }
+  ],
+  "adapterId": "dronebundle-36979948",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1912
+}
