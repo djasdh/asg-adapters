@@ -1,0 +1,75 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "startup-funding-tracker-8fd604ba"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:STARTUP_FUNDING_TRACKER_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sft_search_funded_companies",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sft_get_company_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sft_get_daily_filings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "startup-funding-tracker-8fd604ba"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "startup-funding-tracker-8fd604ba@company=ansa-biotechnologies",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "startup-funding-tracker-8fd604ba@daily_filings=latest",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:startup-funding-tracker-8fd604ba",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "startup-funding-tracker-8fd604ba",
+  "reason": "检查失败",
+  "elapsedMs": 824
+}

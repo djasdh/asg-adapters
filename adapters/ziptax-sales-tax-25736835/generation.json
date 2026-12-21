@@ -1,0 +1,18 @@
+{
+  "adapterId": "ziptax-sales-tax-25736835",
+  "revision": "375a97625f2d5f0c1d9d660918ba8c116a062cb5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6425,
+      "output": 2886,
+      "reasoning": 5981,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 57051
+}

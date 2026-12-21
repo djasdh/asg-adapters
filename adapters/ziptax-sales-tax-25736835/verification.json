@@ -1,0 +1,74 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ziptax-sales-tax-25736835"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:ZIPTAX_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ziptax_lookup_tax_rate",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ziptax_get_account_metrics",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ziptax-sales-tax-25736835"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ziptax-sales-tax-25736835@location=address:200%20Spectrum%20Center%20Dr%2C%20Irvine%2C%20CA",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ziptax-sales-tax-25736835@account=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:ziptax-sales-tax-25736835"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:ziptax-sales-tax-25736835",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "ziptax-sales-tax-25736835",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 917
+}

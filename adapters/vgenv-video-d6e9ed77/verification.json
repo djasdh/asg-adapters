@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "vgenv-video-d6e9ed77"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "vgenv-video-d6e9ed77"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vgenv-video-d6e9ed77@video=vid_01J9Z6Q2X8K3M4N5P6Q7R8S9T0",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vgenv-video-d6e9ed77@project=current",
+      "code": "MCP_UPSTREAM"
+    }
+  ],
+  "adapterId": "vgenv-video-d6e9ed77",
+  "reason": "检查失败",
+  "elapsedMs": 1214
+}

@@ -1,0 +1,42 @@
+{
+  "id": "inciteful-academic-literature-search-da4626e7",
+  "name": "Inciteful 学术文献检索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "OpenAlex 文献记录，可用 DOI 或 OpenAlex 工作 ID 独立读取。",
+      "ref_syntax": "inciteful-academic-literature-search-da4626e7@paper=<DOI 或 OpenAlex 工作 ID>",
+      "examples": [
+        "inciteful-academic-literature-search-da4626e7@paper=10.1038/nature14539",
+        "inciteful-academic-literature-search-da4626e7@paper=W2198992740"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "citation",
+      "description": "指定文献的 BibTeX 或 RIS 引用文本，带指向对应文献的关联。",
+      "ref_syntax": "inciteful-academic-literature-search-da4626e7@citation=<bibtex|ris>:<DOI 或 OpenAlex 工作 ID>",
+      "examples": [
+        "inciteful-academic-literature-search-da4626e7@citation=bibtex:10.1038/nature14539",
+        "inciteful-academic-literature-search-da4626e7@citation=ris:W2198992740"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:inciteful-academic-literature-search-da4626e7",
+      "name": "Inciteful 文献检索",
+      "description": "通过 OpenAlex 主题检索学术文献，返回可独立寻址的文献引用。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "startup-funding-tracker-8fd604ba",
+  "revision": "1db5164cb95fd9d1b5eca1111f5863d406575751",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2944,
+      "output": 3893,
+      "reasoning": 15377,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 160355
+}

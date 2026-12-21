@@ -1,0 +1,14 @@
+search:
+  sources:
+    terminal_tax_8c0645a2_get_packet_schema:
+      type: mcp
+      adapter_only: true
+      tool: get_packet_schema
+      transport:
+        type: http
+        url: "https://mcp.terminal.tax/v1/hosted-mcp"
+      timeout_ms: 30000
+extensions:
+  terminal-tax-8c0645a2:
+    mcp_sources:
+      - terminal_tax_8c0645a2_get_packet_schema

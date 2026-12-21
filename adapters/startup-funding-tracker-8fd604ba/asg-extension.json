@@ -1,0 +1,44 @@
+{
+  "id": "startup-funding-tracker-8fd604ba",
+  "name": "Startup Funding Tracker",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:startup-funding-tracker-8fd604ba",
+      "name": "Startup Funding Tracker 公司搜索",
+      "description": "按关键词搜索美国 SEC Form D 融资公司，返回可继续读取公司档案的 company 引用"
+    }
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "美国 SEC Form D 融资公司档案，包含公司信息、历史发行、研究摘要、网站、LinkedIn 及管理层；管理层成员内嵌于此对象中",
+      "ref_syntax": "startup-funding-tracker-8fd604ba@company=<company-slug>",
+      "examples": [
+        "startup-funding-tracker-8fd604ba@company=ansa-biotechnologies"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_company_profile 返回的公司档案；Form D 发行与管理层作为内嵌数据保留",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "daily_filings",
+      "description": "某一自然日或最新交易日的 SEC Form D 新申报集合；仅将上游返回且带有效公司 slug 的记录映射为 company 引用",
+      "ref_syntax": "startup-funding-tracker-8fd604ba@daily_filings=latest 或 startup-funding-tracker-8fd604ba@daily_filings=YYYY-MM-DD",
+      "examples": [
+        "startup-funding-tracker-8fd604ba@daily_filings=latest"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "集合对象，data.items 为公司引用记录数组",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

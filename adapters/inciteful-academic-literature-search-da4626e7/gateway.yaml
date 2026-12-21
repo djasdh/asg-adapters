@@ -1,0 +1,32 @@
+search:
+  sources:
+    inciteful_academic_search_literature:
+      type: mcp
+      adapter_only: true
+      tool: search_literature
+      transport:
+        type: http
+        url: https://incitefulmed.com/academic/mcp
+      timeout_ms: 30000
+    inciteful_academic_get_papers:
+      type: mcp
+      adapter_only: true
+      tool: get_papers
+      transport:
+        type: http
+        url: https://incitefulmed.com/academic/mcp
+      timeout_ms: 30000
+    inciteful_academic_export_citations:
+      type: mcp
+      adapter_only: true
+      tool: export_citations
+      transport:
+        type: http
+        url: https://incitefulmed.com/academic/mcp
+      timeout_ms: 30000
+extensions:
+  inciteful-academic-literature-search-da4626e7:
+    mcp_sources:
+      - inciteful_academic_search_literature
+      - inciteful_academic_get_papers
+      - inciteful_academic_export_citations

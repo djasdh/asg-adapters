@@ -1,0 +1,43 @@
+{
+  "id": "ziptax-sales-tax-25736835",
+  "name": "ZipTax 销售税税率",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "location",
+      "description": "美国或加拿大某一完整街道地址或经纬度对应的销售与使用税税率结果，包含州、县、市、区等辖区拆分。",
+      "ref_syntax": "ziptax-sales-tax-25736835@location=address:<URL 编码的完整街道地址> 或 ziptax-sales-tax-25736835@location=lat:<纬度>,lng:<经度>",
+      "examples": [
+        "ziptax-sales-tax-25736835@location=address:200%20Spectrum%20Center%20Dr%2C%20Irvine%2C%20CA",
+        "ziptax-sales-tax-25736835@location=lat:40.7128,lng:-74.0060"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "account",
+      "description": "当前 ZipTax API 密钥对应账户的请求用量与配额指标。",
+      "ref_syntax": "ziptax-sales-tax-25736835@account=current",
+      "examples": [
+        "ziptax-sales-tax-25736835@account=current"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:ziptax-sales-tax-25736835",
+      "name": "ZipTax 地址税率查询",
+      "description": "按完整美国或加拿大街道地址，或“纬度,经度”查询实时销售税税率。"
+    }
+  ]
+}

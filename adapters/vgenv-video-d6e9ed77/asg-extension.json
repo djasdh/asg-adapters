@@ -1,0 +1,53 @@
+{
+  "id": "vgenv-video-d6e9ed77",
+  "name": "vgenv Video",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "video",
+      "description": "vgenv 上由 MiniMax H3 创建的付费视频任务，可按视频 ID 跟踪队列状态、价格快照和完成后的临时私有地址。",
+      "ref_syntax": "vgenv-video-d6e9ed77@video=<id>",
+      "examples": [
+        "vgenv-video-d6e9ed77@video=vid_01J9Z6Q2X8K3M4N5P6Q7R8S9T0"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的视频资源；除 id 外的字段随任务状态变化。",
+        "required": ["id"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "视频资源 ID。"
+          },
+          "status": {
+            "type": "string",
+            "description": "队列或任务状态；文档列出的终态为 succeeded、failed、cancelled。"
+          }
+        }
+      }
+    },
+    {
+      "type": "project",
+      "description": "当前 OAuth 授权所绑定的 vgenv 项目，包含项目身份以及余额、结算币种、消费限额等项目级信息。",
+      "ref_syntax": "vgenv-video-d6e9ed77@project=current",
+      "examples": [
+        "vgenv-video-d6e9ed77@project=current"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "当前项目作用域下的项目资源；具体余额与限额字段由上游返回。",
+        "required": ["id"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "项目 ID。"
+          }
+        }
+      }
+    }
+  ]
+}

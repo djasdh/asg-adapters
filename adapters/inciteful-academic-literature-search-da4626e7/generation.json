@@ -1,0 +1,18 @@
+{
+  "adapterId": "inciteful-academic-literature-search-da4626e7",
+  "revision": "ea1bab3f8a96602d9190a5ac46b9af182a8bfb46",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7059,
+      "output": 3503,
+      "reasoning": 8844,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 95394
+}

@@ -675,6 +675,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "eventbrite-scraper-805c11f3",
+    "platforms": [
+      "eventbrite",
+      "apify",
+      "github"
+    ],
+    "domain": "web",
+    "url": "https://mcp.apify.com/?tools=sumitr_mardy/eventbrite-scraper",
+    "objects": [
+      "event",
+      "venue",
+      "price",
+      "ticket"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1805,6 +1822,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "vgenv-video-d6e9ed77",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "SheeAI/minimax-h3-api-examples",
+    "url": "https://api.vgenv.com/mcp",
+    "objects": [
+      "video",
+      "project"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -2221,6 +2252,20 @@
       "project-list"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "inciteful-academic-literature-search-da4626e7",
+    "platforms": [
+      "openalex"
+    ],
+    "domain": "research",
+    "repo": "inciteful-xyz/inciteful-mcp",
+    "url": "https://incitefulmed.com/academic/mcp",
+    "objects": [
+      "paper",
+      "citation"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -2732,6 +2777,22 @@
     "status": "untested"
   },
   {
+    "adapterId": "startup-funding-tracker-8fd604ba",
+    "platforms": [
+      "linkedin",
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "fosbu/startupfundingtracker-mcp",
+    "url": "https://startupfundingtracker.com/api/mcp",
+    "objects": [
+      "company",
+      "daily_filings"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3224,6 +3285,15 @@
     "status": "failed"
   },
   {
+    "adapterId": "terminal-tax-8c0645a2",
+    "platforms": [],
+    "domain": "developer",
+    "repo": "terminaltax/terminal-tax-mcp-server",
+    "url": "https://mcp.terminal.tax/v1/hosted-mcp",
+    "objects": [],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -3689,6 +3759,20 @@
     "objects": [
       "news",
       "feed"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "topic-news-pr-distribution-8c02b882",
+    "platforms": [
+      "github"
+    ],
+    "domain": "news",
+    "repo": "1biz/Top-PR",
+    "url": "https://www.topicnews.cn/wp-json/topicnews/mcp",
+    "objects": [
+      "news",
+      "pull-request"
     ],
     "status": "failed"
   },
@@ -4621,5 +4705,17 @@
       "ski"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "ziptax-sales-tax-25736835",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "ZipTax/ziptax-mcp",
+    "url": "https://mcp.zip-tax.com/",
+    "objects": [
+      "location",
+      "account"
+    ],
+    "status": "untested"
   }
 ]

@@ -1,0 +1,27 @@
+search:
+  sources:
+    ziptax_lookup_tax_rate:
+      type: mcp
+      adapter_only: true
+      tool: lookup_tax_rate
+      transport:
+        type: http
+        url: https://mcp.zip-tax.com/
+        headers:
+          X-API-KEY: env:ZIPTAX_API_KEY
+      timeout_ms: 30000
+    ziptax_get_account_metrics:
+      type: mcp
+      adapter_only: true
+      tool: get_account_metrics
+      transport:
+        type: http
+        url: https://mcp.zip-tax.com/
+        headers:
+          X-API-KEY: env:ZIPTAX_API_KEY
+      timeout_ms: 30000
+extensions:
+  ziptax-sales-tax-25736835:
+    mcp_sources:
+      - ziptax_lookup_tax_rate
+      - ziptax_get_account_metrics

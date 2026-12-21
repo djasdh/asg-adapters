@@ -1,0 +1,75 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "eventbrite-scraper-805c11f3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:eventbrite_scraper_805c11f3_actor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "eventbrite-scraper-805c11f3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "eventbrite-scraper-805c11f3@event=1234567890123;https%3A%2F%2Fwww.eventbrite.com%2Fd%2Fonline%2Ftechnology%2F",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "eventbrite-scraper-805c11f3@venue=1234567890123;https%3A%2F%2Fwww.eventbrite.com%2Fd%2Fonline%2Ftechnology%2F",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "eventbrite-scraper-805c11f3@price=1234567890123;https%3A%2F%2Fwww.eventbrite.com%2Fd%2Fonline%2Ftechnology%2F;tier-1;0",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "eventbrite-scraper-805c11f3@ticket=1234567890123;https%3A%2F%2Fwww.eventbrite.com%2Fd%2Fonline%2Ftechnology%2F;ticket-1;0",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:eventbrite-scraper-805c11f3",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "eventbrite-scraper-805c11f3",
+  "reason": "检查失败",
+  "elapsedMs": 877
+}

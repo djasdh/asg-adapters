@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "topic-news-pr-distribution-8c02b882"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "topic-news-pr-distribution-8c02b882"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "topic-news-pr-distribution-8c02b882@news=1",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "topic-news-pr-distribution-8c02b882@pull-request=1",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "topic-news-pr-distribution-8c02b882",
+  "reason": "检查失败",
+  "elapsedMs": 721
+}

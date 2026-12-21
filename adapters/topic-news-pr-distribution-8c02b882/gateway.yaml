@@ -1,0 +1,21 @@
+search:
+  sources:
+    topic_news_pr_news:
+      type: mcp
+      adapter_only: true
+      tool: news
+      transport:
+        type: http
+        url: "https://www.topicnews.cn/wp-json/topicnews/mcp"
+      timeout_ms: 30000
+    topic_news_pr_pull_request:
+      type: mcp
+      adapter_only: true
+      tool: pull-request
+      transport:
+        type: http
+        url: "https://www.topicnews.cn/wp-json/topicnews/mcp"
+      timeout_ms: 30000
+extensions:
+  topic-news-pr-distribution-8c02b882:
+    mcp_sources: [topic_news_pr_news, topic_news_pr_pull_request]

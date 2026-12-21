@@ -1,0 +1,10 @@
+{
+  "id": "terminal-tax-8c0645a2",
+  "name": "Terminal Tax",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": []
+}
