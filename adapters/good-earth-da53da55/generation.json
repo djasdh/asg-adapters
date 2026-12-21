@@ -1,0 +1,18 @@
+{
+  "adapterId": "good-earth-da53da55",
+  "revision": "4e679fc15238b06eb7b797080b3ca921aa8e201b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3686,
+      "output": 1441,
+      "reasoning": 1833,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 28499
+}

@@ -1,4 +1,4 @@
-# 已生成 517 个适配器
+# 已生成 522 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -459,6 +459,8 @@
 - [plainprobe-data-via-apify-7a0c31e8](../adapters/plainprobe-data-via-apify-7a0c31e8/) · data · untested · company、pdf、transcript
 - [cleanscrape-google-data-1a662aad](../adapters/cleanscrape-google-data-1a662aad/) · data · failed · flight、news、trend
 - [cleanparse-a2a-document-table-extrac-89e14acb](../adapters/cleanparse-a2a-document-table-extrac-89e14acb/) · data · failed · document、table
+- [zillow-property-data-zillodata-95ad8d42](../adapters/zillow-property-data-zillodata-95ad8d42/) · data · untested · listing
+- [release-and-data-qa-687fb40a](../adapters/release-and-data-qa-687fb40a/) · data · failed · answer、review
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · failed · law、article、citation
@@ -481,6 +483,7 @@
 - [dos-legal-core-vietnamese-law-75110adf](../adapters/dos-legal-core-vietnamese-law-75110adf/) · public · untested · law、citation
 - [app-sallim-contract-compass-a9345c4e](../adapters/app-sallim-contract-compass-a9345c4e/) · public · failed · contract、law
 - [voxell-forge-primary-source-filings-c8c0dca4](../adapters/voxell-forge-primary-source-filings-c8c0dca4/) · public · failed · 
+- [quoteplum-295a2d4d](../adapters/quoteplum-295a2d4d/) · public · untested · agency、price
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
@@ -497,6 +500,7 @@
 - [crp-6eb4b14f](../adapters/crp-6eb4b14f/) · environment · failed · emission
 - [ocean-of-jobs-32bc55ed](../adapters/ocean-of-jobs-32bc55ed/) · environment · failed · company、listing
 - [gbif-biodiversity-esg-species-868a1c6e](../adapters/gbif-biodiversity-esg-species-868a1c6e/) · environment · failed · species、dataset
+- [good-earth-da53da55](../adapters/good-earth-da53da55/) · environment · failed · service
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
@@ -517,3 +521,4 @@
 - [com-hyperping-hyperping-5df2cda4](../adapters/com-hyperping-hyperping-5df2cda4/) · other · failed · project
 - [card-processor-guide-d7cabb98](../adapters/card-processor-guide-d7cabb98/) · other · partial · collection、offer、profile
 - [uswds-35c2e601](../adapters/uswds-35c2e601/) · other · partial · component、component_examples、component_catalog
+- [overlayqa-69f4638f](../adapters/overlayqa-69f4638f/) · other · failed · issue、review

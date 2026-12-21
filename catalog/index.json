@@ -6644,6 +6644,31 @@
     "status": "failed"
   },
   {
+    "adapterId": "zillow-property-data-zillodata-95ad8d42",
+    "platforms": [],
+    "domain": "data",
+    "repo": "zillodata/zillow-mcp-server",
+    "url": "https://api.zillodata.com/mcp",
+    "objects": [
+      "listing"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "release-and-data-qa-687fb40a",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "defcron/release-data-qa-mcp",
+    "url": "https://release-data-qa.defcronyke.workers.dev/mcp",
+    "objects": [
+      "answer",
+      "review"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -6945,6 +6970,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "quoteplum-295a2d4d",
+    "platforms": [],
+    "domain": "public",
+    "repo": "averixforge/quoteplum",
+    "url": "https://api.quoteplum.com/mcp",
+    "objects": [
+      "agency",
+      "price"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -7174,6 +7211,17 @@
     "objects": [
       "species",
       "dataset"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "good-earth-da53da55",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "lonniev/goodearth-mcp",
+    "url": "https://goodearth-mcp.fastmcp.app/mcp",
+    "objects": [
+      "service"
     ],
     "status": "failed"
   },
@@ -7427,5 +7475,17 @@
       "component_catalog"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "overlayqa-69f4638f",
+    "platforms": [],
+    "domain": "other",
+    "repo": "OverlayQA/mcp",
+    "url": "https://api.overlayqa.com/mcp",
+    "objects": [
+      "issue",
+      "review"
+    ],
+    "status": "failed"
   }
 ]

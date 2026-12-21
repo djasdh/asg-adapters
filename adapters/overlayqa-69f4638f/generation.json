@@ -1,0 +1,18 @@
+{
+  "adapterId": "overlayqa-69f4638f",
+  "revision": "909042a1d861ba2dd2ac7186ebb09c57fd0df0a1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7082,
+      "output": 1949,
+      "reasoning": 4722,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 78542
+}

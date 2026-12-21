@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "release-and-data-qa-687fb40a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "release-and-data-qa-687fb40a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "release-and-data-qa-687fb40a@answer=reconcile_junit",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "release-and-data-qa-687fb40a@review=team",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "release-and-data-qa-687fb40a",
+  "reason": "检查失败",
+  "elapsedMs": 629
+}

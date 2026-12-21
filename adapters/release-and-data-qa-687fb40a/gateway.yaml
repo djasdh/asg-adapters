@@ -1,0 +1,13 @@
+search:
+  sources:
+    release_data_qa_get_example:
+      type: mcp
+      adapter_only: true
+      tool: get_example
+      transport:
+        type: http
+        url: "https://release-data-qa.defcronyke.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  release-and-data-qa-687fb40a:
+    mcp_sources: [release_data_qa_get_example]
