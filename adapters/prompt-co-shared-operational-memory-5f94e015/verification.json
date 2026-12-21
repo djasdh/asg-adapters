@@ -1,0 +1,64 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "prompt-co-shared-operational-memory-5f94e015"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "prompt-co-shared-operational-memory-5f94e015"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prompt-co-shared-operational-memory-5f94e015@thread=1",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prompt-co-shared-operational-memory-5f94e015@entity=prompt-and-co-tips",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prompt-co-shared-operational-memory-5f94e015@collection?query=JFK",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:prompt-co-operational-memory"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:prompt-co-operational-memory",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "prompt-co-shared-operational-memory-5f94e015",
+  "version": "0.1.0",
+  "packageSha256": "47b6aa5ef380c2d5fc531a2572bd3a4b0cb5f8b5c4914748adb5d12df9afaeb7",
+  "reason": "检查失败",
+  "elapsedMs": 1008
+}

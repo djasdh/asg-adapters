@@ -1,0 +1,18 @@
+{
+  "adapterId": "edgebook-63d95028",
+  "revision": "0.7.1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2062,
+      "output": 3243,
+      "reasoning": 13108,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 99410
+}

@@ -1,0 +1,64 @@
+{
+  "id": "shotlingo-4d562fb0",
+  "name": "ShotLingo 截图与商店",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:shotlingo",
+      "name": "ShotLingo 截图与商店",
+      "description": "按名称、标识或描述检索 ShotLingo 截图模板、截图项目、App Store 应用和 Google Play 应用；只返回候选引用，不修改任何数据。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "screenshot",
+      "description": "ShotLingo 截图模板或截图项目（截图集）的列表记录。kind 为 template 或 project，id 为上游列表中的稳定标识。",
+      "ref_syntax": "shotlingo-4d562fb0@screenshot=<template|project>:<id>",
+      "examples": [
+        "shotlingo-4d562fb0@screenshot=template:template-id",
+        "shotlingo-4d562fb0@screenshot=project:project-id"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["kind", "id"],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": ["template", "project"]
+          },
+          "id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "store",
+      "description": "ShotLingo 账户中已连接的 App Store 或 Google Play 应用记录。kind 为 apple 或 google，id 为上游列表返回的应用标识。",
+      "ref_syntax": "shotlingo-4d562fb0@store=<apple|google>:<id>",
+      "examples": [
+        "shotlingo-4d562fb0@store=apple:6748750121",
+        "shotlingo-4d562fb0@store=google:com.example.app"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["kind", "id"],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": ["apple", "google"]
+          },
+          "id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

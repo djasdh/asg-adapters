@@ -1,0 +1,18 @@
+{
+  "adapterId": "shotlingo-4d562fb0",
+  "revision": "ea69a26441eac7e4fe475f99b6bb662389da965d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 12154,
+      "output": 4834,
+      "reasoning": 10493,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 74298
+}

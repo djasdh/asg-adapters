@@ -1,4 +1,4 @@
-# 已生成 500 个适配器
+# 已生成 506 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -140,6 +140,7 @@
 - [echoteka-audio-mastering-for-ai-song-aae4a0e4](../adapters/echoteka-audio-mastering-for-ai-song-aae4a0e4/) · multimedia · failed · service、limits、presets
 - [ecomdrive-afede7a8](../adapters/ecomdrive-afede7a8/) · commerce · untested · store、order、inventory
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
+- [edgebook-63d95028](../adapters/edgebook-63d95028/) · research · failed · log、note、review、screenshot
 - [ekwo-os-open-source-accounting-ledge-40178b97](../adapters/ekwo-os-open-source-accounting-ledge-40178b97/) · developer · untested · book、user
 - [eli5-park-adventures-5dd42fd5](../adapters/eli5-park-adventures-5dd42fd5/) · research · failed · park
 - [elsinore-us-tiktok-shop-competitor-p-64c5d8db](../adapters/elsinore-us-tiktok-shop-competitor-p-64c5d8db/) · commerce · failed · alert、price、product
@@ -227,6 +228,7 @@
 - [jackal-alpha-data-05b8e601](../adapters/jackal-alpha-data-05b8e601/) · data · untested · email、pdf、post
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · untested · law、article、citation
+- [joxo-23187666](../adapters/joxo-23187666/) · social · failed · project、collection、task
 - [json2video-a204a138](../adapters/json2video-a204a138/) · multimedia · untested · account、template、video
 - [juegos-de-oferta-precios-de-juegos-64761f96](../adapters/juegos-de-oferta-precios-de-juegos-64761f96/) · commerce · failed · game、price、store
 - [jurimetriaes-jues-22d34f51](../adapters/jurimetriaes-jues-22d34f51/) · research · untested · citation、law、profile
@@ -260,6 +262,7 @@
 - [local-store-hours-map-conflict-holid-7aca2c79](../adapters/local-store-hours-map-conflict-holid-7aca2c79/) · commerce · untested · store_hours
 - [locl-hva-skjer-i-norske-byer-5560d395](../adapters/locl-hva-skjer-i-norske-byer-5560d395/) · geo · failed · event、place、venue
 - [logbrew-26e8b792](../adapters/logbrew-26e8b792/) · commerce · untested · issue、log、product
+- [logimu-b68d7dcf](../adapters/logimu-b68d7dcf/) · commerce · partial · product、price、stock
 - [longevity-review-296d2337](../adapters/longevity-review-296d2337/) · commerce · failed · review、price、profile
 - [lotsbusiness-5455e216](../adapters/lotsbusiness-5455e216/) · web · untested · profile、listing、email
 - [ludo-ai-game-assets-aa2a9eba](../adapters/ludo-ai-game-assets-aa2a9eba/) · entertainment · untested · job
@@ -345,6 +348,7 @@
 - [primitive-paper-ddd2197f](../adapters/primitive-paper-ddd2197f/) · research · failed · paper、document、form、slide
 - [printful-a238cd3b](../adapters/printful-a238cd3b/) · commerce · untested · product、order、store
 - [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
+- [prompt-co-shared-operational-memory-5f94e015](../adapters/prompt-co-shared-operational-memory-5f94e015/) · geo · failed · thread、entity、collection
 - [promptdata-ec820bce](../adapters/promptdata-ec820bce/) · other · untested · answer、citation
 - [proweblook-bf2b13fa](../adapters/proweblook-bf2b13fa/) · web · untested · email、search-result
 - [publicrows-web-3275c17a](../adapters/publicrows-web-3275c17a/) · web · untested · search-result、pdf、contact、map
@@ -363,6 +367,7 @@
 - [reportgem-global-research-b715e419](../adapters/reportgem-global-research-b715e419/) · research · untested · filing、earnings
 - [resell-pro-c644c85a](../adapters/resell-pro-c644c85a/) · commerce · untested · listing、product、price
 - [restaurantdoctorai-d428ced9](../adapters/restaurantdoctorai-d428ced9/) · web · untested · recipe
+- [rivalead-no-account-29a3a50b](../adapters/rivalead-no-account-29a3a50b/) · finance · failed · company
 - [rixl-media-cloud-5a8524d6](../adapters/rixl-media-cloud-5a8524d6/) · multimedia · untested · video、image、feed、subtitle、audio、music-track
 - [robosystems-bridge-953f4594](../adapters/robosystems-bridge-953f4594/) · finance · untested · graph、collection
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · untested · flight
@@ -388,6 +393,7 @@
 - [shj1995-creatorflow-194a7347](../adapters/shj1995-creatorflow-194a7347/) · chinese · untested · video、channel、workflow、user
 - [shooster-holdings-9ee380f3](../adapters/shooster-holdings-9ee380f3/) · research · failed · portfolio
 - [shopsbuilder-ai-store-builder-16bc03e6](../adapters/shopsbuilder-ai-store-builder-16bc03e6/) · commerce · failed · store、product、order、inventory
+- [shotlingo-4d562fb0](../adapters/shotlingo-4d562fb0/) · web · failed · screenshot、store
 - [shufa-9002c31e](../adapters/shufa-9002c31e/) · chinese · untested · word、character、dictionary、topic、exam
 - [sig-ai-ocean-407c8143](../adapters/sig-ai-ocean-407c8143/) · environment · untested · dataset、model
 - [signal-brief-43f6651e](../adapters/signal-brief-43f6651e/) · finance · failed · news、stock、price

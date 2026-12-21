@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "logimu-b68d7dcf",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "LOGIMU_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "2da12d4b0e0bdc40856cbd69c885bee5f16d568f7a4f640be2cee8b953891486",
+    "index.mjs": "c0fe94c5ea2382ee007f6e26632ecbf6c6a84014b800f6ac78899e6b7acc6ed4",
+    "gateway.yaml": "e873f40ea201f3150f22ae640b6755c55081753472f2a84fd9223a25a6534ba5"
+  }
+}

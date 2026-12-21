@@ -1,0 +1,29 @@
+{
+  "id": "rivalead-no-account-29a3a50b",
+  "name": "Rivalead 无账号版",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "公司公开站点的拆解画像，包含网站呈现的定位、信息与报价；内容以上游返回为准。",
+      "ref_syntax": "rivalead-no-account-29a3a50b@company=<domain>",
+      "examples": ["rivalead-no-account-29a3a50b@company=linear.app"],
+      "schema": {
+        "type": "object",
+        "description": "上游 teardown_website 的站点拆解结果，保留上游字段，不承诺固定字段。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:rivalead-no-account-29a3a50b",
+      "name": "Rivalead 公司发现",
+      "description": "按市场或业务需求检索 Rivalead 收录的 SaaS 公司，返回可继续读取的公司候选。"
+    }
+  ]
+}

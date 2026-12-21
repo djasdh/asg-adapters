@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "edgebook-63d95028",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "62badf051eb74876932f010899aacec73cbcc16f9ab5918de384c263e08cd0d9",
+    "index.mjs": "ddd69c69d9ac2c95ce1ea75c282b87fcf86a2a44e0583ce4a05cf49d94dbcecf",
+    "gateway.yaml": "729823a470f8c61debf7a258914e7a2253ba9a58ce8746b25549e4043c384fa4"
+  }
+}

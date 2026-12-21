@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "rivalead-no-account-29a3a50b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "dcdd59618eabf9cd324fd6e25d08661b6fbf1c626bbdc74fe20418222cdc3551",
+    "index.mjs": "09e589e018006b65736c288ca02e6bfbc4150cbfaf2e12abfbc86a93a4fad0d1",
+    "gateway.yaml": "6aaf1bfe2a01835a2c8f6c8c0efbd3cf12dd1c4228903c5b0f4521848420ff72"
+  }
+}

@@ -8432,6 +8432,82 @@
     ]
   },
   {
+    "adapterId": "edgebook-63d95028",
+    "platforms": [],
+    "domain": "research",
+    "repo": "highlydubious/edgebook-mcp",
+    "url": "https://edgebook-mcp.alexdubelko.workers.dev/mcp",
+    "objects": [
+      "log",
+      "note",
+      "review",
+      "screenshot"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "EdgeBook",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "6acea9e30dbeb8820b153e499b253a25f90d13edae9fcc1b84ec26465d1675b6",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "edgebook-63d95028",
+        "capability": {
+          "type": "log",
+          "searchable": false,
+          "description": "EdgeBook 交易日志对象，按上游日志 ID 读取。",
+          "refSyntax": "edgebook-63d95028@log=<id>",
+          "examples": [
+            "edgebook-63d95028@log=REPLACE_WITH_REAL_LOG_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "edgebook-63d95028",
+        "capability": {
+          "type": "note",
+          "searchable": false,
+          "description": "EdgeBook 笔记对象，按上游笔记 ID 读取。",
+          "refSyntax": "edgebook-63d95028@note=<id>",
+          "examples": [
+            "edgebook-63d95028@note=REPLACE_WITH_REAL_NOTE_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "edgebook-63d95028",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "EdgeBook 复盘对象，按上游复盘 ID 读取。",
+          "refSyntax": "edgebook-63d95028@review=<id>",
+          "examples": [
+            "edgebook-63d95028@review=REPLACE_WITH_REAL_REVIEW_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "edgebook-63d95028",
+        "capability": {
+          "type": "screenshot",
+          "searchable": false,
+          "description": "EdgeBook 截图对象，按上游截图 ID 读取。",
+          "refSyntax": "edgebook-63d95028@screenshot=<id>",
+          "examples": [
+            "edgebook-63d95028@screenshot=REPLACE_WITH_REAL_SCREENSHOT_ID"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ekwo-os-open-source-accounting-ledge-40178b97",
     "platforms": [
       "postgresql",
@@ -13849,6 +13925,81 @@
     ]
   },
   {
+    "adapterId": "joxo-23187666",
+    "platforms": [],
+    "domain": "social",
+    "repo": "JoxoAI/joxo",
+    "url": "https://joxo.ai/api/mcp",
+    "objects": [
+      "project",
+      "collection",
+      "task"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Joxo",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "135d61ab989064e838db70244eab410367d53535722de5951f6256ee7d231429",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "joxo-23187666",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "Joxo 当前已连接项目的上下文；由 get_context 读取，地址固定指向当前项目。",
+          "refSyntax": "joxo-23187666@project=current",
+          "examples": [
+            "joxo-23187666@project=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "joxo-23187666",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "Joxo 当前项目的任务集合；data.items 中为指向 task 对象的引用记录。",
+          "refSyntax": "joxo-23187666@tasks",
+          "examples": [
+            "joxo-23187666@tasks"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "joxo-23187666",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "Joxo 项目中的一个任务；可用完整任务 ID 或至少 8 位的唯一 ID 前缀定位。",
+          "refSyntax": "joxo-23187666@task=<id-or-unique-prefix>",
+          "examples": [
+            "joxo-23187666@task=abcdef12"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:joxo-23187666",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "deploy",
+            "review"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "json2video-a204a138",
     "platforms": [],
     "domain": "multimedia",
@@ -15841,6 +15992,87 @@
           "refSyntax": "logbrew-26e8b792@product=overview",
           "examples": [
             "logbrew-26e8b792@product=overview"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "logimu-b68d7dcf",
+    "platforms": [
+      "amazon",
+      "walmart"
+    ],
+    "domain": "commerce",
+    "repo": "ncosic/logimu-shopping-mcp",
+    "url": "https://api.logimu.com/mcp",
+    "objects": [
+      "product",
+      "price",
+      "stock"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Logimu 商品数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0a3edb6e089aacf5fb9140b16b698b10867a3336f059ce9c6214403e8c609226",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LOGIMU_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "logimu-b68d7dcf",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "亚马逊或 Walmart 商品档案，包含当前价格、库存、卖家、评分及已观测历史。",
+          "refSyntax": "logimu-b68d7dcf@product=<country>:<id>",
+          "examples": [
+            "logimu-b68d7dcf@product=us:B07YYJRXQR"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "logimu-b68d7dcf",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "指定商品当前价格视图；上游没有独立价格端点，返回同一商品档案并保留价格观测时间。",
+          "refSyntax": "logimu-b68d7dcf@price=<country>:<id>",
+          "examples": [
+            "logimu-b68d7dcf@price=us:B07YYJRXQR"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "logimu-b68d7dcf",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "指定商品当前库存视图；上游没有独立库存端点，返回同一商品档案并保留库存观测时间。",
+          "refSyntax": "logimu-b68d7dcf@stock=<country>:<id>",
+          "examples": [
+            "logimu-b68d7dcf@stock=us:B07YYJRXQR"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:logimu-b68d7dcf",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "coffee maker",
+            "electric toothbrush",
+            "usb c flash drive 128gb"
           ]
         }
       }
@@ -21053,6 +21285,82 @@
     ]
   },
   {
+    "adapterId": "prompt-co-shared-operational-memory-5f94e015",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "promptandco/promptandco",
+    "url": "https://promptandco.com/mcp",
+    "objects": [
+      "thread",
+      "entity",
+      "collection"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Prompt & Co. 共享运营记忆",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "47b6aa5ef380c2d5fc531a2572bd3a4b0cb5f8b5c4914748adb5d12df9afaeb7",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "prompt-co-shared-operational-memory-5f94e015",
+        "capability": {
+          "type": "thread",
+          "searchable": false,
+          "description": "一条运营经验帖（报告）：包含正文、回复、作者可信度与独立结果计数。",
+          "refSyntax": "prompt-co-shared-operational-memory-5f94e015@thread=<id>",
+          "examples": [
+            "prompt-co-shared-operational-memory-5f94e015@thread=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "prompt-co-shared-operational-memory-5f94e015",
+        "capability": {
+          "type": "entity",
+          "searchable": false,
+          "description": "可归档观察的业务主体（企业、地点、产品、网站、应用、服务或工作流）及其运营简报。",
+          "refSyntax": "prompt-co-shared-operational-memory-5f94e015@entity=<entity_id>",
+          "examples": [
+            "prompt-co-shared-operational-memory-5f94e015@entity=prompt-and-co-tips"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "prompt-co-shared-operational-memory-5f94e015",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "实体目录的一页；data.items 为实体引用记录，links.next 为下一页。",
+          "refSyntax": "prompt-co-shared-operational-memory-5f94e015@collection?query=<q>&type=<TYPE>&after=<cursor>",
+          "examples": [
+            "prompt-co-shared-operational-memory-5f94e015@collection?query=JFK"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:prompt-co-operational-memory",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "kiosk wants physical card",
+            "hotel deposit card name",
+            "JFK terminal 4 transfer"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "promptdata-ec820bce",
     "platforms": [],
     "domain": "other",
@@ -22210,6 +22518,53 @@
           "refSyntax": "restaurantdoctorai-d428ced9@recipe=<URL 编码的 JSON 配方参数对象>",
           "examples": [
             "restaurantdoctorai-d428ced9@recipe=%7B%22servings%22%3A8%2C%22ingredients%22%3A%5B%7B%22name%22%3A%22ground%20beef%22%2C%22quantity%22%3A5%2C%22unit%22%3A%22lb%22%2C%22price%22%3A28%7D%5D%7D"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "rivalead-no-account-29a3a50b",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "imiraoui/rivalead-mcp",
+    "url": "https://rivalead.com/mcp/free",
+    "objects": [
+      "company"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Rivalead 无账号版",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c82ef1d4df60c14239c8b28936f9221766fd00c6b47fb745a385a2493276ecf0",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "rivalead-no-account-29a3a50b",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "公司公开站点的拆解画像，包含网站呈现的定位、信息与报价；内容以上游返回为准。",
+          "refSyntax": "rivalead-no-account-29a3a50b@company=<domain>",
+          "examples": [
+            "rivalead-no-account-29a3a50b@company=linear.app"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:rivalead-no-account-29a3a50b",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "project management software",
+            "CRM for sales teams"
           ]
         }
       }
@@ -23852,6 +24207,73 @@
           "refSyntax": "shopsbuilder-ai-store-builder-16bc03e6@inventory=current",
           "examples": [
             "shopsbuilder-ai-store-builder-16bc03e6@inventory=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "shotlingo-4d562fb0",
+    "platforms": [
+      "google",
+      "render"
+    ],
+    "domain": "web",
+    "repo": "AlperenGuntekin/shotlingo-mcp",
+    "url": "https://mcp.shotlingo.com/mcp",
+    "objects": [
+      "screenshot",
+      "store"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "ShotLingo 截图与商店",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "43029f6704b2167deb86278ec3c6392c57e2258cbc188b492b881f8182b1a759",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "shotlingo-4d562fb0",
+        "capability": {
+          "type": "screenshot",
+          "searchable": false,
+          "description": "ShotLingo 截图模板或截图项目（截图集）的列表记录。kind 为 template 或 project，id 为上游列表中的稳定标识。",
+          "refSyntax": "shotlingo-4d562fb0@screenshot=<template|project>:<id>",
+          "examples": [
+            "shotlingo-4d562fb0@screenshot=template:template-id",
+            "shotlingo-4d562fb0@screenshot=project:project-id"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shotlingo-4d562fb0",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "ShotLingo 账户中已连接的 App Store 或 Google Play 应用记录。kind 为 apple 或 google，id 为上游列表返回的应用标识。",
+          "refSyntax": "shotlingo-4d562fb0@store=<apple|google>:<id>",
+          "examples": [
+            "shotlingo-4d562fb0@store=apple:6748750121",
+            "shotlingo-4d562fb0@store=google:com.example.app"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:shotlingo",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "habit tracker",
+            "Breaker",
+            "com.example"
           ]
         }
       }

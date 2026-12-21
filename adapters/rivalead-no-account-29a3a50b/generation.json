@@ -1,0 +1,18 @@
+{
+  "adapterId": "rivalead-no-account-29a3a50b",
+  "revision": "ee0c170a554fb8b7d08d6f24b426d5d32da4e825",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7858,
+      "output": 3944,
+      "reasoning": 9151,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 57131
+}

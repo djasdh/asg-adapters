@@ -1,0 +1,23 @@
+search:
+  sources:
+    joxo_23187666_list_tasks:
+      type: mcp
+      adapter_only: true
+      tool: list_tasks
+      transport:
+        type: http
+        url: "https://joxo.ai/api/mcp"
+      timeout_ms: 30000
+    joxo_23187666_get_context:
+      type: mcp
+      adapter_only: true
+      tool: get_context
+      transport:
+        type: http
+        url: "https://joxo.ai/api/mcp"
+      timeout_ms: 30000
+extensions:
+  joxo-23187666:
+    mcp_sources:
+      - joxo_23187666_list_tasks
+      - joxo_23187666_get_context

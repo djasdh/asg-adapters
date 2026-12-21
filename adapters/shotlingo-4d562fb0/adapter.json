@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "shotlingo-4d562fb0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "584555818f6afb63ea174c905cdd59a0c50da0ad8975d20a84cd17adc39ec6e9",
+    "index.mjs": "db2fb54b41013c32839423625eff1ffa0c32dff4d35f32229b53c330bd15e171",
+    "gateway.yaml": "b1e0022f0e2bf10e1afc0d22f6f42876741d8fc432a425f549d85180971a27c2"
+  }
+}

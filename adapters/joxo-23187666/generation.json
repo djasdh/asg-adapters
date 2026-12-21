@@ -1,0 +1,18 @@
+{
+  "adapterId": "joxo-23187666",
+  "revision": "7d977b55307fb15f373eeb819defdc3f0223586e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 28423,
+      "output": 3688,
+      "reasoning": 11069,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 75590
+}

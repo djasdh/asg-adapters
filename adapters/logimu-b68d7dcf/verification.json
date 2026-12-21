@@ -1,0 +1,93 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "logimu-b68d7dcf"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LOGIMU_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:logimu_b68d7dcf_product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "logimu-b68d7dcf"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "logimu-b68d7dcf@product=us:B07YYJRXQR",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "logimu-b68d7dcf@price=us:B07YYJRXQR",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "logimu-b68d7dcf@stock=us:B07YYJRXQR",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:logimu-b68d7dcf"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:logimu-b68d7dcf"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "failed",
+      "ref": "logimu-b68d7dcf@product=us:B078NN17K3",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "failed",
+      "ref": "logimu-b68d7dcf@product=us:B018UQ5AMS",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "logimu-b68d7dcf@product=us:B07GV2S1GS",
+      "code": "CANDIDATE_LIMIT"
+    }
+  ],
+  "adapterId": "logimu-b68d7dcf",
+  "version": "0.1.0",
+  "packageSha256": "0a3edb6e089aacf5fb9140b16b698b10867a3336f059ce9c6214403e8c609226",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 2086
+}

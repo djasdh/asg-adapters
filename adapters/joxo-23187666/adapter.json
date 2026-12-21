@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "joxo-23187666",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "8136a3e93660d95c6afcef7d84fad3e2140605734945e371f4272d8ed6d5f1e7",
+    "index.mjs": "1d1b322f71b6c43e723fa7bb061a095a2ee25877b1cdaa9a1cadfaf1cab9909f",
+    "gateway.yaml": "7c1f4a3a0da805a11409ccad69fa4311d4d7e615bebb3ef477406899828e8bcd"
+  }
+}
