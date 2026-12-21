@@ -1,0 +1,29 @@
+{
+  "id": "amazon-listing-image-and-video-amazo-ec8b8406",
+  "name": "Amazon Agent Iris 工作流说明",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "guide",
+      "description": "Amazon listing 图片与视频生成服务的上游工作流说明，由只读工具 start_here 返回。该对象不包含 listing、图片、视频、商品或评论数据。",
+      "ref_syntax": "amazon-listing-image-and-video-amazo-ec8b8406@guide=workflow",
+      "examples": [
+        "amazon-listing-image-and-video-amazo-ec8b8406@guide=workflow"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "description": "上游 start_here 返回的工作流说明文本；如果上游以结构化内容返回，则为序列化后的 JSON 文本"
+          }
+        },
+        "required": ["text"]
+      }
+    }
+  ]
+}

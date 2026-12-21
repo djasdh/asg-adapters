@@ -1,0 +1,49 @@
+search:
+  sources:
+    inboxy_mail_read:
+      type: mcp
+      adapter_only: true
+      tool: mail_read
+      transport:
+        type: http
+        url: "https://mcp.inboxy.net"
+        headers:
+          Authorization: "env:INBOXY_API_KEY"
+      timeout_ms: 30000
+    inboxy_mail_search:
+      type: mcp
+      adapter_only: true
+      tool: mail_search
+      transport:
+        type: http
+        url: "https://mcp.inboxy.net"
+        headers:
+          Authorization: "env:INBOXY_API_KEY"
+      timeout_ms: 30000
+    inboxy_feed_list:
+      type: mcp
+      adapter_only: true
+      tool: feed_list
+      transport:
+        type: http
+        url: "https://mcp.inboxy.net"
+        headers:
+          Authorization: "env:INBOXY_API_KEY"
+      timeout_ms: 30000
+    inboxy_article_read:
+      type: mcp
+      adapter_only: true
+      tool: article_read
+      transport:
+        type: http
+        url: "https://mcp.inboxy.net"
+        headers:
+          Authorization: "env:INBOXY_API_KEY"
+      timeout_ms: 30000
+extensions:
+  inboxy-b30c61a1:
+    mcp_sources:
+      - inboxy_mail_read
+      - inboxy_mail_search
+      - inboxy_feed_list
+      - inboxy_article_read

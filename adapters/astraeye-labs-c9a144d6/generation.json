@@ -1,0 +1,18 @@
+{
+  "adapterId": "astraeye-labs-c9a144d6",
+  "revision": "b3f893b0f0de84c5efe4ac8542cf4307a3b991d3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3101,
+      "output": 2913,
+      "reasoning": 12156,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 96663
+}

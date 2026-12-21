@@ -1,0 +1,44 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "plain-freight-a16d639c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "plain-freight-a16d639c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "plain-freight-a16d639c@price?weight_kg=1"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "plain-freight-a16d639c@shipment=YOUR_TRACKING_TOKEN",
+      "code": "OBJECT_NOT_FOUND"
+    }
+  ],
+  "adapterId": "plain-freight-a16d639c",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 2215
+}

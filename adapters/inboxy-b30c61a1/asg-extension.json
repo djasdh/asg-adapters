@@ -1,0 +1,39 @@
+{
+  "id": "inboxy-b30c61a1",
+  "name": "inboxy",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "email",
+      "description": "inboxy 邮箱中的一封邮件，通过 mail_* 读取类工具获取。",
+      "ref_syntax": "inboxy-b30c61a1@email=<id>",
+      "examples": ["inboxy-b30c61a1@email=msg_example"],
+      "schema": { "type": "object" }
+    },
+    {
+      "type": "feed",
+      "description": "inboxy 中的一个 RSS 订阅源，通过 feed_* 分组获取。",
+      "ref_syntax": "inboxy-b30c61a1@feed=<id>",
+      "examples": ["inboxy-b30c61a1@feed=feed_example"],
+      "schema": { "type": "object" }
+    },
+    {
+      "type": "rss-feed",
+      "description": "RSS 订阅源中的一篇文章，通过 article_* 分组获取。",
+      "ref_syntax": "inboxy-b30c61a1@rss-feed=<id>",
+      "examples": ["inboxy-b30c61a1@rss-feed=article_example"],
+      "schema": { "type": "object" }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:inboxy-b30c61a1",
+      "name": "inboxy 邮件搜索",
+      "description": "通过 inboxy 的 mail_search 搜索当前账户的邮件，返回可独立寻址的 email 引用。"
+    }
+  ]
+}

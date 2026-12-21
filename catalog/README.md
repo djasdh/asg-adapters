@@ -1,4 +1,4 @@
-# 已生成 232 个适配器
+# 已生成 237 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -35,6 +35,7 @@
 - [apick-b2b-356eb698](../adapters/apick-b2b-356eb698/) · web · untested · package、email
 - [truvek-a597faf2](../adapters/truvek-a597faf2/) · web · failed · email、law
 - [hasdata-bing-22ee0f95](../adapters/hasdata-bing-22ee0f95/) · web · untested · search-result
+- [google-flights-search-real-time-fare-75e27b43](../adapters/google-flights-search-real-time-fare-75e27b43/) · web · failed · flight、price
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -52,6 +53,7 @@
 - [china-news-feed-5b838b29](../adapters/china-news-feed-5b838b29/) · chinese · failed · news、feed
 - [ai-4b388b4f](../adapters/ai-4b388b4f/) · chinese · failed · answer、law
 - [sansan0-trendradar-305224f4](../adapters/sansan0-trendradar-305224f4/) · chinese · failed · news、trend
+- [plain-freight-a16d639c](../adapters/plain-freight-a16d639c/) · chinese · partial · price、shipment
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -91,6 +93,7 @@
 - [youtube-transcripts-search-jobs-ston-d2a7d73f](../adapters/youtube-transcripts-search-jobs-ston-d2a7d73f/) · multimedia · failed · transcript、channel、comment
 - [screenfire-626df305](../adapters/screenfire-626df305/) · multimedia · untested · overview、collection、product、screen
 - [flickdirect-movie-6d9ba27e](../adapters/flickdirect-movie-6d9ba27e/) · multimedia · partial · movie
+- [amazon-listing-image-and-video-amazo-ec8b8406](../adapters/amazon-listing-image-and-video-amazo-ec8b8406/) · multimedia · untested · guide
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -141,6 +144,7 @@
 - [pops4-filing-boards-1463402e](../adapters/pops4-filing-boards-1463402e/) · finance · failed · company
 - [the-infxl-angle-12e22efc](../adapters/the-infxl-angle-12e22efc/) · finance · failed · sample-brief、company、brief、collection、account
 - [fishpond-company-intel-10c901d2](../adapters/fishpond-company-intel-10c901d2/) · finance · untested · company、profile、contact
+- [astraeye-labs-c9a144d6](../adapters/astraeye-labs-c9a144d6/) · finance · untested · stock、crypto
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -183,6 +187,7 @@
 - [gnews-6d27b089](../adapters/gnews-6d27b089/) · news · untested · news、headlines
 - [hamir-e755d09c](../adapters/hamir-e755d09c/) · news · failed · article
 - [rss-and-news-feeds-for-agents-32a52a2b](../adapters/rss-and-news-feeds-for-agents-32a52a2b/) · news · failed · feed、rss-feed、news
+- [inboxy-b30c61a1](../adapters/inboxy-b30c61a1/) · news · failed · email、feed、rss-feed
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task

@@ -1,0 +1,36 @@
+{
+  "id": "plain-freight-a16d639c",
+  "name": "Plain Freight 运费估算与货件追踪",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "price",
+      "description": "通过 Plain Freight 的 estimate_price 读取中国至美国门到门 DDP 粗略运费估算。该对象是询价前的估算结果，不是正式报价，也不生成报价记录或预订。货物需要人工审核时，上游不提供价格。",
+      "ref_syntax": "plain-freight-a16d639c@price?weight_kg=<公斤>[&product=<品名>][&carton_length_cm=<厘米>&carton_width_cm=<厘米>&carton_height_cm=<厘米>&carton_count=<箱数>][&total_cbm=<立方米>]",
+      "examples": [
+        "plain-freight-a16d639c@price?weight_kg=1",
+        "plain-freight-a16d639c@price?weight_kg=25&carton_length_cm=60&carton_width_cm=40&carton_height_cm=30&carton_count=2&product=plastic%20toys"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 estimate_price 返回的结构化估算结果，包含计费重、时效估算、是否含美国进口关税及可用时的运费数字；具体字段以上游响应为准。"
+      }
+    },
+    {
+      "type": "shipment",
+      "description": "通过 Plain Freight 的 track_shipment 读取已预订货件的只读追踪记录，包括当前生命周期阶段、路线和带日期的事件。追踪令牌即读取凭据，由持有追踪链接的人提供。",
+      "ref_syntax": "plain-freight-a16d639c@shipment=<追踪令牌或经过 URL 编码的 https://plainfreight.com/track/<令牌> 链接>",
+      "examples": [
+        "plain-freight-a16d639c@shipment=YOUR_TRACKING_TOKEN"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 track_shipment 返回的货件只读追踪记录，包含当前阶段、路线和事件；不包含费用与利润字段。"
+      }
+    }
+  ]
+}

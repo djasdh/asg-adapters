@@ -555,6 +555,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "google-flights-search-real-time-fare-75e27b43",
+    "platforms": [
+      "google",
+      "booking"
+    ],
+    "domain": "web",
+    "repo": "mtnrabi/google-flights-mcp",
+    "url": "https://flights.flightpowers.com/mcp",
+    "objects": [
+      "flight",
+      "price"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -789,6 +804,18 @@
       "trend"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "plain-freight-a16d639c",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "plainfreight-com/plainfreight-mcp",
+    "url": "https://plainfreight.com/api/mcp",
+    "objects": [
+      "price",
+      "shipment"
+    ],
+    "status": "partial"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -1353,6 +1380,20 @@
       "movie"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "amazon-listing-image-and-video-amazo-ec8b8406",
+    "platforms": [
+      "amazon",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "KuudoAI/amazon-agent-iris-mcp",
+    "url": "https://iris.kuudo.com/mcp",
+    "objects": [
+      "guide"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -2088,6 +2129,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "astraeye-labs-c9a144d6",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "alexeykovalyov/astraeye-labs-mcp",
+    "url": "https://astraeyelabs.io/mcp",
+    "objects": [
+      "stock",
+      "crypto"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -2794,6 +2847,21 @@
       "feed",
       "rss-feed",
       "news"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "inboxy-b30c61a1",
+    "platforms": [
+      "rss"
+    ],
+    "domain": "news",
+    "repo": "inboxy/mcp",
+    "url": "https://mcp.inboxy.net",
+    "objects": [
+      "email",
+      "feed",
+      "rss-feed"
     ],
     "status": "failed"
   },

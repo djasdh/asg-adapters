@@ -1,0 +1,42 @@
+{
+  "id": "google-flights-search-real-time-fare-75e27b43",
+  "name": "Google Flights 实时票价",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:google-flights-search-real-time-fare-75e27b43",
+      "name": "Google Flights 实时票价",
+      "description": "按出发机场、目的地机场和日期搜索 Google Flights 实时票价；单程直接查询，往返用晚数范围查询。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "flight",
+      "description": "一次实时航班搜索返回的单个航班行程，包含上游返回的票价、价格区间判断及购买链接等字段。",
+      "ref_syntax": "google-flights-search-real-time-fare-75e27b43@flight?origin=<三字机场码>&dest=<三字机场码列表>&depart=<YYYY-MM-DD或起止日期>&[nights=<晚数或晚数范围>]&[adults=<人数>]&index=<结果序号>",
+      "examples": [
+        "google-flights-search-real-time-fare-75e27b43@flight?origin=TLV&dest=LCA&depart=2026-10-01&index=0",
+        "google-flights-search-real-time-fare-75e27b43@flight?origin=TLV&dest=FCO&depart=2026-05-01..2026-05-31&nights=5..7&index=0"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "price",
+      "description": "单个航班结果中的实时票价与价格判断信息，是 flight 对象所对应行程的票价视图。",
+      "ref_syntax": "google-flights-search-real-time-fare-75e27b43@price?origin=<三字机场码>&dest=<三字机场码列表>&depart=<YYYY-MM-DD或起止日期>&[nights=<晚数或晚数范围>]&[adults=<人数>]&index=<结果序号>",
+      "examples": [
+        "google-flights-search-real-time-fare-75e27b43@price?origin=TLV&dest=LCA&depart=2026-10-01&index=0",
+        "google-flights-search-real-time-fare-75e27b43@price?origin=TLV&dest=FCO&depart=2026-05-01..2026-05-31&nights=5..7&index=0"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

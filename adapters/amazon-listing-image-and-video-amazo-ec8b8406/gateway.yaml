@@ -1,0 +1,15 @@
+search:
+  sources:
+    iris_start_here:
+      type: mcp
+      adapter_only: true
+      tool: start_here
+      transport:
+        type: http
+        url: https://iris.kuudo.com/mcp
+        headers:
+          Authorization: env:KUUDO_IRIS_AUTHORIZATION
+      timeout_ms: 30000
+extensions:
+  amazon-listing-image-and-video-amazo-ec8b8406:
+    mcp_sources: [iris_start_here]

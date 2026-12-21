@@ -1,0 +1,18 @@
+{
+  "adapterId": "plain-freight-a16d639c",
+  "revision": "13bebb31816b2f621c41ca180b8d9f2d3d9db620",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3117,
+      "output": 2648,
+      "reasoning": 6711,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 62316
+}
