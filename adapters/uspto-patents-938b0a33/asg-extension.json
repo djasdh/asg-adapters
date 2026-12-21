@@ -1,0 +1,61 @@
+{
+  "id": "uspto-patents-938b0a33",
+  "name": "USPTO Patents",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "patent",
+      "description": "单件美国专利的完整记录，按专利号读取。",
+      "ref_syntax": "uspto-patents-938b0a33@patent=<patent_number>",
+      "examples": ["uspto-patents-938b0a33@patent=11000000"],
+      "schema": {
+        "type": "object",
+        "description": "上游 uspto_read_patent 返回的专利记录，通常包含标题、日期、摘要、权利要求、受让人和发明人；保留上游字段。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "portfolio",
+      "description": "某受让人名下的美国专利集合；单次最多读取上游允许的 5000 条。",
+      "ref_syntax": "uspto-patents-938b0a33@portfolio=<assignee>",
+      "examples": ["uspto-patents-938b0a33@portfolio=Microsoft Technology Licensing, LLC"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "count": { "type": "integer" },
+          "patents": { "type": "array", "items": { "type": "object" } }
+        },
+        "required": ["patents"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "citation",
+      "description": "围绕单件专利的引用关系图；direction 可为 backward、forward、both，depth 为 1 或 2。",
+      "ref_syntax": "uspto-patents-938b0a33@citation=<patent_number>:<direction>:<depth>",
+      "examples": ["uspto-patents-938b0a33@citation=11000000:backward:1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "nodes": { "type": "array", "items": { "type": "object" } },
+          "edges": { "type": "array", "items": { "type": "object" } },
+          "nodeCount": { "type": "integer" },
+          "edgeCount": { "type": "integer" }
+        },
+        "required": ["nodes", "edges"],
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:uspto-patents-938b0a33",
+      "name": "USPTO 专利检索",
+      "description": "按自由文本检索美国授权专利，返回可寻址的专利引用与标题摘要。"
+    }
+  ]
+}

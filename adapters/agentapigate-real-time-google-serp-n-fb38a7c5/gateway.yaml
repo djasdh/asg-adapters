@@ -1,0 +1,23 @@
+search:
+  sources:
+    apg_get_endpoint_schema:
+      type: mcp
+      adapter_only: true
+      tool: get_endpoint_schema
+      transport:
+        type: http
+        url: "https://mcp.agentapigate.ai/mcp"
+      timeout_ms: 30000
+    apg_call_endpoint:
+      type: mcp
+      adapter_only: true
+      tool: call_endpoint
+      transport:
+        type: http
+        url: "https://mcp.agentapigate.ai/mcp"
+        headers:
+          Authorization: "env:AGENTAPIGATE_API_KEY"
+      timeout_ms: 60000
+extensions:
+  agentapigate-real-time-google-serp-n-fb38a7c5:
+    mcp_sources: [apg_get_endpoint_schema, apg_call_endpoint]

@@ -1,0 +1,90 @@
+{
+  "id": "youtube-search-results-scraper-keywo-41f31eba",
+  "name": "YouTube 搜索结果",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "search-result",
+      "description": "一条 YouTube 关键词搜索结果，包含名次、标题、链接，以及上游返回的频道、播放量、发布时间和时长等可见信息。",
+      "ref_syntax": "youtube-search-results-scraper-keywo-41f31eba@search-result=q=<URL 编码关键词>&rank=<名次>",
+      "examples": [
+        "youtube-search-results-scraper-keywo-41f31eba@search-result=q=javascript%20tutorial&rank=1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "rank": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "该结果在对应关键词搜索中的名次"
+          },
+          "title": {
+            "type": "string",
+            "description": "视频标题"
+          },
+          "url": {
+            "type": "string",
+            "description": "视频链接"
+          },
+          "videoId": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "YouTube 视频 ID"
+          },
+          "channel": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "频道名称"
+          },
+          "views": {
+            "type": [
+              "integer",
+              "string",
+              "null"
+            ],
+            "description": "播放量数值或上游给出的播放量文本"
+          },
+          "published": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "上游返回的发布时间文本"
+          },
+          "duration": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "上游返回的视频时长文本"
+          }
+        },
+        "required": [
+          "rank",
+          "title",
+          "url"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:youtube-search-results-scraper-keywo-41f31eba",
+      "name": "YouTube 搜索结果",
+      "description": "按关键词搜索 YouTube，返回标题、链接、频道和播放量摘要。"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+search:
+  sources:
+    uspto_patents_938b0a33_patent_search:
+      type: mcp
+      adapter_only: true
+      tool: uspto_patent_search
+      transport:
+        type: http
+        url: https://uspto-patents-mcp.atlasword.workers.dev/mcp
+      timeout_ms: 30000
+    uspto_patents_938b0a33_read_patent:
+      type: mcp
+      adapter_only: true
+      tool: uspto_read_patent
+      transport:
+        type: http
+        url: https://uspto-patents-mcp.atlasword.workers.dev/mcp
+      timeout_ms: 30000
+    uspto_patents_938b0a33_assignee_portfolio:
+      type: mcp
+      adapter_only: true
+      tool: uspto_assignee_portfolio
+      transport:
+        type: http
+        url: https://uspto-patents-mcp.atlasword.workers.dev/mcp
+      timeout_ms: 30000
+    uspto_patents_938b0a33_citation_graph:
+      type: mcp
+      adapter_only: true
+      tool: uspto_citation_graph
+      transport:
+        type: http
+        url: https://uspto-patents-mcp.atlasword.workers.dev/mcp
+        headers:
+          Authorization: "env:USPTO_PATENTS_API_KEY"
+      timeout_ms: 30000
+extensions:
+  uspto-patents-938b0a33:
+    mcp_sources:
+      - uspto_patents_938b0a33_patent_search
+      - uspto_patents_938b0a33_read_patent
+      - uspto_patents_938b0a33_assignee_portfolio
+      - uspto_patents_938b0a33_citation_graph

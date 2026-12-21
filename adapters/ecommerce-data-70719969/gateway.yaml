@@ -1,0 +1,38 @@
+search:
+  sources:
+    ecommerce_data_70719969_search:
+      type: mcp
+      adapter_only: true
+      tool: ecommerce_api_search
+      transport:
+        type: http
+        url: "https://ecommercedataapi.com/mcp"
+        headers:
+          Authorization: "env:ECOMMERCE_DATA_API_TOKEN"
+      timeout_ms: 30000
+    ecommerce_data_70719969_describe:
+      type: mcp
+      adapter_only: true
+      tool: ecommerce_api_describe
+      transport:
+        type: http
+        url: "https://ecommercedataapi.com/mcp"
+        headers:
+          Authorization: "env:ECOMMERCE_DATA_API_TOKEN"
+      timeout_ms: 30000
+    ecommerce_data_70719969_call:
+      type: mcp
+      adapter_only: true
+      tool: ecommerce_api_call
+      transport:
+        type: http
+        url: "https://ecommercedataapi.com/mcp"
+        headers:
+          Authorization: "env:ECOMMERCE_DATA_API_TOKEN"
+      timeout_ms: 30000
+extensions:
+  ecommerce-data-70719969:
+    mcp_sources:
+      - ecommerce_data_70719969_search
+      - ecommerce_data_70719969_describe
+      - ecommerce_data_70719969_call

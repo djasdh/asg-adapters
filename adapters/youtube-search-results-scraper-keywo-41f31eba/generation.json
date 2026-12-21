@@ -1,0 +1,18 @@
+{
+  "adapterId": "youtube-search-results-scraper-keywo-41f31eba",
+  "revision": "543fc0bd90716b73afd870468aee242a40db42bd",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3716,
+      "output": 3979,
+      "reasoning": 17226,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 128996
+}

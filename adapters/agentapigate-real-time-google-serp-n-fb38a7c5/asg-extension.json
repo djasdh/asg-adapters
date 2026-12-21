@@ -1,0 +1,51 @@
+{
+  "id": "agentapigate-real-time-google-serp-n-fb38a7c5",
+  "name": "AgentAPIGate 实时 Google 搜索与端点目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "search-result",
+      "description": "通过 AgentAPIGate 的 search.google.web 端点实时检索得到的单条 Google 网页搜索结果。地址按“查询词 + 从 1 开始的结果序号”定位，读取时会重新执行同一查询。",
+      "ref_syntax": "agentapigate-real-time-google-serp-n-fb38a7c5@search-result=<查询词的 base64url>.<结果序号>",
+      "examples": [
+        "agentapigate-real-time-google-serp-n-fb38a7c5@search-result=TUNQIHNlcnZlcnM.1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string" },
+          "position": { "type": "integer", "minimum": 1, "maximum": 50 },
+          "title": { "type": "string" },
+          "url": { "type": "string" },
+          "snippet": { "type": "string" },
+          "endpoint": { "type": "string", "const": "search.google.web" }
+        },
+        "required": ["query", "position", "title", "url", "snippet", "endpoint"]
+      }
+    },
+    {
+      "type": "api",
+      "description": "AgentAPIGate 端点目录中的只读数据端点条目。通过端点 ID 读取其输入参数 Schema、示例参数与单次调用价格。",
+      "ref_syntax": "agentapigate-real-time-google-serp-n-fb38a7c5@api=<endpoint_id>",
+      "examples": [
+        "agentapigate-real-time-google-serp-n-fb38a7c5@api=search.google.web",
+        "agentapigate-real-time-google-serp-n-fb38a7c5@api=youtube.video.transcript"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_endpoint_schema 返回的端点输入 Schema、示例参数与价格信息。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:agentapigate-real-time-google-serp-n-fb38a7c5",
+      "name": "AgentAPIGate Google 网页搜索",
+      "description": "调用 AgentAPIGate 的 search.google.web 端点实时检索 Google 网页结果；每条结果可按“查询词 + 结果序号”地址再次读取。"
+    }
+  ]
+}

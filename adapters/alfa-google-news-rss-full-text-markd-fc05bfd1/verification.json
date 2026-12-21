@@ -1,0 +1,87 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "alfa-google-news-rss-full-text-markd-fc05bfd1"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:alfa_gn_search_google_news",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:alfa_gn_get_top_news",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:alfa_gn_fetch_rss_feeds",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:alfa_gn_extract_article_markdown",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "alfa-google-news-rss-full-text-markd-fc05bfd1"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "alfa-google-news-rss-full-text-markd-fc05bfd1@article=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FGoogle_News",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "alfa-google-news-rss-full-text-markd-fc05bfd1@rss-feed=https%3A%2F%2Ffeeds.bbci.co.uk%2Fnews%2Frss.xml",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "alfa-google-news-rss-full-text-markd-fc05bfd1@news=top",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:alfa-google-news-rss-full-text-markd-fc05bfd1",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "alfa-google-news-rss-full-text-markd-fc05bfd1",
+  "reason": "检查失败",
+  "elapsedMs": 925
+}

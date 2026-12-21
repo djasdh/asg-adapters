@@ -1,0 +1,49 @@
+search:
+  sources:
+    alfa_gn_search_google_news:
+      type: mcp
+      adapter_only: true
+      tool: search_google_news
+      transport:
+        type: http
+        url: https://alfa-project--google-news-rss-article-scraper.apify.actor/mcp
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 60000
+    alfa_gn_get_top_news:
+      type: mcp
+      adapter_only: true
+      tool: get_top_news
+      transport:
+        type: http
+        url: https://alfa-project--google-news-rss-article-scraper.apify.actor/mcp
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 60000
+    alfa_gn_fetch_rss_feeds:
+      type: mcp
+      adapter_only: true
+      tool: fetch_rss_feeds
+      transport:
+        type: http
+        url: https://alfa-project--google-news-rss-article-scraper.apify.actor/mcp
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 60000
+    alfa_gn_extract_article_markdown:
+      type: mcp
+      adapter_only: true
+      tool: extract_article_markdown
+      transport:
+        type: http
+        url: https://alfa-project--google-news-rss-article-scraper.apify.actor/mcp
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  alfa-google-news-rss-full-text-markd-fc05bfd1:
+    mcp_sources:
+      - alfa_gn_search_google_news
+      - alfa_gn_get_top_news
+      - alfa_gn_fetch_rss_feeds
+      - alfa_gn_extract_article_markdown

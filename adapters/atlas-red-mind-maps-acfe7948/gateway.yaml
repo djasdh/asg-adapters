@@ -1,0 +1,38 @@
+search:
+  sources:
+    atlas_red_mm_acfe7948_list_maps:
+      type: mcp
+      adapter_only: true
+      tool: list_maps
+      transport:
+        type: http
+        url: "https://app.atlas-red.com/mcp"
+        headers:
+          Authorization: "env:ATLAS_RED_TOKEN"
+      timeout_ms: 30000
+    atlas_red_mm_acfe7948_get_map:
+      type: mcp
+      adapter_only: true
+      tool: get_map
+      transport:
+        type: http
+        url: "https://app.atlas-red.com/mcp"
+        headers:
+          Authorization: "env:ATLAS_RED_TOKEN"
+      timeout_ms: 30000
+    atlas_red_mm_acfe7948_search_maps:
+      type: mcp
+      adapter_only: true
+      tool: search_maps
+      transport:
+        type: http
+        url: "https://app.atlas-red.com/mcp"
+        headers:
+          Authorization: "env:ATLAS_RED_TOKEN"
+      timeout_ms: 30000
+extensions:
+  atlas-red-mind-maps-acfe7948:
+    mcp_sources:
+      - atlas_red_mm_acfe7948_list_maps
+      - atlas_red_mm_acfe7948_get_map
+      - atlas_red_mm_acfe7948_search_maps

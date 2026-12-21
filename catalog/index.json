@@ -183,6 +183,76 @@
     "status": "untested"
   },
   {
+    "adapterId": "agentapigate-real-time-google-serp-n-fb38a7c5",
+    "platforms": [
+      "google",
+      "serpapi",
+      "twitter",
+      "threads",
+      "sec-edgar",
+      "youtube",
+      "douyin",
+      "xiaohongshu",
+      "instagram",
+      "linkedin",
+      "discord",
+      "medium",
+      "pinterest",
+      "telegram",
+      "twitch",
+      "arxiv",
+      "github",
+      "huggingface",
+      "bluesky",
+      "substack",
+      "google-maps",
+      "yelp",
+      "hackernews",
+      "reddit",
+      "tiktok",
+      "google-news",
+      "facebook",
+      "tiktok-ads",
+      "google-ads",
+      "clinicaltrials",
+      "openalex",
+      "shopify",
+      "walmart",
+      "shopee",
+      "amazon"
+    ],
+    "domain": "web",
+    "repo": "agentapigate-dev/agentapigate-mcp",
+    "url": "https://mcp.agentapigate.ai/mcp",
+    "objects": [
+      "search-result",
+      "api"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "henrycrawl-youtube-42db8655",
+    "platforms": [
+      "youtube",
+      "github",
+      "google",
+      "1688",
+      "amazon",
+      "ebay",
+      "aliexpress",
+      "apify"
+    ],
+    "domain": "multimedia",
+    "repo": "tidyware-app/henrycrawl-youtube-mcp",
+    "url": "https://henrycrawl-ecommerce-mcp.henrycrawl.workers.dev/mcp",
+    "objects": [
+      "transcript",
+      "comments",
+      "usage"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -218,6 +288,23 @@
       "place"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "uspto-patents-938b0a33",
+    "platforms": [
+      "uspto",
+      "patentsview",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "guptaprakhariitr/uspto-patents-mcp",
+    "url": "https://uspto-patents-mcp.atlasword.workers.dev/mcp",
+    "objects": [
+      "patent",
+      "portfolio",
+      "citation"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -302,6 +389,52 @@
     "status": "failed"
   },
   {
+    "adapterId": "youtube-search-results-scraper-keywo-41f31eba",
+    "platforms": [
+      "youtube",
+      "apify",
+      "github",
+      "facebook",
+      "amazon",
+      "ebay",
+      "shopify",
+      "tiktok",
+      "pinterest",
+      "google",
+      "google-maps",
+      "instagram",
+      "threads",
+      "1688",
+      "linkedin",
+      "reddit",
+      "pubmed",
+      "doi",
+      "arxiv",
+      "rss",
+      "goodreads",
+      "federal-register",
+      "anilist",
+      "yelp",
+      "jd",
+      "data-gov",
+      "gov-uk",
+      "gbif",
+      "rubygems",
+      "usgs",
+      "epa",
+      "nasa",
+      "snapchat",
+      "claude"
+    ],
+    "domain": "developer",
+    "repo": "benthepythondev00/apify-web-data-mcp",
+    "url": "https://mcp.apify.com/?tools=benthepythondev/youtube-search-results-scraper",
+    "objects": [
+      "search-result"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -333,6 +466,26 @@
     "status": "failed"
   },
   {
+    "adapterId": "alfa-google-news-rss-full-text-markd-fc05bfd1",
+    "platforms": [
+      "google",
+      "google-news",
+      "rss",
+      "apify",
+      "github",
+      "shopify"
+    ],
+    "domain": "news",
+    "repo": "ivmalinov/alfa-mcp-data-actors",
+    "url": "https://alfa-project--google-news-rss-article-scraper.apify.actor/mcp",
+    "objects": [
+      "article",
+      "rss-feed",
+      "news"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -349,6 +502,27 @@
     "status": "untested"
   },
   {
+    "adapterId": "ecommerce-data-70719969",
+    "platforms": [
+      "1688",
+      "amazon",
+      "facebook-ads",
+      "shopee",
+      "temu",
+      "claude",
+      "openai"
+    ],
+    "domain": "commerce",
+    "repo": "ecommercedataapi/ecommerce-data-api",
+    "url": "https://ecommercedataapi.com/mcp",
+    "objects": [
+      "api",
+      "product",
+      "transcript"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -357,6 +531,20 @@
     "objects": [
       "address",
       "collection"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "atlas-red-mind-maps-acfe7948",
+    "platforms": [
+      "xiaohongshu"
+    ],
+    "domain": "geo",
+    "repo": "atlas-red/mcp",
+    "url": "https://app.atlas-red.com/mcp",
+    "objects": [
+      "map",
+      "map_list"
     ],
     "status": "failed"
   }
