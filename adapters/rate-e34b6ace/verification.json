@@ -1,0 +1,117 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "rate-e34b6ace"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:RATE_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:rate_e34b6ace_convert_currency"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:rate_e34b6ace_get_api_status"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:rate_e34b6ace_get_historical_rates"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:rate_e34b6ace_get_latest_rates"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:rate_e34b6ace_get_pair_rate"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:rate_e34b6ace_get_pair_rate",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:rate_e34b6ace_get_latest_rates",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:rate_e34b6ace_get_historical_rates",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:rate_e34b6ace_convert_currency",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "rate-e34b6ace"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "rate-e34b6ace@api-status=current"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rate-e34b6ace@exchange-rate=USD/EUR",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rate-e34b6ace@latest-rates=USD",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rate-e34b6ace@historical-rates=2024-01-15",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rate-e34b6ace@currency-conversion=USD/EUR/100",
+      "code": "OBJECT_AUTH_REQUIRED"
+    }
+  ],
+  "adapterId": "rate-e34b6ace",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 7499
+}

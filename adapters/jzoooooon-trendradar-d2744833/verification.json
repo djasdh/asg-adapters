@@ -1,0 +1,74 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "jzoooooon-trendradar-d2744833"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:jzoooooon_trendradar_by_date",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:jzoooooon_trendradar_latest",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:jzoooooon_trendradar_search",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "jzoooooon-trendradar-d2744833"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "jzoooooon-trendradar-d2744833@news=2025-12-21:toutiao:1",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "jzoooooon-trendradar-d2744833@headlines=latest",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:jzoooooon-trendradar-d2744833"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:jzoooooon-trendradar-d2744833",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "jzoooooon-trendradar-d2744833",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 846
+}

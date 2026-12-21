@@ -1,0 +1,27 @@
+search:
+  sources:
+    tracepass_templates_law:
+      type: mcp
+      adapter_only: true
+      tool: tracepass_templates
+      transport:
+        type: http
+        url: "https://ai.tracepass.eu/compliance/mcp"
+        headers:
+          Authorization: "env:TRACEPASS_AUTHORIZATION"
+      timeout_ms: 30000
+    tracepass_scope_answer:
+      type: mcp
+      adapter_only: true
+      tool: tracepass_scope
+      transport:
+        type: http
+        url: "https://ai.tracepass.eu/compliance/mcp"
+        headers:
+          Authorization: "env:TRACEPASS_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  tracepass_dpp_compliance_assistant_c457c1c5:
+    mcp_sources:
+      - tracepass_templates_law
+      - tracepass_scope_answer

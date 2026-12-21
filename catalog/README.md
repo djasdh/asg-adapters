@@ -1,4 +1,4 @@
-# 已生成 170 个适配器
+# 已生成 175 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -30,6 +30,7 @@
 - [substack-newsletter-archive-posts-rs-6ec8084f](../adapters/substack-newsletter-archive-posts-rs-6ec8084f/) · web · untested · newsletter、post、metric、rss-feed
 - [obsidian-matrix-website-check-9fcd00b2](../adapters/obsidian-matrix-website-check-9fcd00b2/) · web · failed · website_check、plans
 - [mcp-0xmassi-webclaw-d950bc73](../adapters/mcp-0xmassi-webclaw-d950bc73/) · web · untested · document
+- [dev-snaplab-snaplab-d37d5aed](../adapters/dev-snaplab-snaplab-d37d5aed/) · web · untested · screenshot、pdf、image、usage
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -41,6 +42,7 @@
 - [wanjige-ai-15b75a83](../adapters/wanjige-ai-15b75a83/) · chinese · untested · weather、tax
 - [liuwangcun-chinese-compliance-determ-8660f945](../adapters/liuwangcun-chinese-compliance-determ-8660f945/) · chinese · failed · api
 - [chinapulse-bilingual-china-tech-fina-d238acb0](../adapters/chinapulse-bilingual-china-tech-fina-d238acb0/) · chinese · untested · news、trend
+- [jzoooooon-trendradar-d2744833](../adapters/jzoooooon-trendradar-d2744833/) · chinese · untested · news、headlines
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -67,6 +69,7 @@
 - [ai-picture-editor-261f8bf0](../adapters/ai-picture-editor-261f8bf0/) · multimedia · failed · task
 - [structmint-automation-fonts-sitemap-cae3cf35](../adapters/structmint-automation-fonts-sitemap-cae3cf35/) · multimedia · untested · workflow
 - [mcp-4kcine-catalog-9a177c2d](../adapters/mcp-4kcine-catalog-9a177c2d/) · multimedia · failed · release
+- [gettranscript-736f356d](../adapters/gettranscript-736f356d/) · multimedia · untested · transcript
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -103,6 +106,7 @@
 - [gyanu-mayank-s-portfolio-ccb7c621](../adapters/gyanu-mayank-s-portfolio-ccb7c621/) · finance · failed · portfolio、project、pull-request
 - [maglev-89db5456](../adapters/maglev-89db5456/) · finance · untested · tool
 - [december1st-insider-trades-44039a9d](../adapters/december1st-insider-trades-44039a9d/) · finance · failed · stock
+- [rate-e34b6ace](../adapters/rate-e34b6ace/) · finance · partial · api-status、exchange-rate、latest-rates、historical-rates、currency-conversion
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -152,6 +156,7 @@
 - [canopy-fe274e8b](../adapters/canopy-fe274e8b/) · commerce · untested · product、price
 - [apple-app-store-podcast-reviews-cd0ef849](../adapters/apple-app-store-podcast-reviews-cd0ef849/) · commerce · untested · store、podcast、review
 - [marklens-business-records-3367cc87](../adapters/marklens-business-records-3367cc87/) · commerce · failed · profile、price、answer
+- [tracepass-dpp-compliance-assistant-c457c1c5](../adapters/tracepass-dpp-compliance-assistant-c457c1c5/) · commerce · failed · law、answer
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

@@ -486,6 +486,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "dev-snaplab-snaplab-d37d5aed",
+    "platforms": [
+      "claude",
+      "stackoverflow"
+    ],
+    "domain": "web",
+    "repo": "siinghd/snaplab-integrations",
+    "url": "https://snaplab.dev/mcp",
+    "objects": [
+      "screenshot",
+      "pdf",
+      "image",
+      "usage"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -629,6 +646,23 @@
     "objects": [
       "news",
       "trend"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "jzoooooon-trendradar-d2744833",
+    "platforms": [
+      "bilibili",
+      "dingtalk",
+      "douyin",
+      "feishu",
+      "slack"
+    ],
+    "domain": "chinese",
+    "repo": "Jzoooooon/TrendRadar",
+    "objects": [
+      "news",
+      "headlines"
     ],
     "status": "untested"
   },
@@ -1017,6 +1051,20 @@
       "release"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "gettranscript-736f356d",
+    "platforms": [
+      "youtube",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "GetTranscript/gettranscript-mcp",
+    "url": "https://gettranscript.app/mcp",
+    "objects": [
+      "transcript"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -1562,6 +1610,21 @@
       "stock"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "rate-e34b6ace",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "Vilgar/rate-api-mcp",
+    "url": "https://rate-api.com/mcp/oauth",
+    "objects": [
+      "api-status",
+      "exchange-rate",
+      "latest-rates",
+      "historical-rates",
+      "currency-conversion"
+    ],
+    "status": "partial"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -2364,6 +2427,18 @@
     "objects": [
       "profile",
       "price",
+      "answer"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "tracepass-dpp-compliance-assistant-c457c1c5",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "malinoto/tracepass-mcp-server",
+    "url": "https://ai.tracepass.eu/compliance/mcp",
+    "objects": [
+      "law",
       "answer"
     ],
     "status": "failed"

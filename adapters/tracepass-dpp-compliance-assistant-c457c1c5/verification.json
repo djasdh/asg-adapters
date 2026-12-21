@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "tracepass-dpp-compliance-assistant-c457c1c5"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:TRACEPASS_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "tracepass-dpp-compliance-assistant-c457c1c5"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "tracepass-dpp-compliance-assistant-c457c1c5@law=battery",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "tracepass-dpp-compliance-assistant-c457c1c5@answer=battery;battery.use=traction;battery.vehicleCategory=L",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "tracepass-dpp-compliance-assistant-c457c1c5",
+  "reason": "检查失败",
+  "elapsedMs": 654
+}

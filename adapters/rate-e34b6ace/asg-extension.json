@@ -1,0 +1,57 @@
+{
+  "id": "rate-e34b6ace",
+  "name": "Rate-API 汇率与行情",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api-status",
+      "description": "Rate-API 服务状态与数据新鲜度，无需 API Key。",
+      "ref_syntax": "rate-e34b6ace@api-status=current",
+      "examples": ["rate-e34b6ace@api-status=current"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "exchange-rate",
+      "description": "指定货币对的当前汇率，基于 get_pair_rate。",
+      "ref_syntax": "rate-e34b6ace@exchange-rate=<FROM>/<TO>",
+      "examples": [
+        "rate-e34b6ace@exchange-rate=USD/EUR",
+        "rate-e34b6ace@exchange-rate=GBP/JPY"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "latest-rates",
+      "description": "以某种货币为基准的最新汇率表，可按目标货币过滤。",
+      "ref_syntax": "rate-e34b6ace@latest-rates=<BASE>[?symbols=<CODE,CODE>]",
+      "examples": [
+        "rate-e34b6ace@latest-rates=USD",
+        "rate-e34b6ace@latest-rates=EUR?symbols=USD,GBP,JPY"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "historical-rates",
+      "description": "指定日期的历史汇率表，默认以 USD 为基准；周末和节假日返回最近一个较早工作日的汇率。",
+      "ref_syntax": "rate-e34b6ace@historical-rates=<YYYY-MM-DD>",
+      "examples": [
+        "rate-e34b6ace@historical-rates=2024-01-15"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "currency-conversion",
+      "description": "按最新汇率将指定金额从一种货币换算为另一种货币，需要 Pro 或更高套餐。",
+      "ref_syntax": "rate-e34b6ace@currency-conversion=<FROM>/<TO>/<AMOUNT>",
+      "examples": [
+        "rate-e34b6ace@currency-conversion=USD/EUR/100",
+        "rate-e34b6ace@currency-conversion=EUR/JPY/250.5"
+      ],
+      "schema": {"type": "object"}
+    }
+  ]
+}

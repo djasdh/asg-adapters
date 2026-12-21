@@ -1,0 +1,49 @@
+search:
+  sources:
+    dev_snaplab_screenshot:
+      type: mcp
+      adapter_only: true
+      tool: screenshot
+      transport:
+        type: http
+        url: "https://snaplab.dev/mcp"
+        headers:
+          Authorization: "env:SNAPLAB_API_KEY"
+      timeout_ms: 60000
+    dev_snaplab_pdf:
+      type: mcp
+      adapter_only: true
+      tool: pdf
+      transport:
+        type: http
+        url: "https://snaplab.dev/mcp"
+        headers:
+          Authorization: "env:SNAPLAB_API_KEY"
+      timeout_ms: 60000
+    dev_snaplab_html_to_image:
+      type: mcp
+      adapter_only: true
+      tool: html_to_image
+      transport:
+        type: http
+        url: "https://snaplab.dev/mcp"
+        headers:
+          Authorization: "env:SNAPLAB_API_KEY"
+      timeout_ms: 60000
+    dev_snaplab_usage:
+      type: mcp
+      adapter_only: true
+      tool: usage
+      transport:
+        type: http
+        url: "https://snaplab.dev/mcp"
+        headers:
+          Authorization: "env:SNAPLAB_API_KEY"
+      timeout_ms: 30000
+extensions:
+  dev-snaplab-snaplab-d37d5aed:
+    mcp_sources:
+      - dev_snaplab_screenshot
+      - dev_snaplab_pdf
+      - dev_snaplab_html_to_image
+      - dev_snaplab_usage

@@ -1,0 +1,63 @@
+search:
+  sources:
+    rate_e34b6ace_get_api_status:
+      type: mcp
+      adapter_only: true
+      tool: get_api_status
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@rate-api/mcp@1.1.2"]
+      timeout_ms: 30000
+    rate_e34b6ace_get_pair_rate:
+      type: mcp
+      adapter_only: true
+      tool: get_pair_rate
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@rate-api/mcp@1.1.2"]
+        env:
+          RATE_API_KEY: "env:RATE_API_KEY"
+      timeout_ms: 30000
+    rate_e34b6ace_get_latest_rates:
+      type: mcp
+      adapter_only: true
+      tool: get_latest_rates
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@rate-api/mcp@1.1.2"]
+        env:
+          RATE_API_KEY: "env:RATE_API_KEY"
+      timeout_ms: 30000
+    rate_e34b6ace_get_historical_rates:
+      type: mcp
+      adapter_only: true
+      tool: get_historical_rates
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@rate-api/mcp@1.1.2"]
+        env:
+          RATE_API_KEY: "env:RATE_API_KEY"
+      timeout_ms: 30000
+    rate_e34b6ace_convert_currency:
+      type: mcp
+      adapter_only: true
+      tool: convert_currency
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@rate-api/mcp@1.1.2"]
+        env:
+          RATE_API_KEY: "env:RATE_API_KEY"
+      timeout_ms: 30000
+extensions:
+  rate-e34b6ace:
+    mcp_sources:
+      - rate_e34b6ace_get_api_status
+      - rate_e34b6ace_get_pair_rate
+      - rate_e34b6ace_get_latest_rates
+      - rate_e34b6ace_get_historical_rates
+      - rate_e34b6ace_convert_currency

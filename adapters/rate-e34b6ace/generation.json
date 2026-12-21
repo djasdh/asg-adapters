@@ -1,0 +1,18 @@
+{
+  "adapterId": "rate-e34b6ace",
+  "revision": "dd5d5899c5114d511f6d619abfcb3f29468034f0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5119,
+      "output": 3132,
+      "reasoning": 5594,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 99235
+}

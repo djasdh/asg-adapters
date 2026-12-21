@@ -1,0 +1,37 @@
+{
+  "id": "tracepass-dpp-compliance-assistant-c457c1c5",
+  "name": "TracePass 欧盟数字产品护照合规助手",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "law",
+      "description": "按产品类别读取欧盟数字产品护照合规规则模板，数据来自上游 tracepass_templates 的 get 动作。",
+      "ref_syntax": "tracepass-dpp-compliance-assistant-c457c1c5@law=<category>",
+      "examples": [
+        "tracepass-dpp-compliance-assistant-c457c1c5@law=battery"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的类别规则模板对象，具体字段以上游版本为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "answer",
+      "description": "按产品类别与事实条件读取欧盟数字产品护照范围或义务判定，数据来自上游 tracepass_scope 的 check 动作。",
+      "ref_syntax": "tracepass-dpp-compliance-assistant-c457c1c5@answer=<category>;<factKey>=<factValue>[;...]",
+      "examples": [
+        "tracepass-dpp-compliance-assistant-c457c1c5@answer=battery;battery.use=traction;battery.vehicleCategory=L"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的合规判定对象，具体字段以上游版本为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}
