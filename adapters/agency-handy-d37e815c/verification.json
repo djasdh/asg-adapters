@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "agency-handy-d37e815c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:AGENCY_HANDY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:agency_handy_dashboard_digest",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:agency_handy_cash_risk",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:agency_handy_churn_risk",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "agency-handy-d37e815c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "agency-handy-d37e815c@dashboard_digest=overview",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "agency-handy-d37e815c@cash_risk=overview",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "agency-handy-d37e815c@churn_risk=overview",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "agency-handy-d37e815c",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 818
+}

@@ -1,0 +1,95 @@
+search:
+  sources:
+    greenhired_d9f74461_get_job:
+      type: mcp
+      adapter_only: true
+      tool: get_job
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+    greenhired_d9f74461_search_jobs:
+      type: mcp
+      adapter_only: true
+      tool: search_jobs
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+    greenhired_d9f74461_list_categories:
+      type: mcp
+      adapter_only: true
+      tool: list_categories
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+    greenhired_d9f74461_get_my_account:
+      type: mcp
+      adapter_only: true
+      tool: get_my_account
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+    greenhired_d9f74461_get_my_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_my_profile
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+    greenhired_d9f74461_list_my_applications:
+      type: mcp
+      adapter_only: true
+      tool: list_my_applications
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+    greenhired_d9f74461_list_my_saved_jobs:
+      type: mcp
+      adapter_only: true
+      tool: list_my_saved_jobs
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+    greenhired_d9f74461_get_my_company:
+      type: mcp
+      adapter_only: true
+      tool: get_my_company
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+    greenhired_d9f74461_list_company_jobs:
+      type: mcp
+      adapter_only: true
+      tool: list_company_jobs
+      transport:
+        type: http
+        url: https://mcp.greenhired.com/mcp
+        headers:
+          Authorization: "env:GREENHIRED_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  greenhired-d9f74461:
+    mcp_sources: [greenhired_d9f74461_get_job, greenhired_d9f74461_search_jobs, greenhired_d9f74461_list_categories, greenhired_d9f74461_get_my_account, greenhired_d9f74461_get_my_profile, greenhired_d9f74461_list_my_applications, greenhired_d9f74461_list_my_saved_jobs, greenhired_d9f74461_get_my_company, greenhired_d9f74461_list_company_jobs]

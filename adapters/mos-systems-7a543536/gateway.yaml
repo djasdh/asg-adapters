@@ -1,0 +1,58 @@
+search:
+  sources:
+    mos_systems_contact_get:
+      type: mcp
+      adapter_only: true
+      tool: mos_contact_get
+      transport:
+        type: http
+        url: "https://mos-systems.ch/mcp/crm"
+        headers:
+          Authorization: "env:MOS_SYSTEMS_AUTHORIZATION"
+      timeout_ms: 30000
+    mos_systems_contacts_search:
+      type: mcp
+      adapter_only: true
+      tool: mos_contacts_search
+      transport:
+        type: http
+        url: "https://mos-systems.ch/mcp/crm"
+        headers:
+          Authorization: "env:MOS_SYSTEMS_AUTHORIZATION"
+      timeout_ms: 30000
+    mos_systems_project_get:
+      type: mcp
+      adapter_only: true
+      tool: mos_project_get
+      transport:
+        type: http
+        url: "https://mos-systems.ch/mcp/projekte"
+        headers:
+          Authorization: "env:MOS_SYSTEMS_AUTHORIZATION"
+      timeout_ms: 30000
+    mos_systems_projects_list:
+      type: mcp
+      adapter_only: true
+      tool: mos_projects_list
+      transport:
+        type: http
+        url: "https://mos-systems.ch/mcp/projekte"
+        headers:
+          Authorization: "env:MOS_SYSTEMS_AUTHORIZATION"
+      timeout_ms: 30000
+    mos_systems_document_read:
+      type: mcp
+      adapter_only: true
+      tool: mos_docs_read
+      transport:
+        type: http
+        url: "https://mos-systems.ch/mcp/docs"
+      timeout_ms: 30000
+extensions:
+  mos-systems-7a543536:
+    mcp_sources:
+      - mos_systems_contact_get
+      - mos_systems_contacts_search
+      - mos_systems_project_get
+      - mos_systems_projects_list
+      - mos_systems_document_read

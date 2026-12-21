@@ -1,0 +1,50 @@
+{
+  "id": "rektlabs-token-risk-94fc2dd3",
+  "name": "REKTLABS Token Risk（ASG 适配器）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "score",
+      "description": "单个代币的 REKTLABS 风险评分与风险信号，按链和代币合约地址独立读取。",
+      "ref_syntax": "rektlabs-token-risk-94fc2dd3@score=<chain>:<address>",
+      "examples": [
+        "rektlabs-token-risk-94fc2dd3@score=base:0x4200000000000000000000000000000000000006"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 rekt_score 返回的风险报告对象；保留上游字段，非对象响应会包装为 items 或 value。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "trending",
+      "description": "DexScreener / CoinGecko 来源的 boosted 与 trending 代币列表。",
+      "ref_syntax": "rektlabs-token-risk-94fc2dd3@trending=latest",
+      "examples": [
+        "rektlabs-token-risk-94fc2dd3@trending=latest"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 trending_boosted 返回的列表或包裹对象；数组响应会包装为 items。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "new_profiles",
+      "description": "新创建的代币资料列表。",
+      "ref_syntax": "rektlabs-token-risk-94fc2dd3@new_profiles=latest",
+      "examples": [
+        "rektlabs-token-risk-94fc2dd3@new_profiles=latest"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 new_profiles 返回的列表或包裹对象；数组响应会包装为 items。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

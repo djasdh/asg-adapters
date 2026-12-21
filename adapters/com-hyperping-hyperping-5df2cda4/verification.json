@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "com-hyperping-hyperping-5df2cda4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:HYPERPING_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "com-hyperping-hyperping-5df2cda4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "com-hyperping-hyperping-5df2cda4@project=current",
+      "code": "OBJECT_READ_FAILED"
+    }
+  ],
+  "adapterId": "com-hyperping-hyperping-5df2cda4",
+  "reason": "检查失败",
+  "elapsedMs": 738
+}

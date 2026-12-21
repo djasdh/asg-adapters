@@ -932,6 +932,34 @@
     "status": "untested"
   },
   {
+    "adapterId": "ad-library-google-ads-transparency-l-930e5509",
+    "platforms": [
+      "apify",
+      "google",
+      "linkedin",
+      "google-ads",
+      "linkedin-ads"
+    ],
+    "domain": "web",
+    "repo": "gleanery-works/ad-library-mcp",
+    "url": "https://mcp.apify.com?tools=gleanery_actors/ad-library-scraper",
+    "objects": [
+      "company"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "saltcrate-oracle-web-search-extracti-badd02a6",
+    "platforms": [],
+    "domain": "web",
+    "repo": "saltcrate/saltcrate-oracle",
+    "url": "https://oracle.saltcrate.com/mcp",
+    "objects": [
+      "vulnerability"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -6205,6 +6233,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "mos-systems-7a543536",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "MOS-Systems/mos-systems-mcp",
+    "url": "https://mos-systems.ch/mcp",
+    "objects": [
+      "contact",
+      "document",
+      "project",
+      "contacts",
+      "projects"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6377,6 +6420,21 @@
       "company"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "outbound-system-unlimited-b2b-data-f53dc1ea",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "Outbound-System/b2b-data-mcp",
+    "url": "https://api.data.outboundsystem.com/mcp",
+    "objects": [
+      "contact",
+      "email",
+      "database"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "flowleap-patent-ai-d77a4652",
@@ -6591,6 +6649,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "agency-handy-d37e815c",
+    "platforms": [],
+    "domain": "public",
+    "repo": "AgencyHandy/agencyhandy-mcp",
+    "url": "https://mcp.agencyhandy.com/",
+    "objects": [
+      "dashboard_digest",
+      "cash_risk",
+      "churn_risk"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6748,6 +6819,25 @@
     "status": "passed"
   },
   {
+    "adapterId": "greenhired-d9f74461",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "greenhired/mcp",
+    "url": "https://mcp.greenhired.com/mcp",
+    "objects": [
+      "job",
+      "jobs",
+      "job-categories",
+      "my-account",
+      "my-profile",
+      "my-applications",
+      "my-saved-jobs",
+      "my-company",
+      "company-jobs"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -6866,6 +6956,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "rektlabs-token-risk-94fc2dd3",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "ariaerendev/x402-api",
+    "url": "https://api.rektlabs.fun/mcp",
+    "objects": [
+      "score",
+      "trending",
+      "new_profiles"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "wwai-bio-microscope-5eb07791",
     "platforms": [],
     "domain": "other",
@@ -6925,5 +7028,16 @@
       "transcript"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "com-hyperping-hyperping-5df2cda4",
+    "platforms": [],
+    "domain": "other",
+    "repo": "hyperping/mcp-server",
+    "url": "https://api.hyperping.io/v1/mcp",
+    "objects": [
+      "project"
+    ],
+    "status": "failed"
   }
 ]

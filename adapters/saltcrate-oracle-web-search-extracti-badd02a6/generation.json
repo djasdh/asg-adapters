@@ -1,0 +1,18 @@
+{
+  "adapterId": "saltcrate-oracle-web-search-extracti-badd02a6",
+  "revision": "a5bf9e59fe854f18821084b2510c8f147175a4fe",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3478,
+      "output": 3210,
+      "reasoning": 11642,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 108564
+}

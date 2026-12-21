@@ -1,0 +1,18 @@
+{
+  "adapterId": "ad-library-google-ads-transparency-l-930e5509",
+  "revision": "6f61feec8f262480ff2a985ce54639c75bcc1010",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3004,
+      "output": 3234,
+      "reasoning": 10106,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 100960
+}

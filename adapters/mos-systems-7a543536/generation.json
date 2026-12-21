@@ -1,0 +1,18 @@
+{
+  "adapterId": "mos-systems-7a543536",
+  "revision": "52db246fdd551fccd50a7afb093165f04b3982df",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7210,
+      "output": 5609,
+      "reasoning": 28003,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 237152
+}
