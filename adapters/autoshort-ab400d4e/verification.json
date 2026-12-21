@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "autoshort-ab400d4e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:AUTOSHORT_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:autoshort_get_video",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "autoshort-ab400d4e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "autoshort-ab400d4e@video=VIDEO_ID",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "autoshort-ab400d4e",
+  "version": "0.1.0",
+  "packageSha256": "afef3e04ced3070014f63e5f0229c4eb9a9a091dd5a25f95ab443197823138e8",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 988
+}

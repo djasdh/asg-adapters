@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "papacasper-toolbelt-c083116e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "PAPACASPER_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "5d4ce5848d6734d744ba74272cc118f4ff2fed4134cd077ac7afdf69057f67d5",
+    "index.mjs": "ca8e7c1ee53946fada51b01b837e561b5be9352486d4bca2c888fe32428fb7c7",
+    "gateway.yaml": "d59227489db3cf8c57ebb325ab934a4c6ba7862c7dc03e01b192ddeebbf070b9"
+  }
+}

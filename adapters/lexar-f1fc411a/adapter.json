@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "lexar-f1fc411a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "LEXAR_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7cf1e62efbab2dbea32d6f5037088657660a8166c0c696c98401c14e89dccec1",
+    "index.mjs": "6735e22c5b3cde9396bf528a949c347b61b01965f444f9071bcea45d6fc4560e",
+    "gateway.yaml": "da6f2fa01b0c18e9e5eefeb078d27cead9e72c18fb309b7dde841f8946d5a6a4"
+  }
+}

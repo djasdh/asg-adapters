@@ -1,0 +1,82 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lexar-f1fc411a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LEXAR_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lexar_f1fc411a_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lexar_f1fc411a_read",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lexar-f1fc411a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lexar-f1fc411a@citation=NL/lov/2005-06-17-62/§15-7",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lexar-f1fc411a@law=NL/lov/2005-06-17-62",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lexar-f1fc411a@regulation=NL/forskrift/2011-12-06-1357",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:lexar-f1fc411a"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:lexar-f1fc411a",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "lexar-f1fc411a",
+  "version": "0.1.0",
+  "packageSha256": "fb2a74839eeb72cd5d15e14d05c53320d922e6a0b5737b9122ee69a5753bdfd0",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 879
+}

@@ -1,0 +1,27 @@
+search:
+  sources:
+    lexar_f1fc411a_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: http
+        url: "https://lexar-api.publifye.com/mcp"
+        headers:
+          Authorization: "env:LEXAR_AUTHORIZATION"
+      timeout_ms: 30000
+    lexar_f1fc411a_read:
+      type: mcp
+      adapter_only: true
+      tool: read
+      transport:
+        type: http
+        url: "https://lexar-api.publifye.com/mcp"
+        headers:
+          Authorization: "env:LEXAR_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  lexar-f1fc411a:
+    mcp_sources:
+      - lexar_f1fc411a_search
+      - lexar_f1fc411a_read

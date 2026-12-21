@@ -1,0 +1,27 @@
+search:
+  sources:
+    carbonmeld_search_projects:
+      type: mcp
+      adapter_only: true
+      tool: search_projects
+      transport:
+        type: http
+        url: "https://carbonmeld.com/api/v1/mcp"
+        headers:
+          Authorization: "env:CARBONMELD_AUTHORIZATION"
+      timeout_ms: 30000
+    carbonmeld_get_project:
+      type: mcp
+      adapter_only: true
+      tool: get_project
+      transport:
+        type: http
+        url: "https://carbonmeld.com/api/v1/mcp"
+        headers:
+          Authorization: "env:CARBONMELD_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  carbonmeld-8d6c086f:
+    mcp_sources:
+      - carbonmeld_search_projects
+      - carbonmeld_get_project

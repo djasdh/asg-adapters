@@ -1,0 +1,34 @@
+{
+  "id": "autoshort-ab400d4e",
+  "name": "AutoShort",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "video",
+      "description": "AutoShort 视频任务或已生成视频。通过上游 autoshort_get_video 按视频 ID 读取状态、视频地址等信息。",
+      "ref_syntax": "autoshort-ab400d4e@video=<videoId>",
+      "examples": ["autoshort-ab400d4e@video=VIDEO_ID"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "status": { "type": "string" },
+          "videoUrl": { "type": ["string", "null"] },
+          "thumbnailUrl": { "type": ["string", "null"] },
+          "duration": { "type": ["number", "null"] },
+          "targetDuration": { "type": ["number", "null"] },
+          "language": { "type": ["string", "null"] },
+          "artStyle": { "type": "string" },
+          "createdAt": { "type": "string" },
+          "updatedAt": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

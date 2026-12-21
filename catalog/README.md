@@ -1,4 +1,4 @@
-# 已生成 603 个适配器
+# 已生成 611 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -54,6 +54,7 @@
 - [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix
 - [autorag-dazzi-cec3dcf3](../adapters/autorag-dazzi-cec3dcf3/) · developer · untested · file
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
+- [autoshort-ab400d4e](../adapters/autoshort-ab400d4e/) · multimedia · untested · video
 - [awesome-for-supabase-592ba848](../adapters/awesome-for-supabase-592ba848/) · data · failed · issue、pull-request、file
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
 - [b2b-website-lead-contact-tech-stack-e75289e2](../adapters/b2b-website-lead-contact-tech-stack-e75289e2/) · web · failed · company、email
@@ -82,6 +83,7 @@
 - [captapi-6ec9ab4d](../adapters/captapi-6ec9ab4d/) · social · untested · comment、profile、transcript
 - [capturebatch-d6967b26](../adapters/capturebatch-d6967b26/) · productivity · failed · screenshot
 - [capturewren-website-screenshot-for-a-bcfc0212](../adapters/capturewren-website-screenshot-for-a-bcfc0212/) · web · untested · capture
+- [carbonmeld-8d6c086f](../adapters/carbonmeld-8d6c086f/) · environment · untested · project
 - [cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7](../adapters/cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7/) · chinese · untested · iching_hexagram、almanac、bazi_benchmark
 - [cartaregistada-pt-9c625e47](../adapters/cartaregistada-pt-9c625e47/) · research · untested · senders、letters、batches
 - [championsport-ug-de11361d](../adapters/championsport-ug-de11361d/) · news · passed · news、table、collection
@@ -278,6 +280,7 @@
 - [kalamos-linkedin-posts-in-your-own-v-3dbcb8cb](../adapters/kalamos-linkedin-posts-in-your-own-v-3dbcb8cb/) · social · untested · post、comment
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [kanto-labs-1dee0cab](../adapters/kanto-labs-1dee0cab/) · chinese · untested · video
+- [keeploop-d57af533](../adapters/keeploop-d57af533/) · productivity · untested · email
 - [kildeverk-aad5b632](../adapters/kildeverk-aad5b632/) · geo · partial · law、weather、transit
 - [kilowatt-e-banane-7cf798a1](../adapters/kilowatt-e-banane-7cf798a1/) · commerce · failed · price、bill、alert
 - [kind-reply-32df81dc](../adapters/kind-reply-32df81dc/) · web · untested · plan
@@ -300,6 +303,7 @@
 - [levea-autonomous-ai-video-editor-37-df527091](../adapters/levea-autonomous-ai-video-editor-37-df527091/) · multimedia · untested · video、subtitle
 - [levelrail-973c2120](../adapters/levelrail-973c2120/) · developer · untested · database、databases、deployment、deployments
 - [lexapi-a6ef2851](../adapters/lexapi-a6ef2851/) · public · untested · law、citation、api
+- [lexar-f1fc411a](../adapters/lexar-f1fc411a/) · public · untested · citation、law、regulation
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
 - [link-in-bio-creator-contact-enricher-81e217db](../adapters/link-in-bio-creator-contact-enricher-81e217db/) · web · untested · profile
 - [linkmcp-hosted-linkedin-868b1d60](../adapters/linkmcp-hosted-linkedin-868b1d60/) · social · untested · profile、company、user
@@ -358,6 +362,7 @@
 - [nexus-ai-news-0f3e8083](../adapters/nexus-ai-news-0f3e8083/) · news · failed · news、event
 - [noaa-recon-bd8dfa55](../adapters/noaa-recon-bd8dfa55/) · developer · untested · flight、observation、message、sfmr、fix
 - [nodemaven-serpmaven-0053c7db](../adapters/nodemaven-serpmaven-0053c7db/) · web · untested · search-result
+- [norma-7fa1862e](../adapters/norma-7fa1862e/) · research · untested · law、citation
 - [notamet-db041211](../adapters/notamet-db041211/) · geo · untested · flight、route、climate
 - [nuntly-34baf9a2](../adapters/nuntly-34baf9a2/) · productivity · untested · email、api
 - [objectsgrid-2136f00a](../adapters/objectsgrid-2136f00a/) · commerce · untested · order、product、store
@@ -381,6 +386,7 @@
 - [pagepeeker-62eba1cf](../adapters/pagepeeker-62eba1cf/) · web · untested · screenshot、usage
 - [pain-spotter-e00f04a4](../adapters/pain-spotter-e00f04a4/) · developer · untested · product
 - [pallyy-bcba7dcf](../adapters/pallyy-bcba7dcf/) · productivity · untested · post、note、review
+- [papacasper-toolbelt-c083116e](../adapters/papacasper-toolbelt-c083116e/) · web · untested · page、domain、email、certificate
 - [papergarden-99ae4d8f](../adapters/papergarden-99ae4d8f/) · social · untested · book
 - [parseapi-74e9673e](../adapters/parseapi-74e9673e/) · geo · untested · email、place、weather
 - [passage-data-cited-environmental-lim-bc04b2ab](../adapters/passage-data-cited-environmental-lim-bc04b2ab/) · environment · untested · species
@@ -410,6 +416,7 @@
 - [positionguard-d8c76076](../adapters/positionguard-d8c76076/) · public · untested · group、location
 - [post0-aac52226](../adapters/post0-aac52226/) · social · untested · post、post-list、media-list、image、video
 - [postfast-fbe443ab](../adapters/postfast-fbe443ab/) · social · untested · post、comment、answer、conversation、collection
+- [postforge-publisher-c49bcbf0](../adapters/postforge-publisher-c49bcbf0/) · developer · untested · article、collection、revisions、taxonomy
 - [postly-9b2c853e](../adapters/postly-9b2c853e/) · social · untested · group、post、user
 - [pressbox-news-wire-154557c1](../adapters/pressbox-news-wire-154557c1/) · news · failed · news、release
 - [primitive-paper-ddd2197f](../adapters/primitive-paper-ddd2197f/) · research · failed · paper、document、form、slide
@@ -556,6 +563,7 @@
 - [vietcodex-unified-credit-gateway-582a4e0a](../adapters/vietcodex-unified-credit-gateway-582a4e0a/) · multimedia · untested · api、audio、video、pdf
 - [viroo-ai-64927a13](../adapters/viroo-ai-64927a13/) · multimedia · failed · workflow
 - [viventii-events-leisure-pois-tickets-1176e02f](../adapters/viventii-events-leisure-pois-tickets-1176e02f/) · entertainment · untested · event、place、ticket
+- [vortex-zero-de3d7cd6](../adapters/vortex-zero-de3d7cd6/) · social · partial · icon、chat、form
 - [vox-by-leefast-68576a3c](../adapters/vox-by-leefast-68576a3c/) · multimedia · untested · locale_catalog、credit_balance
 - [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide
 - [walmart-by-kompy-9bc39360](../adapters/walmart-by-kompy-9bc39360/) · commerce · untested · product、price、review

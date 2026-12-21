@@ -1,0 +1,18 @@
+{
+  "adapterId": "norma-7fa1862e",
+  "revision": "88e90f8c748e61dbb8f43858b7e50d69383432a6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 14545,
+      "output": 4483,
+      "reasoning": 10232,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 113036
+}

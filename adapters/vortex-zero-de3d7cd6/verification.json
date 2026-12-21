@@ -1,0 +1,78 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "vortex-zero-de3d7cd6"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "vortex-zero-de3d7cd6"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "vortex-zero-de3d7cd6@icon=lucide:shield"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "vortex-zero-de3d7cd6@chat?box_id=YOUR_BOX_ID&owner_token=[REDACTED]",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "vortex-zero-de3d7cd6@form?form_id=YOUR_FORM_ID&owner_token=[REDACTED]",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:vortex-zero-de3d7cd6"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:vortex-zero-de3d7cd6"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "vortex-zero-de3d7cd6@icon=lucide:shield"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "vortex-zero-de3d7cd6@icon=lucide:shield-x"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "vortex-zero-de3d7cd6@icon=lucide:shield-ban",
+      "code": "CANDIDATE_LIMIT"
+    }
+  ],
+  "adapterId": "vortex-zero-de3d7cd6",
+  "version": "0.1.0",
+  "packageSha256": "967a3c6adffc36da7cbf381914977bf46442814f66de4a398dbd15b2f042feac",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 1516
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "autoshort-ab400d4e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "AUTOSHORT_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "b26d306e8c2bc94be228f9f90ec8d916bdda4bc3655955a658d2b7df406d89bb",
+    "index.mjs": "68c4d51ac76eb2427a415ae63c65a6d53d0bb2a2fe39cd748528baedc73be5b9",
+    "gateway.yaml": "42ce1f42d259ea251e70dfd1415fa372136aa339c6c5d9a2834ad79eb4d18415"
+  }
+}

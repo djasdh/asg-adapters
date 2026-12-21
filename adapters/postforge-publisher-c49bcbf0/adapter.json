@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "postforge-publisher-c49bcbf0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "POSTFORGE_PUBLISHER_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "69d1550e7ed8878fc1402dc3525dfe32081a540e41440e3b3e4fbdf7551e2146",
+    "index.mjs": "d900ac478411cc7b9dbed86019f4c22f89f45ee564c83905abd9e58e33a30f46",
+    "gateway.yaml": "ff18244537d6eae3e69f37502b9595b248ebc28b2b6fbe3ea5fd560a34c11fdc"
+  }
+}

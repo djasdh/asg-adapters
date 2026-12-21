@@ -3521,6 +3521,42 @@
     ]
   },
   {
+    "adapterId": "autoshort-ab400d4e",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "airdropfi/autoshort-mcp",
+    "url": "https://autoshort.org/api/mcp",
+    "objects": [
+      "video"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "AutoShort",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "afef3e04ced3070014f63e5f0229c4eb9a9a091dd5a25f95ab443197823138e8",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "AUTOSHORT_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "autoshort-ab400d4e",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "AutoShort 视频任务或已生成视频。通过上游 autoshort_get_video 按视频 ID 读取状态、视频地址等信息。",
+          "refSyntax": "autoshort-ab400d4e@video=<videoId>",
+          "examples": [
+            "autoshort-ab400d4e@video=VIDEO_ID"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "awesome-for-supabase-592ba848",
     "platforms": [
       "supabase",
@@ -5201,6 +5237,55 @@
           "examples": [
             "capturewren-website-screenshot-for-a-bcfc0212@page=https%3A%2F%2Fexample.com%2F",
             "capturewren-website-screenshot-for-a-bcfc0212@page=https%3A%2F%2Fexample.org%2Fdocs%3Flang%3Dzh"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "carbonmeld-8d6c086f",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "carbonmeld/carbonmeld-mcp",
+    "url": "https://carbonmeld.com/api/v1/mcp",
+    "objects": [
+      "project"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "CarbonMeld 碳信用项目",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "362f6f63632f890da7ed9e61110341bf607e31e7e90b02510749c008b87d6510",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CARBONMELD_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "carbonmeld-8d6c086f",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "CarbonMeld 收录的单个自愿碳信用项目记录，包含评分与分析、红旗提示、登记处状态、签发与注销年份、声明、开发商、买方及文件等上游返回内容。",
+          "refSyntax": "carbonmeld-8d6c086f@project=<项目标识>",
+          "examples": [
+            "carbonmeld-8d6c086f@project=kariba-redd"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:carbonmeld-8d6c086f",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Brazil REDD+ project",
+            "CORSIA eligible project"
           ]
         }
       }
@@ -17259,6 +17344,58 @@
     ]
   },
   {
+    "adapterId": "keeploop-d57af533",
+    "platforms": [
+      "slack"
+    ],
+    "domain": "productivity",
+    "repo": "keeploopapp/claude-plugin",
+    "url": "https://mcp.keeploop.app/mcp",
+    "objects": [
+      "email"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Keeploop 邮件",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "17bcd05d39a92693379468193157fd772541cfe62d850f6db95f85c117583e15",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "KEEPLOOP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "keeploop-d57af533",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "Keeploop 可读取的一封 Apple Mail 邮件，以 mail_id 定位。",
+          "refSyntax": "keeploop-d57af533@email=<mail_id>",
+          "examples": [
+            "keeploop-d57af533@email=12345"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:keeploop-d57af533",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "invoice",
+            "budget review",
+            "project update"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "kildeverk-aad5b632",
     "platforms": [
       "github"
@@ -18604,6 +18741,84 @@
           "refSyntax": "lexapi-a6ef2851@api=self",
           "examples": [
             "lexapi-a6ef2851@api=self"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "lexar-f1fc411a",
+    "platforms": [],
+    "domain": "public",
+    "repo": "Publifye/mcp",
+    "url": "https://lexar-api.publifye.com/mcp",
+    "objects": [
+      "citation",
+      "law",
+      "regulation"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Lexar 挪威法律",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "fb2a74839eeb72cd5d15e14d05c53320d922e6a0b5737b9122ee69a5753bdfd0",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LEXAR_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "lexar-f1fc411a",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "挪威法律或中央法规中的一条引用/条款页面，读取后给出精确文本或分段内容，并可链接到所属法律或中央法规。",
+          "refSyntax": "lexar-f1fc411a@citation=<Lovdata citation>",
+          "examples": [
+            "lexar-f1fc411a@citation=NL/lov/2005-06-17-62/§15-7"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lexar-f1fc411a",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "一部现行挪威法律的文档元数据。",
+          "refSyntax": "lexar-f1fc411a@law=<document_id>",
+          "examples": [
+            "lexar-f1fc411a@law=NL/lov/2005-06-17-62"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lexar-f1fc411a",
+        "capability": {
+          "type": "regulation",
+          "searchable": false,
+          "description": "一部现行挪威中央法规的文档元数据。",
+          "refSyntax": "lexar-f1fc411a@regulation=<document_id>",
+          "examples": [
+            "lexar-f1fc411a@regulation=NL/forskrift/2011-12-06-1357"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:lexar-f1fc411a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "rett til ferie",
+            "aml § 15-7",
+            "arbeidsmiljøloven"
           ]
         }
       }
@@ -22128,6 +22343,71 @@
     ]
   },
   {
+    "adapterId": "norma-7fa1862e",
+    "platforms": [],
+    "domain": "research",
+    "repo": "mikhail302-cpu/norma-mcp",
+    "url": "https://connector.normamcp.ru/mcp",
+    "objects": [
+      "law",
+      "citation"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Norma MCP 俄罗斯法律",
+    "description": "俄罗斯法律与引用核查：按关键词检索法律条目，按地址读取条目，按文本核查引用。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "35e46c02c1dbd37ee687801bb03539a94c0633b477f38e5e13e2e95f2fe96161",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "NORMA_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "norma-7fa1862e",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "俄罗斯法律条目（法规、条款、段落或附录）的正文；可通过搜索候选获取地址，也可根据业务参数构造地址后冷启动读取。",
+          "refSyntax": "norma-7fa1862e@law=<urlencoded-query>",
+          "examples": [
+            "norma-7fa1862e@law=act=%D0%93%D0%9A%20%D0%A0%D0%A4&article=196&part=1&date=2024-01-01"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "norma-7fa1862e",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "对一段文本的引用核查结果：文本中提到的规范是否存在、在指定日期是否有效、引文是否准确。",
+          "refSyntax": "norma-7fa1862e@citation=<urlencoded-query>",
+          "examples": [
+            "norma-7fa1862e@citation=text=%D1%81%D1%82.%20196%20%D0%93%D0%9A%20%D0%A0%D0%A4&date=2024-01-01"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:norma",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "снижение неустойки по договору поставки",
+            "статья 196 ГК РФ редакция на 2024-01-01",
+            "увольнение за прогул Трудовой кодекс"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "notamet-db041211",
     "platforms": [],
     "domain": "geo",
@@ -23471,6 +23751,84 @@
           "refSyntax": "pallyy-bcba7dcf@review=<id>",
           "examples": [
             "pallyy-bcba7dcf@review=YOUR_REVIEW_ID"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "papacasper-toolbelt-c083116e",
+    "platforms": [],
+    "domain": "web",
+    "repo": "papacasper/mcp-toolbelt",
+    "url": "https://papacasper.com/mcp",
+    "objects": [
+      "page",
+      "domain",
+      "email",
+      "certificate"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "PapaCasper MCP Toolbelt 只读适配器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "12a333ee54fff309ea790435188bd33f8efa3d3e674a36cb66a1b369fb467ab3",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "PAPACASPER_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "papacasper-toolbelt-c083116e",
+        "capability": {
+          "type": "page",
+          "searchable": false,
+          "description": "公开网页的可读内容快照：页面标题、去脚本样式后的正文文本，以及请求的来源 URL。",
+          "refSyntax": "papacasper-toolbelt-c083116e@page=<URL 编码后的绝对 http(s) URL>",
+          "examples": [
+            "papacasper-toolbelt-c083116e@page=https%3A%2F%2Fexample.com%2F"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "papacasper-toolbelt-c083116e",
+        "capability": {
+          "type": "domain",
+          "searchable": false,
+          "description": "域名的注册与 DNS 健康信息：WHOIS 注册商、创建/到期日期、剩余天数，以及 NS、A/AAAA、MX、SPF、DMARC、默认 DKIM 探测结果与问题列表。",
+          "refSyntax": "papacasper-toolbelt-c083116e@domain=<裸域名>",
+          "examples": [
+            "papacasper-toolbelt-c083116e@domain=example.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "papacasper-toolbelt-c083116e",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "单个邮箱地址的公开可验证信号：RFC 语法、域名 MX、一次性邮箱域名与角色账号识别、风险等级；不发送邮件，也不验证邮箱是否真实存在。",
+          "refSyntax": "papacasper-toolbelt-c083116e@email=<URL 编码后的邮箱地址>",
+          "examples": [
+            "papacasper-toolbelt-c083116e@email=user%40example.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "papacasper-toolbelt-c083116e",
+        "capability": {
+          "type": "certificate",
+          "searchable": false,
+          "description": "主机 443 端口的 TLS 证书摘要：主题、签发者、生效/到期时间、剩余天数与是否过期。",
+          "refSyntax": "papacasper-toolbelt-c083116e@certificate=<主机名>",
+          "examples": [
+            "papacasper-toolbelt-c083116e@certificate=example.com"
           ]
         }
       }
@@ -25296,6 +25654,87 @@
             "postfast-fbe443ab@collection=conversations:page:0",
             "postfast-fbe443ab@collection=comments:8a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d:page:0",
             "postfast-fbe443ab@collection=answers:8a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d:page:0"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "postforge-publisher-c49bcbf0",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "tgoliveira11/postforge",
+    "url": "https://postforge.tgoliveira11.tech/api/mcp",
+    "objects": [
+      "article",
+      "collection",
+      "revisions",
+      "taxonomy"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "PostForge Publisher 只读",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d6b1dbb28983306afe15768e304e34cbabd0bef40169a668a8ff7bbab3daceb4",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "POSTFORGE_PUBLISHER_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "postforge-publisher-c49bcbf0",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "当前 API 密钥所属的一篇 PostForge 文章快照，包含版本、状态、审核请求时间；草稿还会包含字段与已附加图片。",
+          "refSyntax": "postforge-publisher-c49bcbf0@article=<uuid>",
+          "examples": [
+            "postforge-publisher-c49bcbf0@article=00000000-0000-4000-8000-000000000000"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "postforge-publisher-c49bcbf0",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "当前 API 密钥所属文章的分页引用集合，顺序与上游 articles_list 一致。",
+          "refSyntax": "postforge-publisher-c49bcbf0@articles=<offset>[:<limit>]",
+          "examples": [
+            "postforge-publisher-c49bcbf0@articles=0:10"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "postforge-publisher-c49bcbf0",
+        "capability": {
+          "type": "revisions",
+          "searchable": false,
+          "description": "指定文章的已保存修订分页；修订行内嵌在 data.revisions 中，不提供单条修订独立地址。",
+          "refSyntax": "postforge-publisher-c49bcbf0@revisions=<article-uuid>:<offset>[:<limit>]",
+          "examples": [
+            "postforge-publisher-c49bcbf0@revisions=00000000-0000-4000-8000-000000000000:0:10"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "postforge-publisher-c49bcbf0",
+        "capability": {
+          "type": "taxonomy",
+          "searchable": false,
+          "description": "分类或标签词条的分页查询结果；词条行内嵌在 data.terms 中，不提供单条词条独立地址。",
+          "refSyntax": "postforge-publisher-c49bcbf0@taxonomy=<category|tag>:<offset>[:<limit>][:<urlencoded-query>]",
+          "examples": [
+            "postforge-publisher-c49bcbf0@taxonomy=category:0:10",
+            "postforge-publisher-c49bcbf0@taxonomy=tag:0:10"
           ]
         }
       }
@@ -35016,6 +35455,82 @@
           "examples": [
             "柏林这周末有什么活动？",
             "科隆今晚哪里可以听现场音乐？"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "vortex-zero-de3d7cd6",
+    "platforms": [],
+    "domain": "social",
+    "repo": "startupskateboard/vortexzero-skills",
+    "url": "https://vortexzero.com/mcp",
+    "objects": [
+      "icon",
+      "chat",
+      "form"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Vortex Zero",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "967a3c6adffc36da7cbf381914977bf46442814f66de4a398dbd15b2f042feac",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "vortex-zero-de3d7cd6",
+        "capability": {
+          "type": "icon",
+          "searchable": false,
+          "description": "Vortex Zero 图标库中的单个开源 SVG/JSX 图标，无需凭据即可按 set 与 name 精确读取。",
+          "refSyntax": "vortex-zero-de3d7cd6@icon=<set>:<name>",
+          "examples": [
+            "vortex-zero-de3d7cd6@icon=lucide:shield"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "vortex-zero-de3d7cd6",
+        "capability": {
+          "type": "chat",
+          "searchable": false,
+          "description": "一个 Vortex Zero 在线客服聊天收件箱；需 box_id 与 owner_token。示例为占位格式，不是可用凭据。",
+          "refSyntax": "vortex-zero-de3d7cd6@chat?box_id=<box_id>&owner_token=<owner_token>",
+          "examples": [
+            "vortex-zero-de3d7cd6@chat?box_id=YOUR_BOX_ID&owner_token=YOUR_OWNER_TOKEN"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "vortex-zero-de3d7cd6",
+        "capability": {
+          "type": "form",
+          "searchable": false,
+          "description": "一个 Vortex Zero 表单的提交收件箱；需 form_id 与 owner_token。示例为占位格式，不是可用凭据。",
+          "refSyntax": "vortex-zero-de3d7cd6@form?form_id=<form_id>&owner_token=<owner_token>",
+          "examples": [
+            "vortex-zero-de3d7cd6@form?form_id=YOUR_FORM_ID&owner_token=YOUR_OWNER_TOKEN"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:vortex-zero-de3d7cd6",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "shield",
+            "arrow right",
+            "sparkles"
           ]
         }
       }

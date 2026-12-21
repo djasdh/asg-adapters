@@ -1,0 +1,29 @@
+search:
+  sources:
+    vz_find_icon:
+      type: mcp
+      adapter_only: true
+      tool: vortexzero_find_icon
+      transport:
+        type: http
+        url: "https://vortexzero.com/mcp"
+      timeout_ms: 30000
+    vz_chat_inbox:
+      type: mcp
+      adapter_only: true
+      tool: vortexzero_chat_inbox
+      transport:
+        type: http
+        url: "https://vortexzero.com/mcp"
+      timeout_ms: 30000
+    vz_read_submissions:
+      type: mcp
+      adapter_only: true
+      tool: vortexzero_read_submissions
+      transport:
+        type: http
+        url: "https://vortexzero.com/mcp"
+      timeout_ms: 30000
+extensions:
+  vortex-zero-de3d7cd6:
+    mcp_sources: [vz_find_icon, vz_chat_inbox, vz_read_submissions]

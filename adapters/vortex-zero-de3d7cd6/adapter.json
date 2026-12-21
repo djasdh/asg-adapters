@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "vortex-zero-de3d7cd6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "d38c452297ac1beefa2d7729ea8703fdc8fe6e028bc065c860a3904fda44288a",
+    "index.mjs": "294ca36d248f009249fa288bef70f73ca006f573544102b6ba3e6af337f092a9",
+    "gateway.yaml": "dbcabd59b7a91def07350bd08d0a7246e84195a5ca769391003918fe90a91ad0"
+  }
+}

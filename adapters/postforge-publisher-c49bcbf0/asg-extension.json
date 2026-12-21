@@ -1,0 +1,48 @@
+{
+  "id": "postforge-publisher-c49bcbf0",
+  "name": "PostForge Publisher 只读",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "article",
+      "description": "当前 API 密钥所属的一篇 PostForge 文章快照，包含版本、状态、审核请求时间；草稿还会包含字段与已附加图片。",
+      "ref_syntax": "postforge-publisher-c49bcbf0@article=<uuid>",
+      "examples": [
+        "postforge-publisher-c49bcbf0@article=00000000-0000-4000-8000-000000000000"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "collection",
+      "description": "当前 API 密钥所属文章的分页引用集合，顺序与上游 articles_list 一致。",
+      "ref_syntax": "postforge-publisher-c49bcbf0@articles=<offset>[:<limit>]",
+      "examples": [
+        "postforge-publisher-c49bcbf0@articles=0:10"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "revisions",
+      "description": "指定文章的已保存修订分页；修订行内嵌在 data.revisions 中，不提供单条修订独立地址。",
+      "ref_syntax": "postforge-publisher-c49bcbf0@revisions=<article-uuid>:<offset>[:<limit>]",
+      "examples": [
+        "postforge-publisher-c49bcbf0@revisions=00000000-0000-4000-8000-000000000000:0:10"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "taxonomy",
+      "description": "分类或标签词条的分页查询结果；词条行内嵌在 data.terms 中，不提供单条词条独立地址。",
+      "ref_syntax": "postforge-publisher-c49bcbf0@taxonomy=<category|tag>:<offset>[:<limit>][:<urlencoded-query>]",
+      "examples": [
+        "postforge-publisher-c49bcbf0@taxonomy=category:0:10",
+        "postforge-publisher-c49bcbf0@taxonomy=tag:0:10"
+      ],
+      "schema": {"type": "object"}
+    }
+  ]
+}

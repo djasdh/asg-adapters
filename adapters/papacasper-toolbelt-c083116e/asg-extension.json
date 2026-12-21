@@ -1,0 +1,245 @@
+{
+  "id": "papacasper-toolbelt-c083116e",
+  "name": "PapaCasper MCP Toolbelt 只读适配器",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "page",
+      "description": "公开网页的可读内容快照：页面标题、去脚本样式后的正文文本，以及请求的来源 URL。",
+      "ref_syntax": "papacasper-toolbelt-c083116e@page=<URL 编码后的绝对 http(s) URL>",
+      "examples": [
+        "papacasper-toolbelt-c083116e@page=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["sourceUrl", "title", "content"],
+        "properties": {
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "调用方请求的 URL（上游按规范化后的输入原样返回，不承诺一定是重定向后的最终 URL）"
+          },
+          "title": {
+            "type": "string",
+            "description": "HTML <title> 文本，缺失时为空字符串"
+          },
+          "content": {
+            "type": "string",
+            "description": "去除脚本、样式和 HTML 标签后的可读文本；上游截断到约 20000 字符并追加 [truncated]"
+          }
+        }
+      }
+    },
+    {
+      "type": "domain",
+      "description": "域名的注册与 DNS 健康信息：WHOIS 注册商、创建/到期日期、剩余天数，以及 NS、A/AAAA、MX、SPF、DMARC、默认 DKIM 探测结果与问题列表。",
+      "ref_syntax": "papacasper-toolbelt-c083116e@domain=<裸域名>",
+      "examples": [
+        "papacasper-toolbelt-c083116e@domain=example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["domain", "whois", "dns"],
+        "properties": {
+          "domain": {
+            "type": "string",
+            "description": "规范化后的域名（小写、IDN 转 ASCII、不含结尾点）"
+          },
+          "whois": {
+            "type": "object",
+            "description": "WHOIS 读取结果；读取失败时上游返回 {\"error\": string}，而不是让整个对象调用失败。",
+            "additionalProperties": false,
+            "anyOf": [
+              {
+                "required": ["error"],
+                "properties": {
+                  "error": { "type": "string" }
+                }
+              },
+              {
+                "required": [
+                  "registrar",
+                  "createdDate",
+                  "expiryDate",
+                  "daysRemaining",
+                  "expired",
+                  "whoisServer"
+                ]
+              }
+            ],
+            "properties": {
+              "registrar": { "type": ["string", "null"] },
+              "createdDate": {
+                "type": ["string", "null"],
+                "description": "YYYY-MM-DD"
+              },
+              "expiryDate": {
+                "type": ["string", "null"],
+                "description": "YYYY-MM-DD"
+              },
+              "daysRemaining": { "type": ["integer", "null"] },
+              "expired": { "type": ["boolean", "null"] },
+              "whoisServer": { "type": ["string", "null"] },
+              "error": { "type": "string" }
+            }
+          },
+          "dns": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "nameservers",
+              "a",
+              "aaaa",
+              "mx",
+              "spf",
+              "dmarc",
+              "dkimSelectorChecked",
+              "dkim",
+              "issues"
+            ],
+            "properties": {
+              "nameservers": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "a": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "aaaa": {
+                "type": "array",
+                "items": { "type": "string" }
+              },
+              "mx": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "形如 \"10 mail.example.com\" 的 MX 字符串"
+              },
+              "spf": { "type": ["string", "null"] },
+              "dmarc": { "type": ["string", "null"] },
+              "dkimSelectorChecked": { "type": "string" },
+              "dkim": { "type": ["string", "null"] },
+              "issues": {
+                "type": "array",
+                "items": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "email",
+      "description": "单个邮箱地址的公开可验证信号：RFC 语法、域名 MX、一次性邮箱域名与角色账号识别、风险等级；不发送邮件，也不验证邮箱是否真实存在。",
+      "ref_syntax": "papacasper-toolbelt-c083116e@email=<URL 编码后的邮箱地址>",
+      "examples": [
+        "papacasper-toolbelt-c083116e@email=user%40example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "email",
+          "syntaxValid",
+          "hasMx",
+          "isDisposable",
+          "isRoleAccount",
+          "issues"
+        ],
+        "if": {
+          "properties": {
+            "syntaxValid": { "const": true }
+          },
+          "required": ["syntaxValid"]
+        },
+        "then": {
+          "required": ["domain", "mxHosts", "deliverabilityRisk"]
+        },
+        "properties": {
+          "email": { "type": "string" },
+          "syntaxValid": { "type": "boolean" },
+          "domain": { "type": "string" },
+          "hasMx": { "type": ["boolean", "null"] },
+          "mxHosts": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "isDisposable": { "type": ["boolean", "null"] },
+          "isRoleAccount": { "type": ["boolean", "null"] },
+          "issues": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "deliverabilityRisk": {
+            "type": "string",
+            "enum": ["high", "medium", "low"]
+          }
+        }
+      }
+    },
+    {
+      "type": "certificate",
+      "description": "主机 443 端口的 TLS 证书摘要：主题、签发者、生效/到期时间、剩余天数与是否过期。",
+      "ref_syntax": "papacasper-toolbelt-c083116e@certificate=<主机名>",
+      "examples": [
+        "papacasper-toolbelt-c083116e@certificate=example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "hostname",
+          "port",
+          "subject",
+          "issuer",
+          "validFrom",
+          "validTo",
+          "daysRemaining",
+          "expired"
+        ],
+        "properties": {
+          "hostname": { "type": "string" },
+          "port": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "subject": {
+            "oneOf": [
+              { "type": "string" },
+              {
+                "type": "array",
+                "items": { "type": "string" }
+              }
+            ]
+          },
+          "issuer": {
+            "oneOf": [
+              { "type": "string" },
+              {
+                "type": "array",
+                "items": { "type": "string" }
+              }
+            ]
+          },
+          "validFrom": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "validTo": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "daysRemaining": { "type": "integer" },
+          "expired": { "type": "boolean" }
+        }
+      }
+    }
+  ]
+}

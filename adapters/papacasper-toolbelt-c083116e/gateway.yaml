@@ -1,0 +1,49 @@
+search:
+  sources:
+    papacasper_toolbelt_url_to_markdown:
+      type: mcp
+      adapter_only: true
+      tool: url_to_markdown
+      transport:
+        type: http
+        url: https://papacasper.com/mcp
+        headers:
+          x-api-key: "env:PAPACASPER_API_KEY"
+      timeout_ms: 45000
+    papacasper_toolbelt_domain_health_check:
+      type: mcp
+      adapter_only: true
+      tool: domain_health_check
+      transport:
+        type: http
+        url: https://papacasper.com/mcp
+        headers:
+          x-api-key: "env:PAPACASPER_API_KEY"
+      timeout_ms: 45000
+    papacasper_toolbelt_email_address_validate:
+      type: mcp
+      adapter_only: true
+      tool: email_address_validate
+      transport:
+        type: http
+        url: https://papacasper.com/mcp
+        headers:
+          x-api-key: "env:PAPACASPER_API_KEY"
+      timeout_ms: 30000
+    papacasper_toolbelt_ssl_cert_check:
+      type: mcp
+      adapter_only: true
+      tool: ssl_cert_check
+      transport:
+        type: http
+        url: https://papacasper.com/mcp
+        headers:
+          x-api-key: "env:PAPACASPER_API_KEY"
+      timeout_ms: 30000
+extensions:
+  papacasper-toolbelt-c083116e:
+    mcp_sources:
+      - papacasper_toolbelt_url_to_markdown
+      - papacasper_toolbelt_domain_health_check
+      - papacasper_toolbelt_email_address_validate
+      - papacasper_toolbelt_ssl_cert_check

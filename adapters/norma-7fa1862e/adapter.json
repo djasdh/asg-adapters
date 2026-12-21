@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "norma-7fa1862e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "NORMA_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "772f5243d4f0b97e33e7dbef0eddc4600df5ec7fb5a4bbe04f2ce500a7ae1577",
+    "index.mjs": "0f1a017c82d84a9f57a1f4c72b4748690f23c1d0dcbf846b81fc8a53546111f2",
+    "gateway.yaml": "dffdf9c35ca6f3e5073d97269d14d9c119d4ce6dfeaf4e425d70c4903da44316"
+  }
+}

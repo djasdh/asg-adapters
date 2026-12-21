@@ -1,0 +1,55 @@
+{
+  "id": "norma-7fa1862e",
+  "name": "Norma MCP 俄罗斯法律",
+  "description": "俄罗斯法律与引用核查：按关键词检索法律条目，按地址读取条目，按文本核查引用。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "law",
+      "description": "俄罗斯法律条目（法规、条款、段落或附录）的正文；可通过搜索候选获取地址，也可根据业务参数构造地址后冷启动读取。",
+      "ref_syntax": "norma-7fa1862e@law=<urlencoded-query>",
+      "examples": [
+        "norma-7fa1862e@law=act=%D0%93%D0%9A%20%D0%A0%D0%A4&article=196&part=1&date=2024-01-01"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "object",
+            "description": "上游 norma_read_node 返回的条目内容，原样保留。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "citation",
+      "description": "对一段文本的引用核查结果：文本中提到的规范是否存在、在指定日期是否有效、引文是否准确。",
+      "ref_syntax": "norma-7fa1862e@citation=<urlencoded-query>",
+      "examples": [
+        "norma-7fa1862e@citation=text=%D1%81%D1%82.%20196%20%D0%93%D0%9A%20%D0%A0%D0%A4&date=2024-01-01"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "object",
+            "description": "上游 norma_verify_response 返回的核查结果，原样保留。"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:norma",
+      "name": "Norma 法律搜索",
+      "description": "检索俄罗斯法规、法典、最高法院解释及实践条目，返回可作为 law 地址直接读取的候选。"
+    }
+  ]
+}

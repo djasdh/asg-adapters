@@ -1,0 +1,15 @@
+search:
+  sources:
+    autoshort_get_video:
+      type: mcp
+      adapter_only: true
+      tool: autoshort_get_video
+      transport:
+        type: http
+        url: "https://autoshort.org/api/mcp"
+        headers:
+          Authorization: "env:AUTOSHORT_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  autoshort-ab400d4e:
+    mcp_sources: [autoshort_get_video]

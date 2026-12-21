@@ -1,0 +1,89 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "postforge-publisher-c49bcbf0"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:POSTFORGE_PUBLISHER_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:postforge_publisher_c49bcbf0_articles_list",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:postforge_publisher_c49bcbf0_articles_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:postforge_publisher_c49bcbf0_articles_revisions",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:postforge_publisher_c49bcbf0_articles_taxonomy",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "postforge-publisher-c49bcbf0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "postforge-publisher-c49bcbf0@article=00000000-0000-4000-8000-000000000000",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "postforge-publisher-c49bcbf0@articles=0:10",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "postforge-publisher-c49bcbf0@revisions=00000000-0000-4000-8000-000000000000:0:10",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "postforge-publisher-c49bcbf0@taxonomy=category:0:10",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "postforge-publisher-c49bcbf0",
+  "version": "0.1.0",
+  "packageSha256": "d6b1dbb28983306afe15768e304e34cbabd0bef40169a668a8ff7bbab3daceb4",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 952
+}
