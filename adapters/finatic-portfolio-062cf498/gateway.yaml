@@ -1,0 +1,14 @@
+search:
+  sources:
+    finatic_portfolio_062cf498_get_doc:
+      type: mcp
+      adapter_only: true
+      tool: get_doc
+      transport:
+        type: http
+        url: "https://api.finatic.dev/mcp/developer"
+      timeout_ms: 30000
+extensions:
+  finatic-portfolio-062cf498:
+    mcp_sources:
+      - finatic_portfolio_062cf498_get_doc

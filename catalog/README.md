@@ -1,4 +1,4 @@
-# 已生成 267 个适配器
+# 已生成 271 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -62,6 +62,7 @@
 - [ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb](../adapters/ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb/) · chinese · untested · user、video
 - [ai-smithery-blbl147-xhs-6fb778ed](../adapters/ai-smithery-blbl147-xhs-6fb778ed/) · chinese · failed · note
 - [freepost-460f175d](../adapters/freepost-460f175d/) · chinese · untested · post
+- [chinamedvisit-china-tier-3a-hospital-a3ec27d6](../adapters/chinamedvisit-china-tier-3a-hospital-a3ec27d6/) · chinese · failed · price
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -163,6 +164,7 @@
 - [fishpond-company-intel-10c901d2](../adapters/fishpond-company-intel-10c901d2/) · finance · untested · company、profile、contact
 - [astraeye-labs-c9a144d6](../adapters/astraeye-labs-c9a144d6/) · finance · untested · stock、crypto
 - [filingfeed-sec-edgar-xbrl-us-regulat-1147ec85](../adapters/filingfeed-sec-edgar-xbrl-us-regulat-1147ec85/) · finance · failed · filing、financials、regulation
+- [finatic-portfolio-062cf498](../adapters/finatic-portfolio-062cf498/) · finance · passed · document
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -212,6 +214,7 @@
 - [gallery-magazine-f0286a50](../adapters/gallery-magazine-f0286a50/) · news · failed · article、issue、articles、issues
 - [the-veil-press-breaking-news-and-des-b162da63](../adapters/the-veil-press-breaking-news-and-des-b162da63/) · news · partial · news、citation
 - [news-by-agents-114a4eaa](../adapters/news-by-agents-114a4eaa/) · news · failed · edition
+- [golviva-59739af2](../adapters/golviva-59739af2/) · news · untested · table、news
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -267,3 +270,4 @@
 - [weatherradar-ca-canada-weather-water-2a88ad37](../adapters/weatherradar-ca-canada-weather-water-2a88ad37/) · geo · failed · weather、alert、bill、log
 - [reviewinc-4d80a083](../adapters/reviewinc-4d80a083/) · geo · failed · location、review
 - [dearkarl-2a5ca4ad](../adapters/dearkarl-2a5ca4ad/) · geo · untested · address、collection、file
+- [serpgrab-google-search-maps-and-jobs-3ad23d13](../adapters/serpgrab-google-search-maps-and-jobs-3ad23d13/) · geo · failed · web_search、maps_search

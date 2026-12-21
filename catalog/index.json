@@ -923,6 +923,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "chinamedvisit-china-tier-3a-hospital-a3ec27d6",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "ChinaMedVisit/chinamedvisit-mcp",
+    "url": "https://chinamedvisit.com/api/mcp",
+    "objects": [
+      "price"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -2387,6 +2398,17 @@
     "status": "failed"
   },
   {
+    "adapterId": "finatic-portfolio-062cf498",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "FinaticORG/finatic-skills",
+    "url": "https://api.finatic.dev/mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3191,6 +3213,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "golviva-59739af2",
+    "platforms": [],
+    "domain": "news",
+    "repo": "target1m/golviva-mcp",
+    "url": "https://api.golviva.com/mcp",
+    "objects": [
+      "table",
+      "news"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -3951,5 +3985,20 @@
       "file"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "serpgrab-google-search-maps-and-jobs-3ad23d13",
+    "platforms": [
+      "google",
+      "rapidapi"
+    ],
+    "domain": "geo",
+    "repo": "Fiery-Tools/serpgrab-mcp",
+    "url": "https://api.serpgrab.com/mcp",
+    "objects": [
+      "web_search",
+      "maps_search"
+    ],
+    "status": "failed"
   }
 ]

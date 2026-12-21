@@ -1,0 +1,23 @@
+{
+  "id": "chinamedvisit-china-tier-3a-hospital-a3ec27d6",
+  "name": "中国三甲医院国际医疗费用参考",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "price",
+      "description": "通过上游 estimate_china_medical_cost 工具按 procedureId 读取的公开医疗费用参考。",
+      "ref_syntax": "chinamedvisit-china-tier-3a-hospital-a3ec27d6@price=<procedureId>",
+      "examples": [
+        "chinamedvisit-china-tier-3a-hospital-a3ec27d6@price=REPLACE_WITH_UPSTREAM_PROCEDURE_ID"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 estimate_china_medical_cost 返回的费用参考对象，具体字段以上游实际响应为准。"
+      }
+    }
+  ]
+}

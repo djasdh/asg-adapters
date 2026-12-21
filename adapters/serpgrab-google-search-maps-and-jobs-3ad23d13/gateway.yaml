@@ -1,0 +1,27 @@
+search:
+  sources:
+    serpgrab_google_web:
+      type: mcp
+      adapter_only: true
+      tool: google_search
+      transport:
+        type: http
+        url: https://api.serpgrab.com/mcp
+        headers:
+          X-API-Key: "env:SERPGRAB_API_KEY"
+      timeout_ms: 60000
+    serpgrab_google_maps:
+      type: mcp
+      adapter_only: true
+      tool: google_maps_search
+      transport:
+        type: http
+        url: https://api.serpgrab.com/mcp
+        headers:
+          X-API-Key: "env:SERPGRAB_API_KEY"
+      timeout_ms: 60000
+extensions:
+  serpgrab-google-search-maps-and-jobs-3ad23d13:
+    mcp_sources:
+      - serpgrab_google_web
+      - serpgrab_google_maps

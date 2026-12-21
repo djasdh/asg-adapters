@@ -1,0 +1,18 @@
+{
+  "adapterId": "serpgrab-google-search-maps-and-jobs-3ad23d13",
+  "revision": "570db58f7b1baea831785a4e6c2e3bc59acae4fa",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3374,
+      "output": 4044,
+      "reasoning": 8563,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 37803
+}

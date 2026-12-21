@@ -1,0 +1,22 @@
+{
+  "id": "finatic-portfolio-062cf498",
+  "name": "Finatic 公开文档",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "document",
+      "description": "Finatic 公开文档页面，由 Finatic Developer MCP 的 get_doc 工具按页面路径读取。",
+      "ref_syntax": "finatic-portfolio-062cf498@document=<path>",
+      "examples": [
+        "finatic-portfolio-062cf498@document=/docs/webhooks"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

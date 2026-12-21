@@ -1,0 +1,15 @@
+search:
+  sources:
+    chinamedvisit_estimate_china_medical_cost:
+      type: mcp
+      adapter_only: true
+      tool: estimate_china_medical_cost
+      transport:
+        type: http
+        url: "https://chinamedvisit.com/api/mcp"
+      timeout_ms: 30000
+
+extensions:
+  chinamedvisit-china-tier-3a-hospital-a3ec27d6:
+    mcp_sources:
+      - chinamedvisit_estimate_china_medical_cost
