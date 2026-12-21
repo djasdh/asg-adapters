@@ -1,0 +1,87 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "youtube-transcripts-search-jobs-ston-d2a7d73f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTH_HEADER",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:yt_transcript",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:yt_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:yt_channels",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:yt_comments",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "youtube-transcripts-search-jobs-ston-d2a7d73f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "youtube-transcripts-search-jobs-ston-d2a7d73f@transcript=dQw4w9WgXcQ",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "youtube-transcripts-search-jobs-ston-d2a7d73f@channel=@mkbhd",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "youtube-transcripts-search-jobs-ston-d2a7d73f@comment=dQw4w9WgXcQ/1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:youtube-transcripts-search-jobs-ston-d2a7d73f",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "youtube-transcripts-search-jobs-ston-d2a7d73f",
+  "reason": "检查失败",
+  "elapsedMs": 612
+}

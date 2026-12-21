@@ -1,0 +1,14 @@
+search:
+  sources:
+    telefindr_global_search:
+      type: mcp
+      adapter_only: true
+      tool: search_global_telegram
+      transport:
+        type: http
+        url: "https://telefindr.com/mcp"
+      timeout_ms: 30000
+extensions:
+  telefindr-global-telegram-search-osi-bea52ebd:
+    mcp_sources:
+      - telefindr_global_search

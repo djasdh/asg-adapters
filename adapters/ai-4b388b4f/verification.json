@@ -1,0 +1,56 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ai-4b388b4f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ai-4b388b4f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ai-4b388b4f@answer=上线 AI 客服 / 智能问答，要不要备案？要不要做安全评估？",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ai-4b388b4f@law=生成式人工智能服务管理暂行办法/第一条",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:ai-4b388b4f"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "gateway.search:ai-4b388b4f",
+      "code": "NO_CANDIDATES"
+    }
+  ],
+  "adapterId": "ai-4b388b4f",
+  "reason": "检查失败",
+  "elapsedMs": 9671
+}

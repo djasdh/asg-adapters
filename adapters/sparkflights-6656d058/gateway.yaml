@@ -1,0 +1,13 @@
+search:
+  sources:
+    sparkflights_search_deals:
+      type: mcp
+      adapter_only: true
+      tool: search_deals
+      transport:
+        type: http
+        url: "https://www.sparkflights.com/mcp/search"
+      timeout_ms: 30000
+extensions:
+  sparkflights-6656d058:
+    mcp_sources: [sparkflights_search_deals]

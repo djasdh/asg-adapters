@@ -1,4 +1,4 @@
-# 已生成 209 个适配器
+# 已生成 214 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -48,6 +48,7 @@
 - [china-workday-calendar-3fc06275](../adapters/china-workday-calendar-3fc06275/) · chinese · passed · package、vulnerability
 - [me-ai-know-memory-852643ae](../adapters/me-ai-know-memory-852643ae/) · chinese · failed · profile、workspace
 - [china-news-feed-5b838b29](../adapters/china-news-feed-5b838b29/) · chinese · failed · news、feed
+- [ai-4b388b4f](../adapters/ai-4b388b4f/) · chinese · failed · answer、law
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -60,6 +61,7 @@
 - [mumo-729115e0](../adapters/mumo-729115e0/) · social · untested · chat、model
 - [agentmsgr-0c3a2f1b](../adapters/agentmsgr-0c3a2f1b/) · social · untested · chat、message、collection
 - [xcircle-055518dc](../adapters/xcircle-055518dc/) · social · failed · profile、post、thread
+- [telefindr-global-telegram-search-osi-bea52ebd](../adapters/telefindr-global-telegram-search-osi-bea52ebd/) · social · failed · channel、group、file
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -81,6 +83,7 @@
 - [haryai-029c5200](../adapters/haryai-029c5200/) · multimedia · untested · price、video
 - [yt-to-text-youtube-transcript-ce0a176e](../adapters/yt-to-text-youtube-transcript-ce0a176e/) · multimedia · untested · transcript、listing
 - [pleosa-6899c471](../adapters/pleosa-6899c471/) · multimedia · untested · capability、account、collection
+- [youtube-transcripts-search-jobs-ston-d2a7d73f](../adapters/youtube-transcripts-search-jobs-ston-d2a7d73f/) · multimedia · failed · transcript、channel、comment
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -185,6 +188,7 @@
 - [ads-e-commerce-seo-app-store-and-tra-cef64e1c](../adapters/ads-e-commerce-seo-app-store-and-tra-cef64e1c/) · commerce · untested · store、transcript、flight、pdf
 - [pangolinfo-e-commerce-amazon-data-ed5bcc89](../adapters/pangolinfo-e-commerce-amazon-data-ed5bcc89/) · commerce · failed · product、review、search-result
 - [unofficial-kroger-38744d40](../adapters/unofficial-kroger-38744d40/) · commerce · failed · store、product
+- [juegos-de-oferta-precios-de-juegos-64761f96](../adapters/juegos-de-oferta-precios-de-juegos-64761f96/) · commerce · failed · game、price、store
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -209,3 +213,4 @@
 - [shiptrail-5cb13ba1](../adapters/shiptrail-5cb13ba1/) · geo · partial · place、shipment、trend
 - [whalesync-0a332509](../adapters/whalesync-0a332509/) · geo · untested · issue
 - [buddygeo-maps-geocoding-ai-address-r-4e1ed56d](../adapters/buddygeo-maps-geocoding-ai-address-r-4e1ed56d/) · geo · untested · address
+- [sparkflights-6656d058](../adapters/sparkflights-6656d058/) · geo · failed · route

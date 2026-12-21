@@ -1,0 +1,49 @@
+search:
+  sources:
+    yt_transcript:
+      type: mcp
+      adapter_only: true
+      tool: stonebridgeapi--youtube-transcript-api
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=stonebridgeapi/youtube-transcript-api,stonebridgeapi/youtube-search-scraper,stonebridgeapi/youtube-comments-scraper,stonebridgeapi/youtube-video-details-scraper,stonebridgeapi/youtube-channel-scraper,stonebridgeapi/youtube-channel-transcripts"
+        headers:
+          Authorization: "env:APIFY_AUTH_HEADER"
+      timeout_ms: 320000
+    yt_search:
+      type: mcp
+      adapter_only: true
+      tool: stonebridgeapi--youtube-search-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=stonebridgeapi/youtube-transcript-api,stonebridgeapi/youtube-search-scraper,stonebridgeapi/youtube-comments-scraper,stonebridgeapi/youtube-video-details-scraper,stonebridgeapi/youtube-channel-scraper,stonebridgeapi/youtube-channel-transcripts"
+        headers:
+          Authorization: "env:APIFY_AUTH_HEADER"
+      timeout_ms: 320000
+    yt_channels:
+      type: mcp
+      adapter_only: true
+      tool: stonebridgeapi--youtube-channel-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=stonebridgeapi/youtube-transcript-api,stonebridgeapi/youtube-search-scraper,stonebridgeapi/youtube-comments-scraper,stonebridgeapi/youtube-video-details-scraper,stonebridgeapi/youtube-channel-scraper,stonebridgeapi/youtube-channel-transcripts"
+        headers:
+          Authorization: "env:APIFY_AUTH_HEADER"
+      timeout_ms: 320000
+    yt_comments:
+      type: mcp
+      adapter_only: true
+      tool: stonebridgeapi--youtube-comments-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=stonebridgeapi/youtube-transcript-api,stonebridgeapi/youtube-search-scraper,stonebridgeapi/youtube-comments-scraper,stonebridgeapi/youtube-video-details-scraper,stonebridgeapi/youtube-channel-scraper,stonebridgeapi/youtube-channel-transcripts"
+        headers:
+          Authorization: "env:APIFY_AUTH_HEADER"
+      timeout_ms: 320000
+extensions:
+  youtube-transcripts-search-jobs-ston-d2a7d73f:
+    mcp_sources:
+      - yt_transcript
+      - yt_search
+      - yt_channels
+      - yt_comments

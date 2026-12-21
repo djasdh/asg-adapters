@@ -735,6 +735,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "ai-4b388b4f",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "savantcat/savantcat-ai-compliance-mcp",
+    "url": "https://savantcat.cn/mcp-compliance",
+    "objects": [
+      "answer",
+      "law"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -900,6 +912,21 @@
       "profile",
       "post",
       "thread"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "telefindr-global-telegram-search-osi-bea52ebd",
+    "platforms": [
+      "telegram"
+    ],
+    "domain": "social",
+    "repo": "clarkai966/telefindr-telegram-mcp",
+    "url": "https://telefindr.com/mcp",
+    "objects": [
+      "channel",
+      "group",
+      "file"
     ],
     "status": "failed"
   },
@@ -1214,6 +1241,23 @@
       "collection"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "youtube-transcripts-search-jobs-ston-d2a7d73f",
+    "platforms": [
+      "youtube",
+      "apify",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "stonebridgeapi/stonebridgeapi",
+    "url": "https://mcp.apify.com?tools=stonebridgeapi/youtube-transcript-api,stonebridgeapi/youtube-search-scraper,stonebridgeapi/youtube-comments-scraper,stonebridgeapi/youtube-video-details-scraper,stonebridgeapi/youtube-channel-scraper,stonebridgeapi/youtube-channel-transcripts",
+    "objects": [
+      "transcript",
+      "channel",
+      "comment"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -2825,6 +2869,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "juegos-de-oferta-precios-de-juegos-64761f96",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "devallibus/juegosdeoferta-mcp",
+    "url": "https://juegosdeoferta.com/mcp",
+    "objects": [
+      "game",
+      "price",
+      "store"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -3162,5 +3219,18 @@
       "address"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "sparkflights-6656d058",
+    "platforms": [
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "Sparkflights-com/sparkflights-mcp",
+    "url": "https://www.sparkflights.com/mcp/search",
+    "objects": [
+      "route"
+    ],
+    "status": "failed"
   }
 ]

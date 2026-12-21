@@ -1,0 +1,18 @@
+{
+  "adapterId": "sparkflights-6656d058",
+  "revision": "a0898b9cdea01ef184002f1186e5f8b35fe3dd55",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2965,
+      "output": 3189,
+      "reasoning": 20108,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 156254
+}

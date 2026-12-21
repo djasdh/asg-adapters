@@ -1,0 +1,18 @@
+{
+  "adapterId": "juegos-de-oferta-precios-de-juegos-64761f96",
+  "revision": "254d09ccc2f6d0a96c00d9263d4a468cd987d4f8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3495,
+      "output": 5328,
+      "reasoning": 19002,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 148348
+}
