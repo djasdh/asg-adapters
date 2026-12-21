@@ -1,0 +1,16 @@
+search:
+  sources:
+    mazer_job_status:
+      type: mcp
+      adapter_only: true
+      tool: job_status
+      transport:
+        type: http
+        url: "https://mcp.tripmazer.com/mcp"
+        headers:
+          Authorization: "env:TRIPMAZER_AUTH_HEADER"
+      timeout_ms: 30000
+extensions:
+  mazer-by-tripmazer-c961f5f8:
+    mcp_sources:
+      - mazer_job_status

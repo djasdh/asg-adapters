@@ -1,0 +1,18 @@
+{
+  "adapterId": "mazer-by-tripmazer-c961f5f8",
+  "revision": "a20385b912067db0cb2d626a1ac1b8e0b4085392",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5586,
+      "output": 3575,
+      "reasoning": 13652,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 107933
+}

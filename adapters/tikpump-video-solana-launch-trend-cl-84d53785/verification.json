@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "tikpump-video-solana-launch-trend-cl-84d53785"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "tikpump-video-solana-launch-trend-cl-84d53785"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "tikpump-video-solana-launch-trend-cl-84d53785@feed=live"
+    }
+  ],
+  "adapterId": "tikpump-video-solana-launch-trend-cl-84d53785",
+  "version": "0.1.0",
+  "packageSha256": "bc206299d6ef52990c2b905fd222ffcc36970bde97f0e27c40fac1c64dd30e65",
+  "elapsedMs": 7184
+}

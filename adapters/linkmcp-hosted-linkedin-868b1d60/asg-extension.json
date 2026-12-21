@@ -1,0 +1,54 @@
+{
+  "id": "linkmcp-hosted-linkedin-868b1d60",
+  "name": "LinkMCP 托管 LinkedIn 资料",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "LinkedIn 个人资料；通过 LinkedIn /in/ 个人主页 URL 直接读取。",
+      "ref_syntax": "linkmcp-hosted-linkedin-868b1d60@profile=<URL 编码的 LinkedIn /in/ 个人主页 URL>",
+      "examples": [
+        "linkmcp-hosted-linkedin-868b1d60@profile=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fwilliamhgates"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 linkedin_get_profile 返回的个人资料对象。"
+      }
+    },
+    {
+      "type": "company",
+      "description": "LinkedIn 公司页面；通过公司 URL、slug 或 ID 直接读取。",
+      "ref_syntax": "linkmcp-hosted-linkedin-868b1d60@company=<URL 编码的公司 URL、slug 或 ID>",
+      "examples": [
+        "linkmcp-hosted-linkedin-868b1d60@company=linkedin.com%2Fcompany%2Fstripe"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 linkedin_get_company 返回的公司对象。"
+      }
+    },
+    {
+      "type": "user",
+      "description": "当前 LinkMCP 授权用户；单例地址 user=me。",
+      "ref_syntax": "linkmcp-hosted-linkedin-868b1d60@user=me",
+      "examples": [
+        "linkmcp-hosted-linkedin-868b1d60@user=me"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 linkedin_who_am_i 返回的当前用户信息。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:linkmcp",
+      "name": "linkmcp",
+      "description": "按关键词和可选地点搜索 LinkedIn 人物，返回可继续读取的 profile 候选。"
+    }
+  ]
+}

@@ -2212,6 +2212,83 @@
     ]
   },
   {
+    "adapterId": "apiguru-amazon-data-d20111cd",
+    "platforms": [
+      "amazon"
+    ],
+    "domain": "data",
+    "repo": "apiguru-app/agent-kit",
+    "url": "https://mcp.apiguru.app/mcp",
+    "objects": [
+      "product",
+      "review",
+      "stock"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Apiguru 亚马逊商品数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "fe89fb0dd670c32b46521531fd169fbd37ae939cd9ea3741820088d6527358f8",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "apiguru-amazon-data-d20111cd",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "亚马逊商品详情记录，包含标题、价格、评分、卖点、类目与变体摘要等。",
+          "refSyntax": "apiguru-amazon-data-d20111cd@product=<geo>:<asin>",
+          "examples": [
+            "apiguru-amazon-data-d20111cd@product=US:B09DJLW458"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apiguru-amazon-data-d20111cd",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "单个亚马逊商品的评论汇总与商品页可见评论，评论正文内嵌在该对象中。",
+          "refSyntax": "apiguru-amazon-data-d20111cd@review=<geo>:<asin>",
+          "examples": [
+            "apiguru-amazon-data-d20111cd@review=US:B09DJLW458"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apiguru-amazon-data-d20111cd",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "单个亚马逊商品的报价、Buy Box 与库存信息。",
+          "refSyntax": "apiguru-amazon-data-d20111cd@stock=<geo>:<asin>",
+          "examples": [
+            "apiguru-amazon-data-d20111cd@stock=US:B09DJLW458"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:apiguru-amazon-data-d20111cd",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "wireless earbuds",
+            "B09DJLW458"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "app-business-review-2ff66fb3",
     "platforms": [],
     "domain": "developer",
@@ -12252,6 +12329,69 @@
     ]
   },
   {
+    "adapterId": "getlawed-verified-south-african-law-915f2ad7",
+    "platforms": [],
+    "domain": "public",
+    "repo": "Getkonnekted-AI/getlawed-mcp",
+    "url": "https://getlawed.co.za/api/mcp/law",
+    "objects": [
+      "law",
+      "citation"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "GetLawED 南非官方法律",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "82bf257bbd7d4ff894bcf202113217ccc8c2e65703483f7080bbfc2a1132cdc8",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "GETLAWED_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "getlawed-verified-south-african-law-915f2ad7",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "南非官方法律文献对象：判决、法案条文、法规、市政附例或政府公报。读取时先按标题或引注重定位，再读取指定条文或判决正文。",
+          "refSyntax": "getlawed-verified-south-african-law-915f2ad7@law?q=<URL编码的标题或引注>[&id=<URL编码的上游标识>][&s=<URL编码的条文号>]",
+          "examples": [
+            "getlawed-verified-south-african-law-915f2ad7@law?q=S%20v%20Makwanyane%201995%20(3)%20SA%20391%20(CC)"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "getlawed-verified-south-african-law-915f2ad7",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "对一项案例引注或法案引注的官方库核验结果，由上游返回 FOUND、REPEALED、MISMATCH 或 NOT CONFIRMED 等状态。",
+          "refSyntax": "getlawed-verified-south-african-law-915f2ad7@citation?text=<URL编码的引注或法案文本>",
+          "examples": [
+            "getlawed-verified-south-african-law-915f2ad7@citation?text=S%20v%20Makwanyane%201995%20(3)%20SA%20391%20(CC)"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:getlawed-law",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Constitution of the Republic of South Africa section 27",
+            "S v Makwanyane 1995 (3) SA 391 (CC)"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "gettranscript-736f356d",
     "platforms": [
       "youtube",
@@ -17088,6 +17228,58 @@
     ]
   },
   {
+    "adapterId": "kukemc-bili-cli-70274831",
+    "platforms": [
+      "bilibili",
+      "claude"
+    ],
+    "domain": "chinese",
+    "repo": "kukemc/bili-cli",
+    "objects": [
+      "video",
+      "comments"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "哔哩哔哩视频与评论",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7e81547f1f925a75f578d9c7ee4b1ee168b15048216117ce18d233890be13a2a",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "kukemc-bili-cli-70274831",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "哔哩哔哩视频详情，按 BV 号直接读取，公开视频无需登录。",
+          "refSyntax": "kukemc-bili-cli-70274831@video=<BV号>",
+          "examples": [
+            "kukemc-bili-cli-70274831@video=BV1GJ411x7h7"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "kukemc-bili-cli-70274831",
+        "capability": {
+          "type": "comments",
+          "searchable": false,
+          "description": "某个视频评论区的一页根评论，支持热度或时间排序，并带前后页链接；第 2 页起上游要求登录。",
+          "refSyntax": "kukemc-bili-cli-70274831@comments=video:<BV号>:<hot|time>:<页码>",
+          "examples": [
+            "kukemc-bili-cli-70274831@comments=video:BV1GJ411x7h7:hot:1"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "kurokit-1e0250bd",
     "platforms": [
       "rss"
@@ -17887,6 +18079,84 @@
           "examples": [
             "link-in-bio-creator-contact-enricher-81e217db@profile=https%3A%2F%2Flinktr.ee%2Flinktree",
             "link-in-bio-creator-contact-enricher-81e217db@profile=https%3A%2F%2Flinktr.ee%2Fgaryvee"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "linkmcp-hosted-linkedin-868b1d60",
+    "platforms": [
+      "linkedin"
+    ],
+    "domain": "social",
+    "repo": "linkmcp-io/linkmcp",
+    "url": "https://app.linkmcp.io/api/mcp?ref=mcp-registry",
+    "objects": [
+      "profile",
+      "company",
+      "user"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "LinkMCP 托管 LinkedIn 资料",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "8e45d621a0254c552bc48358dda99474ab51ffc61b71e9bd621bea892cc33df9",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LINKMCP_PAT"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "linkmcp-hosted-linkedin-868b1d60",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "LinkedIn 个人资料；通过 LinkedIn /in/ 个人主页 URL 直接读取。",
+          "refSyntax": "linkmcp-hosted-linkedin-868b1d60@profile=<URL 编码的 LinkedIn /in/ 个人主页 URL>",
+          "examples": [
+            "linkmcp-hosted-linkedin-868b1d60@profile=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fwilliamhgates"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "linkmcp-hosted-linkedin-868b1d60",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "LinkedIn 公司页面；通过公司 URL、slug 或 ID 直接读取。",
+          "refSyntax": "linkmcp-hosted-linkedin-868b1d60@company=<URL 编码的公司 URL、slug 或 ID>",
+          "examples": [
+            "linkmcp-hosted-linkedin-868b1d60@company=linkedin.com%2Fcompany%2Fstripe"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "linkmcp-hosted-linkedin-868b1d60",
+        "capability": {
+          "type": "user",
+          "searchable": false,
+          "description": "当前 LinkMCP 授权用户；单例地址 user=me。",
+          "refSyntax": "linkmcp-hosted-linkedin-868b1d60@user=me",
+          "examples": [
+            "linkmcp-hosted-linkedin-868b1d60@user=me"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:linkmcp",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "VP Sales SaaS Berlin"
           ]
         }
       }
@@ -19512,6 +19782,42 @@
           "refSyntax": "matchmake-db43e87d@profile=me",
           "examples": [
             "matchmake-db43e87d@profile=me"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "mazer-by-tripmazer-c961f5f8",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "tripmazer/mazer-mcp",
+    "url": "https://mcp.tripmazer.com/mcp",
+    "objects": [
+      "job"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Mazer by TripMazer",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7c6c781dfb3971eaf5ff3bfb564e84cfcae75e5b65ea2999803edba1013425ed",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "TRIPMAZER_AUTH_HEADER"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "mazer-by-tripmazer-c961f5f8",
+        "capability": {
+          "type": "job",
+          "searchable": false,
+          "description": "Mazer 作业的当前状态与结果；旅行视频、航班跟踪、预订文档等作业共用同一响应结构。读取只返回当前快照，不代表作业已经成功。",
+          "refSyntax": "mazer-by-tripmazer-c961f5f8@job=<job_id>",
+          "examples": [
+            "mazer-by-tripmazer-c961f5f8@job=job_example"
           ]
         }
       }
@@ -31508,6 +31814,42 @@
     ]
   },
   {
+    "adapterId": "tikpump-video-solana-launch-trend-cl-84d53785",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "staccDOTsol/holosol-skills",
+    "url": "https://tikpump.video/mcp",
+    "objects": [
+      "feed"
+    ],
+    "status": "passed",
+    "version": "0.1.0",
+    "name": "tikpump.video Solana 发布与趋势短片",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bc206299d6ef52990c2b905fd222ffcc36970bde97f0e27c40fac1c64dd30e65",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "tikpump-video-solana-launch-trend-cl-84d53785",
+        "capability": {
+          "type": "feed",
+          "searchable": false,
+          "description": "tikpump.video 免费实时 9:16 垂直信息流快照，包含进行中的 Solana 发布与 AI 趋势短片。",
+          "refSyntax": "tikpump-video-solana-launch-trend-cl-84d53785@feed=live",
+          "examples": [
+            "tikpump-video-solana-launch-trend-cl-84d53785@feed=live"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "tiktok-by-1social-24dd3b09",
     "platforms": [
       "tiktok",
@@ -34982,6 +35324,73 @@
     ]
   },
   {
+    "adapterId": "website-contact-finder-tech-stack-em-23a8aa18",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "Cetus-Lab/mcp-servers",
+    "url": "https://cetus--website-contact-techstack-email-verifier.apify.actor/mcp",
+    "objects": [
+      "company",
+      "contact",
+      "email"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "网站联系人、技术栈与邮箱 DNS 校验",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bff91078486107aa1777c9eef2c4c07140fcfd0dca2176bad5da2709ab46d194",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "website-contact-finder-tech-stack-em-23a8aa18",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "按公司网站域名读取一次网站分析结果：公开联系人、电话、VAT、社交链接、技术栈与广告像素、邮箱 DNS/SPF/DMARC 状态等。",
+          "refSyntax": "website-contact-finder-tech-stack-em-23a8aa18@company=<domain>",
+          "examples": [
+            "website-contact-finder-tech-stack-em-23a8aa18@company=velasca.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "website-contact-finder-tech-stack-em-23a8aa18",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "公司网站上公开的一个邮箱联系人；包含该邮箱的校验信息（若上游返回）、公司电话、VAT、社交链接，并可通过 links.company 回到来源公司。",
+          "refSyntax": "website-contact-finder-tech-stack-em-23a8aa18@contact=<domain>/<email>",
+          "examples": [
+            "website-contact-finder-tech-stack-em-23a8aa18@contact=velasca.com/hello@velasca.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "website-contact-finder-tech-stack-em-23a8aa18",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "按邮箱地址执行独立的 MX、SPF、DMARC、一次性邮箱等校验，返回上游单条校验记录。",
+          "refSyntax": "website-contact-finder-tech-stack-em-23a8aa18@email=<email>",
+          "examples": [
+            "website-contact-finder-tech-stack-em-23a8aa18@email=hello@velasca.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "website-rag-markdown-crawler-contact-7b5d4374",
     "platforms": [
       "apify",
@@ -35483,6 +35892,70 @@
           "refSyntax": "whalesync-0a332509@issue=<issueId>",
           "examples": [
             "whalesync-0a332509@issue=123"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "wikidrive-8d7f8a8c",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "wikidrive-app/wikidrive-mcp",
+    "url": "https://wikidrive.app/mcp",
+    "objects": [
+      "chat",
+      "review"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "WikiDrive",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "26cf86b50f3735f987fa6ae59a8fd9e94b0b7fb4fce014120514f1366bc6f87a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "WIKIDRIVE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "wikidrive-8d7f8a8c",
+        "capability": {
+          "type": "chat",
+          "searchable": false,
+          "description": "WikiDrive 聊天室的一页消息与交接内容。按工作区 UUID 或团队 slug 读取，消息/评论内嵌在返回数据中，不单独提供评论对象。",
+          "refSyntax": "wikidrive-8d7f8a8c@chat=workspace=<uuid> 或 wikidrive-8d7f8a8c@chat=team=<slug>",
+          "examples": [
+            "wikidrive-8d7f8a8c@chat=team=your-team-slug"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "wikidrive-8d7f8a8c",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "WikiDrive 中保存的提示词或 Markdown 文档，作为可审阅资料按 UUID 读取。",
+          "refSyntax": "wikidrive-8d7f8a8c@review=<uuid>",
+          "examples": [
+            "wikidrive-8d7f8a8c@review=00000000-0000-0000-0000-000000000000"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:wikidrive",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "release checklist"
           ]
         }
       }

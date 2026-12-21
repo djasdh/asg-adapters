@@ -1,0 +1,94 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "linkmcp-hosted-linkedin-868b1d60"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LINKMCP_PAT",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:linkmcp_search_people",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:linkmcp_get_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:linkmcp_get_company",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:linkmcp_who_am_i",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "linkmcp-hosted-linkedin-868b1d60"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "linkmcp-hosted-linkedin-868b1d60@profile=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fwilliamhgates",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "linkmcp-hosted-linkedin-868b1d60@company=linkedin.com%2Fcompany%2Fstripe",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "linkmcp-hosted-linkedin-868b1d60@user=me",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:linkmcp"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:linkmcp",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "linkmcp-hosted-linkedin-868b1d60",
+  "version": "0.1.0",
+  "packageSha256": "8e45d621a0254c552bc48358dda99474ab51ffc61b71e9bd621bea892cc33df9",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 758
+}

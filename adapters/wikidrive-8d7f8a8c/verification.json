@@ -1,0 +1,82 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "wikidrive-8d7f8a8c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:WIKIDRIVE_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wikidrive_search_docs",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wikidrive_open_doc",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wikidrive_recall_chat",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "wikidrive-8d7f8a8c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wikidrive-8d7f8a8c@chat=team=your-team-slug",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wikidrive-8d7f8a8c@review=00000000-0000-0000-0000-000000000000",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:wikidrive"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:wikidrive",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "wikidrive-8d7f8a8c",
+  "version": "0.1.0",
+  "packageSha256": "26cf86b50f3735f987fa6ae59a8fd9e94b0b7fb4fce014120514f1366bc6f87a",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 630
+}

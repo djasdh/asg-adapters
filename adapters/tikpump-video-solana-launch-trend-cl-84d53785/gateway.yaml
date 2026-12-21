@@ -1,0 +1,13 @@
+search:
+  sources:
+    tikpump_feed_live:
+      type: mcp
+      adapter_only: true
+      tool: tikpump_feed_live
+      transport:
+        type: http
+        url: "https://tikpump.video/mcp"
+      timeout_ms: 30000
+extensions:
+  tikpump-video-solana-launch-trend-cl-84d53785:
+    mcp_sources: [tikpump_feed_live]

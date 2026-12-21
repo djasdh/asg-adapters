@@ -1,0 +1,18 @@
+{
+  "adapterId": "getlawed-verified-south-african-law-915f2ad7",
+  "revision": "a9986128a27a15756d3464e1298cb9b188218b84",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4145,
+      "output": 5974,
+      "reasoning": 18285,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 145551
+}

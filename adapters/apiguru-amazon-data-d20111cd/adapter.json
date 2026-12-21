@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "apiguru-amazon-data-d20111cd",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "dfcd054d06f19caa37874520d7ea7c00c0585ea9067c66e101aa4d17690721bd",
+    "index.mjs": "771b0906234f801234f785cd75c70790eb5b9adf8ff40a63719b34043fb9c5d8",
+    "gateway.yaml": "013836adb35f4cc373f7bd5239a486bba7700c3d61ae0033438f6840f87464a5"
+  }
+}

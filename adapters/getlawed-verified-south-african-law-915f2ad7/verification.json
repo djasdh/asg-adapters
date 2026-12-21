@@ -1,0 +1,82 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "getlawed-verified-south-african-law-915f2ad7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:GETLAWED_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:getlawed_legal_library_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:getlawed_legal_get_section",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:getlawed_legal_verify_citations",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "getlawed-verified-south-african-law-915f2ad7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "getlawed-verified-south-african-law-915f2ad7@law?q=S%20v%20Makwanyane%201995%20(3)%20SA%20391%20(CC)",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "getlawed-verified-south-african-law-915f2ad7@citation?text=S%20v%20Makwanyane%201995%20(3)%20SA%20391%20(CC)",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:getlawed-law"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:getlawed-law",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "getlawed-verified-south-african-law-915f2ad7",
+  "version": "0.1.0",
+  "packageSha256": "82bf257bbd7d4ff894bcf202113217ccc8c2e65703483f7080bbfc2a1132cdc8",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 832
+}

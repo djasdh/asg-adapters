@@ -1,0 +1,25 @@
+search:
+  sources:
+    wcf_analyze_websites:
+      type: mcp
+      adapter_only: true
+      tool: analyze_websites_contacts_and_techstack
+      transport:
+        type: http
+        url: "https://cetus--website-contact-techstack-email-verifier.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+    wcf_verify_emails:
+      type: mcp
+      adapter_only: true
+      tool: verify_emails_and_domain_dns
+      transport:
+        type: http
+        url: "https://cetus--website-contact-techstack-email-verifier.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+extensions:
+  website-contact-finder-tech-stack-em-23a8aa18:
+    mcp_sources: [wcf_analyze_websites, wcf_verify_emails]

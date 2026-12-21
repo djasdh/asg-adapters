@@ -1,0 +1,18 @@
+{
+  "adapterId": "apiguru-amazon-data-d20111cd",
+  "revision": "84bee51bbce714afd5382863afbe43aadb64ddc5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 49345,
+      "output": 4913,
+      "reasoning": 8676,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 67660
+}

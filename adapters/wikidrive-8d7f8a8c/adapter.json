@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "wikidrive-8d7f8a8c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "WIKIDRIVE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ba1d82b4c315eb171fa992bd4aa71199e52fad99c6f7d5abe80768dde3b4bb15",
+    "index.mjs": "820af5af2b1b1de3770399f3ec93fc7ed48352b8753ef0909a4758d4fd060256",
+    "gateway.yaml": "f27ece83089503735ccd16b2426274a790968539a82f42ac6349239486682ea7"
+  }
+}

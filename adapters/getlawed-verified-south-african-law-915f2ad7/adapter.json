@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "getlawed-verified-south-african-law-915f2ad7",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GETLAWED_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ab527a43b5d05f4e18bf7a8e9e78661109be77c5bdcb2d09b07947302333ec4a",
+    "index.mjs": "a3b51ba0b465a65b05c59cc029358944374381f94daba9e40b4e77fd8f8dc222",
+    "gateway.yaml": "66268c53f747c2fcbb985ce981ad37218a8d3dde8e35e118e66367f173acf3b1"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "apiguru-amazon-data-d20111cd",
+  "name": "Apiguru 亚马逊商品数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:apiguru-amazon-data-d20111cd",
+      "name": "Apiguru 亚马逊商品搜索",
+      "description": "按关键词搜索美国站亚马逊商品，返回可寻址的商品候选引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "product",
+      "description": "亚马逊商品详情记录，包含标题、价格、评分、卖点、类目与变体摘要等。",
+      "ref_syntax": "apiguru-amazon-data-d20111cd@product=<geo>:<asin>",
+      "examples": [
+        "apiguru-amazon-data-d20111cd@product=US:B09DJLW458"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 product_details 返回的 data 对象。",
+        "properties": {
+          "asin": { "type": "string" },
+          "product_title": { "type": ["string", "null"] },
+          "product_price": { "type": ["string", "null"] },
+          "product_original_price": { "type": ["string", "null"] },
+          "discount_percentage": { "type": ["integer", "null"] },
+          "product_star_rating": { "type": ["string", "null"] },
+          "product_num_ratings": { "type": ["integer", "null"] },
+          "availability": { "type": ["string", "null"] },
+          "product_photos": { "type": "array" },
+          "product_description": { "type": ["string", "null"] },
+          "category_path": { "type": "array" },
+          "badges": { "type": "object" }
+        }
+      }
+    },
+    {
+      "type": "review",
+      "description": "单个亚马逊商品的评论汇总与商品页可见评论，评论正文内嵌在该对象中。",
+      "ref_syntax": "apiguru-amazon-data-d20111cd@review=<geo>:<asin>",
+      "examples": [
+        "apiguru-amazon-data-d20111cd@review=US:B09DJLW458"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 product_reviews 返回的 data 对象。",
+        "properties": {
+          "asin": { "type": "string" },
+          "product_title": { "type": ["string", "null"] },
+          "product_star_rating": { "type": ["string", "null"] },
+          "product_num_ratings": { "type": ["integer", "null"] },
+          "customers_say": { "type": ["string", "null"] },
+          "review_histogram": { "type": "object" },
+          "review_coverage": { "type": "object" },
+          "product_reviews": { "type": "array" }
+        }
+      }
+    },
+    {
+      "type": "stock",
+      "description": "单个亚马逊商品的报价、Buy Box 与库存信息。",
+      "ref_syntax": "apiguru-amazon-data-d20111cd@stock=<geo>:<asin>",
+      "examples": [
+        "apiguru-amazon-data-d20111cd@stock=US:B09DJLW458"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 offers_stock 返回的数据对象；具体字段由上游报价与库存响应决定。"
+      }
+    }
+  ]
+}

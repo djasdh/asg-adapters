@@ -1,0 +1,40 @@
+{
+  "id": "wikidrive-8d7f8a8c",
+  "name": "WikiDrive",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:wikidrive",
+      "name": "WikiDrive 文档",
+      "description": "按关键词搜索 WikiDrive 中保存的提示词与 Markdown 文档，返回可继续读取的候选引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "chat",
+      "description": "WikiDrive 聊天室的一页消息与交接内容。按工作区 UUID 或团队 slug 读取，消息/评论内嵌在返回数据中，不单独提供评论对象。",
+      "ref_syntax": "wikidrive-8d7f8a8c@chat=workspace=<uuid> 或 wikidrive-8d7f8a8c@chat=team=<slug>",
+      "examples": ["wikidrive-8d7f8a8c@chat=team=your-team-slug"],
+      "schema": {
+        "type": "object",
+        "description": "上游 wikidrive_recall 返回的聊天内容；字段随上游实际结构化内容或文本页变化。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "review",
+      "description": "WikiDrive 中保存的提示词或 Markdown 文档，作为可审阅资料按 UUID 读取。",
+      "ref_syntax": "wikidrive-8d7f8a8c@review=<uuid>",
+      "examples": ["wikidrive-8d7f8a8c@review=00000000-0000-0000-0000-000000000000"],
+      "schema": {
+        "type": "object",
+        "description": "上游 wikidrive_open 返回的文档或提示词内容；字段随上游实际结构化内容或文本正文变化。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

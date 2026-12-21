@@ -1,0 +1,18 @@
+{
+  "adapterId": "linkmcp-hosted-linkedin-868b1d60",
+  "revision": "daaf217980216e26d4a885f83a7d24f8d46d5945",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 29512,
+      "output": 4895,
+      "reasoning": 11418,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 100380
+}

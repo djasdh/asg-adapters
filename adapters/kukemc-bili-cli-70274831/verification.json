@@ -1,0 +1,59 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "kukemc-bili-cli-70274831"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:bili_comment_list",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:bili_video_info",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "kukemc-bili-cli-70274831"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "kukemc-bili-cli-70274831@video=BV1GJ411x7h7",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "kukemc-bili-cli-70274831@comments=video:BV1GJ411x7h7:hot:1",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "kukemc-bili-cli-70274831",
+  "version": "0.1.0",
+  "packageSha256": "7e81547f1f925a75f578d9c7ee4b1ee168b15048216117ce18d233890be13a2a",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 709
+}

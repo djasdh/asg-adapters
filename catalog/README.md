@@ -1,4 +1,4 @@
-# 已生成 585 个适配器
+# 已生成 593 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -34,6 +34,7 @@
 - [anythink-all-in-one-backend-data-aut-b339302b](../adapters/anythink-all-in-one-backend-data-aut-b339302b/) · data · untested · workflow、workflows、file、files、api
 - [apick-b2b-356eb698](../adapters/apick-b2b-356eb698/) · web · untested · package、email
 - [apify-external-business-intelligence-11961876](../adapters/apify-external-business-intelligence-11961876/) · news · untested · news、store
+- [apiguru-amazon-data-d20111cd](../adapters/apiguru-amazon-data-d20111cd/) · data · failed · product、review、stock
 - [app-business-review-2ff66fb3](../adapters/app-business-review-2ff66fb3/) · developer · untested · review、inventory、user
 - [app-release-regression-churn-radar-i-a5a45e53](../adapters/app-release-regression-churn-radar-i-a5a45e53/) · web · untested · store、release、review
 - [app-sallim-contract-compass-a9345c4e](../adapters/app-sallim-contract-compass-a9345c4e/) · public · untested · contract、law
@@ -201,6 +202,7 @@
 - [geml-a-plain-text-document-format-bu-22dba016](../adapters/geml-a-plain-text-document-format-bu-22dba016/) · geo · failed · document、file
 - [gemmein-06faecde](../adapters/gemmein-06faecde/) · productivity · untested · document
 - [geoseo-46413571](../adapters/geoseo-46413571/) · web · untested · page、citation
+- [getlawed-verified-south-african-law-915f2ad7](../adapters/getlawed-verified-south-african-law-915f2ad7/) · public · untested · law、citation
 - [gettranscript-736f356d](../adapters/gettranscript-736f356d/) · multimedia · untested · transcript
 - [github-official](../adapters/github-official/) · developer · untested · repository、issue、commit
 - [github-trending-repos-releases-monit-ce078b06](../adapters/github-trending-repos-releases-monit-ce078b06/) · developer · untested · release、releases
@@ -278,6 +280,7 @@
 - [korean-law-622fa7f9](../adapters/korean-law-622fa7f9/) · public · failed · admin_rule
 - [koru-ee96860c](../adapters/koru-ee96860c/) · productivity · untested · document、note、file
 - [krelve-google-news-real-time-a7a0663c](../adapters/krelve-google-news-real-time-a7a0663c/) · news · untested · 
+- [kukemc-bili-cli-70274831](../adapters/kukemc-bili-cli-70274831/) · chinese · untested · video、comments
 - [kurokit-1e0250bd](../adapters/kurokit-1e0250bd/) · web · untested · event、collection、rss-feed、api
 - [langbot-6fc75e9f](../adapters/langbot-6fc75e9f/) · research · failed · book、paper、order
 - [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
@@ -291,6 +294,7 @@
 - [lexapi-a6ef2851](../adapters/lexapi-a6ef2851/) · public · untested · law、citation、api
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
 - [link-in-bio-creator-contact-enricher-81e217db](../adapters/link-in-bio-creator-contact-enricher-81e217db/) · web · untested · profile
+- [linkmcp-hosted-linkedin-868b1d60](../adapters/linkmcp-hosted-linkedin-868b1d60/) · social · untested · profile、company、user
 - [lintelly-hr-deutschland-2aeef4f3](../adapters/lintelly-hr-deutschland-2aeef4f3/) · public · untested · contract、law
 - [lion-reader-10a9cac3](../adapters/lion-reader-10a9cac3/) · news · untested · article、feed、newsletter、rss-feed、collection
 - [liuwangcun-chinese-compliance-determ-8660f945](../adapters/liuwangcun-chinese-compliance-determ-8660f945/) · chinese · failed · api
@@ -317,6 +321,7 @@
 - [markitdown-document-to-markdown-9201b76e](../adapters/markitdown-document-to-markdown-9201b76e/) · web · untested · document
 - [marklens-business-records-3367cc87](../adapters/marklens-business-records-3367cc87/) · commerce · failed · profile、price、answer
 - [matchmake-db43e87d](../adapters/matchmake-db43e87d/) · social · failed · profile
+- [mazer-by-tripmazer-c961f5f8](../adapters/mazer-by-tripmazer-c961f5f8/) · productivity · untested · job
 - [mcp-0xmassi-webclaw-d950bc73](../adapters/mcp-0xmassi-webclaw-d950bc73/) · web · untested · document
 - [mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018](../adapters/mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018/) · chinese · failed · subtitle
 - [mcp-e02ddf8e](../adapters/mcp-e02ddf8e/) · chinese · failed · stock、etf
@@ -502,6 +507,7 @@
 - [the-infxl-angle-12e22efc](../adapters/the-infxl-angle-12e22efc/) · finance · failed · sample-brief、company、brief、collection、account
 - [the-valuation-street-4ec12fb0](../adapters/the-valuation-street-4ec12fb0/) · finance · untested · sheet
 - [tikdataapi-tiktok-data-ffb948c4](../adapters/tikdataapi-tiktok-data-ffb948c4/) · data · untested · profile、video、hashtag、comment
+- [tikpump-video-solana-launch-trend-cl-84d53785](../adapters/tikpump-video-solana-launch-trend-cl-84d53785/) · multimedia · passed · feed
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [tilla-market-data-on-one-clock-95b03d97](../adapters/tilla-market-data-on-one-clock-95b03d97/) · finance · untested · market、quote、series
 - [tingdao-0221ec2f](../adapters/tingdao-0221ec2f/) · chinese · failed · 
@@ -556,6 +562,7 @@
 - [webshot-404073bb](../adapters/webshot-404073bb/) · web · untested · screenshot、pdf
 - [website-contact-decision-maker-email-a62933cf](../adapters/website-contact-decision-maker-email-a62933cf/) · web · untested · contact
 - [website-contact-details-email-compan-31f59a9f](../adapters/website-contact-details-email-compan-31f59a9f/) · web · untested · company、email、contact
+- [website-contact-finder-tech-stack-em-23a8aa18](../adapters/website-contact-finder-tech-stack-em-23a8aa18/) · web · untested · company、contact、email
 - [website-rag-markdown-crawler-contact-7b5d4374](../adapters/website-rag-markdown-crawler-contact-7b5d4374/) · web · untested · contact、email、model
 - [website-screenshot-e6b4c0ec](../adapters/website-screenshot-e6b4c0ec/) · web · untested · screenshot
 - [webtruth-agent-1534b5d6](../adapters/webtruth-agent-1534b5d6/) · research · failed · api、citation
@@ -564,6 +571,7 @@
 - [weibo-qinyuanpei](../adapters/weibo-qinyuanpei/) · chinese · untested · post、user、trend、posts、trends
 - [weir-x-twitter-data-2b8d679a](../adapters/weir-x-twitter-data-2b8d679a/) · social · untested · post、profile、thread、api
 - [whalesync-0a332509](../adapters/whalesync-0a332509/) · geo · untested · issue
+- [wikidrive-8d7f8a8c](../adapters/wikidrive-8d7f8a8c/) · developer · untested · chat、review
 - [wikivectors-424f7faf](../adapters/wikivectors-424f7faf/) · research · untested · answer、table、page
 - [with-postage-usps-letters-and-certif-6a223ea8](../adapters/with-postage-usps-letters-and-certif-6a223ea8/) · commerce · passed · price、collection
 - [world-weather-online-e70a6a9e](../adapters/world-weather-online-e70a6a9e/) · geo · failed · weather、historical、marine、ski

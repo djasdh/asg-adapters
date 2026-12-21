@@ -1,0 +1,49 @@
+search:
+  sources:
+    linkmcp_search_people:
+      type: mcp
+      adapter_only: true
+      tool: linkedin_search_people
+      transport:
+        type: http
+        url: "https://app.linkmcp.io/api/mcp?ref=mcp-registry"
+        headers:
+          x-linkmcp-pat: "env:LINKMCP_PAT"
+      timeout_ms: 30000
+    linkmcp_get_profile:
+      type: mcp
+      adapter_only: true
+      tool: linkedin_get_profile
+      transport:
+        type: http
+        url: "https://app.linkmcp.io/api/mcp?ref=mcp-registry"
+        headers:
+          x-linkmcp-pat: "env:LINKMCP_PAT"
+      timeout_ms: 30000
+    linkmcp_get_company:
+      type: mcp
+      adapter_only: true
+      tool: linkedin_get_company
+      transport:
+        type: http
+        url: "https://app.linkmcp.io/api/mcp?ref=mcp-registry"
+        headers:
+          x-linkmcp-pat: "env:LINKMCP_PAT"
+      timeout_ms: 30000
+    linkmcp_who_am_i:
+      type: mcp
+      adapter_only: true
+      tool: linkedin_who_am_i
+      transport:
+        type: http
+        url: "https://app.linkmcp.io/api/mcp?ref=mcp-registry"
+        headers:
+          x-linkmcp-pat: "env:LINKMCP_PAT"
+      timeout_ms: 30000
+extensions:
+  linkmcp-hosted-linkedin-868b1d60:
+    mcp_sources:
+      - linkmcp_search_people
+      - linkmcp_get_profile
+      - linkmcp_get_company
+      - linkmcp_who_am_i

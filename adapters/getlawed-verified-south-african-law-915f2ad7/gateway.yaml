@@ -1,0 +1,39 @@
+search:
+  sources:
+    getlawed_legal_library_search:
+      type: mcp
+      adapter_only: true
+      tool: legal_library_search
+      transport:
+        type: http
+        url: https://getlawed.co.za/api/mcp/law
+        headers:
+          Authorization: "env:GETLAWED_API_KEY"
+      timeout_ms: 30000
+    getlawed_legal_get_section:
+      type: mcp
+      adapter_only: true
+      tool: legal_get_section
+      transport:
+        type: http
+        url: https://getlawed.co.za/api/mcp/law
+        headers:
+          Authorization: "env:GETLAWED_API_KEY"
+      timeout_ms: 30000
+    getlawed_legal_verify_citations:
+      type: mcp
+      adapter_only: true
+      tool: legal_verify_citations
+      transport:
+        type: http
+        url: https://getlawed.co.za/api/mcp/law
+        headers:
+          Authorization: "env:GETLAWED_API_KEY"
+      timeout_ms: 30000
+
+extensions:
+  getlawed-verified-south-african-law-915f2ad7:
+    mcp_sources:
+      - getlawed_legal_library_search
+      - getlawed_legal_get_section
+      - getlawed_legal_verify_citations

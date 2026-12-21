@@ -1,0 +1,71 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "website-contact-finder-tech-stack-em-23a8aa18"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wcf_analyze_websites",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wcf_verify_emails",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "website-contact-finder-tech-stack-em-23a8aa18"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "website-contact-finder-tech-stack-em-23a8aa18@company=velasca.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "website-contact-finder-tech-stack-em-23a8aa18@contact=velasca.com/hello@velasca.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "website-contact-finder-tech-stack-em-23a8aa18@email=hello@velasca.com",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "website-contact-finder-tech-stack-em-23a8aa18",
+  "version": "0.1.0",
+  "packageSha256": "bff91078486107aa1777c9eef2c4c07140fcfd0dca2176bad5da2709ab46d194",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 611
+}

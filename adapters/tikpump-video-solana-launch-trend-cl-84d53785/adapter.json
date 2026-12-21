@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "tikpump-video-solana-launch-trend-cl-84d53785",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "f2d5631edba37cca71d688a1ae4d34779f2cf4b3de47c02efc6d92f47fd0c991",
+    "index.mjs": "827d17f54342bbf20cd084f35673702bc08229d025a1d7460435e488bb07a1ff",
+    "gateway.yaml": "430825ce09b39070ca1022f98091dbc0176f98a155001f026946bcf47624ef56"
+  }
+}
