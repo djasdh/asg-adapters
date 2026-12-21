@@ -1,0 +1,74 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "rankshark-track-1f421fe3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:RANKSHARK_TRACK_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:rankshark_track_list_campaigns",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:rankshark_track_list_clients",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "rankshark-track-1f421fe3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rankshark-track-1f421fe3@campaign=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rankshark-track-1f421fe3@client=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:rankshark-track-1f421fe3"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:rankshark-track-1f421fe3",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "rankshark-track-1f421fe3",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 642
+}

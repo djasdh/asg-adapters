@@ -1,0 +1,14 @@
+search:
+  sources:
+    cryptomarkets_crypto_listings:
+      type: mcp
+      adapter_only: true
+      tool: crypto_listings
+      transport:
+        type: http
+        url: "https://cryptomarkets.cc/mcp"
+      timeout_ms: 30000
+extensions:
+  cryptomarkets-exchange-listings-and-a18c064a:
+    mcp_sources:
+      - cryptomarkets_crypto_listings

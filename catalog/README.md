@@ -1,4 +1,4 @@
-# 已生成 97 个适配器
+# 已生成 100 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -38,6 +38,7 @@
 - [sunoboard-4c265087](../adapters/sunoboard-4c265087/) · multimedia · failed · track、recent
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
 - [user-stories-bot-9f7e13af](../adapters/user-stories-bot-9f7e13af/) · multimedia · untested · run、video、stories、collection
+- [bibigpt-youtube-video-summarizer-99ff1352](../adapters/bibigpt-youtube-video-summarizer-99ff1352/) · multimedia · untested · video、chapter、transcript
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -60,6 +61,7 @@
 - [gridhub-electricity-market-data-1363202d](../adapters/gridhub-electricity-market-data-1363202d/) · finance · partial · carbon、price
 - [finquest-korea-stock-kospi-kosdaq-da-1041f964](../adapters/finquest-korea-stock-kospi-kosdaq-da-1041f964/) · finance · failed · stock、price
 - [alert-invest-stock-screener-fa1fe31a](../adapters/alert-invest-stock-screener-fa1fe31a/) · finance · failed · stock、ranking、collection
+- [cryptomarkets-exchange-listings-and-a18c064a](../adapters/cryptomarkets-exchange-listings-and-a18c064a/) · finance · failed · crypto
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -97,3 +99,4 @@
 - [google-maps-openscraper-3ff00d85](../adapters/google-maps-openscraper-3ff00d85/) · geo · untested · balance、runs、schedules
 - [notamet-db041211](../adapters/notamet-db041211/) · geo · untested · flight、route、climate
 - [search1api-6a1682bd](../adapters/search1api-6a1682bd/) · geo · failed · news、article
+- [rankshark-track-1f421fe3](../adapters/rankshark-track-1f421fe3/) · geo · untested · campaign、client

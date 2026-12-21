@@ -1,0 +1,71 @@
+{
+  "id": "bibigpt-youtube-video-summarizer-99ff1352",
+  "name": "BibiGPT 视频与播客摘要",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "video",
+      "description": "对 YouTube、Bilibili、TikTok、播客等公开页面地址生成的视频或播客摘要对象。",
+      "ref_syntax": "bibigpt-youtube-video-summarizer-99ff1352@video=<URL编码的页面地址>",
+      "examples": [
+        "bibigpt-youtube-video-summarizer-99ff1352@video=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["url"],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "解码后的原始视频或播客页面地址。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "chapter",
+      "description": "指定视频或播客页面的分章摘要对象，章节内容以上游 summarize_by_chapter 的返回为准。",
+      "ref_syntax": "bibigpt-youtube-video-summarizer-99ff1352@chapter=<URL编码的页面地址>",
+      "examples": [
+        "bibigpt-youtube-video-summarizer-99ff1352@chapter=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["url"],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "解码后的原始视频或播客页面地址。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "transcript",
+      "description": "指定视频或播客页面的字幕对象，文本格式和字段以上游 get_subtitle 的返回为准。",
+      "ref_syntax": "bibigpt-youtube-video-summarizer-99ff1352@transcript=<URL编码的页面地址>",
+      "examples": [
+        "bibigpt-youtube-video-summarizer-99ff1352@transcript=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["url"],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "解码后的原始视频或播客页面地址。"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

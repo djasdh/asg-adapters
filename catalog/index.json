@@ -608,6 +608,26 @@
     "status": "untested"
   },
   {
+    "adapterId": "bibigpt-youtube-video-summarizer-99ff1352",
+    "platforms": [
+      "youtube",
+      "bilibili",
+      "tiktok",
+      "claude",
+      "openai",
+      "xiaoyuzhou"
+    ],
+    "domain": "multimedia",
+    "repo": "JimmyLv/bibigpt-skill",
+    "url": "https://bibigpt.co/api/mcp",
+    "objects": [
+      "video",
+      "chapter",
+      "transcript"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -951,6 +971,17 @@
       "stock",
       "ranking",
       "collection"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "cryptomarkets-exchange-listings-and-a18c064a",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "cryptomarkets-cc/cryptomarkets-mcp",
+    "url": "https://cryptomarkets.cc/mcp",
+    "objects": [
+      "crypto"
     ],
     "status": "failed"
   },
@@ -1593,5 +1624,21 @@
       "article"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "rankshark-track-1f421fe3",
+    "platforms": [
+      "bing",
+      "google",
+      "google-maps"
+    ],
+    "domain": "geo",
+    "repo": "ranksharkio/track-mcp",
+    "url": "https://panel.rankshark.io/mcp/track",
+    "objects": [
+      "campaign",
+      "client"
+    ],
+    "status": "untested"
   }
 ]

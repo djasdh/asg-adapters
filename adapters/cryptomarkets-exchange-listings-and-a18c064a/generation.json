@@ -1,0 +1,18 @@
+{
+  "adapterId": "cryptomarkets-exchange-listings-and-a18c064a",
+  "revision": "547bc1fac11ff9ae5f0a253a0f1940e48f2472b6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5675,
+      "output": 2381,
+      "reasoning": 6483,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 105643
+}

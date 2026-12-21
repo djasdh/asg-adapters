@@ -1,0 +1,18 @@
+{
+  "adapterId": "rankshark-track-1f421fe3",
+  "revision": "bce55f0c298b059de92f479cc80e827ab0233e6c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3053,
+      "output": 2882,
+      "reasoning": 4799,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 97552
+}
