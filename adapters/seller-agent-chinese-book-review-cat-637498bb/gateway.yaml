@@ -1,0 +1,23 @@
+search:
+  sources:
+    seller_agent_catalog_search:
+      type: mcp
+      adapter_only: true
+      tool: search_library
+      transport:
+        type: http
+        url: "https://agent-content-store.sthinking.workers.dev/mcp"
+      timeout_ms: 30000
+    seller_agent_purchase_instructions:
+      type: mcp
+      adapter_only: true
+      tool: get_purchase_instructions
+      transport:
+        type: http
+        url: "https://agent-content-store.sthinking.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  seller-agent-chinese-book-review-cat-637498bb:
+    mcp_sources:
+      - seller_agent_catalog_search
+      - seller_agent_purchase_instructions

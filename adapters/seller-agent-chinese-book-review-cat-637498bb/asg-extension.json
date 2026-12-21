@@ -1,0 +1,81 @@
+{
+  "id": "seller-agent-chinese-book-review-cat-637498bb",
+  "name": "Seller Agent 中文书评目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "review",
+      "description": "Seller Agent 免费公开的中文书评发现元数据，包含上游目录返回的标识与书目信息，不包含需付费购买的评论全文。",
+      "ref_syntax": "seller-agent-chinese-book-review-cat-637498bb@review=<content_id>",
+      "examples": [
+        "seller-agent-chinese-book-review-cat-637498bb@review=review-001"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^review-[A-Za-z0-9._-]+$",
+            "description": "目录中的评论标识，例如 review-001。"
+          },
+          "content_id": {
+            "type": "string",
+            "description": "上游在目录记录中使用的评论内容标识（若上游返回该字段）。"
+          },
+          "title": {
+            "type": "string",
+            "description": "上游返回的评论或条目标题（若存在）。"
+          },
+          "summary": {
+            "type": "string",
+            "description": "上游返回的公开摘要或发现元数据（若存在）。"
+          },
+          "book_title": {
+            "type": "string",
+            "description": "被评论书籍的标题（若上游返回该字段）。"
+          },
+          "listing": {
+            "type": "string",
+            "description": "当上游仅返回文本列表时，保留包含该评论标识的原始行。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "article",
+      "description": "付费书评全文商品的购买要约与调用说明，由上游 get_purchase_instructions 返回；不包含书评正文，适配器不发起支付。",
+      "ref_syntax": "seller-agent-chinese-book-review-cat-637498bb@article=<content_id>",
+      "examples": [
+        "seller-agent-chinese-book-review-cat-637498bb@article=review-003"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["content_id", "instructions"],
+        "properties": {
+          "content_id": {
+            "type": "string",
+            "pattern": "^review-[A-Za-z0-9._-]+$",
+            "description": "需要购买全文的评论标识。"
+          },
+          "instructions": {
+            "description": "上游 get_purchase_instructions 返回的原始购买说明，可能是对象或文本，结构和支付要求以上游实时返回为准。"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:seller-agent-chinese-book-review-cat-637498bb",
+      "name": "中文书评目录搜索",
+      "description": "通过 Seller Agent 的公开目录工具检索中文书评元数据，返回可独立解析的 review 引用；不返回付费全文。"
+    }
+  ]
+}

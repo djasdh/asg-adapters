@@ -1,0 +1,78 @@
+{
+  "id": "live-sports-scores-betting-odds-d851da4e",
+  "name": "实时体育比分",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "scoreboard",
+      "description": "按“正在进行的比赛”或 UTC 日期组织的赛事记分板，可再用运动项目过滤；比赛记录原样保留在上游返回的 events 中。",
+      "ref_syntax": "live-sports-scores-betting-odds-d851da4e@scoreboard=live[:<sport>] 或 live-sports-scores-betting-odds-d851da4e@scoreboard=date:<YYYY-MM-DD>[:<sport>]",
+      "examples": [
+        "live-sports-scores-betting-odds-d851da4e@scoreboard=live",
+        "live-sports-scores-betting-odds-d851da4e@scoreboard=live:soccer",
+        "live-sports-scores-betting-odds-d851da4e@scoreboard=date:2026-11-11",
+        "live-sports-scores-betting-odds-d851da4e@scoreboard=date:2026-11-11:soccer"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["scope", "count", "events"],
+        "properties": {
+          "scope": {
+            "type": "string",
+            "enum": ["live", "date"],
+            "description": "live 表示正在进行的比赛，date 表示指定 UTC 日期的全部赛事。"
+          },
+          "date": {
+            "type": ["string", "null"],
+            "description": "scope 为 date 时的 UTC 日期，格式 YYYY-MM-DD。"
+          },
+          "sport": {
+            "type": ["string", "null"],
+            "description": "地址中使用的运动项目过滤器或别名，已转为小写。"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "events 中的记录数量。"
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "上游返回的赛事或比分记录，字段保持原样。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "sport",
+      "description": "list_sports 返回的受支持运动项目或常见别名，例如 soccer、nba。",
+      "ref_syntax": "live-sports-scores-betting-odds-d851da4e@sport=<sport-or-alias>",
+      "examples": [
+        "live-sports-scores-betting-odds-d851da4e@sport=soccer",
+        "live-sports-scores-betting-odds-d851da4e@sport=nba"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["sport", "matched"],
+        "properties": {
+          "sport": {
+            "type": "string",
+            "description": "地址中使用的规范化过滤器或别名。"
+          },
+          "matched": {
+            "type": ["string", "object"],
+            "description": "list_sports 中匹配到的原始条目、别名映射或映射记录。"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

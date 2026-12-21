@@ -1,0 +1,18 @@
+{
+  "adapterId": "seller-agent-chinese-book-review-cat-637498bb",
+  "revision": "e15b95e238c3b570449e34c42392cfcdd88cdf9c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2530,
+      "output": 3608,
+      "reasoning": 10538,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 166812
+}

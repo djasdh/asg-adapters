@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "matchmake-db43e87d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "matchmake-db43e87d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "matchmake-db43e87d@profile=me",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "matchmake-db43e87d",
+  "reason": "检查失败",
+  "elapsedMs": 618
+}

@@ -1,4 +1,4 @@
-# 已生成 120 个适配器
+# 已生成 124 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -31,10 +31,12 @@
 - [checkchinatransit-china-24-240-hour-5a68f94d](../adapters/checkchinatransit-china-24-240-hour-5a68f94d/) · chinese · failed · transit、route
 - [kling-ai-china-267a0c59](../adapters/kling-ai-china-267a0c59/) · chinese · failed · user
 - [mcp-5ce5a89e](../adapters/mcp-5ce5a89e/) · chinese · failed · job、company、deadlines、stats
+- [seller-agent-chinese-book-review-cat-637498bb](../adapters/seller-agent-chinese-book-review-cat-637498bb/) · chinese · partial · review、article
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
 - [leonai-the-social-network-for-ai-age-56d3f647](../adapters/leonai-the-social-network-for-ai-age-56d3f647/) · social · partial · feed、challenge
+- [matchmake-db43e87d](../adapters/matchmake-db43e87d/) · social · failed · profile
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -73,6 +75,7 @@
 - [alert-invest-stock-screener-fa1fe31a](../adapters/alert-invest-stock-screener-fa1fe31a/) · finance · failed · stock、ranking、collection
 - [cryptomarkets-exchange-listings-and-a18c064a](../adapters/cryptomarkets-exchange-listings-and-a18c064a/) · finance · failed · crypto
 - [the-valuation-street-4ec12fb0](../adapters/the-valuation-street-4ec12fb0/) · finance · untested · sheet
+- [vsnews-7cfb214e](../adapters/vsnews-7cfb214e/) · finance · partial · news、collection
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -97,6 +100,7 @@
 - [pinpai1-press-release-4351de02](../adapters/pinpai1-press-release-4351de02/) · news · failed · media、collection、order、account
 - [startups-espa-olas-press-desk-3c58e586](../adapters/startups-espa-olas-press-desk-3c58e586/) · news · failed · agency、release
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
+- [live-sports-scores-betting-odds-d851da4e](../adapters/live-sports-scores-betting-odds-d851da4e/) · news · failed · scoreboard、sport
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task

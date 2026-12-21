@@ -486,6 +486,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "seller-agent-chinese-book-review-cat-637498bb",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "lihaoshall/seller-agent",
+    "url": "https://agent-content-store.sthinking.workers.dev/mcp",
+    "objects": [
+      "review",
+      "article"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -538,6 +552,17 @@
       "challenge"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "matchmake-db43e87d",
+    "platforms": [],
+    "domain": "social",
+    "repo": "gafomarj/matchmake-dating-mcp",
+    "url": "https://matchmaker-live.fly.dev/mcp",
+    "objects": [
+      "profile"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -1133,6 +1158,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "vsnews-7cfb214e",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "VSNEWS/VSNEWS",
+    "url": "https://www.vsnews.ai/mcp",
+    "objects": [
+      "news",
+      "collection"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -1579,6 +1616,18 @@
     "url": "https://lfgatlas-bot.jonsimm36.workers.dev/mcp",
     "objects": [
       "group"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "live-sports-scores-betting-odds-d851da4e",
+    "platforms": [],
+    "domain": "news",
+    "repo": "rezearcher/sports-scores-mcp",
+    "url": "https://sports-scores-mcp.sigrunner.workers.dev/mcp",
+    "objects": [
+      "scoreboard",
+      "sport"
     ],
     "status": "failed"
   },
