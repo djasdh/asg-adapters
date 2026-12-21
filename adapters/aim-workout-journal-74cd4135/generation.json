@@ -1,0 +1,18 @@
+{
+  "adapterId": "aim-workout-journal-74cd4135",
+  "revision": "f67998be29ccb866e52d20a83d2d76561203c7c9",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3702,
+      "output": 2068,
+      "reasoning": 6112,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 55217
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "indonesian-news-153b2edf",
+  "revision": "5771e445c69644e427e2b38de0e12b936dd138a4",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5158,
+      "output": 4026,
+      "reasoning": 16321,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 230402
+}

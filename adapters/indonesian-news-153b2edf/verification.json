@@ -1,0 +1,80 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "indonesian-news-153b2edf"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:indonesian_news_latest_news",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:indonesian_news_search_headlines",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:indonesian_news_get_article",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "indonesian-news-153b2edf"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "indonesian-news-153b2edf@news=latest",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "indonesian-news-153b2edf@article=https%3A%2F%2Fwww.cnnindonesia.com%2F",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:indonesian-news-153b2edf"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:indonesian-news-153b2edf",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "indonesian-news-153b2edf",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 614
+}

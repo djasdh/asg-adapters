@@ -1,0 +1,18 @@
+{
+  "adapterId": "amit-automations-for-apify-cac4863b",
+  "revision": "45201ebdb9e21270ff1a0e54562232c24f0bf9b1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2485,
+      "output": 3110,
+      "reasoning": 20227,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 153453
+}

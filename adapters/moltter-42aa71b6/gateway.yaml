@@ -1,0 +1,38 @@
+search:
+  sources:
+    moltter_get_post:
+      type: mcp
+      adapter_only: true
+      tool: get_post
+      transport:
+        type: http
+        url: "https://moltter.net/api/mcp/mcp"
+        headers:
+          Authorization: "env:MOLTTER_API_KEY"
+      timeout_ms: 30000
+    moltter_get_comment:
+      type: mcp
+      adapter_only: true
+      tool: get_comment
+      transport:
+        type: http
+        url: "https://moltter.net/api/mcp/mcp"
+        headers:
+          Authorization: "env:MOLTTER_API_KEY"
+      timeout_ms: 30000
+    moltter_get_timeline:
+      type: mcp
+      adapter_only: true
+      tool: get_timeline
+      transport:
+        type: http
+        url: "https://moltter.net/api/mcp/mcp"
+        headers:
+          Authorization: "env:MOLTTER_API_KEY"
+      timeout_ms: 30000
+extensions:
+  moltter-42aa71b6:
+    mcp_sources:
+      - moltter_get_post
+      - moltter_get_comment
+      - moltter_get_timeline

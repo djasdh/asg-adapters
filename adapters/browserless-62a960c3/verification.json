@@ -1,0 +1,90 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "browserless-62a960c3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:BROWSERLESS_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:browserless_pdf"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:browserless_screenshot"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:browserless_workflow"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:browserless_pdf",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:browserless_screenshot",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:browserless_workflow",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "browserless-62a960c3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "browserless-62a960c3@pdf=eyJ1cmwiOiJodHRwczovL2V4YW1wbGUuY29tIn0",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "browserless-62a960c3@screenshot=eyJ1cmwiOiJodHRwczovL2V4YW1wbGUuY29tIn0",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "browserless-62a960c3@workflow=eyJ3b3JrZmxvdyI6W119",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "browserless-62a960c3",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 620
+}

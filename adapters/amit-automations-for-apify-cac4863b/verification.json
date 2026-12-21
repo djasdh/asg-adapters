@@ -1,0 +1,69 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "amit-automations-for-apify-cac4863b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:amit_automations_apify_get_dataset_items",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:amit_automations_apify_get_key_value_store_record",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "amit-automations-for-apify-cac4863b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "amit-automations-for-apify-cac4863b@contact=sampleDataset01/0",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "amit-automations-for-apify-cac4863b@dataset=sampleDataset01/0",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "amit-automations-for-apify-cac4863b@subtitle=sampleStore01/captions.srt",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "amit-automations-for-apify-cac4863b",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 739
+}

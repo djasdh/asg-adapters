@@ -1,0 +1,90 @@
+{
+  "id": "vibetool-ai-audio-generator-55010c81",
+  "name": "VibeTool 语音生成（只读）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "API 账号状态、套餐与密钥限额，数据来自 get_account_status。需要有效的 VibeTool API Key 和可用套餐。",
+      "ref_syntax": "vibetool-ai-audio-generator-55010c81@api=status",
+      "examples": ["vibetool-ai-audio-generator-55010c81@api=status"],
+      "schema": { "type": "object" }
+    },
+    {
+      "type": "audio",
+      "description": "当前账号已生成的语音记录库，记录内嵌在 data.items 中，不单独暴露单条记录地址。数据来自 list_my_audio，需要有效的 API Key。",
+      "ref_syntax": "vibetool-ai-audio-generator-55010c81@audio=library",
+      "examples": ["vibetool-ai-audio-generator-55010c81@audio=library"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": { "type": "array", "items": { "type": "object" } }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "voice",
+      "description": "可用语音列表，聚合为一个只读地址，条目内嵌在 data.items 中。数据来自 list_voices，需要有效的 API Key。",
+      "ref_syntax": "vibetool-ai-audio-generator-55010c81@voice=all",
+      "examples": ["vibetool-ai-audio-generator-55010c81@voice=all"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": { "type": "array", "items": { "type": "object" } }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "speech-model",
+      "description": "可用语音合成模型列表，聚合为一个只读地址，条目内嵌在 data.items 中。数据来自 list_speech_models，需要有效的 API Key。",
+      "ref_syntax": "vibetool-ai-audio-generator-55010c81@speech-model=all",
+      "examples": ["vibetool-ai-audio-generator-55010c81@speech-model=all"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": { "type": "array", "items": { "type": "object" } }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "voice-category",
+      "description": "语音分类列表，聚合为一个只读地址，条目内嵌在 data.items 中。数据来自 list_voice_categories，需要有效的 API Key。",
+      "ref_syntax": "vibetool-ai-audio-generator-55010c81@voice-category=all",
+      "examples": ["vibetool-ai-audio-generator-55010c81@voice-category=all"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": { "type": "array", "items": { "type": "object" } }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "voice-clone",
+      "description": "当前账号的克隆语音列表，聚合为一个只读地址，条目内嵌在 data.items 中。数据来自 list_my_voice_clones，需要有效的 API Key 及对应功能。",
+      "ref_syntax": "vibetool-ai-audio-generator-55010c81@voice-clone=mine",
+      "examples": ["vibetool-ai-audio-generator-55010c81@voice-clone=mine"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": { "type": "array", "items": { "type": "object" } }
+        },
+        "required": ["items"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:vibetool-ai-audio-generator-55010c81",
+      "name": "VibeTool 语音与模型",
+      "description": "在 VibeTool 可用语音和语音合成模型中按关键词匹配。需要有效的 VibeTool API Key，结果地址指向对应的聚合对象。"
+    }
+  ]
+}

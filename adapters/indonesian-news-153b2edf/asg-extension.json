@@ -1,0 +1,105 @@
+{
+  "id": "indonesian-news-153b2edf",
+  "name": "Indonesian News",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "最新印尼全国新闻头条集合。读取 CNN Indonesia、Antara 等 RSS 的最新条目，最多 20 条，每行以 article 引用返回，可继续解析获取全文。",
+      "ref_syntax": "indonesian-news-153b2edf@news=latest",
+      "examples": ["indonesian-news-153b2edf@news=latest"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer",
+            "description": "本次返回的文章引用数量"
+          },
+          "items": {
+            "type": "array",
+            "description": "最新头条的文章引用记录",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string",
+                  "description": "对应 article 对象的地址"
+                },
+                "text": {
+                  "type": "string",
+                  "description": "标题、来源与发布时间组成的单行摘要"
+                },
+                "version": {
+                  "type": "string",
+                  "description": "上游给出的发布时间"
+                }
+              },
+              "required": ["ref", "text"]
+            }
+          },
+          "errors": {
+            "type": "array",
+            "description": "部分 RSS 源读取失败时的摘要",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["count", "items"]
+      }
+    },
+    {
+      "type": "article",
+      "description": "按文章 URL 读取的单篇印尼新闻文章，包含标题、作者、发布时间、摘要、正文、图片与链接。",
+      "ref_syntax": "indonesian-news-153b2edf@article=<URL 编码的文章链接>",
+      "examples": [
+        "indonesian-news-153b2edf@article=https%3A%2F%2Fwww.cnnindonesia.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "文章标题"
+          },
+          "author": {
+            "type": ["string", "null"],
+            "description": "作者"
+          },
+          "published_at": {
+            "type": ["string", "null"],
+            "description": "发布时间"
+          },
+          "description": {
+            "type": ["string", "null"],
+            "description": "文章摘要"
+          },
+          "content": {
+            "type": ["string", "null"],
+            "description": "文章正文"
+          },
+          "image": {
+            "type": ["string", "null"],
+            "description": "主图地址"
+          },
+          "url": {
+            "type": "string",
+            "description": "文章原始链接"
+          }
+        },
+        "required": ["title", "url"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:indonesian-news-153b2edf",
+      "name": "印尼新闻头条搜索",
+      "description": "在最新印尼全国新闻头条中按关键词匹配标题，返回可解析的 article 引用；不检索历史全文。"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "web3text-feed-x402-web-to-markdown-r-350a760d",
+  "name": "Web3Text & Feed x402 — 网页转 Markdown、RSS/Atom 解析、加密情绪与 GitHub 仓库情报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "page",
+      "description": "公开 HTTPS 网页转换后的纯文本 Markdown 结果，按网页地址独立寻址。",
+      "ref_syntax": "web3text-feed-x402-web-to-markdown-r-350a760d@page=<encodeURIComponent(https URL)>",
+      "examples": [
+        "web3text-feed-x402-web-to-markdown-r-350a760d@page=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "ok": { "type": "boolean" },
+          "url": { "type": "string" },
+          "title": { "type": "string" },
+          "char_count": { "type": "number" },
+          "markdown": { "type": "string" }
+        },
+        "required": ["ok", "url", "markdown"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "rss-feed",
+      "description": "公开 RSS 2.0 或 Atom 订阅源解析后的结构化条目集合，按订阅源地址独立寻址。",
+      "ref_syntax": "web3text-feed-x402-web-to-markdown-r-350a760d@rss-feed=<encodeURIComponent(https URL)>",
+      "examples": [
+        "web3text-feed-x402-web-to-markdown-r-350a760d@rss-feed=https%3A%2F%2Fblog.cloudflare.com%2Frss%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "ok": { "type": "boolean" },
+          "format": { "type": "string" },
+          "item_count": { "type": "number" },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": { "type": "string" },
+                "link": { "type": "string" }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "required": ["ok", "items"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "crypto",
+      "description": "加密货币恐惧与贪婪指数实时值及历史窗口，默认 7 天，可用 days 参数指定 1 到 30 天。",
+      "ref_syntax": "web3text-feed-x402-web-to-markdown-r-350a760d@crypto=fear-greed[;days=<1..30>]",
+      "examples": [
+        "web3text-feed-x402-web-to-markdown-r-350a760d@crypto=fear-greed",
+        "web3text-feed-x402-web-to-markdown-r-350a760d@crypto=fear-greed;days=30"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "ok": { "type": "boolean" },
+          "current": {
+            "type": "object",
+            "properties": {
+              "value": { "type": "number" },
+              "classification": { "type": "string" },
+              "date_utc": { "type": "string" }
+            },
+            "additionalProperties": true
+          },
+          "days_returned": { "type": "number" },
+          "history": {
+            "type": "array",
+            "items": { "type": "object", "additionalProperties": true }
+          }
+        },
+        "required": ["ok", "current"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "repository",
+      "description": "公开 GitHub 仓库的指标情报，包含星标、分叉、许可证和最新发布等信息，按 owner/repo 独立寻址。",
+      "ref_syntax": "web3text-feed-x402-web-to-markdown-r-350a760d@repository=<owner>/<repo>",
+      "examples": [
+        "web3text-feed-x402-web-to-markdown-r-350a760d@repository=honojs/hono"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "ok": { "type": "boolean" },
+          "full_name": { "type": "string" },
+          "stars": { "type": "number" },
+          "forks": { "type": "number" },
+          "open_issues": { "type": "number" },
+          "license": { "type": ["string", "null"] }
+        },
+        "required": ["ok", "full_name"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

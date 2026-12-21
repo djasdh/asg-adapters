@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "vpn-scouting-vpn-prices-renewals-14-99c0ac87"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "vpn-scouting-vpn-prices-renewals-14-99c0ac87"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vpn-scouting-vpn-prices-renewals-14-99c0ac87@provider=nordvpn",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vpn-scouting-vpn-prices-renewals-14-99c0ac87@providers",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vpn-scouting-vpn-prices-renewals-14-99c0ac87@price_index",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:vpn-scouting-vpn-prices-renewals-14-99c0ac87",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "vpn-scouting-vpn-prices-renewals-14-99c0ac87",
+  "reason": "检查失败",
+  "elapsedMs": 618
+}

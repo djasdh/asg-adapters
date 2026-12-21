@@ -625,6 +625,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "browserless-62a960c3",
+    "platforms": [],
+    "domain": "web",
+    "repo": "browserless/browserless-mcp",
+    "url": "https://mcp.browserless.io/mcp",
+    "objects": [
+      "pdf",
+      "screenshot",
+      "workflow"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1237,6 +1250,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "moltter-42aa71b6",
+    "platforms": [],
+    "domain": "social",
+    "repo": "EijiAC24/moltter",
+    "url": "https://moltter.net/api/mcp/mcp",
+    "objects": [
+      "post",
+      "comment",
+      "collection"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -1672,6 +1698,22 @@
     "status": "partial"
   },
   {
+    "adapterId": "vibetool-ai-audio-generator-55010c81",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "Vibe-Tool-Org/vibetool-audio-api-skill",
+    "url": "https://app.vibetool.org/mcp/audio",
+    "objects": [
+      "api",
+      "audio",
+      "voice",
+      "speech-model",
+      "voice-category",
+      "voice-clone"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -2047,6 +2089,21 @@
     "objects": [
       "etf",
       "stock"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "aim-workout-journal-74cd4135",
+    "platforms": [
+      "claude",
+      "openai"
+    ],
+    "domain": "research",
+    "repo": "persistmcp/aim",
+    "url": "https://aim-journal.com/mcp",
+    "objects": [
+      "workout",
+      "log"
     ],
     "status": "failed"
   },
@@ -2513,6 +2570,23 @@
     "status": "partial"
   },
   {
+    "adapterId": "web3text-feed-x402-web-to-markdown-r-350a760d",
+    "platforms": [
+      "rss",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "nguyenhuuthang1206-byte/web3-text-feed-x402",
+    "url": "https://web3-text-feed-x402.pulse-x402-gateway.workers.dev/mcp",
+    "objects": [
+      "page",
+      "rss-feed",
+      "crypto",
+      "repository"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -2947,6 +3021,22 @@
     "status": "failed"
   },
   {
+    "adapterId": "amit-automations-for-apify-cac4863b",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "bambiwebstudio-netizen/amit-automations-apify-mcp",
+    "url": "https://mcp.apify.com?tools=amitautomations/supplier-inventory-feed-guard,amitautomations/dataset-release-gate,amitautomations/audio-video-transcriber,amitautomations/website-contact-intelligence-pro&telemetry-enabled=false",
+    "objects": [
+      "contact",
+      "dataset",
+      "subtitle"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -3376,6 +3466,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "indonesian-news-153b2edf",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "news",
+    "repo": "galih752/indonesia-mcp-servers",
+    "url": "https://galih-rakasiwi--indonesian-news-mcp.apify.actor/mcp",
+    "objects": [
+      "news",
+      "article"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -3756,6 +3861,19 @@
     "url": "https://farsirouter.ir/mcp",
     "objects": [
       "model"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "vpn-scouting-vpn-prices-renewals-14-99c0ac87",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "vpsscouter/vpnscouting-mcp",
+    "url": "https://vpnscouting.com/mcp",
+    "objects": [
+      "provider",
+      "collection",
+      "price_index"
     ],
     "status": "failed"
   },

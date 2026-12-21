@@ -1,0 +1,41 @@
+search:
+  sources:
+    web3text_web_to_markdown:
+      type: mcp
+      adapter_only: true
+      tool: web_to_markdown
+      transport:
+        type: http
+        url: "https://web3-text-feed-x402.pulse-x402-gateway.workers.dev/mcp"
+      timeout_ms: 30000
+    web3text_feed_parse:
+      type: mcp
+      adapter_only: true
+      tool: feed_parse
+      transport:
+        type: http
+        url: "https://web3-text-feed-x402.pulse-x402-gateway.workers.dev/mcp"
+      timeout_ms: 30000
+    web3text_crypto_fear_greed:
+      type: mcp
+      adapter_only: true
+      tool: crypto_fear_greed
+      transport:
+        type: http
+        url: "https://web3-text-feed-x402.pulse-x402-gateway.workers.dev/mcp"
+      timeout_ms: 30000
+    web3text_github_repo_intel:
+      type: mcp
+      adapter_only: true
+      tool: github_repo_intel
+      transport:
+        type: http
+        url: "https://web3-text-feed-x402.pulse-x402-gateway.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  web3text-feed-x402-web-to-markdown-r-350a760d:
+    mcp_sources:
+      - web3text_web_to_markdown
+      - web3text_feed_parse
+      - web3text_crypto_fear_greed
+      - web3text_github_repo_intel

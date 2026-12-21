@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "aim-workout-journal-74cd4135"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "aim-workout-journal-74cd4135"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "aim-workout-journal-74cd4135@workout=current",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "aim-workout-journal-74cd4135@log=00000000-0000-0000-0000-000000000000",
+      "code": "UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "aim-workout-journal-74cd4135",
+  "reason": "检查失败",
+  "elapsedMs": 702
+}
