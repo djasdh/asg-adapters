@@ -1,0 +1,65 @@
+{
+  "id": "capit-net-30f4b650",
+  "name": "CAPIT.NET",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "city",
+      "description": "CAPIT 全球城市库中的城市记录，地址由城市名称和可选 ISO2 国家代码组成",
+      "ref_syntax": "capit-net-30f4b650@city=<ville>|<ISO2>",
+      "examples": [
+        "capit-net-30f4b650@city=Paris|FR",
+        "capit-net-30f4b650@city=Tokyo|JP"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "album",
+      "description": "当前 CAPIT 账号拥有的相册，按相册标题精确定位后读取详情",
+      "ref_syntax": "capit-net-30f4b650@album=<titre>",
+      "examples": [
+        "capit-net-30f4b650@album=Vacances",
+        "capit-net-30f4b650@album=Famille"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "chat",
+      "description": "当前 CAPIT 账号拥有的聊天空间，按空间名称精确定位后读取详情",
+      "ref_syntax": "capit-net-30f4b650@chat=<nom>",
+      "examples": [
+        "capit-net-30f4b650@chat=Support",
+        "capit-net-30f4b650@chat=Accueil"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "email",
+      "description": "SCAM 数据库中某个电子邮箱地址的核查结果，邮箱地址本身即业务标识",
+      "ref_syntax": "capit-net-30f4b650@email=<adresse>",
+      "examples": [
+        "capit-net-30f4b650@email=contact%40capit.net"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:capit-net",
+      "name": "CAPIT.NET 城市搜索",
+      "description": "通过 CAPIT 全球城市库按名称搜索城市，返回可继续读取的城市候选"
+    }
+  ]
+}

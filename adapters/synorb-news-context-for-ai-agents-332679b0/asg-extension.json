@@ -1,0 +1,58 @@
+{
+  "id": "synorb-news-context-for-ai-agents-332679b0",
+  "name": "Synorb 新闻与公司动态",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:synorb",
+      "name": "Synorb 公司与播客流",
+      "description": "按公司、机构、人物或主题检索 Synorb 的公开流（无凭据），返回可寻址的公司或播客流对象"
+    }
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "Synorb 中覆盖公司或机构的流对象；按可寻址的流键精确读取，不猜取首项",
+      "ref_syntax": "synorb-news-context-for-ai-agents-332679b0@company=<流键>",
+      "examples": [
+        "synorb-news-context-for-ai-agents-332679b0@company=nvidia"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Synorb 流记录，字段以上游 stream-search 返回为准",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "podcast",
+      "description": "Synorb 中归类为播客或音频节目的流对象；按可寻址的流键精确读取",
+      "ref_syntax": "synorb-news-context-for-ai-agents-332679b0@podcast=<流键>",
+      "examples": [
+        "synorb-news-context-for-ai-agents-332679b0@podcast=acquired"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Synorb 播客流记录，字段以上游 stream-search 返回为准",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "news",
+      "description": "按命名来源（可选 SEC 表单）读取的一页 Synorb 引用新闻 Manifest；上游未公开单篇 Manifest 的寻址参数，因此不伪造文章 ID",
+      "ref_syntax": "synorb-news-context-for-ai-agents-332679b0@news=<来源名>[?form=<SEC表单>]",
+      "examples": [
+        "synorb-news-context-for-ai-agents-332679b0@news=Apple?form=8-K",
+        "synorb-news-context-for-ai-agents-332679b0@news=Federal%20Reserve"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 synorb-manifests 返回的一页 Manifest 数据；字段和分页信息以上游返回为准",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

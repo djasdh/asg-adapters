@@ -1,0 +1,32 @@
+search:
+  sources:
+    olud_ai_search_projects:
+      type: mcp
+      adapter_only: true
+      tool: search_open_source_ai
+      transport:
+        type: http
+        url: "https://olud.ai/mcp.php"
+      timeout_ms: 30000
+    olud_ai_get_project:
+      type: mcp
+      adapter_only: true
+      tool: get_project
+      transport:
+        type: http
+        url: "https://olud.ai/mcp.php"
+      timeout_ms: 30000
+    olud_ai_list_models:
+      type: mcp
+      adapter_only: true
+      tool: list_models
+      transport:
+        type: http
+        url: "https://olud.ai/mcp.php"
+      timeout_ms: 30000
+extensions:
+  olud-ai-96105e47:
+    mcp_sources:
+      - olud_ai_search_projects
+      - olud_ai_get_project
+      - olud_ai_list_models

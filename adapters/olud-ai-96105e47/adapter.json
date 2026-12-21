@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "olud-ai-96105e47",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "5da5166aba2e80d8c7eaa67a38ae2a4804d18f273c1dd4aa9bac9103a1dec30c",
+    "index.mjs": "513ad03ae5937e6784e8e8ea5ebd702081916a41fa70ae0a8b2a7d02434be58b",
+    "gateway.yaml": "4c12da63fc6617277def4cec3c742521bf42280ab063901af32d84072e768b77"
+  }
+}

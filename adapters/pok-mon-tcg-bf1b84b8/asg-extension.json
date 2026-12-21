@@ -1,0 +1,156 @@
+{
+  "id": "pok-mon-tcg-bf1b84b8",
+  "name": "宝可梦集换式卡牌",
+  "description": "查询宝可梦集换式卡牌的印刷信息、卡牌价格观察和筛选词表。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:pokemon-tcg",
+      "name": "宝可梦卡牌",
+      "description": "按卡牌名称检索宝可梦集换式卡牌，返回可继续读取的卡牌候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "card",
+      "description": "一张宝可梦集换式卡牌的具体印刷版本，包含编号、系列、地区、稀有度、画师和欧元综合指数。",
+      "ref_syntax": "pok-mon-tcg-bf1b84b8@card=<cardId>",
+      "examples": [
+        "pok-mon-tcg-bf1b84b8@card=bs-4"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "当前规范卡牌 ID，例如 bs-4。"
+          },
+          "legacy_id": {
+            "type": ["string", "null"],
+            "description": "历史别名，例如 base1-4。"
+          },
+          "name": {
+            "type": "string",
+            "description": "卡牌名称。"
+          },
+          "number": {
+            "type": "string",
+            "description": "卡牌在系列中的编号。"
+          },
+          "rarity": {
+            "type": ["string", "null"],
+            "description": "印刷稀有度。"
+          },
+          "set_code": {
+            "type": "string",
+            "description": "所属系列代码。"
+          },
+          "set_name": {
+            "type": "string",
+            "description": "所属系列名称。"
+          },
+          "release_date": {
+            "type": ["string", "null"],
+            "description": "系列发行日期。"
+          },
+          "print_region": {
+            "type": "string",
+            "description": "印刷地区，例如 WEST、JP、CN。"
+          },
+          "artist_name": {
+            "type": ["string", "null"],
+            "description": "插画画师。"
+          },
+          "index_eur": {
+            "type": ["number", "null"],
+            "description": "以欧元计的综合指数。"
+          }
+        },
+        "required": ["id", "name"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "price",
+      "description": "指定卡牌当前的完整价格观察集合，包含每条观察的来源、基准、品相、评分、日期和样本量。",
+      "ref_syntax": "pok-mon-tcg-bf1b84b8@price=<cardId>",
+      "examples": [
+        "pok-mon-tcg-bf1b84b8@price=bs-4"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "card": {
+            "type": "object",
+            "description": "被查询卡牌的摘要，包含 id、name、index_eur 和 last_price_at。",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "index_eur": { "type": ["number", "null"] },
+              "last_price_at": { "type": ["string", "null"] }
+            },
+            "required": ["id", "name"],
+            "additionalProperties": true
+          },
+          "prices": {
+            "type": "array",
+            "description": "价格观察列表。",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source": { "type": "string" },
+                "variant": { "type": "string" },
+                "basis": { "type": "string" },
+                "amount": { "type": "number" },
+                "currency": { "type": "string" },
+                "locale": { "type": ["string", "null"] },
+                "printing": { "type": ["string", "null"] },
+                "condition": { "type": ["string", "null"] },
+                "grading": {
+                  "type": ["object", "null"],
+                  "properties": {
+                    "company": { "type": ["string", "null"] },
+                    "score": { "type": "string" }
+                  },
+                  "additionalProperties": true
+                },
+                "as_of": { "type": "string" },
+                "sample_n": { "type": ["number", "null"] },
+                "provenance": { "type": "string" }
+              },
+              "required": ["source", "variant", "basis", "amount", "currency", "as_of"],
+              "additionalProperties": true
+            }
+          },
+          "withheld": {
+            "type": "array",
+            "description": "当前账户方案未返回的字段或分组名称。",
+            "items": { "type": "string" }
+          }
+        },
+        "required": ["card", "prices"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "reference",
+      "description": "卡牌筛选使用的封闭词表，例如类型、超类型、子类型和稀有度的有效字符串。该对象无需 API 密钥即可读取。",
+      "ref_syntax": "pok-mon-tcg-bf1b84b8@reference=all",
+      "examples": [
+        "pok-mon-tcg-bf1b84b8@reference=all"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "以词表名称为键、字符串数组为值的对象。",
+        "additionalProperties": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  ]
+}

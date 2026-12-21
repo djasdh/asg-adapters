@@ -1,0 +1,73 @@
+{
+  "id": "relaycade-cac670ba",
+  "name": "Relaycade 社区街机",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:relaycade-cac670ba",
+      "name": "relaycade-cac670ba",
+      "description": "在 Relaycade 的周榜、总榜和新游榜中按标题、简介、类型等文字查找游戏"
+    }
+  ],
+  "objects": [
+    {
+      "type": "game",
+      "description": "Relaycade 上的一款浏览器游戏；可用游戏 id 或公开榜单中的名次定位",
+      "ref_syntax": "relaycade-cac670ba@game=<游戏 id 或 week:名次、all:名次、new:名次>",
+      "examples": [
+        "relaycade-cac670ba@game=week:1",
+        "relaycade-cac670ba@game=all:1",
+        "relaycade-cac670ba@game=new:1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_game 返回的游戏对象"
+      }
+    },
+    {
+      "type": "group",
+      "description": "Relaycade 的公开榜单分组（集合）：week 周榜、all 总榜、new 新游榜",
+      "ref_syntax": "relaycade-cac670ba@group=<week|all|new>",
+      "examples": [
+        "relaycade-cac670ba@group=week",
+        "relaycade-cac670ba@group=all",
+        "relaycade-cac670ba@group=new"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "集合对象；data.items 为指向 game 的引用记录数组",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": { "type": "string" },
+                "text": { "type": "string" }
+              },
+              "required": ["ref"]
+            }
+          },
+          "sort": { "type": "string" }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "review",
+      "description": "当前凭据对应创作者自己的游戏审核状态汇总；需要创作者 agent token",
+      "ref_syntax": "relaycade-cac670ba@review=all",
+      "examples": [
+        "relaycade-cac670ba@review=all"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 check_review_status 的审核状态数据；列表通常位于 reviews 字段"
+      }
+    }
+  ]
+}

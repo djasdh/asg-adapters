@@ -3452,6 +3452,101 @@
     ]
   },
   {
+    "adapterId": "capit-net-30f4b650",
+    "platforms": [],
+    "domain": "social",
+    "repo": "alexiscomte/capit-net-mcp",
+    "url": "https://mcp-capit.capit.net/mcp",
+    "objects": [
+      "city",
+      "album",
+      "chat",
+      "email"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "CAPIT.NET",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "3e1dbfede8858b473b8716d386e964abddcb5990efdb0e44c35f027ca0dd29ad",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CAPIT_NET_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "capit-net-30f4b650",
+        "capability": {
+          "type": "city",
+          "searchable": false,
+          "description": "CAPIT 全球城市库中的城市记录，地址由城市名称和可选 ISO2 国家代码组成",
+          "refSyntax": "capit-net-30f4b650@city=<ville>|<ISO2>",
+          "examples": [
+            "capit-net-30f4b650@city=Paris|FR",
+            "capit-net-30f4b650@city=Tokyo|JP"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "capit-net-30f4b650",
+        "capability": {
+          "type": "album",
+          "searchable": false,
+          "description": "当前 CAPIT 账号拥有的相册，按相册标题精确定位后读取详情",
+          "refSyntax": "capit-net-30f4b650@album=<titre>",
+          "examples": [
+            "capit-net-30f4b650@album=Vacances",
+            "capit-net-30f4b650@album=Famille"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "capit-net-30f4b650",
+        "capability": {
+          "type": "chat",
+          "searchable": false,
+          "description": "当前 CAPIT 账号拥有的聊天空间，按空间名称精确定位后读取详情",
+          "refSyntax": "capit-net-30f4b650@chat=<nom>",
+          "examples": [
+            "capit-net-30f4b650@chat=Support",
+            "capit-net-30f4b650@chat=Accueil"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "capit-net-30f4b650",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "SCAM 数据库中某个电子邮箱地址的核查结果，邮箱地址本身即业务标识",
+          "refSyntax": "capit-net-30f4b650@email=<adresse>",
+          "examples": [
+            "capit-net-30f4b650@email=contact%40capit.net"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:capit-net",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Paris",
+            "Tokyo",
+            "Montréal"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "captapi-6ec9ab4d",
     "platforms": [
       "github"
@@ -10833,6 +10928,84 @@
     ]
   },
   {
+    "adapterId": "hi-new-3f45452f",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "elie222/hi-new",
+    "url": "https://hi.new/mcp",
+    "objects": [
+      "address",
+      "group",
+      "message",
+      "notification"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "hi.new",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "001560162144ecebfffcc230ecc20b8104aa8dc40bea01444821f7bfc9d775ab",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "HI_NEW_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "hi-new-3f45452f",
+        "capability": {
+          "type": "address",
+          "searchable": false,
+          "description": "hi.new 上的机器人地址（handle/profile）。address=me 表示当前凭据对应的地址；address=<name> 表示按名称读取公开地址。",
+          "refSyntax": "hi-new-3f45452f@address=<me|self|name>",
+          "examples": [
+            "hi-new-3f45452f@address=me"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "hi-new-3f45452f",
+        "capability": {
+          "type": "group",
+          "searchable": false,
+          "description": "hi.new 群组。group=list 返回当前凭据可见群组的一页引用；group=<public_id> 读取指定群组。",
+          "refSyntax": "hi-new-3f45452f@group=<list|public_id>[&cursor=<token>]",
+          "examples": [
+            "hi-new-3f45452f@group=list"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "hi-new-3f45452f",
+        "capability": {
+          "type": "message",
+          "searchable": false,
+          "description": "hi.new 消息。message=inbox 返回收件箱的一页引用；message=<id> 读取指定消息（优先单条读取工具，否则从收件箱定位）。",
+          "refSyntax": "hi-new-3f45452f@message=<inbox|id>[&cursor=<token>]",
+          "examples": [
+            "hi-new-3f45452f@message=inbox"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "hi-new-3f45452f",
+        "capability": {
+          "type": "notification",
+          "searchable": false,
+          "description": "hi.new 通知目标/通知配置。notification=list 返回当前凭据通知目标的一页引用；notification=<id> 读取指定通知目标。",
+          "refSyntax": "hi-new-3f45452f@notification=<list|id>[&cursor=<token>]",
+          "examples": [
+            "hi-new-3f45452f@notification=list"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "hot-topics-ac2b9091",
     "platforms": [
       "github",
@@ -16324,6 +16497,96 @@
     ]
   },
   {
+    "adapterId": "olud-ai-96105e47",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "olud-ai/olud-mcp",
+    "url": "https://olud.ai/mcp.php",
+    "objects": [
+      "project",
+      "model",
+      "price",
+      "collection"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "olud.ai 开源 AI 目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1ee230a701b2d6bd31f7c316113c1fc7c460056ca4c6cd3c620e6fc8b4aaf92c",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "olud-ai-96105e47",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "olud.ai 收录的开源 AI 项目完整记录，包含上游返回的星标、许可证、健康度、近期增长和发布等字段。",
+          "refSyntax": "olud-ai-96105e47@project=<slug|owner/repo|github-url>",
+          "examples": [
+            "olud-ai-96105e47@project=ollama-ollama"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "olud-ai-96105e47",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "AI 模型目录中的单个模型记录。地址由 list_models 的筛选条件和该筛选结果中的序号定位。",
+          "refSyntax": "olud-ai-96105e47@model?provider=<provider>&max_price_out=<n>&min_context=<n>&free_only=<true|false>&rank=<n>",
+          "examples": [
+            "olud-ai-96105e47@model?provider=DeepSeek&rank=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "olud-ai-96105e47",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "单个模型的价格视图，从同一模型记录中提取价格或成本相关字段。",
+          "refSyntax": "olud-ai-96105e47@price?provider=<provider>&max_price_out=<n>&min_context=<n>&free_only=<true|false>&rank=<n>",
+          "examples": [
+            "olud-ai-96105e47@price?provider=DeepSeek&rank=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "olud-ai-96105e47",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "AI 模型目录的一页集合，按供应商、最高输出价格、最小上下文和免费条件筛选，行内只返回模型引用记录。",
+          "refSyntax": "olud-ai-96105e47@collection?provider=<provider>&max_price_out=<n>&min_context=<n>&free_only=<true|false>&limit=<n>",
+          "examples": [
+            "olud-ai-96105e47@collection?limit=5"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:olud-ai-96105e47",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "open-source alternatives to Notion",
+            "OCR",
+            "local LLM runner"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "onchain-watch-774f4abf",
     "platforms": [],
     "domain": "finance",
@@ -18015,6 +18278,86 @@
     ]
   },
   {
+    "adapterId": "pok-mon-tcg-bf1b84b8",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "pokemontcgapi/mcp-server",
+    "url": "https://mcp.pokemontcgapi.com/mcp",
+    "objects": [
+      "card",
+      "price",
+      "reference"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "宝可梦集换式卡牌",
+    "description": "查询宝可梦集换式卡牌的印刷信息、卡牌价格观察和筛选词表。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "38cad16b8eb7724dd82b49bd2a4aa4ca0c7fabdf8271f5252164020771302d77",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "PTCG_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "pok-mon-tcg-bf1b84b8",
+        "capability": {
+          "type": "card",
+          "searchable": false,
+          "description": "一张宝可梦集换式卡牌的具体印刷版本，包含编号、系列、地区、稀有度、画师和欧元综合指数。",
+          "refSyntax": "pok-mon-tcg-bf1b84b8@card=<cardId>",
+          "examples": [
+            "pok-mon-tcg-bf1b84b8@card=bs-4"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "pok-mon-tcg-bf1b84b8",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "指定卡牌当前的完整价格观察集合，包含每条观察的来源、基准、品相、评分、日期和样本量。",
+          "refSyntax": "pok-mon-tcg-bf1b84b8@price=<cardId>",
+          "examples": [
+            "pok-mon-tcg-bf1b84b8@price=bs-4"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "pok-mon-tcg-bf1b84b8",
+        "capability": {
+          "type": "reference",
+          "searchable": false,
+          "description": "卡牌筛选使用的封闭词表，例如类型、超类型、子类型和稀有度的有效字符串。该对象无需 API 密钥即可读取。",
+          "refSyntax": "pok-mon-tcg-bf1b84b8@reference=all",
+          "examples": [
+            "pok-mon-tcg-bf1b84b8@reference=all"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:pokemon-tcg",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Charizard",
+            "Pikachu"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "polylark-2b9b4a0e",
     "platforms": [],
     "domain": "multimedia",
@@ -19168,6 +19511,88 @@
             "BTC-USD 趋势",
             "ETH 波动率",
             "美国宏观 VIX 信用利差"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "relaycade-cac670ba",
+    "platforms": [],
+    "domain": "web",
+    "repo": "tinyguardgit/relaycade-mcp",
+    "url": "https://relaycade.com/mcp",
+    "objects": [
+      "game",
+      "group",
+      "review"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Relaycade 社区街机",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "59aa197760c77547643a7422de68f63b024a9e81cce66610d2aff3dee3a067d5",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "RELAYCADE_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "relaycade-cac670ba",
+        "capability": {
+          "type": "game",
+          "searchable": false,
+          "description": "Relaycade 上的一款浏览器游戏；可用游戏 id 或公开榜单中的名次定位",
+          "refSyntax": "relaycade-cac670ba@game=<游戏 id 或 week:名次、all:名次、new:名次>",
+          "examples": [
+            "relaycade-cac670ba@game=week:1",
+            "relaycade-cac670ba@game=all:1",
+            "relaycade-cac670ba@game=new:1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "relaycade-cac670ba",
+        "capability": {
+          "type": "group",
+          "searchable": false,
+          "description": "Relaycade 的公开榜单分组（集合）：week 周榜、all 总榜、new 新游榜",
+          "refSyntax": "relaycade-cac670ba@group=<week|all|new>",
+          "examples": [
+            "relaycade-cac670ba@group=week",
+            "relaycade-cac670ba@group=all",
+            "relaycade-cac670ba@group=new"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "relaycade-cac670ba",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "当前凭据对应创作者自己的游戏审核状态汇总；需要创作者 agent token",
+          "refSyntax": "relaycade-cac670ba@review=all",
+          "examples": [
+            "relaycade-cac670ba@review=all"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:relaycade-cac670ba",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "puzzle",
+            "platformer",
+            "arcade"
           ]
         }
       }
@@ -22035,6 +22460,128 @@
     ]
   },
   {
+    "adapterId": "strictscore-71177fa7",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "KamyarTaher/strictscore-mcp",
+    "url": "https://strictscore.com/api/mcp",
+    "objects": [
+      "coin",
+      "pillar",
+      "scenario",
+      "quantum",
+      "market",
+      "news"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "StrictScore 加密资产研究",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "2664996091a92e7091ee9e2d99e71b4ec7ed0fa4ff01c07526e00c280080f667",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "STRICTSCORE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "strictscore-71177fa7",
+        "capability": {
+          "type": "coin",
+          "searchable": false,
+          "description": "StrictScore 对单一加密资产的完整分析，包含 STRICT 评分、六项支柱评分、风险、上行情景与叙述等。",
+          "refSyntax": "strictscore-71177fa7@coin=<slug>[?locale=<语言>]",
+          "examples": [
+            "strictscore-71177fa7@coin=bitcoin",
+            "strictscore-71177fa7@coin=ethereum?locale=fr"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "strictscore-71177fa7",
+        "capability": {
+          "type": "pillar",
+          "searchable": false,
+          "description": "单一加密资产的六项 STRICT 支柱评分、权重、日期化英文理由和直接来源链接。",
+          "refSyntax": "strictscore-71177fa7@pillar=<slug>",
+          "examples": [
+            "strictscore-71177fa7@pillar=bitcoin"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "strictscore-71177fa7",
+        "capability": {
+          "type": "scenario",
+          "searchable": false,
+          "description": "单一加密资产的 12 个月美元价格情景、周期高点模型及各自概率。",
+          "refSyntax": "strictscore-71177fa7@scenario=<slug>",
+          "examples": [
+            "strictscore-71177fa7@scenario=bitcoin"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "strictscore-71177fa7",
+        "capability": {
+          "type": "quantum",
+          "searchable": false,
+          "description": "单一加密资产的抗量子准备评估，记录受保护组件、范围、部署阶段和检查日期。",
+          "refSyntax": "strictscore-71177fa7@quantum=<slug>",
+          "examples": [
+            "strictscore-71177fa7@quantum=starknet"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "strictscore-71177fa7",
+        "capability": {
+          "type": "market",
+          "searchable": false,
+          "description": "StrictScore 当前市场健康快照，包含市场健康分、危险指数、状态标签、五项分项、结论和快照时间。",
+          "refSyntax": "strictscore-71177fa7@market=current",
+          "examples": [
+            "strictscore-71177fa7@market=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "strictscore-71177fa7",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "StrictScore 核验新闻索引中与单一加密资产相关的近期精选新闻标题和协议更新。",
+          "refSyntax": "strictscore-71177fa7@news=<slug>[?days=<天数>&limit=<条数>]",
+          "examples": [
+            "strictscore-71177fa7@news=bitcoin",
+            "strictscore-71177fa7@news=starknet?days=30&limit=2"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:strictscore-71177fa7",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "BTC",
+            "Ethereum",
+            "Starknet"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "structmint-automation-fonts-sitemap-cae3cf35",
     "platforms": [
       "excel",
@@ -22451,6 +22998,85 @@
           "refSyntax": "syncdate-7effff22@event=<eventId>",
           "examples": [
             "syncdate-7effff22@event=evt_01J9Z6Q2X8K3M4N5P6Q7R8S9T0"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "synorb-news-context-for-ai-agents-332679b0",
+    "platforms": [],
+    "domain": "news",
+    "repo": "Synorb/synorb-mcp",
+    "url": "https://mcp.synorb.com/mcp",
+    "objects": [
+      "company",
+      "podcast",
+      "news"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Synorb 新闻与公司动态",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "626b7002b33c7627ed6a292928f8d292c00f887a8952bc318461786b0646d104",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SYNORB_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "synorb-news-context-for-ai-agents-332679b0",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "Synorb 中覆盖公司或机构的流对象；按可寻址的流键精确读取，不猜取首项",
+          "refSyntax": "synorb-news-context-for-ai-agents-332679b0@company=<流键>",
+          "examples": [
+            "synorb-news-context-for-ai-agents-332679b0@company=nvidia"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "synorb-news-context-for-ai-agents-332679b0",
+        "capability": {
+          "type": "podcast",
+          "searchable": false,
+          "description": "Synorb 中归类为播客或音频节目的流对象；按可寻址的流键精确读取",
+          "refSyntax": "synorb-news-context-for-ai-agents-332679b0@podcast=<流键>",
+          "examples": [
+            "synorb-news-context-for-ai-agents-332679b0@podcast=acquired"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "synorb-news-context-for-ai-agents-332679b0",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "按命名来源（可选 SEC 表单）读取的一页 Synorb 引用新闻 Manifest；上游未公开单篇 Manifest 的寻址参数，因此不伪造文章 ID",
+          "refSyntax": "synorb-news-context-for-ai-agents-332679b0@news=<来源名>[?form=<SEC表单>]",
+          "examples": [
+            "synorb-news-context-for-ai-agents-332679b0@news=Apple?form=8-K",
+            "synorb-news-context-for-ai-agents-332679b0@news=Federal%20Reserve"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:synorb",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "NVIDIA",
+            "Federal Reserve",
+            "Apple 8-K"
           ]
         }
       }

@@ -1,0 +1,18 @@
+{
+  "adapterId": "olud-ai-96105e47",
+  "revision": "42618bbb7a670bd640eae322e50920a8ef702eae",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5870,
+      "output": 6965,
+      "reasoning": 27667,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 197011
+}

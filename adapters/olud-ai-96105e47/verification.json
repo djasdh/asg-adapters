@@ -1,0 +1,101 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "olud-ai-96105e47"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "olud-ai-96105e47"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@project=ollama-ollama"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@model?provider=DeepSeek&rank=1"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@price?provider=DeepSeek&rank=1"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@collection?limit=5"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:olud-ai-96105e47"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:olud-ai-96105e47"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@project=Mayandev%2Fnotion-avatar"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@project=steven-tey%2Fnovel"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "olud-ai-96105e47@project=anc95%2Fwritely",
+      "code": "CANDIDATE_LIMIT"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@price?provider=DeepSeek&rank=1"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@model?provider=DeepSeek&rank=1"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@model?rank=1"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "olud-ai-96105e47@model?rank=2"
+    }
+  ],
+  "adapterId": "olud-ai-96105e47",
+  "version": "0.1.0",
+  "packageSha256": "1ee230a701b2d6bd31f7c316113c1fc7c460056ca4c6cd3c620e6fc8b4aaf92c",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 32016
+}

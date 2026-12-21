@@ -1,0 +1,130 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "strictscore-71177fa7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:STRICTSCORE_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:strictscore_71177fa7_search_coins",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:strictscore_71177fa7_get_coin_analysis",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:strictscore_71177fa7_get_pillar_evidence",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:strictscore_71177fa7_get_price_scenarios",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:strictscore_71177fa7_get_quantum_readiness",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:strictscore_71177fa7_get_market_health",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:strictscore_71177fa7_get_coin_news",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "strictscore-71177fa7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "strictscore-71177fa7@coin=bitcoin",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "strictscore-71177fa7@pillar=bitcoin",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "strictscore-71177fa7@scenario=bitcoin",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "strictscore-71177fa7@quantum=starknet",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "strictscore-71177fa7@market=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "strictscore-71177fa7@news=bitcoin",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:strictscore-71177fa7"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:strictscore-71177fa7",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "strictscore-71177fa7",
+  "version": "0.1.0",
+  "packageSha256": "2664996091a92e7091ee9e2d99e71b4ec7ed0fa4ff01c07526e00c280080f667",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 637
+}

@@ -1,0 +1,76 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "synorb-news-context-for-ai-agents-332679b0"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SYNORB_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:synorb_manifests",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "synorb-news-context-for-ai-agents-332679b0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "synorb-news-context-for-ai-agents-332679b0@company=nvidia",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "synorb-news-context-for-ai-agents-332679b0@podcast=acquired",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "synorb-news-context-for-ai-agents-332679b0@news=Apple?form=8-K",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:synorb"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:synorb",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "synorb-news-context-for-ai-agents-332679b0",
+  "version": "0.1.0",
+  "packageSha256": "626b7002b33c7627ed6a292928f8d292c00f887a8952bc318461786b0646d104",
+  "reason": "检查失败",
+  "elapsedMs": 945
+}

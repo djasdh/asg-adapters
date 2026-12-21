@@ -1,4 +1,4 @@
-# 已生成 448 个适配器
+# 已生成 455 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -56,6 +56,7 @@
 - [calori-313acd06](../adapters/calori-313acd06/) · commerce · untested · user
 - [can-i-pay-with-crypto-822723e9](../adapters/can-i-pay-with-crypto-822723e9/) · finance · failed · store、crypto
 - [canopy-fe274e8b](../adapters/canopy-fe274e8b/) · commerce · untested · product、price
+- [capit-net-30f4b650](../adapters/capit-net-30f4b650/) · social · untested · city、album、chat、email
 - [captapi-6ec9ab4d](../adapters/captapi-6ec9ab4d/) · social · untested · comment、profile、transcript
 - [capturewren-website-screenshot-for-a-bcfc0212](../adapters/capturewren-website-screenshot-for-a-bcfc0212/) · web · untested · capture
 - [cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7](../adapters/cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7/) · chinese · untested · iching_hexagram、almanac、bazi_benchmark
@@ -182,6 +183,7 @@
 - [heatmapseo-9a594f38](../adapters/heatmapseo-9a594f38/) · geo · failed · business、agency、map
 - [helmswap-23891676](../adapters/helmswap-23891676/) · developer · partial · price、trend
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
+- [hi-new-3f45452f](../adapters/hi-new-3f45452f/) · geo · untested · address、group、message、notification
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · untested · trend
 - [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
 - [hyperground-public-read-accountless-18c18756](../adapters/hyperground-public-read-accountless-18c18756/) · commerce · failed · group、post、user
@@ -273,6 +275,7 @@
 - [off-nadir-delta-2e7a58e0](../adapters/off-nadir-delta-2e7a58e0/) · environment · untested · satellite
 - [officeevals-c12403b5](../adapters/officeevals-c12403b5/) · productivity · untested · jobs
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
+- [olud-ai-96105e47](../adapters/olud-ai-96105e47/) · commerce · partial · project、model、price、collection
 - [onchain-watch-774f4abf](../adapters/onchain-watch-774f4abf/) · finance · untested · price、crypto
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
 - [open-paddock-ai-a2cbd34e](../adapters/open-paddock-ai-a2cbd34e/) · geo · partial · venue、music-track、route
@@ -302,6 +305,7 @@
 - [pleosa-6899c471](../adapters/pleosa-6899c471/) · multimedia · untested · capability、account、collection
 - [pocketsflow-b3d3c292](../adapters/pocketsflow-b3d3c292/) · commerce · untested · order、product、collection
 - [podcast-search-by-listen-notes-aef1c5b4](../adapters/podcast-search-by-listen-notes-aef1c5b4/) · multimedia · untested · podcast、episode、transcript
+- [pok-mon-tcg-bf1b84b8](../adapters/pok-mon-tcg-bf1b84b8/) · chinese · untested · card、price、reference
 - [polylark-2b9b4a0e](../adapters/polylark-2b9b4a0e/) · multimedia · failed · catalog、balance
 - [pondlog-inaturalist-eba24cb5](../adapters/pondlog-inaturalist-eba24cb5/) · environment · untested · observation、species、place、observation_list
 - [pops4-filing-boards-1463402e](../adapters/pops4-filing-boards-1463402e/) · finance · failed · company
@@ -320,6 +324,7 @@
 - [rdx-data-network-ae4e7364](../adapters/rdx-data-network-ae4e7364/) · data · untested · catalog、crypto
 - [reddit-buddy](../adapters/reddit-buddy/) · social · untested · post、comment
 - [regimeapi-quant-signals-89c9146c](../adapters/regimeapi-quant-signals-89c9146c/) · finance · passed · crypto、macro-data
+- [relaycade-cac670ba](../adapters/relaycade-cac670ba/) · web · partial · game、group、review
 - [release-and-data-qa-687fb40a](../adapters/release-and-data-qa-687fb40a/) · data · untested · answer、review
 - [renderdeck-7467365d](../adapters/renderdeck-7467365d/) · social · untested · collection、theme
 - [renderforge-web-document-engine-f6fe494a](../adapters/renderforge-web-document-engine-f6fe494a/) · productivity · untested · document、contact、email、pdf
@@ -364,6 +369,7 @@
 - [stock-scanner-wbsu](../adapters/stock-scanner-wbsu/) · finance · failed · price
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [stormhop-kurlo-98913449](../adapters/stormhop-kurlo-98913449/) · developer · untested · api、collection
+- [strictscore-71177fa7](../adapters/strictscore-71177fa7/) · finance · untested · coin、pillar、scenario、quantum、market、news
 - [structmint-automation-fonts-sitemap-cae3cf35](../adapters/structmint-automation-fonts-sitemap-cae3cf35/) · multimedia · untested · workflow
 - [substack-newsletter-archive-posts-rs-6ec8084f](../adapters/substack-newsletter-archive-posts-rs-6ec8084f/) · web · untested · newsletter、post、metric、rss-feed
 - [superbay-5d308aab](../adapters/superbay-5d308aab/) · other · untested · answer、chat、group
@@ -372,6 +378,7 @@
 - [swaprail-905a5b04](../adapters/swaprail-905a5b04/) · commerce · passed · quote
 - [sweetcornna-free-search-95bff603](../adapters/sweetcornna-free-search-95bff603/) · web · untested · document
 - [syncdate-7effff22](../adapters/syncdate-7effff22/) · web · failed · event
+- [synorb-news-context-for-ai-agents-332679b0](../adapters/synorb-news-context-for-ai-agents-332679b0/) · news · failed · company、podcast、news
 - [synthcue-programmable-audio-ad14c3b7](../adapters/synthcue-programmable-audio-ad14c3b7/) · multimedia · untested · voice_catalog、credit_balance
 - [syro-dbb44bbe](../adapters/syro-dbb44bbe/) · web · untested · product、review、workspace
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product

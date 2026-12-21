@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "capit-net-30f4b650",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CAPIT_NET_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "80637f4c2462e22e3f49f47cdcfd29474a317f400b947d739853065bb4fd404f",
+    "index.mjs": "8b47fc319a4f0dfadbe308dbe4ca2dcb6bd5d8723586fb4ac97e8899401941a9",
+    "gateway.yaml": "937934bd2639edef6151e6b48fd5f6b7f518aeda8c54e84000c0fad474198f9d"
+  }
+}

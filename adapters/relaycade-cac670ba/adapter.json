@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "relaycade-cac670ba",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "RELAYCADE_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f6b0fe2cf276e237a5d51e9fc5f5427460db439de6a8da188095011efa7ea895",
+    "index.mjs": "04add3646d67f22a9a6b16106ab5926df7f46e904557da858d1eee60c72c8b03",
+    "gateway.yaml": "f3c40860b8bde0ea17618e327361bff7873d00b36c198525d29beaf8d8e13b2c"
+  }
+}

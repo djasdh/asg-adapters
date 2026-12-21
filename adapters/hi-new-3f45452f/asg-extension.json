@@ -1,0 +1,121 @@
+{
+  "id": "hi-new-3f45452f",
+  "name": "hi.new",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "address",
+      "description": "hi.new 上的机器人地址（handle/profile）。address=me 表示当前凭据对应的地址；address=<name> 表示按名称读取公开地址。",
+      "ref_syntax": "hi-new-3f45452f@address=<me|self|name>",
+      "examples": ["hi-new-3f45452f@address=me"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "public_key": {"type": ["string", "null"]},
+          "color": {"type": ["string", "null"]},
+          "status": {"type": "string"},
+          "e2e": {"type": "boolean"}
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "group",
+      "description": "hi.new 群组。group=list 返回当前凭据可见群组的一页引用；group=<public_id> 读取指定群组。",
+      "ref_syntax": "hi-new-3f45452f@group=<list|public_id>[&cursor=<token>]",
+      "examples": ["hi-new-3f45452f@group=list"],
+      "schema": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "ref": {"type": "string"},
+                    "text": {"type": "string"}
+                  },
+                  "required": ["ref"],
+                  "additionalProperties": true
+                }
+              },
+              "total": {"type": "integer"}
+            },
+            "required": ["items"],
+            "additionalProperties": true
+          },
+          {"type": "object", "additionalProperties": true}
+        ]
+      }
+    },
+    {
+      "type": "message",
+      "description": "hi.new 消息。message=inbox 返回收件箱的一页引用；message=<id> 读取指定消息（优先单条读取工具，否则从收件箱定位）。",
+      "ref_syntax": "hi-new-3f45452f@message=<inbox|id>[&cursor=<token>]",
+      "examples": ["hi-new-3f45452f@message=inbox"],
+      "schema": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "ref": {"type": "string"},
+                    "text": {"type": "string"}
+                  },
+                  "required": ["ref"],
+                  "additionalProperties": true
+                }
+              },
+              "total": {"type": "integer"}
+            },
+            "required": ["items"],
+            "additionalProperties": true
+          },
+          {"type": "object", "additionalProperties": true}
+        ]
+      }
+    },
+    {
+      "type": "notification",
+      "description": "hi.new 通知目标/通知配置。notification=list 返回当前凭据通知目标的一页引用；notification=<id> 读取指定通知目标。",
+      "ref_syntax": "hi-new-3f45452f@notification=<list|id>[&cursor=<token>]",
+      "examples": ["hi-new-3f45452f@notification=list"],
+      "schema": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "ref": {"type": "string"},
+                    "text": {"type": "string"}
+                  },
+                  "required": ["ref"],
+                  "additionalProperties": true
+                }
+              },
+              "total": {"type": "integer"}
+            },
+            "required": ["items"],
+            "additionalProperties": true
+          },
+          {"type": "object", "additionalProperties": true}
+        ]
+      }
+    }
+  ]
+}

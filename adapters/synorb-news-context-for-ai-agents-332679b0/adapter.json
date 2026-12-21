@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "synorb-news-context-for-ai-agents-332679b0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SYNORB_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "3d2c2398af64ef6ed3ab307c817da816afa1b2adc2e4f5d918988215c578e72b",
+    "index.mjs": "8d6f21b57d4c243ef3823293e0bf5614f0bddd7fbebcb74f9051008182d6a807",
+    "gateway.yaml": "2986975edce74bec83e3ba4dc26bb8130ae794718000563e369ab65f8a845643"
+  }
+}

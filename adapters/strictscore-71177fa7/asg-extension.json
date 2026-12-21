@@ -1,0 +1,66 @@
+{
+  "id": "strictscore-71177fa7",
+  "name": "StrictScore 加密资产研究",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "coin",
+      "description": "StrictScore 对单一加密资产的完整分析，包含 STRICT 评分、六项支柱评分、风险、上行情景与叙述等。",
+      "ref_syntax": "strictscore-71177fa7@coin=<slug>[?locale=<语言>]",
+      "examples": [
+        "strictscore-71177fa7@coin=bitcoin",
+        "strictscore-71177fa7@coin=ethereum?locale=fr"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "pillar",
+      "description": "单一加密资产的六项 STRICT 支柱评分、权重、日期化英文理由和直接来源链接。",
+      "ref_syntax": "strictscore-71177fa7@pillar=<slug>",
+      "examples": ["strictscore-71177fa7@pillar=bitcoin"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "scenario",
+      "description": "单一加密资产的 12 个月美元价格情景、周期高点模型及各自概率。",
+      "ref_syntax": "strictscore-71177fa7@scenario=<slug>",
+      "examples": ["strictscore-71177fa7@scenario=bitcoin"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "quantum",
+      "description": "单一加密资产的抗量子准备评估，记录受保护组件、范围、部署阶段和检查日期。",
+      "ref_syntax": "strictscore-71177fa7@quantum=<slug>",
+      "examples": ["strictscore-71177fa7@quantum=starknet"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "market",
+      "description": "StrictScore 当前市场健康快照，包含市场健康分、危险指数、状态标签、五项分项、结论和快照时间。",
+      "ref_syntax": "strictscore-71177fa7@market=current",
+      "examples": ["strictscore-71177fa7@market=current"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "news",
+      "description": "StrictScore 核验新闻索引中与单一加密资产相关的近期精选新闻标题和协议更新。",
+      "ref_syntax": "strictscore-71177fa7@news=<slug>[?days=<天数>&limit=<条数>]",
+      "examples": [
+        "strictscore-71177fa7@news=bitcoin",
+        "strictscore-71177fa7@news=starknet?days=30&limit=2"
+      ],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:strictscore-71177fa7",
+      "name": "StrictScore 加密资产搜索",
+      "description": "按资产名称或 ticker 搜索 StrictScore 覆盖的加密资产，返回可直接读取的 coin 候选引用。"
+    }
+  ]
+}

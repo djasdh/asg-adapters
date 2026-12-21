@@ -1,0 +1,18 @@
+{
+  "adapterId": "synorb-news-context-for-ai-agents-332679b0",
+  "revision": "90cfaf92a18f2eeee2ee8aec131772a090f2157f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3506,
+      "output": 5815,
+      "reasoning": 23495,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 183618
+}

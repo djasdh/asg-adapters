@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "pok-mon-tcg-bf1b84b8",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "PTCG_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "78cbf36a3f0896fd3ffb76ce7f9941832d47a3bfaffcdf36ea41b7e36b5472c2",
+    "index.mjs": "81569b9dc647c2448990da50ee39e2c7f03066051fa26bbfcf0f903755fc6975",
+    "gateway.yaml": "985ce450e927498d781139ad3708b4807308786172e9342e6f5154c8f95a4643"
+  }
+}
