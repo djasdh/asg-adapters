@@ -1,0 +1,14 @@
+search:
+  sources:
+    happycluster_search_jobs:
+      type: mcp
+      adapter_only: true
+      tool: search_jobs
+      transport:
+        type: http
+        url: "https://www.happycluster.xyz/api/mcp"
+      timeout_ms: 30000
+extensions:
+  happycluster-architecture-jobs-bde3c5ff:
+    mcp_sources:
+      - happycluster_search_jobs

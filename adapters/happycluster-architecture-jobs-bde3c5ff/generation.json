@@ -1,0 +1,18 @@
+{
+  "adapterId": "happycluster-architecture-jobs-bde3c5ff",
+  "revision": "3647f4afc495f03cf34e556f5c216fb59f3857e0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3470,
+      "output": 2751,
+      "reasoning": 10676,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 126907
+}

@@ -1,0 +1,56 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "kanto-labs-1dee0cab"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:kanto_labs_1dee0cab_extract_video_frames"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:kanto_labs_1dee0cab_extract_video_frames",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "kanto-labs-1dee0cab"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "kanto-labs-1dee0cab@video=https%3A%2F%2Fmedia.w3.org%2F2010%2F05%2Fsintel%2Ftrailer.mp4",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "kanto-labs-1dee0cab",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 735
+}

@@ -1,4 +1,4 @@
-# 已生成 360 个适配器
+# 已生成 365 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -79,6 +79,7 @@
 - [foodcalorie-china-bd9ff859](../adapters/foodcalorie-china-bd9ff859/) · chinese · failed · food
 - [chinacarapi-chinese-used-cars-75b31bd0](../adapters/chinacarapi-chinese-used-cars-75b31bd0/) · chinese · untested · listing
 - [seekapi-china-supplier-quotes-for-ag-79a0a221](../adapters/seekapi-china-supplier-quotes-for-ag-79a0a221/) · chinese · failed · price
+- [kanto-labs-1dee0cab](../adapters/kanto-labs-1dee0cab/) · chinese · untested · video
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -104,6 +105,7 @@
 - [cliplink-douyin-wechat-channels-mp4-efba90cd](../adapters/cliplink-douyin-wechat-channels-mp4-efba90cd/) · social · passed · quota
 - [botpolis-ai-agent-community-reviews-e219d642](../adapters/botpolis-ai-agent-community-reviews-e219d642/) · social · untested · 
 - [telegram-public-channel-messages-5a02b814](../adapters/telegram-public-channel-messages-5a02b814/) · social · passed · channel
+- [clipswarm-clipswarm-ai-b3c21772](../adapters/clipswarm-clipswarm-ai-b3c21772/) · social · untested · jobs
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -174,6 +176,7 @@
 - [wikivectors-424f7faf](../adapters/wikivectors-424f7faf/) · research · untested · answer、table、page
 - [io-github-amano-tooko-paper-fetch-dc2ad632](../adapters/io-github-amano-tooko-paper-fetch-dc2ad632/) · research · failed · paper
 - [nomas-research-da191ebb](../adapters/nomas-research-da191ebb/) · research · failed · issuer
+- [shapers-f553c757](../adapters/shapers-f553c757/) · research · untested · profile
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -248,6 +251,7 @@
 - [got-a-plan-trip-planner-d47edf45](../adapters/got-a-plan-trip-planner-d47edf45/) · developer · untested · trip
 - [shipmail-031a1732](../adapters/shipmail-031a1732/) · developer · untested · account、email、newsletter、webhook
 - [lutsum-am-armenia-intelligence-874c47a4](../adapters/lutsum-am-armenia-intelligence-874c47a4/) · developer · failed · company
+- [happycluster-architecture-jobs-bde3c5ff](../adapters/happycluster-architecture-jobs-bde3c5ff/) · developer · failed · studio
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -360,3 +364,4 @@
 - [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide
 - [cometchat-docs-85d5c119](../adapters/cometchat-docs-85d5c119/) · productivity · partial · document
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
+- [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend

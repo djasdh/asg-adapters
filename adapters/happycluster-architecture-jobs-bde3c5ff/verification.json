@@ -1,0 +1,50 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "happycluster-architecture-jobs-bde3c5ff"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "happycluster-architecture-jobs-bde3c5ff"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "happycluster-architecture-jobs-bde3c5ff@studio=cookfox",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:happycluster-architecture-jobs-bde3c5ff"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:happycluster-architecture-jobs-bde3c5ff",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "happycluster-architecture-jobs-bde3c5ff",
+  "reason": "检查失败",
+  "elapsedMs": 542
+}

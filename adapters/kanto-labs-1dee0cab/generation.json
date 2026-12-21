@@ -1,0 +1,18 @@
+{
+  "adapterId": "kanto-labs-1dee0cab",
+  "revision": "fea1751a6997a7a026863cd8feb04555914dc919",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6049,
+      "output": 1795,
+      "reasoning": 4518,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 82952
+}

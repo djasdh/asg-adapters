@@ -1,0 +1,73 @@
+{
+  "id": "prices-property-cars-movies-events-a-da10ed15",
+  "name": "法国电影演出、澳州超市价格、西班牙图书与搜索趋势",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:prices-property-cars-movies-events-a-da10ed15",
+      "name": "bibian-market-default-feeds",
+      "description": "读取电影、演出、图书、超市价格四个默认抓取结果并在本地按关键词筛选，不是上游原生关键词搜索，每次会启动对应 Actor 计费任务。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "movie",
+      "description": "AlloCiné 法国电影默认抓取结果中的一条记录，内容随上游返回，通常包含片名、上映信息、类型、评分等。",
+      "ref_syntax": "prices-property-cars-movies-events-a-da10ed15@movie=default&i=0",
+      "examples": ["prices-property-cars-movies-events-a-da10ed15@movie=default&i=0"],
+      "schema": {
+        "type": "object",
+        "description": "上游电影记录，字段以 AlloCiné Actor 实际输出为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "event",
+      "description": "BilletReduc 法国折扣演出默认抓取结果中的一条记录，通常包含标题、类别、场馆、城市、日期和票价区间。",
+      "ref_syntax": "prices-property-cars-movies-events-a-da10ed15@event=default&i=0",
+      "examples": ["prices-property-cars-movies-events-a-da10ed15@event=default&i=0"],
+      "schema": {
+        "type": "object",
+        "description": "上游演出记录，字段以 BilletReduc Actor 实际输出为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "price",
+      "description": "Woolworths 澳大利亚超市商品默认抓取结果中的一条记录，通常包含商品名、品牌、规格、价格、单位价格和促销信息。",
+      "ref_syntax": "prices-property-cars-movies-events-a-da10ed15@price=default&i=0",
+      "examples": ["prices-property-cars-movies-events-a-da10ed15@price=default&i=0"],
+      "schema": {
+        "type": "object",
+        "description": "上游商品价格记录，字段以 Woolworths Actor 实际输出为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "book",
+      "description": "Casa del Libro 西班牙书店默认抓取结果中的一条记录，通常包含书名、作者、出版社、ISBN、格式、价格和库存。",
+      "ref_syntax": "prices-property-cars-movies-events-a-da10ed15@book=default&i=0",
+      "examples": ["prices-property-cars-movies-events-a-da10ed15@book=default&i=0"],
+      "schema": {
+        "type": "object",
+        "description": "上游图书记录，字段以 Casa del Libro Actor 实际输出为准。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "trend",
+      "description": "Google Trends 抓取 Actor 默认运行结果中的一条记录。该 Actor 可能需要搜索词输入；只有在上游可接受空输入并返回序列时此对象才可用。",
+      "ref_syntax": "prices-property-cars-movies-events-a-da10ed15@trend=default&i=0",
+      "examples": ["prices-property-cars-movies-events-a-da10ed15@trend=default&i=0"],
+      "schema": {
+        "type": "object",
+        "description": "上游趋势记录，字段以 Google Trends Actor 实际输出为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

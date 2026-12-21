@@ -1143,6 +1143,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "kanto-labs-1dee0cab",
+    "platforms": [
+      "apify",
+      "1688",
+      "douyin",
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "kanto-labs/kanto-labs-mcp",
+    "objects": [
+      "video"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1485,6 +1500,17 @@
       "channel"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "clipswarm-clipswarm-ai-b3c21772",
+    "platforms": [],
+    "domain": "social",
+    "repo": "marginsystems/clipswarm-mcp",
+    "url": "https://clipswarm.ai/v1/mcp",
+    "objects": [
+      "jobs"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -2498,6 +2524,19 @@
       "issuer"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "shapers-f553c757",
+    "platforms": [
+      "github"
+    ],
+    "domain": "research",
+    "repo": "Luca-Blight/shapers-mcp",
+    "url": "https://mcp.shapers.si/mcp",
+    "objects": [
+      "profile"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -3649,6 +3688,19 @@
     "url": "https://lutsum.am/mcp",
     "objects": [
       "company"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "happycluster-architecture-jobs-bde3c5ff",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "David-IChunLin/happycluster-mcp",
+    "url": "https://www.happycluster.xyz/api/mcp",
+    "objects": [
+      "studio"
     ],
     "status": "failed"
   },
@@ -5238,5 +5290,23 @@
       "table"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "prices-property-cars-movies-events-a-da10ed15",
+    "platforms": [
+      "github",
+      "apify"
+    ],
+    "domain": "data",
+    "repo": "morvanvivien/bibian-data-mcp",
+    "url": "https://mcp.apify.com?tools=bibian/woolworths-products-scraper,bibian/aldi-australia-products-scraper,bibian/preciosclaros-prices-scraper,bibian/casadellibro-books-scraper,bibian/booking-hotels-scraper,bibian/immonot-real-estate-scraper,bibian/studapart-housing-scraper,bibian/autosphere-cars-scraper,bibian/motor-es-cars-scraper,bibian/deautos-cars-scraper,bibian/leboncoin-cars-scraper,bibian/subito-classifieds-scraper,bibian/billetreduc-events-scraper,bibian/allocine-movies-scraper,bibian/e-marchespublics-tenders-scraper,bibian/espn-scores-scraper,bibian/google-trends-scraper",
+    "objects": [
+      "movie",
+      "event",
+      "price",
+      "book",
+      "trend"
+    ],
+    "status": "failed"
   }
 ]
