@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "pagepeeker-62eba1cf",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "PAGEPEEKER_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "1aceb09f780fd98cfe5be1388b20a2cc775f0a26b0203108014ad25bb253a538",
+    "index.mjs": "7a3598450d5209e521c3520b7cf9d528dac003906f24637bab9b0233120dcfab",
+    "gateway.yaml": "4b1418dcdbf642141b968b70a15a606f4032e62f09a5da3b02cfe55f2c5c795e"
+  }
+}

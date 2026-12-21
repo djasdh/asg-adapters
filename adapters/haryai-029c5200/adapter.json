@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "haryai-029c5200",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "HARYAI_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7649fb801e9a4bce22a9a517d8a1ebb537e36b165991d03e1a801a716e9243af",
+    "index.mjs": "1ef35a353082490d6a10382235e2677eea03fdd2e5e0fb0a757220cf509e6b81",
+    "gateway.yaml": "828606a0d888a45f5e4b1447941959fa43fd17d53aa0db1d306094792e2425f3"
+  }
+}

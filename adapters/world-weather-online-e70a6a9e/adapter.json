@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "world-weather-online-e70a6a9e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "d58fad6f87235330a1717e120a0434a7cb357e86f2fe7e39466b42ff980dc9e5",
+    "index.mjs": "796e6f4b33f583ab2a96473b29e6696d33e996f98dc461d30fe3b11800397781",
+    "gateway.yaml": "24f8fd0c8e06294d1001ea5f156f0e69f0420caa2c04ba36dee9015d562b88ca"
+  }
+}

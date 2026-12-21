@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "google-maps-openscraper-3ff00d85",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "OPENSCRAPER_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "874bd480ee1ffdb3b5d1bfd77ede5eabd2e70bf2b90b2778805a9ad6b34ed9e1",
+    "index.mjs": "70b9884e1b45bae15e0d0b1f0916fd8f67ec9c166e0d086271fae384c051146c",
+    "gateway.yaml": "61937dca3a49c7cad093d52ee2999b9222d8e665f8c682ac1c27fe68167e813f"
+  }
+}

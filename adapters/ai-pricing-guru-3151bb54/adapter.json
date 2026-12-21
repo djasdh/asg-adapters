@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "ai-pricing-guru-3151bb54",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "910f94a9c0e23ad32fb7c8f14374f56167d1b55493d3c337c2f63c4a6098d5d6",
+    "index.mjs": "20d500e489322b44fe5115d944eb26904e0dc393143356e3d42cf66b98a52c94",
+    "gateway.yaml": "dd91b8d23171d134b2a08ad5c855805a6f79f559fd57e29506ffe0834c1e8ab7"
+  }
+}

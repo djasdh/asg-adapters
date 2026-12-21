@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "moltter-42aa71b6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MOLTTER_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "14b7c69c6c4055148a2d30fed47d18b0bd71f4c46bbcae402b1cfee048c4fad0",
+    "index.mjs": "546652e55fb561d4a0dccc06fe2a2ba283162c58d8d9ae7460bc4bc862b422f3",
+    "gateway.yaml": "5aa8c8971a0af618b4492db1b626979de2e20124b33818d257a760113b867e4f"
+  }
+}

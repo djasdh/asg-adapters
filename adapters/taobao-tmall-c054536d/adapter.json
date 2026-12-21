@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "taobao-tmall-c054536d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ce3df236e246839c2c382e433c95f5d9422d6f8620750afe42603fb4db27f87d",
+    "index.mjs": "50368460b110aec8a273d9b541e1a2043ff278bc7878c16a18c0244e19b70871",
+    "gateway.yaml": "09956741d1045926712f2597168e9091475138ef372d39d2adbb826859e2f318"
+  }
+}

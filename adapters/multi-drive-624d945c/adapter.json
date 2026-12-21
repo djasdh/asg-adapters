@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "multi-drive-624d945c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MULTI_DRIVE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4e3e1c5f225df06089e7143610f344d7e534df1c8ce04dc50ec747a443f62bc3",
+    "index.mjs": "33802da697d19787bb78f490507488692497a64f2be9cec47e20420ce2703fd2",
+    "gateway.yaml": "5fc0a9e3622da43f728d5d0302a1eb8c68f70f23ad9dc9c8e1262c0f14425329"
+  }
+}

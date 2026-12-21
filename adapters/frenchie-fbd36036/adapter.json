@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "frenchie-fbd36036",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "FRENCHIE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "9695b076287dc3bdbd5458a9e419330d2ccc2d260e7c550d318c727ea5e87cb7",
+    "index.mjs": "4caaf159d521f7efcb161f40db87bd8738b2e87f97a346d6b9aaf96ddff6c800",
+    "gateway.yaml": "947bfbdbaefa420d4e32ec434415b7caa4c7a0b518f2a04bb92545e92a647e3e"
+  }
+}

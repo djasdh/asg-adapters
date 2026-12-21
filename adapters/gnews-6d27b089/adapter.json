@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "gnews-6d27b089",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GNEWS_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "fff65f219b1ae297020e43c04be6a6592a5d8c36c3784a290d3c8a55d2dba956",
+    "index.mjs": "0ab55032c2adbef105ed6a06c43ec7ef8cef8cf691a0cec014baf4ba494f4e56",
+    "gateway.yaml": "11857a0d4f6f50b3ddd3366e441db9cecbc906b2627f2adc0e2d2cf2b06cec62"
+  }
+}

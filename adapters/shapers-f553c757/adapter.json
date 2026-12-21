@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "shapers-f553c757",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SHAPERS_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7329813cf494f4ad11978844c8be2b242581ab1f0bd20c8f89d7c69b51a4fd04",
+    "index.mjs": "3097b1111bca85878fe0fb014dbc3e5d999e2d3fdac7c7eea75bc05fcb9378c0",
+    "gateway.yaml": "837a93e5eb11bd19f9688138a5046e38f1eb4c019244603de424129143126f5d"
+  }
+}

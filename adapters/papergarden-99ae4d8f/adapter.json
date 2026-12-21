@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "papergarden-99ae4d8f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "PAPERGARDEN_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "1180c4f503641193a651dbf762437f49fb316a97e11d61250847a711320f6423",
+    "index.mjs": "bff81aa81b97645903031a97dcd40d2d16196ccf869b12b3c39954c0521b9110",
+    "gateway.yaml": "c7861b986e2f0706ec6f07cf03e3646bac72fda4b733cd791ec0de18e90d36d9"
+  }
+}

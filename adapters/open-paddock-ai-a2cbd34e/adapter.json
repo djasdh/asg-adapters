@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "open-paddock-ai-a2cbd34e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "cc94702c5e269c9c9de0dc94d32bff4c76db1923897e451785d73a81d18330a2",
+    "index.mjs": "c1422097f4070cc1c5503b688293ca8ae7300255aab386e9501ce3f17a16f9ad",
+    "gateway.yaml": "75494116b169cc9f7a4d81b674310ecf57b4cdd3a3dc0c52fdb3b58a1a89f684"
+  }
+}

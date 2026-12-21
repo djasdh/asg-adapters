@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "structmint-automation-fonts-sitemap-cae3cf35",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a0614f3c5e076943bdebc3dbfc6718ca2e1477cd2a6b2d227438bb55eb9d53d1",
+    "index.mjs": "30e41c50358a829d9f32a2e6fa26bc3388c72b2bb1db8499d34ed2852f63f124",
+    "gateway.yaml": "1ea830e95440ca7146b58ac79d4ebc62c043d23f56bac0a7a4fee133c1514f0d"
+  }
+}

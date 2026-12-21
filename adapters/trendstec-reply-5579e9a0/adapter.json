@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "trendstec-reply-5579e9a0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "TRENDSTEC_REPLY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "603563432b38609cc838254f26b3e4a0cbad9371a4f0639aeb233ee06e748d8b",
+    "index.mjs": "75fb7b0660d5bc4e76c4373038446a0baeca103b7b90a74d7d7b588b625ea7e8",
+    "gateway.yaml": "fe009f6a4852751e538187af5c7b98bc09e143f23dde820e3a8a6a663fb59977"
+  }
+}

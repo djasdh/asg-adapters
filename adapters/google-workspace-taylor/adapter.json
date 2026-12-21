@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "google-workspace-taylor",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": [
+      "GOOGLE_OAUTH_CLIENT_ID",
+      "GOOGLE_OAUTH_CLIENT_SECRET"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ab199c0365ec2ba2be4ea9d3842be3fc3c85712032e0b91e97eeb9cae15621e4",
+    "index.mjs": "512758082c65b8e408e72996ced462d6aacd0d36b42021c404ea24b7d29c11ed",
+    "gateway.yaml": "ef601f294d1eb35116106c2364baf1db0fd5e6450c6b5119d7d24bad898cadb9"
+  }
+}

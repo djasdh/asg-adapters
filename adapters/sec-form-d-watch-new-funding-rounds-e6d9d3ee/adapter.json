@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "sec-form-d-watch-new-funding-rounds-e6d9d3ee",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "8ba1f91593dcf42080c49a157788dc044ea91ad04eb61aaee8d2fa4c39de0e78",
+    "index.mjs": "47c2311de94de5ac27ead1cca6a56e6ec3fcdb85beef2a319ce1e9993c7b35b9",
+    "gateway.yaml": "e6e899ce3484e71a7214ec374d57685686397ad19f17cb6c75d0cc269c23e5bc"
+  }
+}

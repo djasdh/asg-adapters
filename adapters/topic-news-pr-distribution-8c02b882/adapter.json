@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "topic-news-pr-distribution-8c02b882",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "3cee1d43d45bc02128495e128bdb8db671284b076ef92205a3f80cd699ce0ca2",
+    "index.mjs": "d0fa916be002e71e492d9e968f3ceb4cad23a6b6cfa76f72252e043338a05524",
+    "gateway.yaml": "9102ce02a5810ad96865dbf8e5d68e54ced9bd2f36cbf529896afa99238f8e52"
+  }
+}

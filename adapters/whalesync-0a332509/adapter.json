@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "whalesync-0a332509",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "WHALESYNC_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "e344258c0b146913bba9189da8929145fe294ceaa4e59bcf4dbcc434f261515b",
+    "index.mjs": "96385edabd031443dfe4a5d1c4ef50676daf6a239b4d5427b015b56dc3d7447a",
+    "gateway.yaml": "106ddc4fb89e6a806f96cfa7f7cb91d093da47af52956e5a67ca3072469aa5fe"
+  }
+}

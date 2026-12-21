@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "clipswarm-clipswarm-ai-b3c21772",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "CLIPSWARM_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ab27760b3fbeadd5f6a4b726fa93b9fe75a07517413d1eb6c74ee8b29b861f36",
+    "index.mjs": "109a8164d1b069f10c0186575efbee51d52ec6345d956ae7b31faf873724f4ec",
+    "gateway.yaml": "5e35b15d5a10500f5818c569c68092258d23932c01118dfe6f86b0a69cf44445"
+  }
+}

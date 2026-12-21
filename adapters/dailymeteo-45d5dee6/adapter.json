@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "dailymeteo-45d5dee6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "f4a156a009be835d8020a892c92951ee0d60c784d5e7a9e2bc8891c7316b8918",
+    "index.mjs": "98ad4bb27c760f27f915731aa0ab70792a8882558dcb41123685751578990b73",
+    "gateway.yaml": "bc383cb0192d3d32676d0bdec10cbd730d6627c9eeedec973b935a60719486ad"
+  }
+}

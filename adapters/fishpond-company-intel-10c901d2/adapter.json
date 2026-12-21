@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "fishpond-company-intel-10c901d2",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "e23fa4a301d8953b167cd8176fe4655567163f6c605265a1c0bd57322b4eea92",
+    "index.mjs": "befc384b0adeadfa6963026d469ac32ae93b10289f452c28e08d6c21cbc3c593",
+    "gateway.yaml": "d267309ef3ed2a34dd1656036987b16e1b7cdf32b086ce121dbc367bbfadff56"
+  }
+}

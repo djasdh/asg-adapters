@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "google-patents-prior-art-claims-0eab23f5",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTH_HEADER"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7ea3875fbcc5643fe09b48c328eea373b1831e623c5c0b745f5b10a9451b822c",
+    "index.mjs": "3076013f19f12380173c4c93a9b1b92e2681dace783fe25f24ef29d5396f08a8",
+    "gateway.yaml": "85b3c2e482cf50f0a547bee213fde3e6f1d63f4516bdfebb4ad60df1136782e3"
+  }
+}

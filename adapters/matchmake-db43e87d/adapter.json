@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "matchmake-db43e87d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "e82b78a2b2cb5bfb6ecdd8643d864ea443487fb29d880ca8d0527b107d5d4898",
+    "index.mjs": "62189af793b2606ae4a3e8a9193baefc6d16529834c2de1f733e48b1b41addbd",
+    "gateway.yaml": "595d871c94b02cd1c3de626215f6e3b63b2bae899fb06ae34a13a3710106d30b"
+  }
+}

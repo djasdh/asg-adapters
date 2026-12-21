@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "cryptomarkets-exchange-listings-and-a18c064a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "93625e712e03659c1991fc44d92192ecb2c8d3c20fe5b2e9351dbfce443306c4",
+    "index.mjs": "190e19dc5dabdb4dde576735d52a897cae7c8a1636cb46b35ae0ee3165f133f0",
+    "gateway.yaml": "ef71a94836d97bce29e821cf2aad4a6f1af7c3b14b1a26485d65af6533a96071"
+  }
+}

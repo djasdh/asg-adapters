@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "obsidian-matrix-website-check-9fcd00b2",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "27e646fa80f55171f6b29ec2fe3fbc955ff5c3cc6e1f2e7f1992ea3ee2ebf649",
+    "index.mjs": "015b888c6534e8c360312ba04324cf42ebc627988095889210f92fb64f7781b2",
+    "gateway.yaml": "b8ddd1be4f5a58f3315da8c4a109951b840d8352f59e84c26fe84e839e42a2c4"
+  }
+}

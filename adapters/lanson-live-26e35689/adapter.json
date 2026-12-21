@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "lanson-live-26e35689",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "LANSON_LIVE_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "bb17b7159f95a160af689bd5823370d022c762aae31d733561ec2b61b34e5c95",
+    "index.mjs": "8fd3f4e1ba7c251b99b71db6f2e187118b7d8a7b465c90d90ddfff56a55c6560",
+    "gateway.yaml": "bc68a7d889a1ef53d7fd4535958eeb80a6d6fe8e73022738283b39481711a8d9"
+  }
+}

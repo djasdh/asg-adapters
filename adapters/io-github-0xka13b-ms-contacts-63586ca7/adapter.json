@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "io-github-0xka13b-ms-contacts-63586ca7",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "MICROSOFT_CLIENT_ID"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "8a71b8d88dcb422970ac6aa8399b14e5d024d171f3bc00f0731d85932348c8c1",
+    "index.mjs": "1adf3e126fb07970c16d31ed8a3f3d46ee29563584b39367c2c2f1048a65d9d7",
+    "gateway.yaml": "abe67170e85c451b1c8cf906d54905bbf96c24227a0c019e548493e83dfb5758"
+  }
+}

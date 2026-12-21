@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "onchain-watch-774f4abf",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ONCHAIN_WATCH_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "c178d5f38fb1062d01bfc54596a21bf0593f8bf883a8c9bb0771cacc21b8569a",
+    "index.mjs": "5af97cedf14794aec54da45a050234efbcf36b9925c187519444a00905341e47",
+    "gateway.yaml": "9e5415b3863fd16be83f8d61d222dcd4f56cef950cd9c76f225d8e78b406ff40"
+  }
+}

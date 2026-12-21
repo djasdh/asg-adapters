@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "china-workday-calendar-3fc06275",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "82483d580c3f7408e21955337b5afef06e807fcc6f14187b1ad00092ddc40b54",
+    "index.mjs": "3611d026c59d16d367d5f0274282c53703d6790c4c4c9907a8dbc34f208d00e9",
+    "gateway.yaml": "b6d4ebb1052e6444928b10772b346344fdc874042c0a19c3ab7731934d113f1e"
+  }
+}

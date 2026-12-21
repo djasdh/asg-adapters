@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "quanta1810-web-audit-lazada-6333f9ed",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "131bfc461e763f39494ac4d74fe58cb552b9edaa08a969649c7ac351a180797b",
+    "index.mjs": "6033ac0fb33617254b1eb74100ae69a19f9f81fa032a7937bd6edc439e6d33dc",
+    "gateway.yaml": "12030e40704ea0a264d51c683bd160effba69df691ada51b6934c6b86d909a2d"
+  }
+}

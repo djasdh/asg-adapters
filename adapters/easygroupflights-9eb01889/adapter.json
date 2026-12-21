@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "easygroupflights-9eb01889",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "16677e9a532a66033d963c16871186b21f7b3c809535e4f5fc47fac8ee91dd0c",
+    "index.mjs": "081fb12cc848ac53fe4d01e9a402170a7289cb1a7d6afa6ab869ab62627ea5b7",
+    "gateway.yaml": "4abfa1a682e0bd58d27d0065db16624664fb40f84a03de74ffe1d121c85596e3"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "formsfort-e2d86531",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "081deae9167ba6bb4d0f81978e23e2110e3224b13e5f1ded35173ca99ed43d7e",
+    "index.mjs": "893fa575b57f48c469dd4234448ad6c37af81b71f069b407b3c838a04a6c5fae",
+    "gateway.yaml": "4572b6abe12956a14322a8b434b774e2834556a2ff6088385290b05026d44bcc"
+  }
+}

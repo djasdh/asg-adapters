@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "telegram-beautyfree",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "TELEGRAM_API_HASH",
+      "TELEGRAM_API_ID"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "2e6a75746517118daa5ded87fe2eb1d553d60bd8014a588152287a4829e4e573",
+    "index.mjs": "a7fd130c52bf3f2a76f499c1c10dc4aec2650b15c02c456bdbfae711bce9bce2",
+    "gateway.yaml": "5f0e320fbfbda2ca590fecc22d2b5f2cf13b07c7cda417b6eec77fd3da826586"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "markettrace-crypto-da78f8e2",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MARKETTRACE_BEARER"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ffa33bbb8cc33ee84deb973cb49fd9ebf03aade546191a5e3ccc2bbc00b410dd",
+    "index.mjs": "acca9bda9a78d2081a4d9d6f1e8211e17c74ab23770a2738c0f53b007d87e7c0",
+    "gateway.yaml": "bedbb07f04249bb08bcf9c671e1434ff677cf258e0f769099abde1bc6dff89c5"
+  }
+}

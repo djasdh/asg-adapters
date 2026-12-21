@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "paw-pulse-81996d52",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a5ec2934495d99704d51ea00ee7c923c33b89ed2d274096fc77f10cf799275c8",
+    "index.mjs": "d5a3846e917939c60d28720dc629e20d8c7ac46c89e84952346b8c086906c626",
+    "gateway.yaml": "5fa2b6e656c6ecd71a6f8d81ab4ec262d395975d987bea7a569e954f903636a8"
+  }
+}

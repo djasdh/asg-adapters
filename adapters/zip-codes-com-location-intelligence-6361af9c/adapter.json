@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "zip-codes-com-location-intelligence-6361af9c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ZIP_CODES_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "42291e164b2b2608376e2171d7b52ca9ba5c81d952bdb892a13d247d2b91cd4a",
+    "index.mjs": "9c0abbcfca9494824a7cbdc747674615dfc4b95acdd3dce2781d0bffdff7d849",
+    "gateway.yaml": "9a6f48e7338762c29e6a3e6ad5e8edc377697abcd960063085dca5c37bd3975c"
+  }
+}

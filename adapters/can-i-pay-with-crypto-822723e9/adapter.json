@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "can-i-pay-with-crypto-822723e9",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "8bff37ce806c251facbdd7e7435fd44ec1abeff190c2124581cff2d030994bf1",
+    "index.mjs": "c0da5d6861823b128d290c5cbdd39cf8dc3c267474badf1b70ea3ad3317c0cb6",
+    "gateway.yaml": "c017d14028deddefe7369e9073143ae8f14bebf9dfa4d3a0b008273b48d5ac13"
+  }
+}

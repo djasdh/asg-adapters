@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "com-mambabuilt-google-flights-fares-ef4c6fb5",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7092f51ea1c424288dbe04b89a007c6f07565008b0418ce1e277e8ca34c73e48",
+    "index.mjs": "7a15e8eb044dec87fb1ea77cf6531f2af7b6d72bbb324cc19b3cefb7e4b2d4e8",
+    "gateway.yaml": "28b8a6e9aaebf4bad2f661b096d5c3d009213d2169acf3fd0e29abba5cb4198f"
+  }
+}

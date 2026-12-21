@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "website-screenshot-e6b4c0ec",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "9f5c51b882220129f388cf29627b98d1012ece0f055f4b9a9e394e631a3496fb",
+    "index.mjs": "0f901db1eb3f0814f719212192bfe54fbb9b4bcc7ee6abf590a51e71da7fdc8f",
+    "gateway.yaml": "56b38143f1fbf2af10df74abd97ef849d65eb84c1ccf84436ac9b0067ff90f84"
+  }
+}

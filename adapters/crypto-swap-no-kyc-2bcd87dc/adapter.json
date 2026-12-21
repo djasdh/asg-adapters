@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "crypto-swap-no-kyc-2bcd87dc",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "8783a6c2b34483fc3e2e9d96cee931185ccd03ff68aa0ef713a2421aa0f0d97e",
+    "index.mjs": "da281710e570442082009c1c8c1f6096fb1f723f2d1983599b27ab3f3f1776f2",
+    "gateway.yaml": "4b06b10ed838aa2fe7b03f963a9339b092376691b33848a700f8be1c753bcd28"
+  }
+}

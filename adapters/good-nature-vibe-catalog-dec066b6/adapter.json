@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "good-nature-vibe-catalog-dec066b6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "0c7003876a00bc6a8f98f8bd144c39ab230262af5829fa5e0d5ef42fdf030a90",
+    "index.mjs": "3eb3f02db4dba0d029a062f58c8d9ffeaf1212e2db0917475903a43b9dd1928c",
+    "gateway.yaml": "ad461c68897b2490e39f2ebe8d2e18926dbfa292ff11cf71372b6cb3e3b4c348"
+  }
+}

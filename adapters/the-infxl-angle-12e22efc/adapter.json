@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "the-infxl-angle-12e22efc",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "INFLX_ANGLE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "00f6da681b86365d6a54c458508cf8f7b8170a3e937064464102a7b11601e3bb",
+    "index.mjs": "66baa1004eb2eeb58e4894236dd1a615b4c67232e49317bba5dff57619f0f45c",
+    "gateway.yaml": "6902233c89d24d540ac91a40a223416e1d94eb3d80ea49d48761113067617ae1"
+  }
+}

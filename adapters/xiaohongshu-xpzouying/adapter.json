@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "xiaohongshu-xpzouying",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "9ca5e89e162c25a128b3453788d5cfe8ba43c59f7fc7b3a72db1d91853070fca",
+    "index.mjs": "cd1d9c95351e35373e44a85844dce3f93263305ad1946a89e5ac850596e27c88",
+    "gateway.yaml": "eb321e5ee0a5fb56701b7878e2ecf6ee4202d4e274341673f5ca3c84452e8369"
+  }
+}

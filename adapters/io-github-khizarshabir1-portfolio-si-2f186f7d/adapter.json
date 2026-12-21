@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "io-github-khizarshabir1-portfolio-si-2f186f7d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "1eed90cf7a00da0bd0f7d0d637d564ebe5041ce565554c64e5056cfcdd4caaff",
+    "index.mjs": "c0b93a9cb29d0049f370a626a598315b46980e5482c56897cab479f1eab7dabb",
+    "gateway.yaml": "7ddce869b596e054a112965b08b416b34f714cd0eda667fc948a7f3227222027"
+  }
+}

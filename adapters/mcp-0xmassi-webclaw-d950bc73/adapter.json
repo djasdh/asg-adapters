@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "mcp-0xmassi-webclaw-d950bc73",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "webclaw-mcp"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "2e8d1b56ad22b8627a0f93ae2e4ee6c544a6fe763509e41cfa3ba9c43644e05b",
+    "index.mjs": "9c787a9668b51f94e815920504956cae4e50f3a289049aa9ddc041d74f553b70",
+    "gateway.yaml": "c1d33d3b6c74b0575d6efda80c558deffa61acb61cff3185986181421491534a"
+  }
+}

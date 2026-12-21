@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "rate-e34b6ace",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "RATE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "0f9b193231ce46fe45f88e80a61c18165cd026bcfd7fc7be7bfb186b48ee3577",
+    "index.mjs": "0c5fb59a584e3b3ec6f27137101e60752e7845630fa518ec04bad052057586b1",
+    "gateway.yaml": "0ad0c7ca6902d7195b8216c9cbfdc664dbe3008d9ad8075dd34ba70af28ebc7a"
+  }
+}

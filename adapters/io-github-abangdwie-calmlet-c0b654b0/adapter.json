@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "io-github-abangdwie-calmlet-c0b654b0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "24ab858058a81848d0ac21a1bef1847c4e0394abb005ae3087482960fb3170c5",
+    "index.mjs": "8129fa2d606a05c3bc09189f353e785d437a444b9d595ed597ba5d8e5cb918f4",
+    "gateway.yaml": "fb2d8343f047dea7025bed16854d76f374172f69a269376084ac7d3718c8189f"
+  }
+}

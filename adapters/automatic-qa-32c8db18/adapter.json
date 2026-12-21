@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "automatic-qa-32c8db18",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "08db065183b5ca95042a2a3bdb4d3c68e4b399927410fac9d99ce80115534415",
+    "index.mjs": "b3f5ce80bafb5bd8cc7711c277dcb67fcc31c745d01e2c562d2d9aa357960fe1",
+    "gateway.yaml": "c6007cb1dd7463a678bb51e67c3865a1f459842ef1e323638b322cc3da42c7d2"
+  }
+}

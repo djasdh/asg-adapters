@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "legalone-8e556b93",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "LEGALONE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "1e2c126b39f1c46d9db416962d226baae6dc746f0d032f4e85e65f8283a4359f",
+    "index.mjs": "f0b329a6017542285e572602b5917cb9e03f4a930a45a43af6cdf4e17e3f91c9",
+    "gateway.yaml": "e3b71a0596deefea68d2fea4b63fdca229c02e9f56b2185d78efd2eecd7d6cd7"
+  }
+}

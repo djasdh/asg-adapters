@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "shipmail-031a1732",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "SHIPMAIL_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "11b71e8473343a46d24cb630c6f86c2dc21025722d16ac92d2cb1e56a662306f",
+    "index.mjs": "842176bacdb097115346229e19d997fa269dc0105299c3175f2bcc4fb64366a5",
+    "gateway.yaml": "b85a23c3c8d6a7af11461f1e635cde02169f6a9260351736dc0cde0c9adf53c4"
+  }
+}

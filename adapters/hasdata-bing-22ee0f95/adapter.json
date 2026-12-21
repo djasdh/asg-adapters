@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "hasdata-bing-22ee0f95",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "HASDATA_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "da2775055f31f8f8180c7c0c872d638090a280f277a6ee7b66b07b1c374c896b",
+    "index.mjs": "b206c7938318f36c57dc2359a12acc8a6693a27fbe9b61966ed58f8ffb36ca59",
+    "gateway.yaml": "acb0f6d5927f2b67856cf1041a1210dfe4692196f0482e0ac6b18b089eb83220"
+  }
+}

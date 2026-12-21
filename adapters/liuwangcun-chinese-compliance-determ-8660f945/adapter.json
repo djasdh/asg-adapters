@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "liuwangcun-chinese-compliance-determ-8660f945",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "8bf235b804d0e35d4de58c258bbbb23accf71e993b49b95f9b91179b055b251f",
+    "index.mjs": "1febcc9f931818d6df0bd5918d5f9aab9944b40ee4bfd5d317e02adfa05bcaf8",
+    "gateway.yaml": "1da2bc720b557ef81b7a506e0eb5b3b26ae75eca47651db7e29757b99db8461f"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "golviva-59739af2",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GOLVIVA_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "cf843ef297a664907b20deb68d506c4cb2ade6d94d3e52ac1bce9758130b02a9",
+    "index.mjs": "d1fb97d838af0f6ca154df1564d7a9f7da88161c861b30fb1b1312910ff7385e",
+    "gateway.yaml": "41efa17498576bbaf2d14e068f0544d1568ac09d095b657a53b723903f5bccb6"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "market-news-b4ba7cb4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "b28bd83932c900541a3a8d52b17283e99a5a5f44a4b91d84f1d4966c1d42f7d0",
+    "index.mjs": "9b77cb1ae3e713a847821c74621f165efc4248d9d34954e53c61213a9cccb1af",
+    "gateway.yaml": "92ba2853742bbe7fba7f653247a8ec5c749af5ba7e64452dffcb026e8ff047e7"
+  }
+}

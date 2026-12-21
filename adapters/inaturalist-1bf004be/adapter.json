@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "inaturalist-1bf004be",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "4bc4224c80e78ade289e779531b0d8c1a31a2bfd7cdbcce95cb3837dbd58e445",
+    "index.mjs": "ff8abe771c80f4a2858c79fdcbd7d1266b824c0c6186a98fb07931c605b6a185",
+    "gateway.yaml": "f91facfc17c24a4e0ff1e3f6f91931db0cb8e06109e9fb9580fa2f957c1f427f"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "ryujin-labs-f08d2f3e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "60b0bc8ae8897af50473dbd2d7e5d07f6ebde448d7e64e1fd525da4cca01aae3",
+    "index.mjs": "e3c0a2fc7180752479d1a9a0d1e68d5d7b271434d716594ab5cced69eaec967a",
+    "gateway.yaml": "b443cee7d4b8253ac1c57b18000605258a5fa441f4a2f49eb19689f9f1541b56"
+  }
+}

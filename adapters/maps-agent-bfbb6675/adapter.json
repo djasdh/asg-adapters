@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "maps-agent-bfbb6675",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "ba749d0e6d3c3000f8344c5b02172c95e2353c08ea2c9f43bb8ed0d9dbc7c8c9",
+    "index.mjs": "4c63d8a2455300d7a53983de5f3b07aaeb48c19a2260f7edcc059af8d585ab4b",
+    "gateway.yaml": "aa8c14d868ea5a7835da19015e28201129bb06d8f768d2b5815bbe1816965111"
+  }
+}

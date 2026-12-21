@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "coupang-korea-studio-001-d6997213",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTH_HEADER"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "b0b13dda8c982315bf97a1f0a26032f8e6812d41aa870d31cefca470a380b2d1",
+    "index.mjs": "fa32a2e36470b27ddfb297c93f0ee65632a404078f833b43175049844e502485",
+    "gateway.yaml": "a50a1bc003fda744c2789873a4408e95461e5cd23d0691b73b65b8fcca1ca0a5"
+  }
+}

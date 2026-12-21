@@ -11,8 +11,9 @@ export function save(path, value) {
 }
 export const saveJson = (path, value) => save(path, JSON.stringify(value,null,2)+'\n');
 export const saveRows = (path, values) => save(path, values.map(v=>JSON.stringify(v)+'\n').join(''));
+export const ID_RE = /^[a-z0-9][a-z0-9._-]{1,62}[a-z0-9]$/;
 export function validId(id) {
-  return typeof id === 'string' && /^[a-z][a-z0-9_-]{0,99}$/.test(id) && !['web','file'].includes(id);
+  return typeof id === 'string' && ID_RE.test(id) && !['web','file'].includes(id);
 }
 export function tasks(){
   const selected=rows(`${batch}/selection.jsonl`);

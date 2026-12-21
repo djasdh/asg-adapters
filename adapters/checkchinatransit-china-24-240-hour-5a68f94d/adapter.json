@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "checkchinatransit-china-24-240-hour-5a68f94d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "82a5bf2736fecbca19fc77fa413fc895fbb732487eecd70f8e1a57a91e2861f0",
+    "index.mjs": "e7de0bc5360cee58f45790f0b87e84e72edaf0089dd8fbe8111dd0ff3fbc9311",
+    "gateway.yaml": "d6d67c8d1d31d74dc415e53cf3afaeeda2eaa1aa29a067dd556adfcc52054080"
+  }
+}

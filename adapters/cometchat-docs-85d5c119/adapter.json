@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "cometchat-docs-85d5c119",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "45fae2ff2fcf6e71ccfe0ee79430cc377a84977af0a08e569bceee2c1d080962",
+    "index.mjs": "b6d6e6c046549d0bb51c58a2b141aab89781468a54ae0e7a5b0bc39211f88ad6",
+    "gateway.yaml": "0158999ca7b4d80a79587c8a790257a70c64a7ece684623cbf3b37930eece6b4"
+  }
+}

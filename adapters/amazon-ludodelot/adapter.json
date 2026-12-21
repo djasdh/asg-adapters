@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "amazon-ludodelot",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "6052f57e1aef02a4f9ca11b10f89d8b0db00a2ae31d81fe0af724ba601a0c48d",
+    "index.mjs": "febccb3bff93bbf91491f3618de09fa590ec489ac864e702fd8f5b3c8b53ec89",
+    "gateway.yaml": "d774935f9537d6c2932061cbe3488c08cbfa6a0232cb26401a00240c082d4967"
+  }
+}

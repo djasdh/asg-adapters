@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "crowdwisdom-trading-f2962d63",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "8771bf2e9b3be4b9400e76b832f6c9ad6754b68f0ecd37066c7bb4d226da0d05",
+    "index.mjs": "48b746a84c5446bbd19fa92a07a792d328abe4297f2227e68fd2b14fdfdd33e7",
+    "gateway.yaml": "cb88f374e23148ac6dc8464716b049687a5d7fb62d07a9704c0d5db255707ff3"
+  }
+}

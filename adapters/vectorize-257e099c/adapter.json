@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "vectorize-257e099c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "VECTORIZE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "859f8506323e6aa930019ecb91b640bdee05742ed4cf65e544765a535d4c37ee",
+    "index.mjs": "aeb23af840c1851ffb6c3e98f31f11a9a1bdd7a70b545517f0158a18052de2f5",
+    "gateway.yaml": "ffbcd4268e59b357811380ae45032c42df32192d1ecd148ff7a55418fbaa9d0c"
+  }
+}

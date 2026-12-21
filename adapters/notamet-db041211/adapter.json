@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "notamet-db041211",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "NOTAMET_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a35c5b1c6b8053b3280c236054f63eab2d74fed6365554dc123f62a41b2d539b",
+    "index.mjs": "15076424384f8f76baa93395a23fd7113951e50e05131554a0587bf2ac002909",
+    "gateway.yaml": "aa592f23ec334865e2c5dd5b35da68838021e30cae7df9eae01b24ed31a9a602"
+  }
+}

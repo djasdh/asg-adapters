@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "cryptofeed402-92997296",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "5777025becd0919df622be66c111ccd20bfb326bc0dfdb1ef9d570f4de582123",
+    "index.mjs": "e5780016a631878332d88740f91748dfc15b1345a65f57a109903317513ba395",
+    "gateway.yaml": "70f644ca97e7368ead3c657309fa813659db20594f3c7a01b67c58417c79c3ed"
+  }
+}

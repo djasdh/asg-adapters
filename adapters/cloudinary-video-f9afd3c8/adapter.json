@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "cloudinary-video-f9afd3c8",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CLOUDINARY_API_KEY",
+      "CLOUDINARY_API_SECRET",
+      "CLOUDINARY_CLOUD_NAME"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "146d79560ee260022b40c29181881189bc7756fb8ffef93b3ae1ebfa50f56743",
+    "index.mjs": "67d6415c4a051d3deffde98003ff1943690972ca00113703350976335119f011",
+    "gateway.yaml": "210125c8557de9991914b944626db41be50edb876847822a661bd6a2aa7c2e5a"
+  }
+}

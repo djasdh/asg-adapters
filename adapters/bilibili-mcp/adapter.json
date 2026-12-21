@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "bilibili-mcp",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "python3"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "61d79604c6c8ea70c8ebc1c2165973e8ff498d1479fb5061bc03c26654a9fa60",
+    "index.mjs": "79e436d274877dd6d4ce3abf71e9a290bfa9cdf5033035deedc7b8f8b8376f8d",
+    "gateway.yaml": "b25d337e53ce241c97acd1c82f14813e995684ef89581087e42756728881c6f5"
+  }
+}

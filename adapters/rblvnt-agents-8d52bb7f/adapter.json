@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "rblvnt-agents-8d52bb7f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "6c2b528c63543e201c600a68682f4bc9ac3d69d7158562cd27f672e570b05186",
+    "index.mjs": "ed7684cd7796021447982fbfeda70e65a6c8c74c68448a14d345b520c6aab528",
+    "gateway.yaml": "d130e5b6ca97c97ff7d27796abfe87ed45c61d7d807fbe6a0b44d1ba6cd17e2d"
+  }
+}

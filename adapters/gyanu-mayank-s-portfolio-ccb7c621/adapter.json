@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "gyanu-mayank-s-portfolio-ccb7c621",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "0d99f13a50fe0f33a311aa6cd929bcfb6b65ef13d9330b2b546382e991ecf08b",
+    "index.mjs": "d3ad0103d57eb4f79757d46400207805707bd952af9e7ebd6f87c89796cdc61e",
+    "gateway.yaml": "26a6b0c17365fff88428917362d9107cdc972bba7a45bd4465adc32ec21c5b04"
+  }
+}

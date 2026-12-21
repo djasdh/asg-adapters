@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "forgekit-website-contact-email-socia-858aa0c0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "952185a4dd38fe0fb04465c2ed3f5b9835d9c57fba0e45ef84ab0e4c1920b761",
+    "index.mjs": "468d174799b015d9970adbae81101ef33313e3e43eb598b560f331e5ea1748fd",
+    "gateway.yaml": "aabcc732895296e6f389808748877c6ff7010525180ad6b95e6830453116db7c"
+  }
+}

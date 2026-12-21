@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "wafflebase-a9e69f1c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "WAFFLEBASE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "326c0a480ef000550920b428fa9c5008211ca0d63d708475decf0e353464bbfb",
+    "index.mjs": "be762195d541c03a96f3dfc01dca975cdcc9dc3731ebc0b1acb96d8980062cca",
+    "gateway.yaml": "63796fb205ddb0220f157982c2e01e74a61a48ba41d651c42ad2780b16046da0"
+  }
+}

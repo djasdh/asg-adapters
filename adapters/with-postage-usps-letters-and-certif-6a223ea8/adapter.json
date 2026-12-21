@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "with-postage-usps-letters-and-certif-6a223ea8",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "e5954b1cdf049fa7b7830d70570d87dc0e3d8c47854a810eb3cb49b29aaa945c",
+    "index.mjs": "c600320db62cca8d721ad11d92f80518e532e5629112f23c63b11989004942d4",
+    "gateway.yaml": "25e6139f0ebd9a14ae18e408acee20f294e42d66acc43d7b23bafde0d122fd03"
+  }
+}

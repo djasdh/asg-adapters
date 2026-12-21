@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "youtube-search-results-scraper-keywo-41f31eba",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_API_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "488aedcd7847ab382fe35c3bd96339e7451bf39911cd07b1c0044d65f829b6cf",
+    "index.mjs": "79636d6a178ae39d08beca19ed9aeaacaf6c69840d22d087adee59537f88d262",
+    "gateway.yaml": "0751d742b34b18f5f8fa93d3564e1cea93b6d53287445a89f29c809e600a16f7"
+  }
+}

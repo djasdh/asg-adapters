@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "walmart-by-kompy-9bc39360",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "KOMPY_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "9ba6c1ff78f63dc0ac1631663100f99369d733a8ea2315812701f0ee5e2f31ad",
+    "index.mjs": "8e3915eb39a3823e50ae734c0d44c9a3e8388f18fec94fe61c03189b3f3fcd42",
+    "gateway.yaml": "dda983ff2483508ed6f9b1d27174208ac47081bd57ecbe6f565bee66b3ad62c7"
+  }
+}

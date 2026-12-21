@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "filltrace-0055653c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "38706ae7ea4bf16a96fbf5ea4927b0247dec61eb942de31f0d0604b47bf816a5",
+    "index.mjs": "aab95227f9d44f3af78c25d3140995220e6967fbeb8055dfb39699b777770719",
+    "gateway.yaml": "a36bf43de8b30952bb27b0123cff1037a75bc77300d76092d1fb432a09cad06f"
+  }
+}

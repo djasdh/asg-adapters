@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "championsport-ug-de11361d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "29d6295474bebf89b4e17d4d599e9f41a45b89c87ea18e2b6f5833d17e04dd58",
+    "index.mjs": "754e8170bcfdb004c991a99414b92ce1608059ab0ec3c86b636df8bdd1cb1a34",
+    "gateway.yaml": "46b0204f28fcad0c36b90544805ca2004d3aecc9d7739d5fcafda4635d637529"
+  }
+}

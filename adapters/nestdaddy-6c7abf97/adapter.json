@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "nestdaddy-6c7abf97",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "NESTDADDY_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "88396b4020278c8b3f645323df7c48e14ff8b11238af73abb166c38fdf6ba650",
+    "index.mjs": "48e682c3aabaacc6a00a7e7a6b960f4d0f28608c14d9683b582630f6c9ff42b3",
+    "gateway.yaml": "4cfb250ef29ad6fffe967932bfa8e018d6ba7d431a9e1e3cf78ce38f196c12dd"
+  }
+}

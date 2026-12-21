@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "geml-a-plain-text-document-format-bu-22dba016",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "3cd9c2b6625bfb9fb52080cddb501ae73db141a6bb4e0c5421d58947b55b4864",
+    "index.mjs": "d173651463ce7f0ae3ec82f20327de18cf86a056bb894b460e77a7b9d991304e",
+    "gateway.yaml": "c032abae9cf8377dba6fba057c7495f08b42c0f146ed7dc2a28a44b25fb126d6"
+  }
+}

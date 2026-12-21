@@ -40,4 +40,6 @@ export const engine={id:'gateway.search:demo',group:'gateway.search',name:'demo'
    return {ok:true,latencyMs:1,results:[{ref:'demo@item=123',text:'实际标题和内容'}]};
  }}};
 ```
+搜索运行时身份约束（必须逐字满足，不能用别名冒充）：`engine.group` 只能为 `gateway.search`（本场景）；`engine.id` 必须严格等于 `` `${engine.group}:${engine.name}` ``，即固定为 `gateway.search:<engine.name>`；`engine.name` 是冒号后的精确名称（不能包含冒号、空格或换行），不能写成 `gateway.search:<adapterId>` 却在 `engine.name` 放另一个短名。若任务 adapterId 是 `my-adapter`，可以取 `name:"my-adapter", id:"gateway.search:my-adapter"`，也可以取 `name:"my", id:"gateway.search:my"`，但 `id` 与 `name` 必须始终一致。声明了 `manifest.search_engines` 时，其中 `id` 必须与导出的 `engine.id` 相同。错误示例（会被网关加载器拒绝）：`{id:"gateway.search:my-adapter", group:"gateway.search", name:"my"}`。私有 `gateway.yaml` 的 `extensions` 键也必须严格为 manifest 的 `adapterId`（不能把连字符改成下划线），并包含非空、无重复且属于 `search.sources` 的 `mcp_sources`。
+
 真实实现处理错误并返回 {ok:false,latencyMs,error:{kind:'api',message:'失败原因'}}。仅能返回公开 URL 且结果为 structuredContent 的简单搜索可以只交付 search.sources.<id>（type:mcp, transport, tool, categories:[general], input:{query:关键词路径,limit:可选数量路径}, output:{items:结果数组路径,ref:结果内URL路径,text:结果内正文路径}），不要 adapter_only。

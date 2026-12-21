@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "geekflare-75496b4d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "GEEKFLAIRE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7623b3871b25e55977b344346abcf4a1216f1c88afa8d8a066429b552f91bbd4",
+    "index.mjs": "d2a1a8e6e68238abb009a60024c26916afcbfc3761c640e56e63b8d96c77ae36",
+    "gateway.yaml": "c20e98a3e220f16156bf2ce8abc3a374736ceebeeed1546cbe4ccfd8a9987e3d"
+  }
+}

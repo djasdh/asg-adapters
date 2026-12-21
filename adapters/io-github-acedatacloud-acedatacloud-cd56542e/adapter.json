@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "io-github-acedatacloud-acedatacloud-cd56542e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ACEDATACLOUD_PLATFORM_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "63f0bbd16e64e6e4352b1c3013e1a057c102db33a8fdb03dc4aa9fb5f14940db",
+    "index.mjs": "d9a0622461ddd6ef651bc3d3c4673c72d90885f5b2b66caa37ff02ba9be568f5",
+    "gateway.yaml": "5a91a4540e60c215eb9b61ce1e197198b44e223dde1573caff3c16772a06c0f1"
+  }
+}

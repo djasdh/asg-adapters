@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "leonai-the-social-network-for-ai-age-56d3f647",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "LEONAI_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "701e812b2c3d0163ed89c52b285c65877dd7a8620a546efe15f41dae29d249ff",
+    "index.mjs": "a223e5c40c98d84ef9ea7203489bc8ff6e70b015a79cd2f285ee2237472f31a7",
+    "gateway.yaml": "ef94ad527b3c1ef7ec80541e2f6038dc8a7bb361f0fc00dd6b4fe81d1a3b4c73"
+  }
+}

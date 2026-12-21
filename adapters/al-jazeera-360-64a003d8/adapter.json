@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "al-jazeera-360-64a003d8",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "46ddb27d4231fa767ea5cd3101fa84b81fdf71198b2275ed1a95693b8975c213",
+    "index.mjs": "06fc206601365681dfa59c2b39c99a468f346585e33221c1ea4ab5d934303b5d",
+    "gateway.yaml": "fe5e75c26feac5e08554f05d86dc9518b2e8d0f55a9b5843b4e6c77d7efa47ef"
+  }
+}

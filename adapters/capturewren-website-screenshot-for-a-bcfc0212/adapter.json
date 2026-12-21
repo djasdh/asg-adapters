@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "capturewren-website-screenshot-for-a-bcfc0212",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "212ecda5414661d0777c04eec88eb710585f30bc4cd90a863dcf6c3b6d5007ac",
+    "index.mjs": "bff2cc77017b2caed641819af8899d07104c2d152e808f5b9294f9ca51ec65ac",
+    "gateway.yaml": "5b348d40b872b060c0867cafa1abe42cd14c0afbb688ebab38a46a04f787e2ed"
+  }
+}

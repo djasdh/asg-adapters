@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "feedwe-twitter-943cdd8f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "FEEDWE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ef5a3ab2540a7900588a535fbbcca5678e43d0740585645a0813ef053dba7ce6",
+    "index.mjs": "fc23cebecd9b4bc92f4745f06f9288e51999f7897d47ce7076b629a56bcffaed",
+    "gateway.yaml": "07e998f2de17f9606ef2584863c3e01f9f51597114869553359939b8a9f651e2"
+  }
+}

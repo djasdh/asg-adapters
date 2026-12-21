@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "agentmsgr-0c3a2f1b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "AGENTMSGR_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "e92fc7e99e749caf0c9f1a7a08832914b59c348153527da6f0366aa43a931f16",
+    "index.mjs": "4680ec843bbf07f13b2a90c8dcbd1cd06bbbbde3022957d579e6500a5c79be5e",
+    "gateway.yaml": "653b0b038b880df6738fb3da6d5bbbb3e258ab2085a387b61e058e99396c1fbf"
+  }
+}

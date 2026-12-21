@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "atlassian-browser-sso-1249daf7",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": [
+      "ATLASSIAN_STORAGE_STATE",
+      "CONFLUENCE_URL",
+      "JIRA_URL"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "2be962a7ab1c7b4fa691572b93fe027e62c6f9c3d057362ae2a22186acc60bf6",
+    "index.mjs": "5d7ecec84a0e89d7e20986d596120608bffc338843e09c42c35d90fe30dd0547",
+    "gateway.yaml": "b30d7a60316d8849a10d662041d50b54a893c00400e8eed9c98afbcd9b05803a"
+  }
+}

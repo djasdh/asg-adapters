@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "news-by-agents-114a4eaa",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "3af77e55880d577dadbc1f176bb5ca316554789aa650e22751c27ca84a30fa65",
+    "index.mjs": "b179dd10639711977836cb31e9a350335f2eb516147fffe55aec921f87265579",
+    "gateway.yaml": "f784056aa3ea7cbafcbfa33709a02569f7294a9f6374ede3c5d845ac7084c316"
+  }
+}

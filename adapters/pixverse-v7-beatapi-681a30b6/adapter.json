@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "pixverse-v7-beatapi-681a30b6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "BEATAPI_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "81592de1300bf5b55a3cd46e79c7f534e7ca3d61293115f7f9477b9ca04e9a26",
+    "index.mjs": "429a8badd1a4b4810492f008d34c167b38619fbf2ede1cc941a52493bafde5ac",
+    "gateway.yaml": "b4490c14896259a383330d851a2182bb1d8020a57aff4d37ee8238abd2971408"
+  }
+}

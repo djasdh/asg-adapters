@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "web3text-feed-x402-web-to-markdown-r-350a760d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "d1e63aacb9f69f0dd980188365cc657ff9a1c65d21f9a374843325a73dba1e0f",
+    "index.mjs": "894cd955ba6f71d9d9519787d41f203dca731eaa523723d81d32e7abacd42543",
+    "gateway.yaml": "9d043c55d7a6b2cbcd595de802ad94334caa7db78a3367f10c18356b876ce40a"
+  }
+}

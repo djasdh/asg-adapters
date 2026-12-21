@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "freepost-460f175d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "FREEPOST_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4926dc7f397731387f26913527fd9cc1495367a47e44d8cbb91f74ae77143289",
+    "index.mjs": "a604b94e2e16d04e7df81d4210fa893e69ea565130709f04f5ef21d0511eeee6",
+    "gateway.yaml": "f7ab386e3a331576e6e9f86720d992d7e29e9283c30f94476d7b6f5e370a7093"
+  }
+}

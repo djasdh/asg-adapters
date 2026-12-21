@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "got-a-plan-trip-planner-d47edf45",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GOT_A_PLAN_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "c46a72dd38aa5081cc041965ac9bbb9680134f9f0fc3247ea4063d1ee78fea14",
+    "index.mjs": "8e273657c60b9167a9917e210973d9746d9bd0868626be510e277a688cd8ad29",
+    "gateway.yaml": "90217f18d3a9fab092e39e148df10246ad438132985ebac48da8e1878f108597"
+  }
+}

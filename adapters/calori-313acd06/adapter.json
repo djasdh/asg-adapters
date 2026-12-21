@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "calori-313acd06",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CALORI_MCP_ACCESS_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "3f8c1c16eefb7040200d348ccc2a9b44f9be270a8a88fb8e701dc484832da13e",
+    "index.mjs": "9f2774d5fffc2e3c98d2889eadcf29d050801786e721f47a1a34a7c4b53371bf",
+    "gateway.yaml": "14766af28a212a725a08ad5f55f2268a41c7849b73d96d56ad17fbed7798d45f"
+  }
+}

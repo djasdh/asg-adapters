@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "nasdaq-data-link-universal-0fe3c15f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "UNIVERSALMCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "0c4eb8170ed47379b3bcded3c9ee7b93beb6a8c27c93c892dae6f3ed197b166e",
+    "index.mjs": "211020cf10ac6719a34e6d43a47247854637787e588e6ed52659a74d4c727ca2",
+    "gateway.yaml": "624a0f76a809e62ed952a1be701b53733bbc615690ef9b0cd3c07d3b9bebc99d"
+  }
+}

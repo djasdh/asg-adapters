@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "glucobeat-c701cd55",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GLUCOBEAT_ACCESS_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "1480f1dc9ebd5589f56e6988969b83dd857beb7d44605e1e931c4b7254bb74e8",
+    "index.mjs": "a92a03c3351aa3b3fab83a69921bee76615933cd29e4b0f2e0d209b65c4ff4c4",
+    "gateway.yaml": "6691aaaa345c216b5681ccd3b9696e454902f3bd172a0f5b76f1ca2ae8b3e6a8"
+  }
+}

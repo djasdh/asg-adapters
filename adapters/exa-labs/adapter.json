@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "exa-labs",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "1d420ba5b783ce5e390fc3981212f7282f0856f1cb2b4b9f4db25908660ca851",
+    "index.mjs": "f93bd6d40fdb4a18f3d1fd8b2aae8e35419728284aa02fe64d9084c48b2e9a2b",
+    "gateway.yaml": "704001dc9148a0cf8350329ce314e720bf1b997ab65593729aee14621178c5d0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "arxiv-openalex-academic-search-8e9ce330",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "ec5678ce9a6617d1fdfb40897c14df1cdac11a59df8e54d67bc8e17321d82abc",
+    "index.mjs": "4c47f570a3dbc58c8829c065c6360773da12cc0dc90231efe608849d239173b6",
+    "gateway.yaml": "56ce1a92cdc03aaf44ed5361449f5fadcc07a8857fde1bbbc53157d96d93ea60"
+  }
+}

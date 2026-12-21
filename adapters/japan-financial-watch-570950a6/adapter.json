@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "japan-financial-watch-570950a6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "9e88a2f37f18484bdb05c444a5d7c6d71856421c2721e672783980d3264ea03d",
+    "index.mjs": "2a8aaf79e3caa081df5d5ee10266a829f21de4bea0186f77488beb99b8d9bec2",
+    "gateway.yaml": "c71a11ec57a868f86029a867148d900047aa4152ebae9c55488b8879d725dbd6"
+  }
+}

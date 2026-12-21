@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "pleosa-6899c471",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "PLEOSA_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "47935509802ab4712a2ca10ad6292170bb8ca070e0cb4051322f77a89a0425e6",
+    "index.mjs": "827c29c48ff502d07ed781d90506b62d764c5be23f8aea11962aa34f7e58b797",
+    "gateway.yaml": "2e6e7aee2551a58cb8c535372984d5542cd080ae5cdcd9dc4641ed583e79e7b1"
+  }
+}

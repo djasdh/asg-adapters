@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "ziptax-sales-tax-25736835",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ZIPTAX_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "c5fd39459a12e883cfc3b60feaebb60602e004e12af06e8e5455650a969eff44",
+    "index.mjs": "e6c44b7634ca71e73d5ca99721599879ba4c8a1f094654bd21cfb9b1450029ec",
+    "gateway.yaml": "8bb7a551ea6cbf8126251d54d2bbfe9982b8240f4aef8ed7b8cea5a7f32486cb"
+  }
+}

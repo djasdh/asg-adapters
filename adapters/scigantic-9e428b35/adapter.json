@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "scigantic-9e428b35",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "614c9d1a6e62f6aefdfb6e3030a3b99e9213c9b2ecdec1dbceafaf753a0f4d5d",
+    "index.mjs": "c0973a75a94a706d58539b7ddee4c47739e11c9fae107d5bc794e3e15d899033",
+    "gateway.yaml": "fa20dbf9614df72a7d5cbc1e120b41bcea16e095a52a5a55412ee9a242da8f8a"
+  }
+}

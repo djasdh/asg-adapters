@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "brave-search",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "BRAVE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "37e5f91dc5e9e731eeda9a60472efcad273953625eb70df5c73754ad6e65eae7",
+    "index.mjs": "b94549e4490b62fe30b1400d3bbb3786fa78352c5389ca25e09b97b616be2d19",
+    "gateway.yaml": "d8e0beeb93d886b8ac16ba4ed6437ac40cb28b075a28b17d8c3eab21d8b63bea"
+  }
+}

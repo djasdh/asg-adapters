@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "gallery-magazine-f0286a50",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "4f763560b49e77eab44d8ccc7b2ef1da71380e05267dc48001c04522b1ff4b3b",
+    "index.mjs": "830fe90dbba07c0b8a6b2c9dc34c729cba31c1204cddfdcea98dfdb09a487af5",
+    "gateway.yaml": "49c225fd77ea3969d31280664a105f0503022c9bbd725f006d21f9f38d55f1bf"
+  }
+}

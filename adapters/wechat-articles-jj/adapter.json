@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "wechat-articles-jj",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "25132e1bf03e53310b67dae687079ef08a26b01bc620b55ef9384832bdffb9d1",
+    "index.mjs": "389821670a1934ad17ed46f0d936f713399e184ea37a8e4ca74de24ee20bd730",
+    "gateway.yaml": "3788f4b6b821252931218b748c43d4e1ecfcd4a8c6c211a5fd876d55bf37a306"
+  }
+}

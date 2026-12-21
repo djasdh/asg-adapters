@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "screenfire-626df305",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SCREENFIRE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f5409b42fab1d27e5d741b1bd9619669927de84970dc4b2717ccb5fec0df65a6",
+    "index.mjs": "4b40b7e9b3d2778a3d36d2702cc19a98028c4db44d6d9ed46fce3ae0b609e0b7",
+    "gateway.yaml": "b50b8ba2a6a781882301d8eb2f0a6ac28ffe80aa1ac5c42278f76a6f9712605c"
+  }
+}

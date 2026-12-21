@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "echoteka-audio-mastering-for-ai-song-aae4a0e4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "1c001409b2e35cf0ded87c08546f27b4511c3496778a794bfb71e97d172f32b0",
+    "index.mjs": "3011c20803ad4c4eb078c52cf5d9280333103a919196efbcb87c29e02ac2a8b2",
+    "gateway.yaml": "ebbaabee0d225b126914e85219dde5cd88a3c26ce649a1eabb045a32a9d8c079"
+  }
+}

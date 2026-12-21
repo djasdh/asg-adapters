@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "trustydata-ca7ea771",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "5d1d69dcee0dc772e26912c4abf7ab3f7b84a94bbeceefac92e7427270a807a0",
+    "index.mjs": "f843d49f08d8647245d043bcfebda1144489690085f8770ee2bb6403cb9e80a5",
+    "gateway.yaml": "6def3141037ed8ab1d065f972c3a24fa84a72105f4f48767381cb782e839a71f"
+  }
+}

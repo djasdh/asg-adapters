@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "logbrew-26e8b792",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "LOGBREW_ACCESS_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "820a7913ab5625596d1a539e533b99593049e419690b9e39a2afc7e6a66b8868",
+    "index.mjs": "d10bcc6918f51538fb62f50e7d36e6ab38d13cf6e20af0c5cff31341ac40390a",
+    "gateway.yaml": "3377a5814fd6b9123f18d4833cf48585f7220871a50de61aa868d5ab08dc6338"
+  }
+}

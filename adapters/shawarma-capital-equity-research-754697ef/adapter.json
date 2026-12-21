@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "shawarma-capital-equity-research-754697ef",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "d1e5724f31943c4ad145d518933eb8014d4140f8785fd698736c5adbe41f53bb",
+    "index.mjs": "3f6490cc4fbbf2c7b63d9abd3a3d851a7cb4553a18087c0d010ac9031cd4c17b",
+    "gateway.yaml": "497ed81dcd6bda089cd5c2a5d99dfdef5d8dd8e806f9b473f46bc258070d3bf0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "local-seo-data-apple-maps-and-bing-p-3fb74a49",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "LOCALSEODATA_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "211819fd3e7ab894c9024417d256af378daac5f35b3336ad033472f14ebfdc91",
+    "index.mjs": "57e98f32aecb44e2ac77ec20a6243574775e509476614c34db430624c450bfb2",
+    "gateway.yaml": "f8fee71cf719e7f5f53c14cd66eed1c3aebd327123b85fcbe734fcf16089a0bc"
+  }
+}

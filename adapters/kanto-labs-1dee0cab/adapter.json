@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "kanto-labs-1dee0cab",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "b5b644920e0fa99fe07704e3f656281d4c64c54b45f359bcb8188d72d44c9136",
+    "index.mjs": "6aabb6c60b493a147eab6edb238e886b3067acd95aa360fd4e221bf14d506449",
+    "gateway.yaml": "5e12b927f47c1e3e8b0b43de515c8f0a85eddb08a26d3a94c9dc709c6a8bf0e2"
+  }
+}

@@ -41,11 +41,13 @@ jobs:
         run: node factory/allowance.mjs
         env:
           OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
-  adapt:
+  generate:
     needs: prepare
     if: needs.prepare.outputs.ids != '[]' && (needs.prepare.outputs.available == 'true' || inputs.verify_only != '')
     runs-on: ubuntu-24.04
     timeout-minutes: 18
+    permissions:
+      contents: read
     strategy:
       fail-fast: false
       max-parallel: 10
@@ -61,8 +63,9 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - if: inputs.verify_only != ''
         run: |
-          cp -r "adapters/$TASK_ID" .out
-          rm -f .out/verification.json
+          mkdir -p .out
+          cp -r "adapters/$TASK_ID/." .out/
+          rm -f .out/verification.json .out/validation.json
       - if: ${{ !inputs.verify_only }}
         run: npm install -g @opencode/cli@2.6.6
       - if: ${{ !inputs.verify_only }}
@@ -73,17 +76,70 @@ jobs:
         run: node factory/generate.mjs
         env:
           OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
-      - run: node factory/check.mjs .out "$TASK_ID"
-      - run: bash factory/runtime.sh
-      - id: binding
+      # 本任务只产出生成文件，不导入或执行外部入口。
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: raw-${{ matrix.id }}
+          path: |
+            .out/asg-extension.json
+            .out/index.mjs
+            .out/gateway.yaml
+            .out/README.md
+            .out/generation.json
+          include-hidden-files: true
+          retention-days: 5
+          if-no-files-found: error
+  verify:
+    needs: [prepare, generate]
+    if: always() && !cancelled() && needs.prepare.result == 'success' && needs.prepare.outputs.ids != '[]' && (needs.prepare.outputs.available == 'true' || inputs.verify_only != '')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        id: ${{ fromJSON(needs.prepare.outputs.ids) }}
+    env:
+      TASK_ID: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: {ref: main, persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with: {node-version: '26'}
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: raw-${{ matrix.id }}
+          path: .out
+      - id: paused
+        run: |
+          skip=false
+          if [ -f .out/generation.json ]; then
+            if node -e 'const g=JSON.parse(require("fs").readFileSync(".out/generation.json","utf8")); process.exit(["quota","model_auth"].includes(g.reason)?0:1)'; then
+              skip=true
+            fi
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+      - if: steps.paused.outputs.skip != 'true'
+        run: bash factory/runtime.sh
+      # 结构校验：本步骤无密钥；Node 26 的 node --permission 默认禁止网络，
+      # check.mjs 的隔离子进程使用精简环境并限制可读路径、禁止写文件、联网与派生子进程。
+      - if: steps.paused.outputs.skip != 'true'
+        run: node factory/check.mjs .out "$TASK_ID" .out/validation.json
+      - if: steps.paused.outputs.skip != 'true'
+        id: binding
         run: echo "name=UPSTREAM_${TASK_ID//-/_}" >> "$GITHUB_OUTPUT"
-      - run: timeout 210s node factory/verify.mjs .out .out/verification.json
+      - if: steps.paused.outputs.skip != 'true'
+        run: timeout 210s node factory/verify.mjs .out .out/verification.json
         env:
           ASG_UPSTREAM_ENV: ${{ secrets[steps.binding.outputs.name] }}
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
-          name: ${{ matrix.id }}
+          name: ${{ matrix.id }}-final
           path: |
             .out/asg-extension.json
             .out/index.mjs
@@ -91,11 +147,12 @@ jobs:
             .out/README.md
             .out/generation.json
             .out/verification.json
+            .out/validation.json
           include-hidden-files: true
           retention-days: 5
           if-no-files-found: error
   publish:
-    needs: [prepare,adapt]
+    needs: [prepare, verify]
     if: always() && !cancelled() && needs.prepare.result == 'success' && needs.prepare.outputs.ids != '[]' && (needs.prepare.outputs.available == 'true' || inputs.verify_only != '')
     runs-on: ubuntu-24.04
     permissions:
@@ -108,14 +165,17 @@ jobs:
         with: {node-version: '24'}
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
-        with: {path: .out}
+        with:
+          path: .out
+          pattern: '*-final'
+      # 发布任务含仓库写权限：只读取校验报告与文件摘要生成元数据/索引，不导入或执行外部入口。
       - id: publish
         run: node factory/publish.mjs
         env:
           TASKS: ${{ needs.prepare.outputs.ids }}
           VERIFY_ONLY: ${{ inputs.verify_only }}
       - run: |
-          git add adapters catalog batches/001
+          git add adapters catalog batches/001 repository.json
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "batch: 首批适配结果 $GITHUB_RUN_ID"
             git pull --rebase origin main

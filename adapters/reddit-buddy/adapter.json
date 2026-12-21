@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "reddit-buddy",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "REDDIT_CLIENT_ID",
+      "REDDIT_CLIENT_SECRET"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "8a4e669dd4a3fb921bc11f3c80119df0b8651b27d3b70d1f4ca454dcc3d3eadc",
+    "index.mjs": "20ebc25ca34724dfe27bad44c5e00f1306090d65c9e25a4dc83372138249e338",
+    "gateway.yaml": "7ffb068c5aa54b6299b375f2448242d337d721a52bd5c5128f3c5b5acf5db35e"
+  }
+}

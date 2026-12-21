@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "maglev-89db5456",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MAGLEV_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "b8cc0a547e64342e9881033303af33c18c2574134b75072a27b6c58e11bd2df7",
+    "index.mjs": "cf35f3576bd6b94fb1e74899c02ed3f8be83d9070664ad96aaf9fa62fc01b3ab",
+    "gateway.yaml": "4e59f577baaa9c155d0c2786db40d2ac9b05d791bbe7426d5c7e252d6469c7e6"
+  }
+}

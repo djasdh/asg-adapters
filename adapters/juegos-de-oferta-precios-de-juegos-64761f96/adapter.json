@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "juegos-de-oferta-precios-de-juegos-64761f96",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a07f62dbe7aad68cae1eda15a468f96af7510041f8cf0f4ccd901a5d258ae8e5",
+    "index.mjs": "7dd7dd69b47721821df6a205cf03df0044825597ecc9628256bd8e0353d23545",
+    "gateway.yaml": "16b158f510574c7dbfd0516533ebf4ed11b3a7b666c1946856bd8076a35653e7"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "penny-records-real-estate-constructi-8ce3a72f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "PENNY_RECORDS_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "64ce07f09cc16edd928b0d03540c04b8605c8f4ecc85ed410c64981925685740",
+    "index.mjs": "36e92e124078c1a447a3d3fe4560f27438a76ee8edc02e8cdc8d37e52cd9f67f",
+    "gateway.yaml": "01cd350f662c4774ef6bc49e329d11a6e7912dd475cb97e2717201237c02d6eb"
+  }
+}

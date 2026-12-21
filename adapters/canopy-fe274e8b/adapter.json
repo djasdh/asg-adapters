@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "canopy-fe274e8b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CANOPY_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f5e64834b70d58c26a359b81643d98f41484455e169a23871e5d47412d1d81ba",
+    "index.mjs": "6efadcb7e8f331f3fd69b2da7d1f52d6db449c4781f7df2243c20df764b82e26",
+    "gateway.yaml": "b29f3c5c6b2e42e354479fdc81191524a9977d9b022fb7fd12b6b0d042581ca1"
+  }
+}

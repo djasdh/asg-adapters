@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "chinapulse-bilingual-china-tech-fina-d238acb0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CHINAPULSE_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "210adf3e280e5e3bd20db04a9b3085c58bcf8d287267a3631162d6f54a593ca8",
+    "index.mjs": "75385053cd002d80f858c6202bbe974f3dd4a9c7aa28c190073ba25782e1a844",
+    "gateway.yaml": "0857f1aa7dadc9b72dd6c9a4713efac27eb0bf0eef92acd6573e8b56f5b3c0c0"
+  }
+}

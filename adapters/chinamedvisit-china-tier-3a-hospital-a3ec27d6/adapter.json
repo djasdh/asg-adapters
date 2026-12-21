@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "chinamedvisit-china-tier-3a-hospital-a3ec27d6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "f140a0686ca5ab79e6bcd8627fae31cec0bd9251cd3ff6491fc0d64717834107",
+    "index.mjs": "316f0832bde821d9a8bc150c5d57db8ef273a6a42ae3c12914935c7ee0b6313c",
+    "gateway.yaml": "0d4466965391f5c3d61437d9c41a3bf5856c1ded9874a19adc9ab8f1ebf8a77c"
+  }
+}

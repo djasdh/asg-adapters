@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "telefindr-global-telegram-search-osi-bea52ebd",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "f39768ac9d8b1a3447995dc0c4573ecf518d0db9b80933a44d6ba51f30af183d",
+    "index.mjs": "8990d97ffb5a7cdc11786e649bd55a56e2915f98c93a1d2db341b135af0af357",
+    "gateway.yaml": "7b056f6670483db99dd0db8822306b6271031076cb16528dd74792c936b5367a"
+  }
+}

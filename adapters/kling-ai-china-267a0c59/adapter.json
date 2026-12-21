@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "kling-ai-china-267a0c59",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "51d03df5917c8031dd21e8183fe9b9b352ce66242924950ebe5986ca81df620d",
+    "index.mjs": "b70c128191c3bebc79977141d21264fcb09fcf55cccf8b7d2ba5fe5f6e11f107",
+    "gateway.yaml": "e850a15851e0fd1ab7e0eba637bab4e9348d09b7736673c3f2c35d4f76b01487"
+  }
+}

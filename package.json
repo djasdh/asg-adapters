@@ -7,7 +7,8 @@
   "engines": { "node": ">=24" },
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "lint": "oxlint factory test"
+    "lint": "oxlint factory test",
+    "rebuild": "node factory/rebuild.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.30.0",

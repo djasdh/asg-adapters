@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "stock-scanner-wbsu",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "fddaafa743c57f923d0fcd62bad203df2b038fd2de2b1824d89815eefa2fcdff",
+    "index.mjs": "68f2da474699fc44977d32de46986d2a7b0f356b0c6c3e35b95053a9c3da2f4c",
+    "gateway.yaml": "c17e6556abe235d3755e335160028208c9530e1664fdd7f3aa450162f5c3caee"
+  }
+}

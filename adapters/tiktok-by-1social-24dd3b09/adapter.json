@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "tiktok-by-1social-24dd3b09",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "16fc5bc44e58ea40dbef88f3c72a628d3106a6f819f56005ef1ac93ae85ac82e",
+    "index.mjs": "b52035d83186996fb1e36944d14224be39921f31826b9fb7697cfca9ed70c7b0",
+    "gateway.yaml": "46dabed1323f116146864015c9880b3bd02043885ea86d26c070645c2ed21661"
+  }
+}

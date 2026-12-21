@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "weatherradar-ca-canada-weather-water-2a88ad37",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "fa89f29ed8644473bfc88104bcdb90d629027b3982b4731bd369e4f8f50ce0a2",
+    "index.mjs": "b3b541d06375bbe8cf383b89364c9d14eaa612b4a1693dafb34897b6f3477006",
+    "gateway.yaml": "b5f2e7828dd22bb8575c24116a563b4fc983bba17c6ecfb52c13a377ee7a864e"
+  }
+}

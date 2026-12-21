@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SMITHERY_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a0fbcc11560bc45e8940f429b12905d8ba7b1afbc5c70625c78fad3d118ef870",
+    "index.mjs": "04ffd2e9f38c7e6982bca9737202686ecdd23e64152e68277e7c7f76bfa0dc7a",
+    "gateway.yaml": "16c535eae50171c49f2667b12529310dd277e2fd3be7f70a1aef853ede4928be"
+  }
+}

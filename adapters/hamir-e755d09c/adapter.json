@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "hamir-e755d09c",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "8b27b2ad650145dd33400c7228d74bc17d20c917a265f967bb3090c430011f51",
+    "index.mjs": "10262d859717285c5d2f27d6deba5e7f205fb2c7307752970cd17676a393f1c5",
+    "gateway.yaml": "40232838606c85c8ced89449abbdd0e066b0c1bfc03da67a9666de91c13f3f44"
+  }
+}

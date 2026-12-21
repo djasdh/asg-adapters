@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "amazon-listing-image-and-video-amazo-ec8b8406",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "KUUDO_IRIS_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "972c3e45f927d535c02bbc8c9e7e0f4852f5f00b39efcc4db342de3ca3349ea4",
+    "index.mjs": "ee6ef4f5d4c1d8fdcd6bec5d12327eea9de39688fff4eb670022b14f3be5e738",
+    "gateway.yaml": "1c772fdcbe62c933145bcc503565899c0d920288bb6c5356096df174bc54752c"
+  }
+}

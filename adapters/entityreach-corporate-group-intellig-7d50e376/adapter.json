@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "entityreach-corporate-group-intellig-7d50e376",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "fd45e05c029b8368d84b6faec58e584e82b0ef4bb1ca198d34ff064b51bde868",
+    "index.mjs": "54ee779ee9aaeea40870608351ea83c5e0fda04d844e0555813ee3c80199d8f6",
+    "gateway.yaml": "f8fb14dfd641b1add6620fa0f7cf0372e3a314fc09cff74fa9559f326c2d1d71"
+  }
+}

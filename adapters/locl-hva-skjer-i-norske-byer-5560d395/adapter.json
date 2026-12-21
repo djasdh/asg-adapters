@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "locl-hva-skjer-i-norske-byer-5560d395",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "83205ed2548abb19581aa5578403572b0ca622081f844b28d78a888f6c1dbec6",
+    "index.mjs": "012ef7b2750578288783b64c2317eb377ab878223a747d333a1a1ca8a09ac008",
+    "gateway.yaml": "aefe00501182afe45eb96f21ba73b2cc1adc32f1beb50c46fdec0661346e5697"
+  }
+}

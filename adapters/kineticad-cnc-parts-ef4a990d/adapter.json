@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "kineticad-cnc-parts-ef4a990d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "378da753eb0c78daa5c0d717d592896f0c201f61baf100eb352a9171d16c504f",
+    "index.mjs": "186753c33bb490375f6690fb85dcaae3ccf2329989aec6fe9a1d8bc7cc6ea6cb",
+    "gateway.yaml": "69a10772a76bc091f50a1fb3af4fd0c36c5f081243c071a7f817d9d1efee8ea3"
+  }
+}

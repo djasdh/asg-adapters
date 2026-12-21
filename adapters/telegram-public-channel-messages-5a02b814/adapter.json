@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "telegram-public-channel-messages-5a02b814",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "4c63369bf77d64f2c4edc9bcbe601b5801b4c11ea1074dec4c090205d48349cd",
+    "index.mjs": "730b2411c947994636f7323066db32b075c919990c2dc93dff235af2d8491b7f",
+    "gateway.yaml": "7441d9c30c59334af896059e62186a9abb16b10846014e1daca5daeae1fd76f1"
+  }
+}

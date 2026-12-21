@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "vidtidy-video-0cd26f85",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "VIDTIDY_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "40d76b54ec27b6be4409cf90ff94cc01255cd797545bde4800d6812ae6b41242",
+    "index.mjs": "1bf0ce6b6988eaec4b0629008a39f95edbf3d7c9a3430dabf2e5427a60b7ab6b",
+    "gateway.yaml": "eb728e05f231d04ed981ababa767b02022de8e3c94e0f6bd4d08d428ed422cec"
+  }
+}

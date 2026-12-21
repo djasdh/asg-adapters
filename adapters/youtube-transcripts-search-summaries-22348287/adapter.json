@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "youtube-transcripts-search-summaries-22348287",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "9e2c7fb924acce548a00d7011f7cd9eab08b6f8022be545789584014a93f1830",
+    "index.mjs": "e1f09e31af7c1de1d984db282c72dace4d0f72d68028fe9d13d3f19c909b1c7a",
+    "gateway.yaml": "675fbb3d4280a6e84e5372ef581b1ec49e80fcb44114af2283a5778ce7bc9022"
+  }
+}
