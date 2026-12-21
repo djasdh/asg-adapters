@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "heatmapseo-9a594f38",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "39aaa87cae5f413bc63b243c9866b799777f758c670efbc9b8f4e17eb5fa5e56",
+    "index.mjs": "54af3c417654687d6b7ff623141ec64354e763d332448db9a9b55e5e97bf2e5d",
+    "gateway.yaml": "822e583d4b7f899edee933d5ed63c09da221bacc6a857b04114e43b0052f7570"
+  }
+}

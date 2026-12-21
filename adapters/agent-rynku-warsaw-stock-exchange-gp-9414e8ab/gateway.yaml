@@ -1,0 +1,41 @@
+search:
+  sources:
+    agentrynku_gpw_search_companies:
+      type: mcp
+      adapter_only: true
+      tool: search_gpw_companies
+      transport:
+        type: http
+        url: "https://agentrynku.pl/api/mcp"
+      timeout_ms: 30000
+    agentrynku_gpw_quarterly_kpis:
+      type: mcp
+      adapter_only: true
+      tool: get_quarterly_kpis
+      transport:
+        type: http
+        url: "https://agentrynku.pl/api/mcp"
+      timeout_ms: 30000
+    agentrynku_gpw_earnings_calendar:
+      type: mcp
+      adapter_only: true
+      tool: get_public_earnings_calendar
+      transport:
+        type: http
+        url: "https://agentrynku.pl/api/mcp"
+      timeout_ms: 30000
+    agentrynku_gpw_price_history:
+      type: mcp
+      adapter_only: true
+      tool: get_public_price_history
+      transport:
+        type: http
+        url: "https://agentrynku.pl/api/mcp"
+      timeout_ms: 30000
+extensions:
+  agent-rynku-warsaw-stock-exchange-gp-9414e8ab:
+    mcp_sources:
+      - agentrynku_gpw_search_companies
+      - agentrynku_gpw_quarterly_kpis
+      - agentrynku_gpw_earnings_calendar
+      - agentrynku_gpw_price_history

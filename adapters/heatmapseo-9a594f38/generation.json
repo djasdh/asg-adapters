@@ -1,0 +1,18 @@
+{
+  "adapterId": "heatmapseo-9a594f38",
+  "revision": "cdf58582babb72b2ab583641af5acad8c487f5af",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 56008,
+      "output": 5738,
+      "reasoning": 16966,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 157988
+}

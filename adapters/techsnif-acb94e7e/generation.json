@@ -1,0 +1,18 @@
+{
+  "adapterId": "techsnif-acb94e7e",
+  "revision": "4.0.0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2191,
+      "output": 4415,
+      "reasoning": 13415,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 161903
+}

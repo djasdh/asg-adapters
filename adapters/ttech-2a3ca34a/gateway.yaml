@@ -1,0 +1,71 @@
+search:
+  sources:
+    ttech_2a3ca34a_youtube_search:
+      type: mcp
+      adapter_only: true
+      tool: youtube_search
+      transport:
+        type: http
+        url: https://mcp.ttechapi.com/mcp
+        headers:
+          Authorization: "env:TTECH_AUTHORIZATION"
+      timeout_ms: 30000
+    ttech_2a3ca34a_youtube_video:
+      type: mcp
+      adapter_only: true
+      tool: youtube_video
+      transport:
+        type: http
+        url: https://mcp.ttechapi.com/mcp
+        headers:
+          Authorization: "env:TTECH_AUTHORIZATION"
+      timeout_ms: 30000
+    ttech_2a3ca34a_youtube_channel:
+      type: mcp
+      adapter_only: true
+      tool: youtube_channel
+      transport:
+        type: http
+        url: https://mcp.ttechapi.com/mcp
+        headers:
+          Authorization: "env:TTECH_AUTHORIZATION"
+      timeout_ms: 30000
+    ttech_2a3ca34a_youtube_playlist:
+      type: mcp
+      adapter_only: true
+      tool: youtube_playlist
+      transport:
+        type: http
+        url: https://mcp.ttechapi.com/mcp
+        headers:
+          Authorization: "env:TTECH_AUTHORIZATION"
+      timeout_ms: 30000
+    ttech_2a3ca34a_youtube_transcript:
+      type: mcp
+      adapter_only: true
+      tool: youtube_transcript
+      transport:
+        type: http
+        url: https://mcp.ttechapi.com/mcp
+        headers:
+          Authorization: "env:TTECH_AUTHORIZATION"
+      timeout_ms: 30000
+    ttech_2a3ca34a_youtube_comments:
+      type: mcp
+      adapter_only: true
+      tool: youtube_comments
+      transport:
+        type: http
+        url: https://mcp.ttechapi.com/mcp
+        headers:
+          Authorization: "env:TTECH_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  ttech-2a3ca34a:
+    mcp_sources:
+      - ttech_2a3ca34a_youtube_search
+      - ttech_2a3ca34a_youtube_video
+      - ttech_2a3ca34a_youtube_channel
+      - ttech_2a3ca34a_youtube_playlist
+      - ttech_2a3ca34a_youtube_transcript
+      - ttech_2a3ca34a_youtube_comments

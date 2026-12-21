@@ -1,0 +1,50 @@
+search:
+  sources:
+    techsnif_search_news:
+      type: mcp
+      adapter_only: true
+      tool: search_news
+      transport:
+        type: http
+        url: "https://mcp.techsnif.com"
+      timeout_ms: 30000
+    techsnif_get_news:
+      type: mcp
+      adapter_only: true
+      tool: get_news
+      transport:
+        type: http
+        url: "https://mcp.techsnif.com"
+      timeout_ms: 30000
+    techsnif_get_article:
+      type: mcp
+      adapter_only: true
+      tool: get_article
+      transport:
+        type: http
+        url: "https://mcp.techsnif.com"
+      timeout_ms: 30000
+    techsnif_get_events:
+      type: mcp
+      adapter_only: true
+      tool: get_events
+      transport:
+        type: http
+        url: "https://mcp.techsnif.com"
+      timeout_ms: 30000
+    techsnif_get_trends:
+      type: mcp
+      adapter_only: true
+      tool: get_trends
+      transport:
+        type: http
+        url: "https://mcp.techsnif.com"
+      timeout_ms: 30000
+extensions:
+  techsnif-acb94e7e:
+    mcp_sources:
+      - techsnif_search_news
+      - techsnif_get_news
+      - techsnif_get_article
+      - techsnif_get_events
+      - techsnif_get_trends

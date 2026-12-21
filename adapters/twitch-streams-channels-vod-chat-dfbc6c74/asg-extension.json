@@ -1,0 +1,70 @@
+{
+  "id": "twitch-streams-channels-vod-chat-dfbc6c74",
+  "name": "Twitch 直播流与 VOD 聊天回放",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "game-streams",
+      "description": "Twitch 某个游戏分类下的实时直播流列表；行数据来自上游 mode=streams，当前没有为每条直播流单独分配对象地址，因此内嵌在该业务对象中。",
+      "ref_syntax": "twitch-streams-channels-vod-chat-dfbc6c74@game-streams=<urlencoded-game>",
+      "examples": [
+        "twitch-streams-channels-vod-chat-dfbc6c74@game-streams=just-chatting"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "game": {
+            "type": "string",
+            "description": "调用者指定的 Twitch 游戏 slug，例如 just-chatting"
+          },
+          "streams": {
+            "type": "array",
+            "description": "上游返回的直播流行记录"
+          }
+        },
+        "required": ["game", "streams"]
+      }
+    },
+    {
+      "type": "vod-chat",
+      "description": "指定 Twitch VOD 的时间戳聊天回放；聊天记录来自上游 mode=vod_chat，作为行内数据返回，不拆成独立可寻址对象。",
+      "ref_syntax": "twitch-streams-channels-vod-chat-dfbc6c74@vod-chat=<vod-id>",
+      "examples": [
+        "twitch-streams-channels-vod-chat-dfbc6c74@vod-chat=2958427477"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "vodId": {
+            "type": "string",
+            "description": "Twitch VOD 数字编号"
+          },
+          "vodUrl": {
+            "type": "string",
+            "description": "由编号还原出的 VOD 页面地址"
+          },
+          "rowCount": {
+            "type": "integer",
+            "description": "上游返回的行数"
+          },
+          "rows": {
+            "type": "array",
+            "description": "上游返回的聊天回放记录，保留原始字段"
+          }
+        },
+        "required": ["vodId", "vodUrl", "rowCount", "rows"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:twitch-streams-channels-vod-chat-dfbc6c74",
+      "name": "twitch-streams-channels-vod-chat-dfbc6c74",
+      "description": "按 Twitch 游戏 slug 搜索当前直播流，返回可继续读取的 game-streams 候选。"
+    }
+  ]
+}

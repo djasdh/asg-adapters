@@ -1,0 +1,82 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "jurixia-de98a3b9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:JURIXIA_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:jurixia_search_law",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:jurixia_get_law",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:jurixia_validate_citations",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "jurixia-de98a3b9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "jurixia-de98a3b9@law=2003:376",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "jurixia-de98a3b9@citation=Sambolagen (2003:376) 3 §",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:jurixia-de98a3b9"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:jurixia-de98a3b9",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "jurixia-de98a3b9",
+  "version": "0.1.0",
+  "packageSha256": "edb19df9a12e3da5db7b537c28e803d9cd3da569c00b6f5300e41b60084dd98c",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 967
+}

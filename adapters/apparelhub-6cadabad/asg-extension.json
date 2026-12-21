@@ -1,0 +1,55 @@
+{
+  "id": "apparelhub-6cadabad",
+  "name": "ApparelHub 商品、店铺与销售渠道",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "channel",
+      "description": "ApparelHub 店铺上已连接的销售渠道，包含店铺、渠道实现标识、店铺前台链接信息与渠道级 listing attributes 配置；不读取具体商品。",
+      "ref_syntax": "apparelhub-6cadabad@channel=<百分比编码的店铺名>/<百分比编码的销售渠道名>[/<integration_uuid>]",
+      "examples": [
+        "apparelhub-6cadabad@channel=Default/TikTok%20Shop"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "product",
+      "description": "ApparelHub 商品。可用商品 UUID 直接冷启动读取；也可用账户内唯一的精确商品名解析后读取。",
+      "ref_syntax": "apparelhub-6cadabad@product=<UUID或百分比编码的精确商品名>",
+      "examples": [
+        "apparelhub-6cadabad@product=Classic%20Tee"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "store",
+      "description": "ApparelHub 店铺。以账户内唯一的店铺名定位，不依赖先搜索，也不使用首项回退。",
+      "ref_syntax": "apparelhub-6cadabad@store=<百分比编码的店铺名>",
+      "examples": [
+        "apparelhub-6cadabad@store=Default"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:apparelhub-6cadabad",
+      "name": "ApparelHub 商品搜索",
+      "description": "按商品名称关键词检索 ApparelHub 商品，返回可直接定位的 product 候选引用及上架店铺、订单概况。"
+    }
+  ]
+}

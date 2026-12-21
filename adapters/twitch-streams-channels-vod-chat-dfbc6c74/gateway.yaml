@@ -1,0 +1,15 @@
+search:
+  sources:
+    twitch_scraper:
+      type: mcp
+      adapter_only: true
+      tool: twitch-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=wulfcare/twitch-scraper"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 300000
+extensions:
+  twitch-streams-channels-vod-chat-dfbc6c74:
+    mcp_sources: [twitch_scraper]

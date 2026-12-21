@@ -1,0 +1,70 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "techsnif-acb94e7e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "techsnif-acb94e7e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "techsnif-acb94e7e@article=1",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "techsnif-acb94e7e@event=1",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "techsnif-acb94e7e@news=1",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "techsnif-acb94e7e@trend=1",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:techsnif"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:techsnif",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "techsnif-acb94e7e",
+  "version": "0.1.0",
+  "packageSha256": "f0298c0ae2918599e0481db16dc0c6ca652893c1ed89ef073e0fd30780c8cdcd",
+  "reason": "检查失败",
+  "elapsedMs": 2478
+}

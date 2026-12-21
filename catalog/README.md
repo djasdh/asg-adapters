@@ -1,10 +1,11 @@
-# 已生成 418 个适配器
+# 已生成 426 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
 - [ads-e-commerce-seo-app-store-and-tra-cef64e1c](../adapters/ads-e-commerce-seo-app-store-and-tra-cef64e1c/) · commerce · untested · store、transcript、flight、pdf
 - [aegis-risk-events-d5f75aac](../adapters/aegis-risk-events-d5f75aac/) · news · untested · event、collection
 - [agency-handy-d37e815c](../adapters/agency-handy-d37e815c/) · public · untested · dashboard_digest、cash_risk、churn_risk
+- [agent-rynku-warsaw-stock-exchange-gp-9414e8ab](../adapters/agent-rynku-warsaw-stock-exchange-gp-9414e8ab/) · finance · passed · company、stock、earnings、price
 - [agentalerts-841147fa](../adapters/agentalerts-841147fa/) · finance · untested · alert、filing、crypto、price
 - [agentmsgr-0c3a2f1b](../adapters/agentmsgr-0c3a2f1b/) · social · untested · chat、message、collection
 - [agentrooms-4e295351](../adapters/agentrooms-4e295351/) · productivity · untested · account、inbox、room、note、file
@@ -26,6 +27,7 @@
 - [app-business-review-2ff66fb3](../adapters/app-business-review-2ff66fb3/) · developer · untested · review、inventory、user
 - [app-release-regression-churn-radar-i-a5a45e53](../adapters/app-release-regression-churn-radar-i-a5a45e53/) · web · untested · store、release、review
 - [app-sallim-contract-compass-a9345c4e](../adapters/app-sallim-contract-compass-a9345c4e/) · public · untested · contract、law
+- [apparelhub-6cadabad](../adapters/apparelhub-6cadabad/) · commerce · untested · channel、product、store
 - [apple-app-store-podcast-reviews-cd0ef849](../adapters/apple-app-store-podcast-reviews-cd0ef849/) · commerce · untested · store、podcast、review
 - [apps66-file-media-inspector-3676568e](../adapters/apps66-file-media-inspector-3676568e/) · multimedia · failed · file、audio、game、subtitle
 - [arcade-fun-ce8e5eba](../adapters/arcade-fun-ce8e5eba/) · entertainment · untested · element
@@ -170,6 +172,7 @@
 - [haryai-029c5200](../adapters/haryai-029c5200/) · multimedia · untested · price、video
 - [hasdata-bing-22ee0f95](../adapters/hasdata-bing-22ee0f95/) · web · untested · search-result
 - [heartbeat-by-cotlet-ab6468be](../adapters/heartbeat-by-cotlet-ab6468be/) · entertainment · untested · user
+- [heatmapseo-9a594f38](../adapters/heatmapseo-9a594f38/) · geo · failed · business、agency、map
 - [helmswap-23891676](../adapters/helmswap-23891676/) · developer · partial · price、trend
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · untested · trend
@@ -196,6 +199,7 @@
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · untested · law、article、citation
 - [juegos-de-oferta-precios-de-juegos-64761f96](../adapters/juegos-de-oferta-precios-de-juegos-64761f96/) · commerce · failed · game、price、store
+- [jurixia-de98a3b9](../adapters/jurixia-de98a3b9/) · research · untested · law、citation
 - [jzoooooon-trendradar-d2744833](../adapters/jzoooooon-trendradar-d2744833/) · chinese · untested · news、headlines
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [kanto-labs-1dee0cab](../adapters/kanto-labs-1dee0cab/) · chinese · untested · video
@@ -352,6 +356,7 @@
 - [syro-dbb44bbe](../adapters/syro-dbb44bbe/) · web · untested · product、review、workspace
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [taskade-327445c9](../adapters/taskade-327445c9/) · developer · untested · project、task
+- [techsnif-acb94e7e](../adapters/techsnif-acb94e7e/) · news · failed · article、event、news、trend
 - [telefindr-global-telegram-search-osi-bea52ebd](../adapters/telefindr-global-telegram-search-osi-bea52ebd/) · social · failed · channel、group、file
 - [telegram-beautyfree](../adapters/telegram-beautyfree/) · social · untested · dialog、message
 - [telegram-public-channel-messages-5a02b814](../adapters/telegram-public-channel-messages-5a02b814/) · social · passed · channel
@@ -367,7 +372,9 @@
 - [trustydata-ca7ea771](../adapters/trustydata-ca7ea771/) · geo · failed · address、company
 - [truvana-tech-card-processing-and-pos-b4be506c](../adapters/truvana-tech-card-processing-and-pos-b4be506c/) · data · untested · law
 - [truvek-a597faf2](../adapters/truvek-a597faf2/) · web · failed · email、law
+- [ttech-2a3ca34a](../adapters/ttech-2a3ca34a/) · multimedia · untested · video、channel、playlist、transcript、comments
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
+- [twitch-streams-channels-vod-chat-dfbc6c74](../adapters/twitch-streams-channels-vod-chat-dfbc6c74/) · social · untested · game-streams、vod-chat
 - [ugooto-ugaeo-4d127475](../adapters/ugooto-ugaeo-4d127475/) · chinese · failed · platform、collection
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [user-stories-bot-9f7e13af](../adapters/user-stories-bot-9f7e13af/) · multimedia · untested · run、video、stories、collection
@@ -408,6 +415,7 @@
 - [xiaohongshu-xpzouying](../adapters/xiaohongshu-xpzouying/) · chinese · failed · post、comment
 - [xrplme-paid-data-apis-for-ai-agents-f1fd81eb](../adapters/xrplme-paid-data-apis-for-ai-agents-f1fd81eb/) · data · untested · country、country_list、pricing、weather、company
 - [yangsik-law-9d5553df](../adapters/yangsik-law-9d5553df/) · public · untested · document
+- [yibeigen-blogdistiller-53192239](../adapters/yibeigen-blogdistiller-53192239/) · chinese · untested · article、model
 - [youtube-data-ba2c8882](../adapters/youtube-data-ba2c8882/) · data · untested · video、transcript、comment、channel
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-tiktok-creator-email-finder-71fbd533](../adapters/youtube-tiktok-creator-email-finder-71fbd533/) · social · untested · profile

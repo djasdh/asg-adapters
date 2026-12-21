@@ -1,0 +1,44 @@
+search:
+  sources:
+    yibeigen_blogdistiller_fetch_article:
+      type: mcp
+      adapter_only: true
+      tool: fetch_article
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - "--from"
+          - "git+https://github.com/yibeigen/blogdistiller-mcp.git@f0959bd30ba5db7d8f675940cd78424b863747c8"
+          - "blogdistiller-mcp"
+      timeout_ms: 60000
+    yibeigen_blogdistiller_search_cached_articles:
+      type: mcp
+      adapter_only: true
+      tool: search_cached_articles
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - "--from"
+          - "git+https://github.com/yibeigen/blogdistiller-mcp.git@f0959bd30ba5db7d8f675940cd78424b863747c8"
+          - "blogdistiller-mcp"
+      timeout_ms: 30000
+    yibeigen_blogdistiller_list_platforms:
+      type: mcp
+      adapter_only: true
+      tool: list_platforms
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - "--from"
+          - "git+https://github.com/yibeigen/blogdistiller-mcp.git@f0959bd30ba5db7d8f675940cd78424b863747c8"
+          - "blogdistiller-mcp"
+      timeout_ms: 30000
+extensions:
+  yibeigen-blogdistiller-53192239:
+    mcp_sources:
+      - yibeigen_blogdistiller_fetch_article
+      - yibeigen_blogdistiller_search_cached_articles
+      - yibeigen_blogdistiller_list_platforms

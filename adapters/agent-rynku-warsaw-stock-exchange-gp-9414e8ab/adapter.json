@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "5d6031e336a0db2132002ce8ef66321c4a0f432ba01e282c55240d9d140bb028",
+    "index.mjs": "449554d6e4519d8db1aa9bfd5f5b27375864a36d9ee3635f18b0ef838aa2bcf4",
+    "gateway.yaml": "73a7683c75a60b6c335cec4421b76bc4f1d84d25f8a403ece30a53fe2b133e8d"
+  }
+}

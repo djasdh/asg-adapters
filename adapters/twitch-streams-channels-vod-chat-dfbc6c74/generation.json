@@ -1,0 +1,18 @@
+{
+  "adapterId": "twitch-streams-channels-vod-chat-dfbc6c74",
+  "revision": "43b8bd5b947fdd2ad48953a8a709387ce2d16ab7",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 54527,
+      "output": 3971,
+      "reasoning": 10018,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 93209
+}

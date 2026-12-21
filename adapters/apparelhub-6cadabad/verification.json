@@ -1,0 +1,114 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "apparelhub-6cadabad"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APPARELHUB_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ah6cad_api_get"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ah6cad_list_stores"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ah6cad_listing_attrs"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ah6cad_where_listed"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ah6cad_where_listed",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ah6cad_list_stores",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ah6cad_listing_attrs",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ah6cad_api_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "apparelhub-6cadabad"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apparelhub-6cadabad@channel=Default/TikTok%20Shop",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apparelhub-6cadabad@product=Classic%20Tee",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apparelhub-6cadabad@store=Default",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:apparelhub-6cadabad"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:apparelhub-6cadabad",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "apparelhub-6cadabad",
+  "version": "0.1.0",
+  "packageSha256": "b71b630f3cfa1c2465619db481b7a7cca448b9b922383f6d5849a6d0d2c4da85",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 874
+}

@@ -302,6 +302,99 @@
     ]
   },
   {
+    "adapterId": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "agentrynku/agentrynku-mcp",
+    "url": "https://agentrynku.pl/api/mcp",
+    "objects": [
+      "company",
+      "stock",
+      "earnings",
+      "price"
+    ],
+    "status": "passed",
+    "version": "0.1.0",
+    "name": "Agent Rynku GPW 公司与股票数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "755abe45dfb1a9882304c4830e1141cd078ede94157cd8f352ff6c13760195b6",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "GPW 上市公司的基础标识信息，包括规范股票代码、ISIN 和公司页面地址。通过股票代码或 ISIN 精确读取。",
+          "refSyntax": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@company=<SYMBOL|ISIN>",
+          "examples": [
+            "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@company=KGHM"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "指定 GPW 公司的季度财务 KPI，保留上游的期间、币种、单位、数据质量标记、缺失原因和来源。",
+          "refSyntax": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@stock=<SYMBOL>[?quartersBack=<1-20>]",
+          "examples": [
+            "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@stock=KGHM",
+            "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@stock=KGHM?quartersBack=4"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab",
+        "capability": {
+          "type": "earnings",
+          "searchable": false,
+          "description": "已知的 GPW 定期报告安排。读取整个市场或指定公司未来 1 至 90 天的日历，保留来源、抓取日期、截断信息和空结果说明。",
+          "refSyntax": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@earnings=<market|SYMBOL>[?days=<1-90>&limit=<1-100>]",
+          "examples": [
+            "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@earnings=market?days=30&limit=100",
+            "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@earnings=KGHM?days=30&limit=20"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "GPW 股票存储的日线 OHLCV 历史，保留实际日期范围、价格尺度、调整元数据、来源、币种和截断信息。",
+          "refSyntax": "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@price=<SYMBOL>[?days=<1-3650>&limit=<1-500>]",
+          "examples": [
+            "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@price=KGHM?days=7&limit=3",
+            "agent-rynku-warsaw-stock-exchange-gp-9414e8ab@price=KGHM?days=365&limit=500"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:agent-rynku-warsaw-stock-exchange-gp-9414e8ab",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "KGHM",
+            "Dino Polska",
+            "PLKGHM000017"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "agentalerts-841147fa",
     "platforms": [
       "sec-edgar",
@@ -1619,6 +1712,88 @@
           "refSyntax": "app-sallim-contract-compass-a9345c4e@law?law_name=<법령명>&article_no=<조문번호>",
           "examples": [
             "app-sallim-contract-compass-a9345c4e@law?law_name=국가를+당사자로+하는+계약에+관한+법률+시행령&article_no=제26조"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "apparelhub-6cadabad",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "ApparelHub-AI/apparelhub-mcp",
+    "url": "https://mcp.apparelhub.ai",
+    "objects": [
+      "channel",
+      "product",
+      "store"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "ApparelHub 商品、店铺与销售渠道",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b71b630f3cfa1c2465619db481b7a7cca448b9b922383f6d5849a6d0d2c4da85",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "APPARELHUB_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "apparelhub-6cadabad",
+        "capability": {
+          "type": "channel",
+          "searchable": false,
+          "description": "ApparelHub 店铺上已连接的销售渠道，包含店铺、渠道实现标识、店铺前台链接信息与渠道级 listing attributes 配置；不读取具体商品。",
+          "refSyntax": "apparelhub-6cadabad@channel=<百分比编码的店铺名>/<百分比编码的销售渠道名>[/<integration_uuid>]",
+          "examples": [
+            "apparelhub-6cadabad@channel=Default/TikTok%20Shop"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apparelhub-6cadabad",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "ApparelHub 商品。可用商品 UUID 直接冷启动读取；也可用账户内唯一的精确商品名解析后读取。",
+          "refSyntax": "apparelhub-6cadabad@product=<UUID或百分比编码的精确商品名>",
+          "examples": [
+            "apparelhub-6cadabad@product=Classic%20Tee"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apparelhub-6cadabad",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "ApparelHub 店铺。以账户内唯一的店铺名定位，不依赖先搜索，也不使用首项回退。",
+          "refSyntax": "apparelhub-6cadabad@store=<百分比编码的店铺名>",
+          "examples": [
+            "apparelhub-6cadabad@store=Default"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:apparelhub-6cadabad",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Classic Tee",
+            "hoodie",
+            "t-shirt"
           ]
         }
       }
@@ -9940,6 +10115,84 @@
     ]
   },
   {
+    "adapterId": "heatmapseo-9a594f38",
+    "platforms": [
+      "google",
+      "google-maps"
+    ],
+    "domain": "geo",
+    "repo": "BennettBlackCode/heatmapseo",
+    "url": "https://app.heatmapseo.com/mcp",
+    "objects": [
+      "business",
+      "agency",
+      "map"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "HeatmapSEO 本地 SEO 数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "782d62c928b57d776495a1fcf3d7b5ceb8004f2302f26e6ea0dfc36c9c5b6812",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "heatmapseo-9a594f38",
+        "capability": {
+          "type": "business",
+          "searchable": false,
+          "description": "Google 地图商家条目。通过 find_business 按名称、地图链接、Place ID、CID 或经纬度搜索，并用 Place ID、CID 或精确查询定位。",
+          "refSyntax": "heatmapseo-9a594f38@business=placeId:<placeId> | heatmapseo-9a594f38@business=cid:<cid> | heatmapseo-9a594f38@business=q:<urlencoded-query>",
+          "examples": [
+            "heatmapseo-9a594f38@business=placeId:ChIJN1t_tDeuEmsRUsoyG83frY4"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "heatmapseo-9a594f38",
+        "capability": {
+          "type": "agency",
+          "searchable": false,
+          "description": "HeatmapSEO 工作区中的客户机构记录。通过 get_client 按客户 ID 读取，返回客户及其门户信息。",
+          "refSyntax": "heatmapseo-9a594f38@agency=<urlencoded-client-id>",
+          "examples": [
+            "heatmapseo-9a594f38@agency=ChIJN1t_tDeuEmsRUsoyG83frY4"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "heatmapseo-9a594f38",
+        "capability": {
+          "type": "map",
+          "searchable": false,
+          "description": "HeatmapSEO 地理网格扫描记录。通过 get_scan 按扫描 ID 冷启动读取。",
+          "refSyntax": "heatmapseo-9a594f38@map=<scan-id>",
+          "examples": [
+            "heatmapseo-9a594f38@map=9f3c2a7b1d"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:heatmapseo-9a594f38",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Radiant Plumbing Austin TX",
+            "Sydney Opera House"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "helmswap-23891676",
     "platforms": [
       "helm",
@@ -11587,6 +11840,70 @@
           "examples": [
             "Hades",
             "Elden Ring"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "jurixia-de98a3b9",
+    "platforms": [],
+    "domain": "research",
+    "repo": "jurixia/jurixia-plugin",
+    "url": "https://jurixia.com/mcp",
+    "objects": [
+      "law",
+      "citation"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Jurixia 瑞典与欧盟法律",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "edb19df9a12e3da5db7b537c28e803d9cd3da569c00b6f5300e41b60084dd98c",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "JURIXIA_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "jurixia-de98a3b9",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "瑞典成文法（SFS）的结构、状态、章节、待生效修订及关联条例信息",
+          "refSyntax": "jurixia-de98a3b9@law=<SFS编号，例如 2003:376>",
+          "examples": [
+            "jurixia-de98a3b9@law=2003:376"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "jurixia-de98a3b9",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "对一条瑞典成文法引注进行现行有效性核查的结果，包含是否仍有效及待生效修订提示",
+          "refSyntax": "jurixia-de98a3b9@citation=<待核查的成文法引注>",
+          "examples": [
+            "jurixia-de98a3b9@citation=Sambolagen (2003:376) 3 §"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:jurixia-de98a3b9",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Sambolagen 3 §",
+            "lagen om anställningsskydd sakliga skäl",
+            "inkomstskattelagen"
           ]
         }
       }
@@ -20924,6 +21241,96 @@
     ]
   },
   {
+    "adapterId": "techsnif-acb94e7e",
+    "platforms": [],
+    "domain": "news",
+    "repo": "coffeefuelbump/techsnif.com",
+    "url": "https://mcp.techsnif.com",
+    "objects": [
+      "article",
+      "event",
+      "news",
+      "trend"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "TechSnif 科技新闻",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f0298c0ae2918599e0481db16dc0c6ca652893c1ed89ef073e0fd30780c8cdcd",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "techsnif-acb94e7e",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "TechSnif 新闻中的单篇报道或来源文章。",
+          "refSyntax": "techsnif-acb94e7e@article=<id>",
+          "examples": [
+            "techsnif-acb94e7e@article=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "techsnif-acb94e7e",
+        "capability": {
+          "type": "event",
+          "searchable": false,
+          "description": "TechSnif 收录的科技活动或事件。",
+          "refSyntax": "techsnif-acb94e7e@event=<id>",
+          "examples": [
+            "techsnif-acb94e7e@event=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "techsnif-acb94e7e",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "TechSnif 的科技新闻故事簇，包含该主题的报道与讨论信息。",
+          "refSyntax": "techsnif-acb94e7e@news=<id>",
+          "examples": [
+            "techsnif-acb94e7e@news=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "techsnif-acb94e7e",
+        "capability": {
+          "type": "trend",
+          "searchable": false,
+          "description": "TechSnif 识别的科技趋势。",
+          "refSyntax": "techsnif-acb94e7e@trend=<id>",
+          "examples": [
+            "techsnif-acb94e7e@trend=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:techsnif",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "OpenAI latest release",
+            "AI chips",
+            "tech startup funding"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "telefindr-global-telegram-search-osi-bea52ebd",
     "platforms": [
       "telegram"
@@ -21827,6 +22234,114 @@
     ]
   },
   {
+    "adapterId": "ttech-2a3ca34a",
+    "platforms": [
+      "youtube"
+    ],
+    "domain": "multimedia",
+    "repo": "ttechapi/claude-plugins",
+    "url": "https://mcp.ttechapi.com/mcp",
+    "objects": [
+      "video",
+      "channel",
+      "playlist",
+      "transcript",
+      "comments"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "TTech API",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9ecd15e67bb61c05c7ce70dd54a00df64d12aef8265bf3f6c2b2b05f4e3ed8af",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "TTECH_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ttech-2a3ca34a",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "单个 YouTube 视频的详情",
+          "refSyntax": "ttech-2a3ca34a@video=<11位视频ID或URL编码>",
+          "examples": [
+            "ttech-2a3ca34a@video=dQw4w9WgXcQ"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ttech-2a3ca34a",
+        "capability": {
+          "type": "channel",
+          "searchable": false,
+          "description": "一个 YouTube 频道及其当前页视频",
+          "refSyntax": "ttech-2a3ca34a@channel=<频道ID、@handle或URL编码>[;cursor=<续页标记>]",
+          "examples": [
+            "ttech-2a3ca34a@channel=@YouTube"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ttech-2a3ca34a",
+        "capability": {
+          "type": "playlist",
+          "searchable": false,
+          "description": "一个 YouTube 播放列表及其当前页视频",
+          "refSyntax": "ttech-2a3ca34a@playlist=<播放列表ID或含list=的URL编码>[;cursor=<续页标记>]",
+          "examples": [
+            "ttech-2a3ca34a@playlist=PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ttech-2a3ca34a",
+        "capability": {
+          "type": "transcript",
+          "searchable": false,
+          "description": "指定 YouTube 视频的字幕或转录文本",
+          "refSyntax": "ttech-2a3ca34a@transcript=<11位视频ID>[;lang=<语言代码>]",
+          "examples": [
+            "ttech-2a3ca34a@transcript=8jPQjjsBbIc;lang=en"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ttech-2a3ca34a",
+        "capability": {
+          "type": "comments",
+          "searchable": false,
+          "description": "指定 YouTube 视频的一页评论",
+          "refSyntax": "ttech-2a3ca34a@comments=<11位视频ID>[;sort=top|newest][;cursor=<续页标记>]",
+          "examples": [
+            "ttech-2a3ca34a@comments=dQw4w9WgXcQ"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ttech-2a3ca34a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "YouTube Data API tutorial",
+            "DeepSeek R1 技术解读",
+            "live coding jazz"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "tuck-exact-mb-video-bitrate-upload-l-f8c13784",
     "platforms": [
       "target",
@@ -21858,6 +22373,78 @@
           "refSyntax": "tuck-exact-mb-video-bitrate-upload-l-f8c13784@video=guide",
           "examples": [
             "tuck-exact-mb-video-bitrate-upload-l-f8c13784@video=guide"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "twitch-streams-channels-vod-chat-dfbc6c74",
+    "platforms": [
+      "twitch",
+      "github",
+      "apify",
+      "airbnb",
+      "tiktok",
+      "youtube",
+      "shopify",
+      "google",
+      "openai"
+    ],
+    "domain": "social",
+    "repo": "wulfcare/scrapers",
+    "url": "https://mcp.apify.com/?tools=wulfcare/twitch-scraper",
+    "objects": [
+      "game-streams",
+      "vod-chat"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Twitch 直播流与 VOD 聊天回放",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f79b96d4e87094d5faf88f3fbf058d109e5aefbd1dc648a433c2a9b03d837f73",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "twitch-streams-channels-vod-chat-dfbc6c74",
+        "capability": {
+          "type": "game-streams",
+          "searchable": false,
+          "description": "Twitch 某个游戏分类下的实时直播流列表；行数据来自上游 mode=streams，当前没有为每条直播流单独分配对象地址，因此内嵌在该业务对象中。",
+          "refSyntax": "twitch-streams-channels-vod-chat-dfbc6c74@game-streams=<urlencoded-game>",
+          "examples": [
+            "twitch-streams-channels-vod-chat-dfbc6c74@game-streams=just-chatting"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "twitch-streams-channels-vod-chat-dfbc6c74",
+        "capability": {
+          "type": "vod-chat",
+          "searchable": false,
+          "description": "指定 Twitch VOD 的时间戳聊天回放；聊天记录来自上游 mode=vod_chat，作为行内数据返回，不拆成独立可寻址对象。",
+          "refSyntax": "twitch-streams-channels-vod-chat-dfbc6c74@vod-chat=<vod-id>",
+          "examples": [
+            "twitch-streams-channels-vod-chat-dfbc6c74@vod-chat=2958427477"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:twitch-streams-channels-vod-chat-dfbc6c74",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "just-chatting"
           ]
         }
       }
@@ -24471,6 +25058,76 @@
           "refSyntax": "yangsik-law-9d5553df@document=<base64url(UTF-8文本)>",
           "examples": [
             "yangsik-law-9d5553df@document=44CM7Y-Q6riw66y86rSA66as67KV44CNIOygnDk5OeyhsA"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "yibeigen-blogdistiller-53192239",
+    "platforms": [
+      "wechat",
+      "cnblogs",
+      "csdn",
+      "jianshu",
+      "juejin"
+    ],
+    "domain": "chinese",
+    "repo": "yibeigen/blogdistiller-mcp",
+    "objects": [
+      "article",
+      "model"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "博萃 BlogDistiller 只读适配器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "5444a9b09c444dab60328766183580ad390b3eb6b7f495c4304b971590a60e9d",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "yibeigen-blogdistiller-53192239",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "单篇文章的 Markdown 正文与抓取元数据。可由搜索候选直接进入，也可仅凭文章 URL 冷启动读取；长文通过 offset 分段并返回 links.next。",
+          "refSyntax": "yibeigen-blogdistiller-53192239@article=<encodeURIComponent(文章URL)>[&offset=<非负整数>]",
+          "examples": [
+            "yibeigen-blogdistiller-53192239@article=https%3A%2F%2Fwww.cnblogs.com%2Fskywang12345%2Fp%2F3323085.html"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "yibeigen-blogdistiller-53192239",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "平台能力模型：该平台是否支持单篇、目录、Playwright 要求、登录要求与 URL 示例，并附当前本机引擎环境状态。",
+          "refSyntax": "yibeigen-blogdistiller-53192239@model=<平台标识>",
+          "examples": [
+            "yibeigen-blogdistiller-53192239@model=cnblogs",
+            "yibeigen-blogdistiller-53192239@model=wechat"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:yibeigen-blogdistiller-53192239",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Java 集合",
+            "Python 异步",
+            "RAG 知识库"
           ]
         }
       }

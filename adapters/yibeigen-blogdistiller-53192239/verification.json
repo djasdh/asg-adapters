@@ -1,0 +1,76 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "yibeigen-blogdistiller-53192239"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:yibeigen_blogdistiller_fetch_article",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:yibeigen_blogdistiller_list_platforms",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:yibeigen_blogdistiller_search_cached_articles",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "yibeigen-blogdistiller-53192239"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "yibeigen-blogdistiller-53192239@article=https%3A%2F%2Fwww.cnblogs.com%2Fskywang12345%2Fp%2F3323085.html",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "yibeigen-blogdistiller-53192239@model=cnblogs",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:yibeigen-blogdistiller-53192239"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:yibeigen-blogdistiller-53192239",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "yibeigen-blogdistiller-53192239",
+  "version": "0.1.0",
+  "packageSha256": "5444a9b09c444dab60328766183580ad390b3eb6b7f495c4304b971590a60e9d",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 592
+}

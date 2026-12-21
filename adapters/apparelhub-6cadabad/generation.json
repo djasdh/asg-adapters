@@ -1,0 +1,18 @@
+{
+  "adapterId": "apparelhub-6cadabad",
+  "revision": "ed1948814a8a0e86935c756f8a8e7102009118e1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 47333,
+      "output": 6485,
+      "reasoning": 20277,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 160022
+}

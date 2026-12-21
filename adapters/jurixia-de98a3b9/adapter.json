@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "jurixia-de98a3b9",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "JURIXIA_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "f753daf52db958cbff2b6cf89b2143610fb61e5a7d7c59a4434d8ac98f105780",
+    "index.mjs": "9e8ad4fbad1fe20dbdde2c9e2dda325213d3771cc8fcca5b6dd49da766afb8ba",
+    "gateway.yaml": "9f73fbb27d5107f91b5542dfb4bdddf5056fb8afd60652182172826fc8590e61"
+  }
+}

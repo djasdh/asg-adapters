@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "twitch-streams-channels-vod-chat-dfbc6c74",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a8b318da62eb38412833dc47665b7481bf0e63a3426b8e6751590461d0779cf3",
+    "index.mjs": "1909f13cdc9b61dcc5491720f61f3d7f1503d57f9cffdb71ea7a3ebf2a3ee62b",
+    "gateway.yaml": "609b8a3e87e7fad6ce1499841be40093bc477afe1454aa272aaade6caf593904"
+  }
+}

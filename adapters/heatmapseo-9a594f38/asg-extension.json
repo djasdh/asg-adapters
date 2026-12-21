@@ -1,0 +1,105 @@
+{
+  "id": "heatmapseo-9a594f38",
+  "name": "HeatmapSEO 本地 SEO 数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "business",
+      "description": "Google 地图商家条目。通过 find_business 按名称、地图链接、Place ID、CID 或经纬度搜索，并用 Place ID、CID 或精确查询定位。",
+      "ref_syntax": "heatmapseo-9a594f38@business=placeId:<placeId> | heatmapseo-9a594f38@business=cid:<cid> | heatmapseo-9a594f38@business=q:<urlencoded-query>",
+      "examples": [
+        "heatmapseo-9a594f38@business=placeId:ChIJN1t_tDeuEmsRUsoyG83frY4"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "上游返回的商家标识"
+          },
+          "name": {
+            "type": "string",
+            "description": "商家名称"
+          },
+          "address": {
+            "type": "string",
+            "description": "商家地址"
+          },
+          "lat": {
+            "type": "number",
+            "description": "纬度"
+          },
+          "lng": {
+            "type": "number",
+            "description": "经度"
+          },
+          "placeId": {
+            "type": "string",
+            "description": "Google Place ID"
+          },
+          "cid": {
+            "type": "string",
+            "description": "Google CID"
+          },
+          "rating": {
+            "type": "number",
+            "description": "评分"
+          },
+          "reviews": {
+            "type": "number",
+            "description": "评价数"
+          },
+          "category": {
+            "type": "string",
+            "description": "商家类别"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "agency",
+      "description": "HeatmapSEO 工作区中的客户机构记录。通过 get_client 按客户 ID 读取，返回客户及其门户信息。",
+      "ref_syntax": "heatmapseo-9a594f38@agency=<urlencoded-client-id>",
+      "examples": [
+        "heatmapseo-9a594f38@agency=ChIJN1t_tDeuEmsRUsoyG83frY4"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_client 返回的客户记录，通常包含 client、portal 等字段。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "map",
+      "description": "HeatmapSEO 地理网格扫描记录。通过 get_scan 按扫描 ID 冷启动读取。",
+      "ref_syntax": "heatmapseo-9a594f38@map=<scan-id>",
+      "examples": [
+        "heatmapseo-9a594f38@map=9f3c2a7b1d"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "get_scan 返回的扫描记录，通常包含扫描配置、点位与排名结果。",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:heatmapseo-9a594f38",
+      "name": "HeatmapSEO 商家搜索",
+      "description": "调用 HeatmapSEO 的 find_business，按名称、城市、地图链接、Place ID、CID 或经纬度搜索 Google 地图商家，返回可直接 resolve 的 business 候选。"
+    }
+  ]
+}

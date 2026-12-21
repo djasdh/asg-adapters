@@ -1,0 +1,53 @@
+{
+  "id": "ttech-2a3ca34a",
+  "name": "TTech API",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:ttech-2a3ca34a",
+      "name": "TTech YouTube 视频搜索",
+      "description": "按关键词搜索公开 YouTube 视频，返回可继续读取的视频候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "video",
+      "description": "单个 YouTube 视频的详情",
+      "ref_syntax": "ttech-2a3ca34a@video=<11位视频ID或URL编码>",
+      "examples": ["ttech-2a3ca34a@video=dQw4w9WgXcQ"],
+      "schema": {"type": "object", "additionalProperties": true}
+    },
+    {
+      "type": "channel",
+      "description": "一个 YouTube 频道及其当前页视频",
+      "ref_syntax": "ttech-2a3ca34a@channel=<频道ID、@handle或URL编码>[;cursor=<续页标记>]",
+      "examples": ["ttech-2a3ca34a@channel=@YouTube"],
+      "schema": {"type": "object", "additionalProperties": true}
+    },
+    {
+      "type": "playlist",
+      "description": "一个 YouTube 播放列表及其当前页视频",
+      "ref_syntax": "ttech-2a3ca34a@playlist=<播放列表ID或含list=的URL编码>[;cursor=<续页标记>]",
+      "examples": ["ttech-2a3ca34a@playlist=PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"],
+      "schema": {"type": "object", "additionalProperties": true}
+    },
+    {
+      "type": "transcript",
+      "description": "指定 YouTube 视频的字幕或转录文本",
+      "ref_syntax": "ttech-2a3ca34a@transcript=<11位视频ID>[;lang=<语言代码>]",
+      "examples": ["ttech-2a3ca34a@transcript=8jPQjjsBbIc;lang=en"],
+      "schema": {"type": "object", "additionalProperties": true}
+    },
+    {
+      "type": "comments",
+      "description": "指定 YouTube 视频的一页评论",
+      "ref_syntax": "ttech-2a3ca34a@comments=<11位视频ID>[;sort=top|newest][;cursor=<续页标记>]",
+      "examples": ["ttech-2a3ca34a@comments=dQw4w9WgXcQ"],
+      "schema": {"type": "object", "additionalProperties": true}
+    }
+  ]
+}
