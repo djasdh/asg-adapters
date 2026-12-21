@@ -1,4 +1,4 @@
-# 已生成 470 个适配器
+# 已生成 474 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -60,6 +60,7 @@
 - [kind-reply-32df81dc](../adapters/kind-reply-32df81dc/) · web · failed · plan
 - [web-search-eval-d43c3e7e](../adapters/web-search-eval-d43c3e7e/) · web · failed · scorecard、overall_report、methodology
 - [screenshot-scout-7ee4e063](../adapters/screenshot-scout-7ee4e063/) · web · untested · screenshot、image、pdf、webpage
+- [corenexis-25830f68](../adapters/corenexis-25830f68/) · web · untested · api、email
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -108,6 +109,7 @@
 - [invos-03ea40c1](../adapters/invos-03ea40c1/) · chinese · untested · period
 - [antiwave-personal-voice-writing-stud-b511a786](../adapters/antiwave-personal-voice-writing-stud-b511a786/) · chinese · untested · account、recent
 - [source-foshan-furniture-4f1113e9](../adapters/source-foshan-furniture-4f1113e9/) · chinese · failed · hs_lookup、cbm_estimate、visa_entry_check
+- [china-law-50ca84c0](../adapters/china-law-50ca84c0/) · chinese · untested · law、citation
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -459,6 +461,7 @@
 - [scorelook-us-real-leather-makeup-0c6b3ed9](../adapters/scorelook-us-real-leather-makeup-0c6b3ed9/) · environment · failed · climate、price
 - [sig-ai-ocean-407c8143](../adapters/sig-ai-ocean-407c8143/) · environment · partial · dataset、model
 - [mycelium-emissions-database-3a6f5ada](../adapters/mycelium-emissions-database-3a6f5ada/) · environment · failed · company、emission、database
+- [sleep-with-the-earth-bf66e433](../adapters/sleep-with-the-earth-bf66e433/) · environment · passed · place、note
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
@@ -470,3 +473,4 @@
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · failed · flight
+- [pdf-generator-eeb9815d](../adapters/pdf-generator-eeb9815d/) · other · failed · api、template

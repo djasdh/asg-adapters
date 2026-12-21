@@ -904,6 +904,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "corenexis-25830f68",
+    "platforms": [],
+    "domain": "web",
+    "repo": "Core-Nexis/corenexis-api",
+    "url": "https://api.corenexis.com/mcp/server",
+    "objects": [
+      "api",
+      "email"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1548,6 +1560,19 @@
       "visa_entry_check"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "china-law-50ca84c0",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "thu-lawyer/china-law-mcp",
+    "objects": [
+      "law",
+      "citation"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -6635,6 +6660,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "sleep-with-the-earth-bf66e433",
+    "platforms": [
+      "noaa"
+    ],
+    "domain": "environment",
+    "repo": "sleepwiththeearth/agent-skills",
+    "url": "https://mcp.sleepwiththeearth.com/mcp",
+    "objects": [
+      "place",
+      "note"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -6773,6 +6812,18 @@
     "url": "https://routeanyday.com/mcp",
     "objects": [
       "flight"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "pdf-generator-eeb9815d",
+    "platforms": [],
+    "domain": "other",
+    "repo": "pdfgeneratorapi/mcp-server",
+    "url": "https://mcp.pdfgeneratorapi.com/mcp",
+    "objects": [
+      "api",
+      "template"
     ],
     "status": "failed"
   }

@@ -1,0 +1,27 @@
+search:
+  sources:
+    corenexis_25830f68_list_apis:
+      type: mcp
+      adapter_only: true
+      tool: corenexis_list_apis
+      transport:
+        type: http
+        url: "https://api.corenexis.com/mcp/server"
+        headers:
+          x-api-key: "env:CORENEXIS_API_KEY"
+      timeout_ms: 30000
+    corenexis_25830f68_email_validate:
+      type: mcp
+      adapter_only: true
+      tool: email_validate
+      transport:
+        type: http
+        url: "https://api.corenexis.com/mcp/server"
+        headers:
+          x-api-key: "env:CORENEXIS_API_KEY"
+      timeout_ms: 30000
+extensions:
+  corenexis-25830f68:
+    mcp_sources:
+      - corenexis_25830f68_list_apis
+      - corenexis_25830f68_email_validate

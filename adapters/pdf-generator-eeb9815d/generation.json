@@ -1,0 +1,18 @@
+{
+  "adapterId": "pdf-generator-eeb9815d",
+  "revision": "07a494360ea5f03578744d302b28be8b7c99ad1c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7113,
+      "output": 2250,
+      "reasoning": 22848,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 186340
+}

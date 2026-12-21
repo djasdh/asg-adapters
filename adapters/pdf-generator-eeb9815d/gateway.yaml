@@ -1,0 +1,14 @@
+search:
+  sources:
+    pdf_generator_eeb9815d_read_operation:
+      type: mcp
+      adapter_only: true
+      tool: read_operation
+      transport:
+        type: http
+        url: "https://mcp.pdfgeneratorapi.com/mcp"
+      timeout_ms: 30000
+extensions:
+  pdf-generator-eeb9815d:
+    mcp_sources:
+      - pdf_generator_eeb9815d_read_operation
