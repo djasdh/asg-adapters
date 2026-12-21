@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "mycelium-emissions-database-3a6f5ada"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "mycelium-emissions-database-3a6f5ada"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "mycelium-emissions-database-3a6f5ada@company=example-company",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "mycelium-emissions-database-3a6f5ada@emission=example-company:2023",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "mycelium-emissions-database-3a6f5ada@database=query=microsoft",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:mycelium-emissions-database-3a6f5ada",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "mycelium-emissions-database-3a6f5ada",
+  "reason": "检查失败",
+  "elapsedMs": 982
+}

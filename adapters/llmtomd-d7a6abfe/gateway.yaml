@@ -1,0 +1,23 @@
+search:
+  sources:
+    llmtomd_get_document:
+      type: mcp
+      adapter_only: true
+      tool: get_document
+      transport:
+        type: http
+        url: "https://mcp.llmtomd.com/mcp"
+      timeout_ms: 30000
+    llmtomd_search_documents:
+      type: mcp
+      adapter_only: true
+      tool: search_documents
+      transport:
+        type: http
+        url: "https://mcp.llmtomd.com/mcp"
+      timeout_ms: 45000
+extensions:
+  llmtomd-d7a6abfe:
+    mcp_sources:
+      - llmtomd_get_document
+      - llmtomd_search_documents

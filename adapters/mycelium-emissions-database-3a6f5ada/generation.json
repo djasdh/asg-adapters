@@ -1,0 +1,18 @@
+{
+  "adapterId": "mycelium-emissions-database-3a6f5ada",
+  "revision": "ec678761377f10fb25f3a27632ec914fa8f7ae99",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2437,
+      "output": 3426,
+      "reasoning": 10087,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 91751
+}

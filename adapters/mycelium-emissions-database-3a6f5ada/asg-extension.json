@@ -1,0 +1,51 @@
+{
+  "id": "mycelium-emissions-database-3a6f5ada",
+  "name": "Mycelium 排放数据库",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:mycelium-emissions-database-3a6f5ada",
+      "name": "Mycelium 公司搜索",
+      "description": "按公司名称搜索 Mycelium 排放数据库，返回可继续读取的公司引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "公司公开档案：身份与注册信息、Mycelium Score、透明度评分及逐年排放汇总。",
+      "ref_syntax": "mycelium-emissions-database-3a6f5ada@company=<entity slug 或 GUID>",
+      "examples": [
+        "mycelium-emissions-database-3a6f5ada@company=example-company"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "emission",
+      "description": "某公司某报告年度的完整温室气体清单，包含 Scope 1、2、3 及各分类的 kgCO2e 数据，并保留 reported 或 estimated 标注。",
+      "ref_syntax": "mycelium-emissions-database-3a6f5ada@emission=<entity slug 或 GUID>:<YYYY>",
+      "examples": [
+        "mycelium-emissions-database-3a6f5ada@emission=example-company:2023"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "database",
+      "description": "按公司名称检索得到的数据库结果集合，data.items 为 company 引用记录；可带国家代码和数量限制。",
+      "ref_syntax": "mycelium-emissions-database-3a6f5ada@database=query=<关键词>[&country=<ISO3>][&limit=<1-25>]",
+      "examples": [
+        "mycelium-emissions-database-3a6f5ada@database=query=microsoft"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

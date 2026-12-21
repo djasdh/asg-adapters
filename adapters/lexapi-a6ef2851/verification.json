@@ -1,0 +1,90 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lexapi-a6ef2851"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LEXAPI_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:lexapi_check_citation"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:lexapi_get_document"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:lexapi_info"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lexapi_get_document",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lexapi_check_citation",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lexapi_info",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lexapi-a6ef2851"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lexapi-a6ef2851@law=32016R0679",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lexapi-a6ef2851@citation=32016R0679",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lexapi-a6ef2851@api=self",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "lexapi-a6ef2851",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 631
+}

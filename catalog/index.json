@@ -872,6 +872,24 @@
     "status": "failed"
   },
   {
+    "adapterId": "web-search-eval-d43c3e7e",
+    "platforms": [
+      "exa",
+      "tavily",
+      "you",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "psinglap/websearch-api-eval",
+    "url": "https://websearch-api-eval.psberkeleymba.workers.dev/mcp",
+    "objects": [
+      "scorecard",
+      "overall_report",
+      "methodology"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1487,6 +1505,35 @@
       "period"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "antiwave-personal-voice-writing-stud-b511a786",
+    "platforms": [
+      "wechat",
+      "xiaohongshu",
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "HackSing/antiwave-mcp",
+    "url": "https://aiwave.top/api/mcp",
+    "objects": [
+      "account",
+      "recent"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "source-foshan-furniture-4f1113e9",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "source-foshan/furniture-tools",
+    "url": "https://tools.sourcefoshan.com/mcp",
+    "objects": [
+      "hs_lookup",
+      "cbm_estimate",
+      "visa_entry_check"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -6062,6 +6109,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "llmtomd-d7a6abfe",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "codeshoel/llmtomd-mcp",
+    "url": "https://mcp.llmtomd.com/mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6406,6 +6464,22 @@
     "status": "partial"
   },
   {
+    "adapterId": "lexapi-a6ef2851",
+    "platforms": [
+      "eurlex",
+      "github"
+    ],
+    "domain": "public",
+    "repo": "Lex-API/lexapi-mcp",
+    "url": "https://mcp.lex-api.com/v1",
+    "objects": [
+      "law",
+      "citation",
+      "api"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6522,6 +6596,19 @@
     "status": "partial"
   },
   {
+    "adapterId": "mycelium-emissions-database-3a6f5ada",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "MyceliumNetwork/mcp-server",
+    "url": "https://mycelium.global/mcp/server",
+    "objects": [
+      "company",
+      "emission",
+      "database"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -6602,6 +6689,19 @@
       "game"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "game-industry-library-28ec2836",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "DerpBicycle/gil-mcp-bridge",
+    "url": "https://gameindustrylibrary.com/api/mcp",
+    "objects": [
+      "article",
+      "filing",
+      "game"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "wwai-bio-microscope-5eb07791",

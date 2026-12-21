@@ -1,0 +1,51 @@
+{
+  "id": "source-foshan-furniture-4f1113e9",
+  "name": "佛山家具外贸工具",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "hs_lookup",
+      "description": "按产品描述或六位 HS 编码查询到的家具候选编码、选择条件、数据集版本与免责声明，以查询条件为地址。",
+      "ref_syntax": "source-foshan-furniture-4f1113e9@hs=query=<URL 编码的产品描述或六位编码>[&category=<分类>][&material=<材质>][&limit=<1-36>]",
+      "examples": [
+        "source-foshan-furniture-4f1113e9@hs=query=wooden+dining+table",
+        "source-foshan-furniture-4f1113e9@hs=query=9403.60"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 find_furniture_hs_code 返回的 structuredContent 对象。"
+      }
+    },
+    {
+      "type": "cbm_estimate",
+      "description": "单个纸箱尺寸或供应商报价体积对应的 CBM、立方英尺、空运体积重与计费重、海运 LCL 计费吨及集装箱建议，以计算参数为地址。",
+      "ref_syntax": "source-foshan-furniture-4f1113e9@cbm=length=<长>&width=<宽>&height=<高>[&quantity=<件数>][&weight=<重量>][&unit=<cm|mm|m|in>][&weight_unit=<kg|lb>][&air_divisor=<体积重除数>] 或 source-foshan-furniture-4f1113e9@cbm=volumes=<逗号分隔的供应商体积 m³>",
+      "examples": [
+        "source-foshan-furniture-4f1113e9@cbm=length=120&width=60&height=50&quantity=10&weight=35",
+        "source-foshan-furniture-4f1113e9@cbm=volumes=12,8.5,3"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 calculate_shipping_cbm 返回的 structuredContent 对象。"
+      }
+    },
+    {
+      "type": "visa_entry_check",
+      "description": "指定护照的中国入境判断，包括免签、仅过境、需签证或旅行证等结论，以及各路线条件、期限、生效日期和官方来源。",
+      "ref_syntax": "source-foshan-furniture-4f1113e9@visa=passport=<国家名|ISO 代码|电话区号>[&days=<天数>][&purpose=<目的>][&arriving_from=<出发地>][&leaving_to=<下一站>][&arrival_date=<日期>]",
+      "examples": [
+        "source-foshan-furniture-4f1113e9@visa=passport=US",
+        "source-foshan-furniture-4f1113e9@visa=passport=91",
+        "source-foshan-furniture-4f1113e9@visa=passport=US&days=5&arriving_from=US&leaving_to=HK"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 check_china_visa_free 返回的 structuredContent 对象。"
+      }
+    }
+  ]
+}

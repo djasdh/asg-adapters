@@ -1,0 +1,67 @@
+{
+  "id": "web-search-eval-d43c3e7e",
+  "name": "Web Search API Eval 基准评估",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "scorecard",
+      "description": "Web Search API Eval 在 overall、gtm、insurance 或 finance 场景下的完整指标记分卡。",
+      "ref_syntax": "web-search-eval-d43c3e7e@scorecard=<overall|gtm|insurance|finance>",
+      "examples": [
+        "web-search-eval-d43c3e7e@scorecard=overall",
+        "web-search-eval-d43c3e7e@scorecard=finance"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "use_case": {
+            "type": "string",
+            "enum": ["overall", "gtm", "insurance", "finance"]
+          },
+          "content": {
+            "type": "string"
+          }
+        },
+        "required": ["use_case", "content"]
+      }
+    },
+    {
+      "type": "overall_report",
+      "description": "基准总体结论：核心发现、总体记分卡、分场景摘要、适用建议与开发者接入指标。",
+      "ref_syntax": "web-search-eval-d43c3e7e@overall_report=latest",
+      "examples": [
+        "web-search-eval-d43c3e7e@overall_report=latest"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string"
+          }
+        },
+        "required": ["content"]
+      }
+    },
+    {
+      "type": "methodology",
+      "description": "基准测试方法：测试执行方式、评分标准、十项指标与局限。",
+      "ref_syntax": "web-search-eval-d43c3e7e@methodology=latest",
+      "examples": [
+        "web-search-eval-d43c3e7e@methodology=latest"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string"
+          }
+        },
+        "required": ["content"]
+      }
+    }
+  ]
+}
