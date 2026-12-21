@@ -734,6 +734,22 @@
     "status": "untested"
   },
   {
+    "adapterId": "emetzor-eu-compliance-domain-checks-5cb135ed",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "rajapdavid/emetzor-compliance-mcp",
+    "url": "https://mcp.apify.com/?tools=signalone-emetzor/eu-safety-gate-recall-check,signalone-emetzor/google-shopping-feed-validator,signalone-emetzor/bulk-email-security-checker,signalone-emetzor/website-security-checker,signalone-emetzor/gtin-ean-upc-validator,signalone-emetzor/bulk-pagespeed-lighthouse-audit,signalone-emetzor/website-technology-detector,signalone-emetzor/website-screenshot-pdf",
+    "objects": [
+      "email",
+      "feed",
+      "screenshot"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1158,6 +1174,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "cn-hotrank-115c6036",
+    "platforms": [
+      "baidu",
+      "douyin",
+      "weibo",
+      "zhihu",
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "Aiearn-lab/cn-hotrank",
+    "url": "https://cn-hotrank.7388603.workers.dev/http",
+    "objects": [
+      "trend"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1511,6 +1544,19 @@
       "jobs"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "openany-dd813204",
+    "platforms": [],
+    "domain": "social",
+    "repo": "siopenany/openany-mcp",
+    "url": "https://mcp.openany.si/",
+    "objects": [
+      "api",
+      "model",
+      "overview"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -5308,5 +5354,18 @@
       "trend"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "plainreference-8b9f5fbe",
+    "platforms": [],
+    "domain": "data",
+    "repo": "meowsigma/plainreference-data",
+    "url": "https://plainreference.com/mcp",
+    "objects": [
+      "article",
+      "dataset",
+      "document"
+    ],
+    "status": "partial"
   }
 ]

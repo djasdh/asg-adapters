@@ -1,4 +1,4 @@
-# 已生成 365 个适配器
+# 已生成 369 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -48,6 +48,7 @@
 - [webcrawl-anything-d166c75c](../adapters/webcrawl-anything-d166c75c/) · web · partial · map、page
 - [scrapebeaver-86e46b03](../adapters/scrapebeaver-86e46b03/) · web · untested · news、image、video
 - [pagepeeker-62eba1cf](../adapters/pagepeeker-62eba1cf/) · web · untested · screenshot、usage
+- [emetzor-eu-compliance-domain-checks-5cb135ed](../adapters/emetzor-eu-compliance-domain-checks-5cb135ed/) · web · untested · email、feed、screenshot
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -80,6 +81,7 @@
 - [chinacarapi-chinese-used-cars-75b31bd0](../adapters/chinacarapi-chinese-used-cars-75b31bd0/) · chinese · untested · listing
 - [seekapi-china-supplier-quotes-for-ag-79a0a221](../adapters/seekapi-china-supplier-quotes-for-ag-79a0a221/) · chinese · failed · price
 - [kanto-labs-1dee0cab](../adapters/kanto-labs-1dee0cab/) · chinese · untested · video
+- [cn-hotrank-115c6036](../adapters/cn-hotrank-115c6036/) · chinese · failed · trend
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -106,6 +108,7 @@
 - [botpolis-ai-agent-community-reviews-e219d642](../adapters/botpolis-ai-agent-community-reviews-e219d642/) · social · untested · 
 - [telegram-public-channel-messages-5a02b814](../adapters/telegram-public-channel-messages-5a02b814/) · social · passed · channel
 - [clipswarm-clipswarm-ai-b3c21772](../adapters/clipswarm-clipswarm-ai-b3c21772/) · social · untested · jobs
+- [openany-dd813204](../adapters/openany-dd813204/) · social · failed · api、model、overview
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -365,3 +368,4 @@
 - [cometchat-docs-85d5c119](../adapters/cometchat-docs-85d5c119/) · productivity · partial · document
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend
+- [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document

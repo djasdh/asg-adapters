@@ -1,0 +1,32 @@
+search:
+  sources:
+    openany_dd813204_search_apis:
+      type: mcp
+      adapter_only: true
+      tool: search_apis
+      transport:
+        type: http
+        url: "https://mcp.openany.si/"
+      timeout_ms: 30000
+    openany_dd813204_get_api:
+      type: mcp
+      adapter_only: true
+      tool: get_api
+      transport:
+        type: http
+        url: "https://mcp.openany.si/"
+      timeout_ms: 30000
+    openany_dd813204_overview:
+      type: mcp
+      adapter_only: true
+      tool: openany_overview
+      transport:
+        type: http
+        url: "https://mcp.openany.si/"
+      timeout_ms: 30000
+extensions:
+  openany-dd813204:
+    mcp_sources:
+      - openany_dd813204_search_apis
+      - openany_dd813204_get_api
+      - openany_dd813204_overview

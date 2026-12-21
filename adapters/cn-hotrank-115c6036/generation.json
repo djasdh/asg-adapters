@@ -1,0 +1,18 @@
+{
+  "adapterId": "cn-hotrank-115c6036",
+  "revision": "565c944832c82bcfd43407c8a8e106a220a026a6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4567,
+      "output": 3054,
+      "reasoning": 3558,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 41800
+}

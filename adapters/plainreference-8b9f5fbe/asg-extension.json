@@ -1,0 +1,62 @@
+{
+  "id": "plainreference-8b9f5fbe",
+  "name": "PlainReference",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "article",
+      "description": "PlainReference 技术参考文章，包含标题、正文与元数据。",
+      "ref_syntax": "plainreference-8b9f5fbe@article=<slug>",
+      "examples": [
+        "plainreference-8b9f5fbe@article=indexnow-protocol-reference"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_article 返回的文章对象；至少包含可识别的文章内容。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "dataset",
+      "description": "PlainReference 公开数据集及其文件列表，按数据集 ID、slug 或文件基名定位。",
+      "ref_syntax": "plainreference-8b9f5fbe@dataset=<id>",
+      "examples": [
+        "plainreference-8b9f5fbe@dataset=agent-instruction-files-matrix-2026-12"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 list_datasets 返回的数据集记录。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "document",
+      "description": "PlainReference 文章的正文/Markdown 文档视图，复用 get_article 的正文内容。",
+      "ref_syntax": "plainreference-8b9f5fbe@document=<slug>",
+      "examples": [
+        "plainreference-8b9f5fbe@document=what-is-agents-md"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["slug", "title", "content"],
+        "properties": {
+          "slug": { "type": "string" },
+          "title": { "type": "string" },
+          "content": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:plainreference-8b9f5fbe",
+      "name": "PlainReference 搜索",
+      "description": "检索 PlainReference 的技术文章与参考文档，返回 article 引用。"
+    }
+  ]
+}
