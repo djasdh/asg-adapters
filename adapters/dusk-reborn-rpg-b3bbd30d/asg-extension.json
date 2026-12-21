@@ -1,0 +1,90 @@
+{
+  "id": "dusk-reborn-rpg-b3bbd30d",
+  "name": "Dusk Reborn 图鉴形态与市场价格",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "form",
+      "description": "Dusk Reborn 已注册的宝可梦形态，包含所属物种、图鉴编号、名称、颜色和形态类型。",
+      "ref_syntax": "dusk-reborn-rpg-b3bbd30d@form=<species>/<name>",
+      "examples": [
+        "dusk-reborn-rpg-b3bbd30d@form=Mew/Mew",
+        "dusk-reborn-rpg-b3bbd30d@form=Mew/ShinyMew"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "species": {
+            "type": "string",
+            "description": "宝可梦物种名"
+          },
+          "dex_number": {
+            "type": "integer",
+            "description": "全国图鉴编号"
+          },
+          "name": {
+            "type": "string",
+            "description": "游戏内精确形态名"
+          },
+          "color": {
+            "type": "string",
+            "description": "形态颜色或异色分类"
+          },
+          "form_type": {
+            "type": "string",
+            "description": "形态类型，例如 base、mega"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      }
+    },
+    {
+      "type": "price",
+      "description": "Dusk Reborn 玩家市场的单个形态价格记录，包含参考价、成交量、存世数量和市场状态。",
+      "ref_syntax": "dusk-reborn-rpg-b3bbd30d@price=<name>",
+      "examples": [
+        "dusk-reborn-rpg-b3bbd30d@price=Shadow%20Shellder"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "display_name": {
+            "type": "string",
+            "description": "市场价格记录显示名"
+          },
+          "reference_price": {
+            "type": "object",
+            "description": "参考价格、币种与计价基准"
+          },
+          "recorded_sales": {
+            "type": "integer",
+            "description": "已记录成交笔数"
+          },
+          "copies_in_game": {
+            "type": "integer",
+            "description": "游戏内存世数量"
+          },
+          "color_bonus": {
+            "type": "object",
+            "description": "颜色形态加成信息"
+          },
+          "price_status": {
+            "type": "string",
+            "description": "价格状态"
+          }
+        },
+        "required": [
+          "display_name"
+        ]
+      }
+    }
+  ]
+}

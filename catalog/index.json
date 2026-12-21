@@ -976,6 +976,34 @@
     "status": "failed"
   },
   {
+    "adapterId": "kurokit-1e0250bd",
+    "platforms": [
+      "rss"
+    ],
+    "domain": "web",
+    "repo": "ArTechIslandapps/kurokit-mcp",
+    "url": "https://mcp.kurokit.com/mcp",
+    "objects": [
+      "event",
+      "collection",
+      "rss-feed",
+      "api"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "dusk-reborn-rpg-b3bbd30d",
+    "platforms": [],
+    "domain": "web",
+    "repo": "rdsdehal/dusk-reborn-mcp",
+    "url": "https://pkmnreborn.com/mcp",
+    "objects": [
+      "form",
+      "price"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -6496,6 +6524,39 @@
     "status": "failed"
   },
   {
+    "adapterId": "tikdataapi-tiktok-data-ffb948c4",
+    "platforms": [
+      "tiktok"
+    ],
+    "domain": "data",
+    "repo": "tikdataapi/tikdataapi",
+    "url": "https://api.tikdataapi.com/mcp",
+    "objects": [
+      "profile",
+      "video",
+      "hashtag",
+      "comment"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "plainprobe-data-via-apify-7a0c31e8",
+    "platforms": [
+      "apify",
+      "youtube",
+      "github"
+    ],
+    "domain": "data",
+    "repo": "Plainprobe/plainprobe-mcp",
+    "url": "https://mcp.apify.com?tools=plainprobe/company-enrichment-by-domain,plainprobe/company-registry-lookup,plainprobe/french-company-profile,plainprobe/company-hiring-signals,plainprobe/website-contact-finder,plainprobe/domain-tech-stack-intelligence,plainprobe/url-to-markdown,plainprobe/document-to-markdown,plainprobe/youtube-transcript-ai,plainprobe/website-seo-ai-readiness-audit,plainprobe/sitemap-url-extractor,plainprobe/bulk-url-status-checker,plainprobe/website-screenshot-monitor",
+    "objects": [
+      "company",
+      "pdf",
+      "transcript"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -6732,6 +6793,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "pasal-id-indonesian-law-a81d94a5",
+    "platforms": [
+      "github"
+    ],
+    "domain": "public",
+    "repo": "Aturio/pasal-id-mcp",
+    "url": "https://mcp.pasal.id/mcp",
+    "objects": [
+      "law",
+      "article",
+      "citation"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6906,6 +6982,20 @@
       "company-jobs"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "carbon-b8bd9b07",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "CarbonDataSolutions/carbon-mcp",
+    "url": "https://mcp.carbondatasolutions.com/mcp",
+    "objects": [
+      "carbon",
+      "post"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "tmdb-6dd07c34",
@@ -7109,5 +7199,18 @@
       "project"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "card-processor-guide-d7cabb98",
+    "platforms": [],
+    "domain": "other",
+    "repo": "brettev/cardprocessorguide-mcp",
+    "url": "https://api.cardprocessorguide.com/mcp",
+    "objects": [
+      "collection",
+      "offer",
+      "profile"
+    ],
+    "status": "partial"
   }
 ]

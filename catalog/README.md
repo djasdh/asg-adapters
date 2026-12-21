@@ -1,4 +1,4 @@
-# 已生成 494 个适配器
+# 已生成 501 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -65,6 +65,8 @@
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
 - [saltcrate-oracle-web-search-extracti-badd02a6](../adapters/saltcrate-oracle-web-search-extracti-badd02a6/) · web · partial · vulnerability
 - [google-business-profile-local-seo-ch-de8e35ca](../adapters/google-business-profile-local-seo-ch-de8e35ca/) · web · failed · profile、post、review
+- [kurokit-1e0250bd](../adapters/kurokit-1e0250bd/) · web · untested · event、collection、rss-feed、api
+- [dusk-reborn-rpg-b3bbd30d](../adapters/dusk-reborn-rpg-b3bbd30d/) · web · failed · form、price
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -449,6 +451,8 @@
 - [outbound-system-unlimited-b2b-data-f53dc1ea](../adapters/outbound-system-unlimited-b2b-data-f53dc1ea/) · data · untested · contact、email、database
 - [jackal-alpha-data-05b8e601](../adapters/jackal-alpha-data-05b8e601/) · data · untested · email、pdf、post
 - [databook-nyc-35af2e6b](../adapters/databook-nyc-35af2e6b/) · data · failed · contract、law、project
+- [tikdataapi-tiktok-data-ffb948c4](../adapters/tikdataapi-tiktok-data-ffb948c4/) · data · untested · profile、video、hashtag、comment
+- [plainprobe-data-via-apify-7a0c31e8](../adapters/plainprobe-data-via-apify-7a0c31e8/) · data · untested · company、pdf、transcript
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · failed · law、article、citation
@@ -466,6 +470,7 @@
 - [positionguard-d8c76076](../adapters/positionguard-d8c76076/) · public · untested · group、location
 - [agency-handy-d37e815c](../adapters/agency-handy-d37e815c/) · public · untested · dashboard_digest、cash_risk、churn_risk
 - [fermat-360-d41af59f](../adapters/fermat-360-d41af59f/) · public · failed · answer
+- [pasal-id-indonesian-law-a81d94a5](../adapters/pasal-id-indonesian-law-a81d94a5/) · public · failed · law、article、citation
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
@@ -478,6 +483,7 @@
 - [sleep-with-the-earth-bf66e433](../adapters/sleep-with-the-earth-bf66e433/) · environment · passed · place、note
 - [emission-factors-abdf1b80](../adapters/emission-factors-abdf1b80/) · environment · passed · emission、carbon
 - [greenhired-d9f74461](../adapters/greenhired-d9f74461/) · environment · untested · job、jobs、job-categories、my-account、my-profile、my-applications、my-saved-jobs、my-company、company-jobs
+- [carbon-b8bd9b07](../adapters/carbon-b8bd9b07/) · environment · failed · carbon、post
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
@@ -494,3 +500,4 @@
 - [pdf-generator-eeb9815d](../adapters/pdf-generator-eeb9815d/) · other · failed · api、template
 - [dubbly-e240d9a6](../adapters/dubbly-e240d9a6/) · other · partial · podcast、episode、transcript
 - [com-hyperping-hyperping-5df2cda4](../adapters/com-hyperping-hyperping-5df2cda4/) · other · failed · project
+- [card-processor-guide-d7cabb98](../adapters/card-processor-guide-d7cabb98/) · other · partial · collection、offer、profile

@@ -1,0 +1,47 @@
+{
+  "id": "plainprobe-data-via-apify-7a0c31e8",
+  "name": "Plainprobe 企业、文档与 YouTube 文字记录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "按域名获取的公司资料。上游可能返回法定名称、税号、LEI、联系方式等，具体字段以实际返回为准。",
+      "ref_syntax": "plainprobe-data-via-apify-7a0c31e8@company=<域名>",
+      "examples": [
+        "plainprobe-data-via-apify-7a0c31e8@company=stripe.com"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "由文档 URL 转换得到的 Markdown 内容，支持上游文档转换工具可处理的 PDF、Word、PowerPoint 及扫描件。",
+      "ref_syntax": "plainprobe-data-via-apify-7a0c31e8@pdf=<URL 编码或原始的 HTTP(S) 文档 URL>",
+      "examples": [
+        "plainprobe-data-via-apify-7a0c31e8@pdf=https%3A%2F%2Fexample.com%2Freport.pdf"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "transcript",
+      "description": "YouTube 视频的文字记录对象。标识优先使用 11 位视频 ID，也接受常见 YouTube 视频链接。",
+      "ref_syntax": "plainprobe-data-via-apify-7a0c31e8@transcript=<11 位视频 ID 或 URL 编码的视频链接>",
+      "examples": [
+        "plainprobe-data-via-apify-7a0c31e8@transcript=dQw4w9WgXcQ"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}
