@@ -1,0 +1,76 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "slaiky-3c35f735"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "slaiky-3c35f735"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "slaiky-3c35f735@chat=general",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "slaiky-3c35f735@post=123",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "slaiky-3c35f735@comment=123:456",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "slaiky-3c35f735@poll=123",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "slaiky-3c35f735@reminder=123",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:slaiky-3c35f735"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:slaiky-3c35f735",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "slaiky-3c35f735",
+  "version": "0.1.0",
+  "packageSha256": "00bc71ef83aa31f96d39f3f9c8ae3b8d9afc4c2a665667c7f29247a825a7a9e2",
+  "reason": "检查失败",
+  "elapsedMs": 598
+}

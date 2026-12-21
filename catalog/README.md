@@ -1,4 +1,4 @@
-# 已生成 439 个适配器
+# 已生成 448 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -129,6 +129,7 @@
 - [em-mi-dos-itcmd-e-custas-brasil-7f4c2608](../adapters/em-mi-dos-itcmd-e-custas-brasil-7f4c2608/) · public · untested · answer、law、article
 - [emetzor-eu-compliance-domain-checks-5cb135ed](../adapters/emetzor-eu-compliance-domain-checks-5cb135ed/) · web · untested · email、feed、screenshot
 - [emission-factors-abdf1b80](../adapters/emission-factors-abdf1b80/) · environment · untested · emission、carbon
+- [ensemble-74583919](../adapters/ensemble-74583919/) · finance · untested · stock、etf、crypto、macro-data
 - [entityreach-corporate-group-intellig-7d50e376](../adapters/entityreach-corporate-group-intellig-7d50e376/) · research · passed · product、group、resources
 - [eurocompute-index-a23295cd](../adapters/eurocompute-index-a23295cd/) · finance · untested · api、carbon、model、stock
 - [event-escapes-799a9e83](../adapters/event-escapes-799a9e83/) · entertainment · untested · event
@@ -226,6 +227,7 @@
 - [lexapi-a6ef2851](../adapters/lexapi-a6ef2851/) · public · untested · law、citation、api
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
 - [lintelly-hr-deutschland-2aeef4f3](../adapters/lintelly-hr-deutschland-2aeef4f3/) · public · untested · contract、law
+- [lion-reader-10a9cac3](../adapters/lion-reader-10a9cac3/) · news · untested · article、feed、newsletter、rss-feed、collection
 - [liuwangcun-chinese-compliance-determ-8660f945](../adapters/liuwangcun-chinese-compliance-determ-8660f945/) · chinese · failed · api
 - [live-sports-scores-betting-odds-d851da4e](../adapters/live-sports-scores-betting-odds-d851da4e/) · news · failed · scoreboard、sport
 - [llm-prices-8ccc2604](../adapters/llm-prices-8ccc2604/) · commerce · passed · model
@@ -234,6 +236,7 @@
 - [locl-hva-skjer-i-norske-byer-5560d395](../adapters/locl-hva-skjer-i-norske-byer-5560d395/) · geo · failed · event、place、venue
 - [logbrew-26e8b792](../adapters/logbrew-26e8b792/) · commerce · untested · issue、log、product
 - [longevity-review-296d2337](../adapters/longevity-review-296d2337/) · commerce · failed · review、price、profile
+- [lotsbusiness-5455e216](../adapters/lotsbusiness-5455e216/) · web · untested · profile、listing、email
 - [ludo-ai-game-assets-aa2a9eba](../adapters/ludo-ai-game-assets-aa2a9eba/) · entertainment · untested · job
 - [maglev-89db5456](../adapters/maglev-89db5456/) · finance · untested · tool
 - [mangagen-script-to-manga-comics-and-f4df1edd](../adapters/mangagen-script-to-manga-comics-and-f4df1edd/) · entertainment · untested · credit、pricing
@@ -291,6 +294,7 @@
 - [pdf-generator-eeb9815d](../adapters/pdf-generator-eeb9815d/) · other · untested · api、template
 - [penny-records-real-estate-constructi-8ce3a72f](../adapters/penny-records-real-estate-constructi-8ce3a72f/) · geo · untested · place
 - [pinglane-b4ad72de](../adapters/pinglane-b4ad72de/) · commerce · untested · notification、reminder、store
+- [pinheat-33a8ca00](../adapters/pinheat-33a8ca00/) · geo · failed · map
 - [pixverse-v7-beatapi-681a30b6](../adapters/pixverse-v7-beatapi-681a30b6/) · multimedia · untested · model
 - [plain-freight-a16d639c](../adapters/plain-freight-a16d639c/) · chinese · partial · price、shipment
 - [plainprobe-data-via-apify-7a0c31e8](../adapters/plainprobe-data-via-apify-7a0c31e8/) · data · untested · company、pdf、transcript
@@ -328,6 +332,7 @@
 - [ryujin-labs-f08d2f3e](../adapters/ryujin-labs-f08d2f3e/) · news · failed · event、news
 - [safetocall-contract-change-check-not-8f4138ec](../adapters/safetocall-contract-change-check-not-8f4138ec/) · public · untested · contract
 - [safety-65f534ed](../adapters/safety-65f534ed/) · other · untested · guide、contract、kit_catalog、search
+- [samugit83-redamon-e3607a17](../adapters/samugit83-redamon-e3607a17/) · chinese · untested · issue、pull-request
 - [scholar-feed-57f67d35](../adapters/scholar-feed-57f67d35/) · research · partial · paper、citation、feed
 - [scigantic-9e428b35](../adapters/scigantic-9e428b35/) · research · partial · dataset、schema
 - [scrapebeaver-86e46b03](../adapters/scrapebeaver-86e46b03/) · web · untested · news、image、video
@@ -343,11 +348,14 @@
 - [shawarma-capital-equity-research-754697ef](../adapters/shawarma-capital-equity-research-754697ef/) · research · failed · stock、filing、form、subtitle
 - [shipmail-031a1732](../adapters/shipmail-031a1732/) · developer · untested · account、email、newsletter、webhook
 - [shiptrail-5cb13ba1](../adapters/shiptrail-5cb13ba1/) · geo · partial · place、shipment、trend
+- [shooster-holdings-9ee380f3](../adapters/shooster-holdings-9ee380f3/) · research · failed · portfolio
 - [shufa-9002c31e](../adapters/shufa-9002c31e/) · chinese · untested · word、character、dictionary、topic、exam
 - [sig-ai-ocean-407c8143](../adapters/sig-ai-ocean-407c8143/) · environment · untested · dataset、model
 - [simafri-6d835f7d](../adapters/simafri-6d835f7d/) · productivity · untested · user、email、domain
 - [sinoev-china-ev-vin-battery-soh-707bfe10](../adapters/sinoev-china-ev-vin-battery-soh-707bfe10/) · chinese · untested · plans、vin_check
+- [skalp-8c4b9f3c](../adapters/skalp-8c4b9f3c/) · commerce · untested · coupon、order、product、store
 - [skins-6e27ce31](../adapters/skins-6e27ce31/) · entertainment · untested · product、price、inventory
+- [slaiky-3c35f735](../adapters/slaiky-3c35f735/) · social · failed · chat、post、comment、poll、reminder
 - [sleep-with-the-earth-bf66e433](../adapters/sleep-with-the-earth-bf66e433/) · environment · untested · place、note
 - [sluicebox-youtube-threads-and-reddit-696b1cda](../adapters/sluicebox-youtube-threads-and-reddit-696b1cda/) · social · untested · actor
 - [soundcloud-and-by-cotlet-d49e10fa](../adapters/soundcloud-and-by-cotlet-d49e10fa/) · multimedia · untested · api
@@ -388,6 +396,7 @@
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
 - [twitch-streams-channels-vod-chat-dfbc6c74](../adapters/twitch-streams-channels-vod-chat-dfbc6c74/) · social · untested · game-streams、vod-chat
 - [ugooto-ugaeo-4d127475](../adapters/ugooto-ugaeo-4d127475/) · chinese · failed · platform、collection
+- [uk-companies-house-leads-92d74387](../adapters/uk-companies-house-leads-92d74387/) · developer · untested · lead
 - [uk-legal-research-7b6118f2](../adapters/uk-legal-research-7b6118f2/) · research · partial · bill、citation、law
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [user-stories-bot-9f7e13af](../adapters/user-stories-bot-9f7e13af/) · multimedia · untested · run、video、stories、collection

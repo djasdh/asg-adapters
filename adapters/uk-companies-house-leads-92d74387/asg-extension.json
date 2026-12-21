@@ -1,0 +1,53 @@
+{
+  "id": "uk-companies-house-leads-92d74387",
+  "name": "UK Companies House Leads",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "lead",
+      "description": "英国 Companies House 新设公司线索中的一条记录，由 Actor 输入查询和页内行号定位。",
+      "ref_syntax": "uk-companies-house-leads-92d74387@lead=<percent-encoded actor input query with &_row=n>",
+      "examples": [
+        "uk-companies-house-leads-92d74387@lead=maxItems%3D1%26_row%3D0"
+      ],
+      "schema": {
+        "type": "object",
+        "required": [
+          "item",
+          "index",
+          "input"
+        ],
+        "properties": {
+          "item": {
+            "type": "object",
+            "description": "上游返回的单条公司线索原始对象。"
+          },
+          "index": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "该线索在相同查询结果中的零基行号。"
+          },
+          "input": {
+            "type": "object",
+            "description": "用于复现该查询的 Actor 输入对象。"
+          }
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:uk-companies-house-leads-92d74387",
+      "name": "UK Companies House Leads",
+      "description": "按 Actor 输入字段查询英国新设公司线索；每行返回一个可再次读取的线索引用。"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "samugit83-redamon-e3607a17",
+  "name": "RedAmon GitHub 议题与拉取请求",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:samugit83-redamon-e3607a17",
+      "name": "RedAmon GitHub 议题与拉取请求",
+      "description": "在 samugit83/redamon 仓库范围内按关键词检索 GitHub Issue 与 Pull Request"
+    }
+  ],
+  "objects": [
+    {
+      "type": "issue",
+      "description": "samugit83/redamon 仓库的 GitHub Issue，按编号定位",
+      "ref_syntax": "samugit83-redamon-e3607a17@issue=<number>",
+      "examples": ["samugit83-redamon-e3607a17@issue=1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "number": {"type": "integer"},
+          "title": {"type": "string"},
+          "state": {"type": "string"},
+          "body": {"type": ["string", "null"]},
+          "html_url": {"type": "string"},
+          "user": {"type": "object"},
+          "labels": {"type": "array"},
+          "created_at": {"type": "string"},
+          "updated_at": {"type": "string"}
+        },
+        "required": ["number", "title"]
+      }
+    },
+    {
+      "type": "pull-request",
+      "description": "samugit83/redamon 仓库的 GitHub Pull Request，按编号定位",
+      "ref_syntax": "samugit83-redamon-e3607a17@pull-request=<number>",
+      "examples": ["samugit83-redamon-e3607a17@pull-request=1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "number": {"type": "integer"},
+          "title": {"type": "string"},
+          "state": {"type": "string"},
+          "body": {"type": ["string", "null"]},
+          "html_url": {"type": "string"},
+          "user": {"type": "object"},
+          "head": {"type": "object"},
+          "base": {"type": "object"},
+          "merged": {"type": "boolean"},
+          "draft": {"type": "boolean"},
+          "created_at": {"type": "string"},
+          "updated_at": {"type": "string"}
+        },
+        "required": ["number", "title"]
+      }
+    }
+  ]
+}

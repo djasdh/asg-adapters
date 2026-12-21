@@ -1,0 +1,49 @@
+search:
+  sources:
+    lion_reader_get_entries:
+      type: mcp
+      adapter_only: true
+      tool: get_entries
+      transport:
+        type: http
+        url: "https://lionreader.com/api/mcp"
+        headers:
+          Authorization: "env:LION_READER_AUTHORIZATION"
+      timeout_ms: 30000
+    lion_reader_list_entries:
+      type: mcp
+      adapter_only: true
+      tool: list_entries
+      transport:
+        type: http
+        url: "https://lionreader.com/api/mcp"
+        headers:
+          Authorization: "env:LION_READER_AUTHORIZATION"
+      timeout_ms: 30000
+    lion_reader_list_subscriptions:
+      type: mcp
+      adapter_only: true
+      tool: list_subscriptions
+      transport:
+        type: http
+        url: "https://lionreader.com/api/mcp"
+        headers:
+          Authorization: "env:LION_READER_AUTHORIZATION"
+      timeout_ms: 30000
+    lion_reader_search_entries:
+      type: mcp
+      adapter_only: true
+      tool: search_entries
+      transport:
+        type: http
+        url: "https://lionreader.com/api/mcp"
+        headers:
+          Authorization: "env:LION_READER_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  lion-reader-10a9cac3:
+    mcp_sources:
+      - lion_reader_get_entries
+      - lion_reader_list_entries
+      - lion_reader_list_subscriptions
+      - lion_reader_search_entries

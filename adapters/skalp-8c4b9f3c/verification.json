@@ -1,0 +1,118 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "skalp-8c4b9f3c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SKALP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:skalp_get_me",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:skalp_list_products",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:skalp_get_product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:skalp_list_orders",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:skalp_get_order",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:skalp_list_coupons",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:skalp_get_coupon",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "skalp-8c4b9f3c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "skalp-8c4b9f3c@coupon=coup_xxx",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "skalp-8c4b9f3c@order=ord_xxx",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "skalp-8c4b9f3c@product=prod_xxx",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "skalp-8c4b9f3c@store=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:skalp"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:skalp",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "skalp-8c4b9f3c",
+  "version": "0.1.0",
+  "packageSha256": "83942f1fec255cef109fc42fc140a936f4b55566ac9eaca6a4ec16bc6956a59e",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 645
+}

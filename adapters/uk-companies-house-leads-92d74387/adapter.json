@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "uk-companies-house-leads-92d74387",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_API_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a98892416e95552db4ca379982287b07689c60298722489ef5fad9c7eca8a16e",
+    "index.mjs": "5e5da8209a785b2b9559f7b8a2a40e4d9a8b86bd0c4a9d61a11bdd9035bade97",
+    "gateway.yaml": "c17ee2218439c6ebf15507f65067ebd2c6e137bf548f4f03b93c6dae5b836f74"
+  }
+}

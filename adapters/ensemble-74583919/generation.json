@@ -1,0 +1,18 @@
+{
+  "adapterId": "ensemble-74583919",
+  "revision": "d0bc155160191401ee723af61cb3f2ebf41fa57e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 11039,
+      "output": 4050,
+      "reasoning": 8900,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 66136
+}

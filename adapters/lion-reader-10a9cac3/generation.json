@@ -1,0 +1,18 @@
+{
+  "adapterId": "lion-reader-10a9cac3",
+  "revision": "4afa98a1b2e457c5154fa7b50e071d25aac6f040",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 52661,
+      "output": 6717,
+      "reasoning": 14486,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 142437
+}

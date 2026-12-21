@@ -1,0 +1,47 @@
+{
+  "id": "lotsbusiness-5455e216",
+  "name": "LotsBusiness 商家资料",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "LotsBusiness 账户中指定企业的 Google 商家资料状态（需企业名称在账户内唯一）。",
+      "ref_syntax": "lotsbusiness-5455e216@profile=<企业名称>",
+      "examples": [
+        "lotsbusiness-5455e216@profile=Acme%20Dental"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_google_business_profile_status 返回的 JSON 对象，原样保留。"
+      }
+    },
+    {
+      "type": "listing",
+      "description": "指定企业按国家和行业匹配的目录刊登指引列表，以及提交目录时使用的一致资料。",
+      "ref_syntax": "lotsbusiness-5455e216@listing=<企业名称>",
+      "examples": [
+        "lotsbusiness-5455e216@listing=Acme%20Dental"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 business_directories(action=list) 返回的 JSON 对象，原样保留。"
+      }
+    },
+    {
+      "type": "email",
+      "description": "指定企业的 LotsMail 商家邮箱配置与验证状态。",
+      "ref_syntax": "lotsbusiness-5455e216@email=<企业名称>",
+      "examples": [
+        "lotsbusiness-5455e216@email=Acme%20Dental"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 business_email(action=status) 返回的 JSON 对象，原样保留。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "lion-reader-10a9cac3",
+  "name": "Lion Reader",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:lion-reader-10a9cac3",
+      "name": "Lion Reader 文章搜索",
+      "description": "在已登录的 Lion Reader 账户中搜索文章，返回可继续读取的文章候选引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "article",
+      "description": "Lion Reader 中的一篇文章或已保存条目，包含标题、正文、来源和已读/星标状态。",
+      "ref_syntax": "lion-reader-10a9cac3@article=<id>",
+      "examples": [
+        "lion-reader-10a9cac3@article=00000000-0000-0000-0000-000000000000"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"] },
+          "content": { "type": ["string", "null"] },
+          "subscriptionId": { "type": ["string", "null"] },
+          "subscriptionIds": { "type": "array", "items": { "type": "string" } },
+          "type": { "type": "string" },
+          "read": { "type": "boolean" },
+          "starred": { "type": "boolean" }
+        },
+        "required": ["id"]
+      }
+    },
+    {
+      "type": "feed",
+      "description": "Lion Reader 账户中的一个订阅，可以是 RSS/Atom 订阅、邮件通讯、合集或已保存条目源。",
+      "ref_syntax": "lion-reader-10a9cac3@feed=<id>",
+      "examples": [
+        "lion-reader-10a9cac3@feed=00000000-0000-0000-0000-000000000001"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "type": "string" },
+          "url": { "type": ["string", "null"] },
+          "title": { "type": ["string", "null"] },
+          "originalTitle": { "type": ["string", "null"] },
+          "tags": { "type": "array" },
+          "fetchFullContent": { "type": "boolean" }
+        },
+        "required": ["id"]
+      }
+    },
+    {
+      "type": "newsletter",
+      "description": "Lion Reader 中类型为邮件通讯的订阅，保留订阅的标题、地址、标签等字段。",
+      "ref_syntax": "lion-reader-10a9cac3@newsletter=<id>",
+      "examples": [
+        "lion-reader-10a9cac3@newsletter=00000000-0000-0000-0000-000000000002"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "type": "string" },
+          "url": { "type": ["string", "null"] },
+          "title": { "type": ["string", "null"] },
+          "originalTitle": { "type": ["string", "null"] },
+          "tags": { "type": "array" }
+        },
+        "required": ["id"]
+      }
+    },
+    {
+      "type": "rss-feed",
+      "description": "Lion Reader 中类型为 RSS/Atom/Web Feed 的订阅，保留订阅的标题、地址、标签等字段。",
+      "ref_syntax": "lion-reader-10a9cac3@rss-feed=<id>",
+      "examples": [
+        "lion-reader-10a9cac3@rss-feed=00000000-0000-0000-0000-000000000003"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "type": { "type": "string" },
+          "url": { "type": ["string", "null"] },
+          "title": { "type": ["string", "null"] },
+          "originalTitle": { "type": ["string", "null"] },
+          "tags": { "type": "array" }
+        },
+        "required": ["id"]
+      }
+    },
+    {
+      "type": "collection",
+      "description": "文章或订阅的分页集合。items 中每项是 {ref, text} 引用记录；links.next 指向下一页。",
+      "ref_syntax": "lion-reader-10a9cac3@collection=<view>[:<cursor>]",
+      "examples": [
+        "lion-reader-10a9cac3@collection=articles",
+        "lion-reader-10a9cac3@collection=subscriptions",
+        "lion-reader-10a9cac3@collection=newsletters",
+        "lion-reader-10a9cac3@collection=rss-feeds"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "view": { "type": "string" },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": { "type": "string" },
+                "text": { "type": "string" }
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ]
+}

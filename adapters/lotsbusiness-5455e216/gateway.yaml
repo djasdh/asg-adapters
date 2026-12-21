@@ -1,0 +1,49 @@
+search:
+  sources:
+    lotsbusiness_list_businesses:
+      type: mcp
+      adapter_only: true
+      tool: list_my_businesses
+      transport:
+        type: http
+        url: "https://api.lots.business/mcp"
+        headers:
+          Authorization: "env:LOTSBUSINESS_API_KEY"
+      timeout_ms: 30000
+    lotsbusiness_google_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_google_business_profile_status
+      transport:
+        type: http
+        url: "https://api.lots.business/mcp"
+        headers:
+          Authorization: "env:LOTSBUSINESS_API_KEY"
+      timeout_ms: 30000
+    lotsbusiness_directories:
+      type: mcp
+      adapter_only: true
+      tool: business_directories
+      transport:
+        type: http
+        url: "https://api.lots.business/mcp"
+        headers:
+          Authorization: "env:LOTSBUSINESS_API_KEY"
+      timeout_ms: 30000
+    lotsbusiness_email:
+      type: mcp
+      adapter_only: true
+      tool: business_email
+      transport:
+        type: http
+        url: "https://api.lots.business/mcp"
+        headers:
+          Authorization: "env:LOTSBUSINESS_API_KEY"
+      timeout_ms: 30000
+extensions:
+  lotsbusiness-5455e216:
+    mcp_sources:
+      - lotsbusiness_list_businesses
+      - lotsbusiness_google_profile
+      - lotsbusiness_directories
+      - lotsbusiness_email

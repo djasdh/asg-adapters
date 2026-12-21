@@ -1,0 +1,13 @@
+search:
+  sources:
+    pinheat_33a8ca00_scan:
+      type: mcp
+      adapter_only: true
+      tool: get_scan
+      transport:
+        type: http
+        url: "https://pinheat.com/api/mcp"
+      timeout_ms: 30000
+extensions:
+  pinheat-33a8ca00:
+    mcp_sources: [pinheat_33a8ca00_scan]

@@ -1,0 +1,59 @@
+{
+  "id": "ensemble-74583919",
+  "name": "ENSEMBLE 市场研究",
+  "description": "通过 ENSEMBLE 只读检索股票、ETF、加密货币候选，并按代码读取资产记录，或按规范数据 ID 读取宏观与市场数据序列。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:ensemble-74583919",
+      "name": "ENSEMBLE 资产候选",
+      "description": "按短语检索 ENSEMBLE 的股票、ETF 和加密货币候选，返回可继续读取的对象引用；不执行完整条件筛选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "stock",
+      "description": "ENSEMBLE 中的股票资产记录，以交易代码定位",
+      "ref_syntax": "ensemble-74583919@stock=<symbol>",
+      "examples": ["ensemble-74583919@stock=AAPL"],
+      "schema": {
+        "type": "object",
+        "description": "list_assets 返回的资产记录，保持上游字段原样"
+      }
+    },
+    {
+      "type": "etf",
+      "description": "ENSEMBLE 中的 ETF 资产记录，以交易代码定位",
+      "ref_syntax": "ensemble-74583919@etf=<symbol>",
+      "examples": ["ensemble-74583919@etf=SPY"],
+      "schema": {
+        "type": "object",
+        "description": "list_assets 返回的资产记录，保持上游字段原样"
+      }
+    },
+    {
+      "type": "crypto",
+      "description": "ENSEMBLE 中的加密货币资产记录，以交易代码定位",
+      "ref_syntax": "ensemble-74583919@crypto=<symbol>",
+      "examples": ["ensemble-74583919@crypto=BTC"],
+      "schema": {
+        "type": "object",
+        "description": "list_assets 返回的资产记录，保持上游字段原样"
+      }
+    },
+    {
+      "type": "macro-data",
+      "description": "ENSEMBLE Data 中的宏观、财政、市场或监管数据序列，以规范数据 ID 定位",
+      "ref_syntax": "ensemble-74583919@macro-data=<canonical-id>",
+      "examples": ["ensemble-74583919@macro-data=treasury:par_yield_10y"],
+      "schema": {
+        "type": "object",
+        "description": "read_data 返回的序列摘要，保持上游字段原样"
+      }
+    }
+  ]
+}

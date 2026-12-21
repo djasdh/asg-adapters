@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "shooster-holdings-9ee380f3",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a272aae9c35ae88bd59ffbb7395aa1cc158a07d65584f781541b70f548910550",
+    "index.mjs": "acfe9c13261682f067a01190870082b51d068b3eba07e68ddc548d10ceb37257",
+    "gateway.yaml": "ccc9385e4814900f0e75f09dbf746e223ec6e9496f8f8bc63ce45549ebfa842f"
+  }
+}

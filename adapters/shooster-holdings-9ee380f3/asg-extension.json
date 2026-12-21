@@ -1,0 +1,23 @@
+{
+  "id": "shooster-holdings-9ee380f3",
+  "name": "Shooster Holdings 公开研究",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "portfolio",
+      "description": "Shooster Holdings 按公开状态划分的投资组合对象。地址中的 current 表示当前投资，previous 表示历史投资；一次读取返回 list_portfolio 对该状态的原始结果。由于上游没有提供可验证的公司独立标识，公司记录内嵌在 data.content 中，不生成公司引用。",
+      "ref_syntax": "shooster-holdings-9ee380f3@portfolio=<current|previous>",
+      "examples": [
+        "shooster-holdings-9ee380f3@portfolio=current",
+        "shooster-holdings-9ee380f3@portfolio=previous"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

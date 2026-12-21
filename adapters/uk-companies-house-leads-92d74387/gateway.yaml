@@ -1,0 +1,16 @@
+search:
+  sources:
+    apify_uk_companies_house:
+      type: mcp
+      adapter_only: true
+      tool: uk-companies-house-leads
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=dedicated_crest/uk-companies-house-leads"
+        headers:
+          Authorization: "env:APIFY_API_TOKEN"
+      timeout_ms: 120000
+extensions:
+  uk-companies-house-leads-92d74387:
+    mcp_sources:
+      - apify_uk_companies_house

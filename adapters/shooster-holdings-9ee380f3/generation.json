@@ -1,0 +1,18 @@
+{
+  "adapterId": "shooster-holdings-9ee380f3",
+  "revision": "c8d59d54873f442de8a0c5a6afce8035652de6db",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3639,
+      "output": 1995,
+      "reasoning": 6198,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 57291
+}

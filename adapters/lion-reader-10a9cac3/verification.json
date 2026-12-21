@@ -1,0 +1,106 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lion-reader-10a9cac3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LION_READER_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lion_reader_get_entries",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lion_reader_list_entries",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lion_reader_list_subscriptions",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lion_reader_search_entries",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lion-reader-10a9cac3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lion-reader-10a9cac3@article=00000000-0000-0000-0000-000000000000",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lion-reader-10a9cac3@feed=00000000-0000-0000-0000-000000000001",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lion-reader-10a9cac3@newsletter=00000000-0000-0000-0000-000000000002",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lion-reader-10a9cac3@rss-feed=00000000-0000-0000-0000-000000000003",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lion-reader-10a9cac3@collection=articles",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:lion-reader-10a9cac3"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:lion-reader-10a9cac3",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "lion-reader-10a9cac3",
+  "version": "0.1.0",
+  "packageSha256": "89cc9c663fe7779da70dae0130aa6996626638822c18620626f002c1d3fd8b64",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 556
+}

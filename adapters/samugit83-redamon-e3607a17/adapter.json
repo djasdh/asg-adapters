@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "samugit83-redamon-e3607a17",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "GITHUB_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a978d03ce0543a721c7b750e027cd0fcadf9fcd132e543b49a2437ee7ed5a7f6",
+    "index.mjs": "5db8804cffb66c561a4055706a5ece17e6a1afb77d08aae1125409a049fd8560",
+    "gateway.yaml": "fb02923545dc9be317d7cf8b59291d1ed4702efeabcec01e44eb96059b5f3e1d"
+  }
+}

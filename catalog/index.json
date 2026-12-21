@@ -7654,6 +7654,99 @@
     ]
   },
   {
+    "adapterId": "ensemble-74583919",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "maddox-southard/ensemble-plugin",
+    "url": "https://api.ensemble.markets/mcp",
+    "objects": [
+      "stock",
+      "etf",
+      "crypto",
+      "macro-data"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "ENSEMBLE 市场研究",
+    "description": "通过 ENSEMBLE 只读检索股票、ETF、加密货币候选，并按代码读取资产记录，或按规范数据 ID 读取宏观与市场数据序列。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1ca1097d7701c99d5b9ecd3252f2981e144ae2027f24fe1a2253f8683f1e4384",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "ENSEMBLE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ensemble-74583919",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "ENSEMBLE 中的股票资产记录，以交易代码定位",
+          "refSyntax": "ensemble-74583919@stock=<symbol>",
+          "examples": [
+            "ensemble-74583919@stock=AAPL"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ensemble-74583919",
+        "capability": {
+          "type": "etf",
+          "searchable": false,
+          "description": "ENSEMBLE 中的 ETF 资产记录，以交易代码定位",
+          "refSyntax": "ensemble-74583919@etf=<symbol>",
+          "examples": [
+            "ensemble-74583919@etf=SPY"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ensemble-74583919",
+        "capability": {
+          "type": "crypto",
+          "searchable": false,
+          "description": "ENSEMBLE 中的加密货币资产记录，以交易代码定位",
+          "refSyntax": "ensemble-74583919@crypto=<symbol>",
+          "examples": [
+            "ensemble-74583919@crypto=BTC"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "ensemble-74583919",
+        "capability": {
+          "type": "macro-data",
+          "searchable": false,
+          "description": "ENSEMBLE Data 中的宏观、财政、市场或监管数据序列，以规范数据 ID 定位",
+          "refSyntax": "ensemble-74583919@macro-data=<canonical-id>",
+          "examples": [
+            "ensemble-74583919@macro-data=treasury:par_yield_10y"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ensemble-74583919",
+        "capability": {
+          "category": "finance",
+          "requiresQuery": true,
+          "description": "财经与市场",
+          "examples": [
+            "unlevered U.S. stock ETFs with low fees",
+            "半导体 股票",
+            "bitcoin ETF"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "entityreach-corporate-group-intellig-7d50e376",
     "platforms": [],
     "domain": "research",
@@ -13484,6 +13577,117 @@
     ]
   },
   {
+    "adapterId": "lion-reader-10a9cac3",
+    "platforms": [
+      "rss"
+    ],
+    "domain": "news",
+    "repo": "brendanlong/lion-reader",
+    "url": "https://lionreader.com/api/mcp",
+    "objects": [
+      "article",
+      "feed",
+      "newsletter",
+      "rss-feed",
+      "collection"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Lion Reader",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "89cc9c663fe7779da70dae0130aa6996626638822c18620626f002c1d3fd8b64",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LION_READER_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "lion-reader-10a9cac3",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "Lion Reader 中的一篇文章或已保存条目，包含标题、正文、来源和已读/星标状态。",
+          "refSyntax": "lion-reader-10a9cac3@article=<id>",
+          "examples": [
+            "lion-reader-10a9cac3@article=00000000-0000-0000-0000-000000000000"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lion-reader-10a9cac3",
+        "capability": {
+          "type": "feed",
+          "searchable": false,
+          "description": "Lion Reader 账户中的一个订阅，可以是 RSS/Atom 订阅、邮件通讯、合集或已保存条目源。",
+          "refSyntax": "lion-reader-10a9cac3@feed=<id>",
+          "examples": [
+            "lion-reader-10a9cac3@feed=00000000-0000-0000-0000-000000000001"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lion-reader-10a9cac3",
+        "capability": {
+          "type": "newsletter",
+          "searchable": false,
+          "description": "Lion Reader 中类型为邮件通讯的订阅，保留订阅的标题、地址、标签等字段。",
+          "refSyntax": "lion-reader-10a9cac3@newsletter=<id>",
+          "examples": [
+            "lion-reader-10a9cac3@newsletter=00000000-0000-0000-0000-000000000002"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lion-reader-10a9cac3",
+        "capability": {
+          "type": "rss-feed",
+          "searchable": false,
+          "description": "Lion Reader 中类型为 RSS/Atom/Web Feed 的订阅，保留订阅的标题、地址、标签等字段。",
+          "refSyntax": "lion-reader-10a9cac3@rss-feed=<id>",
+          "examples": [
+            "lion-reader-10a9cac3@rss-feed=00000000-0000-0000-0000-000000000003"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lion-reader-10a9cac3",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "文章或订阅的分页集合。items 中每项是 {ref, text} 引用记录；links.next 指向下一页。",
+          "refSyntax": "lion-reader-10a9cac3@collection=<view>[:<cursor>]",
+          "examples": [
+            "lion-reader-10a9cac3@collection=articles",
+            "lion-reader-10a9cac3@collection=subscriptions",
+            "lion-reader-10a9cac3@collection=newsletters",
+            "lion-reader-10a9cac3@collection=rss-feeds"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:lion-reader-10a9cac3",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "AI news",
+            "Rust async",
+            "newsletter"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "liuwangcun-chinese-compliance-determ-8660f945",
     "platforms": [],
     "domain": "chinese",
@@ -13933,6 +14137,73 @@
             "GLP-1 telehealth cost in California",
             "rapamycin evidence grade",
             "New York lab access rules"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "lotsbusiness-5455e216",
+    "platforms": [
+      "google",
+      "google-business"
+    ],
+    "domain": "web",
+    "repo": "lotstech/plugins",
+    "url": "https://api.lots.business/mcp",
+    "objects": [
+      "profile",
+      "listing",
+      "email"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "LotsBusiness 商家资料",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bee1f621a735d9cac62e0e412f6467c1725fd57f0ce34eaec8e81337753b55cc",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LOTSBUSINESS_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "lotsbusiness-5455e216",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "LotsBusiness 账户中指定企业的 Google 商家资料状态（需企业名称在账户内唯一）。",
+          "refSyntax": "lotsbusiness-5455e216@profile=<企业名称>",
+          "examples": [
+            "lotsbusiness-5455e216@profile=Acme%20Dental"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lotsbusiness-5455e216",
+        "capability": {
+          "type": "listing",
+          "searchable": false,
+          "description": "指定企业按国家和行业匹配的目录刊登指引列表，以及提交目录时使用的一致资料。",
+          "refSyntax": "lotsbusiness-5455e216@listing=<企业名称>",
+          "examples": [
+            "lotsbusiness-5455e216@listing=Acme%20Dental"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lotsbusiness-5455e216",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "指定企业的 LotsMail 商家邮箱配置与验证状态。",
+          "refSyntax": "lotsbusiness-5455e216@email=<企业名称>",
+          "examples": [
+            "lotsbusiness-5455e216@email=Acme%20Dental"
           ]
         }
       }
@@ -17244,6 +17515,43 @@
     ]
   },
   {
+    "adapterId": "pinheat-33a8ca00",
+    "platforms": [
+      "google",
+      "google-maps"
+    ],
+    "domain": "geo",
+    "repo": "pinheat/mcp",
+    "url": "https://pinheat.com/api/mcp",
+    "objects": [
+      "map"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "PinHeat Google Maps 排名扫描",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "8e9aae0eadf1f35a9efd1d3bc3be638d5f2b0eb1dfa72f806bc26977cfca2752",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "pinheat-33a8ca00",
+        "capability": {
+          "type": "map",
+          "searchable": false,
+          "description": "PinHeat 针对某个 Google Maps 商家和关键词执行的地理网格排名扫描。包含扫描状态、平均排名、前三名覆盖率、领先竞争对手、各网格点排名及报告链接。凭扫描 ID 即可读取，无需 API Key。",
+          "refSyntax": "pinheat-33a8ca00@map=<scanId>",
+          "examples": [
+            "pinheat-33a8ca00@map=9f8ae8f984144de3"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "pixverse-v7-beatapi-681a30b6",
     "platforms": [
       "github",
@@ -19615,6 +19923,75 @@
     ]
   },
   {
+    "adapterId": "samugit83-redamon-e3607a17",
+    "platforms": [
+      "neo4j",
+      "xiaohongshu",
+      "claude"
+    ],
+    "domain": "chinese",
+    "repo": "samugit83/redamon",
+    "objects": [
+      "issue",
+      "pull-request"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "RedAmon GitHub 议题与拉取请求",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ad0ac6b597c8caa1f79e824bd4abedd405c1761ccb6ccb1de0c2ef8f0bc0f6ac",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "GITHUB_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "samugit83-redamon-e3607a17",
+        "capability": {
+          "type": "issue",
+          "searchable": false,
+          "description": "samugit83/redamon 仓库的 GitHub Issue，按编号定位",
+          "refSyntax": "samugit83-redamon-e3607a17@issue=<number>",
+          "examples": [
+            "samugit83-redamon-e3607a17@issue=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "samugit83-redamon-e3607a17",
+        "capability": {
+          "type": "pull-request",
+          "searchable": false,
+          "description": "samugit83/redamon 仓库的 GitHub Pull Request，按编号定位",
+          "refSyntax": "samugit83-redamon-e3607a17@pull-request=<number>",
+          "examples": [
+            "samugit83-redamon-e3607a17@pull-request=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:samugit83-redamon-e3607a17",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "cypher fix",
+            "Neo4j agent",
+            "pull request"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "scholar-feed-57f67d35",
     "platforms": [
       "github"
@@ -20600,6 +20977,43 @@
     ]
   },
   {
+    "adapterId": "shooster-holdings-9ee380f3",
+    "platforms": [
+      "github"
+    ],
+    "domain": "research",
+    "repo": "Shooster-Holdings/agent-tools",
+    "url": "https://shoosterholdings.com/mcp",
+    "objects": [
+      "portfolio"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Shooster Holdings 公开研究",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bd3819c5fe7791bb65363a934000159670b12a14fc6760a0dede2023e8e61f7e",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "shooster-holdings-9ee380f3",
+        "capability": {
+          "type": "portfolio",
+          "searchable": false,
+          "description": "Shooster Holdings 按公开状态划分的投资组合对象。地址中的 current 表示当前投资，previous 表示历史投资；一次读取返回 list_portfolio 对该状态的原始结果。由于上游没有提供可验证的公司独立标识，公司记录内嵌在 data.content 中，不生成公司引用。",
+          "refSyntax": "shooster-holdings-9ee380f3@portfolio=<current|previous>",
+          "examples": [
+            "shooster-holdings-9ee380f3@portfolio=current",
+            "shooster-holdings-9ee380f3@portfolio=previous"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "shufa-9002c31e",
     "platforms": [],
     "domain": "chinese",
@@ -20884,6 +21298,100 @@
     ]
   },
   {
+    "adapterId": "skalp-8c4b9f3c",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "skalpgg/skalp-node",
+    "url": "https://api.skalp.gg/mcp",
+    "objects": [
+      "coupon",
+      "order",
+      "product",
+      "store"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Skalp 商店",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "83942f1fec255cef109fc42fc140a936f4b55566ac9eaca6a4ec16bc6956a59e",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SKALP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "skalp-8c4b9f3c",
+        "capability": {
+          "type": "coupon",
+          "searchable": false,
+          "description": "Skalp 店铺的优惠券，按内部 ID 读取",
+          "refSyntax": "skalp-8c4b9f3c@coupon=<id>",
+          "examples": [
+            "skalp-8c4b9f3c@coupon=coup_xxx"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "skalp-8c4b9f3c",
+        "capability": {
+          "type": "order",
+          "searchable": false,
+          "description": "Skalp 店铺订单，按内部 ID 读取；关联商品通过 links.product 提供",
+          "refSyntax": "skalp-8c4b9f3c@order=<id>",
+          "examples": [
+            "skalp-8c4b9f3c@order=ord_xxx"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "skalp-8c4b9f3c",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "Skalp 店铺商品，可按内部 ID 或 slug 读取",
+          "refSyntax": "skalp-8c4b9f3c@product=<idOrSlug>",
+          "examples": [
+            "skalp-8c4b9f3c@product=prod_xxx"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "skalp-8c4b9f3c",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "当前 API 密钥所绑定的 Skalp 店铺；地址固定为 store=current",
+          "refSyntax": "skalp-8c4b9f3c@store=current",
+          "examples": [
+            "skalp-8c4b9f3c@store=current"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:skalp",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Pro",
+            "SKP-",
+            "WELCOME"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "skins-6e27ce31",
     "platforms": [
       "steam"
@@ -20958,6 +21466,111 @@
             "AK-47 Redline Field-Tested",
             "Karambit Doppler",
             "M4A1-S Printstream"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "slaiky-3c35f735",
+    "platforms": [
+      "you"
+    ],
+    "domain": "social",
+    "repo": "Jonhvmp/slaiky-mcp",
+    "url": "https://app.slaiky.xyz/api/mcp",
+    "objects": [
+      "chat",
+      "post",
+      "comment",
+      "poll",
+      "reminder"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Slaiky 团队聊天",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "00bc71ef83aa31f96d39f3f9c8ae3b8d9afc4c2a665667c7f29247a825a7a9e2",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "slaiky-3c35f735",
+        "capability": {
+          "type": "chat",
+          "searchable": false,
+          "description": "Slaiky 频道。用频道名或频道 ID 精确读取一个频道。",
+          "refSyntax": "slaiky-3c35f735@chat=<频道名或ID>",
+          "examples": [
+            "slaiky-3c35f735@chat=general"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "slaiky-3c35f735",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "Slaiky 消息或主题根消息。按消息 ID 读取。",
+          "refSyntax": "slaiky-3c35f735@post=<消息ID>",
+          "examples": [
+            "slaiky-3c35f735@post=123"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "slaiky-3c35f735",
+        "capability": {
+          "type": "comment",
+          "searchable": false,
+          "description": "Slaiky 主题中的一条回复。地址同时包含主题根消息 ID 和回复 ID。",
+          "refSyntax": "slaiky-3c35f735@comment=<主题消息ID>:<回复ID>",
+          "examples": [
+            "slaiky-3c35f735@comment=123:456"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "slaiky-3c35f735",
+        "capability": {
+          "type": "poll",
+          "searchable": false,
+          "description": "Slaiky 投票或签到轮次的结果对象。按投票 ID 读取。",
+          "refSyntax": "slaiky-3c35f735@poll=<投票ID>",
+          "examples": [
+            "slaiky-3c35f735@poll=123"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "slaiky-3c35f735",
+        "capability": {
+          "type": "reminder",
+          "searchable": false,
+          "description": "Slaiky 提醒。按提醒 ID 从提醒列表定位。",
+          "refSyntax": "slaiky-3c35f735@reminder=<提醒ID>",
+          "examples": [
+            "slaiky-3c35f735@reminder=123"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:slaiky-3c35f735",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "launch",
+            "in:#general from:@alice has:link"
           ]
         }
       }
@@ -23343,6 +23956,59 @@
             "zhihu",
             "掘金",
             "publish"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "uk-companies-house-leads-92d74387",
+    "platforms": [
+      "apify",
+      "github",
+      "gdelt"
+    ],
+    "domain": "developer",
+    "repo": "benbarazandeh/apify-data-tools",
+    "url": "https://mcp.apify.com/?tools=dedicated_crest/uk-companies-house-leads",
+    "objects": [
+      "lead"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "UK Companies House Leads",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "85d5ede1ef3c391976d9d41ae5c44d4dcdd56fd2109816a9099277e68fa38092",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_API_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "uk-companies-house-leads-92d74387",
+        "capability": {
+          "type": "lead",
+          "searchable": false,
+          "description": "英国 Companies House 新设公司线索中的一条记录，由 Actor 输入查询和页内行号定位。",
+          "refSyntax": "uk-companies-house-leads-92d74387@lead=<percent-encoded actor input query with &_row=n>",
+          "examples": [
+            "uk-companies-house-leads-92d74387@lead=maxItems%3D1%26_row%3D0"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:uk-companies-house-leads-92d74387",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "maxItems=3",
+            "postcode=SW1A&maxItems=3"
           ]
         }
       }

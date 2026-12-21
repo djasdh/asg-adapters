@@ -1,0 +1,51 @@
+search:
+  sources:
+    slaiky_search_messages:
+      type: mcp
+      adapter_only: true
+      tool: search_messages
+      transport:
+        type: http
+        url: "https://app.slaiky.xyz/api/mcp"
+      timeout_ms: 30000
+    slaiky_list_channels:
+      type: mcp
+      adapter_only: true
+      tool: list_channels
+      transport:
+        type: http
+        url: "https://app.slaiky.xyz/api/mcp"
+      timeout_ms: 30000
+    slaiky_read_thread:
+      type: mcp
+      adapter_only: true
+      tool: read_thread
+      transport:
+        type: http
+        url: "https://app.slaiky.xyz/api/mcp"
+      timeout_ms: 30000
+    slaiky_get_poll:
+      type: mcp
+      adapter_only: true
+      tool: get_poll
+      transport:
+        type: http
+        url: "https://app.slaiky.xyz/api/mcp"
+      timeout_ms: 30000
+    slaiky_list_reminders:
+      type: mcp
+      adapter_only: true
+      tool: list_reminders
+      transport:
+        type: http
+        url: "https://app.slaiky.xyz/api/mcp"
+      timeout_ms: 30000
+
+extensions:
+  slaiky-3c35f735:
+    mcp_sources:
+      - slaiky_search_messages
+      - slaiky_list_channels
+      - slaiky_read_thread
+      - slaiky_get_poll
+      - slaiky_list_reminders

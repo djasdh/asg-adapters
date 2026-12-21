@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "ensemble-74583919",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ENSEMBLE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7c387143ce27f693978d5dbd4127f73f04b47db20012b57f3f4d3ba9fd8d2755",
+    "index.mjs": "04ac5d5476e129f1a0c91181f293d407306e2006c83f9782b7d5e9237e7af588",
+    "gateway.yaml": "d7d5d3509974a2433b5289323f718fc416e0cacd2d7325c20c64a3d4b6f5ee9e"
+  }
+}

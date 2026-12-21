@@ -1,0 +1,22 @@
+{
+  "id": "pinheat-33a8ca00",
+  "name": "PinHeat Google Maps 排名扫描",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "map",
+      "description": "PinHeat 针对某个 Google Maps 商家和关键词执行的地理网格排名扫描。包含扫描状态、平均排名、前三名覆盖率、领先竞争对手、各网格点排名及报告链接。凭扫描 ID 即可读取，无需 API Key。",
+      "ref_syntax": "pinheat-33a8ca00@map=<scanId>",
+      "examples": [
+        "pinheat-33a8ca00@map=9f8ae8f984144de3"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

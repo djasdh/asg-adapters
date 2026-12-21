@@ -1,0 +1,83 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lotsbusiness-5455e216"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LOTSBUSINESS_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lotsbusiness_list_businesses",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lotsbusiness_google_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lotsbusiness_directories",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lotsbusiness_email",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lotsbusiness-5455e216"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lotsbusiness-5455e216@profile=Acme%20Dental",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lotsbusiness-5455e216@listing=Acme%20Dental",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lotsbusiness-5455e216@email=Acme%20Dental",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "lotsbusiness-5455e216",
+  "version": "0.1.0",
+  "packageSha256": "bee1f621a735d9cac62e0e412f6467c1725fd57f0ce34eaec8e81337753b55cc",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 998
+}

@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "shooster-holdings-9ee380f3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "shooster-holdings-9ee380f3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "shooster-holdings-9ee380f3@portfolio=current",
+      "code": "UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "shooster-holdings-9ee380f3",
+  "version": "0.1.0",
+  "packageSha256": "bd3819c5fe7791bb65363a934000159670b12a14fc6760a0dede2023e8e61f7e",
+  "reason": "检查失败",
+  "elapsedMs": 781
+}

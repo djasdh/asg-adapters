@@ -1,0 +1,176 @@
+{
+  "id": "skalp-8c4b9f3c",
+  "name": "Skalp 商店",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:skalp",
+      "name": "Skalp",
+      "description": "搜索当前 Skalp 店铺的商品、订单、优惠券与店铺信息"
+    }
+  ],
+  "objects": [
+    {
+      "type": "coupon",
+      "description": "Skalp 店铺的优惠券，按内部 ID 读取",
+      "ref_syntax": "skalp-8c4b9f3c@coupon=<id>",
+      "examples": ["skalp-8c4b9f3c@coupon=coup_xxx"],
+      "schema": {
+        "type": "object",
+        "required": ["id", "code", "discountType"],
+        "properties": {
+          "id": {"type": "string"},
+          "code": {"type": "string"},
+          "description": {"type": ["string", "null"]},
+          "discountType": {"type": "string", "enum": ["PERCENT", "FIXED"]},
+          "discountPercent": {"type": ["number", "null"]},
+          "discountAmount": {"type": ["number", "null"]},
+          "productIds": {"type": "array", "items": {"type": "string"}},
+          "disabledWithVolumeDiscounts": {"type": "boolean"},
+          "subscriptionDuration": {"type": "string", "enum": ["ONCE", "REPEATING", "FOREVER"]},
+          "subscriptionMonths": {"type": ["number", "null"]},
+          "validFrom": {"type": "string"},
+          "validTo": {"type": ["string", "null"]},
+          "maxUses": {"type": ["number", "null"]},
+          "usedCount": {"type": "number"},
+          "minPurchaseAmount": {"type": ["number", "null"]},
+          "oneTimePerUser": {"type": "boolean"},
+          "isActive": {"type": "boolean"},
+          "createdAt": {"type": "string"},
+          "updatedAt": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "order",
+      "description": "Skalp 店铺订单，按内部 ID 读取；关联商品通过 links.product 提供",
+      "ref_syntax": "skalp-8c4b9f3c@order=<id>",
+      "examples": ["skalp-8c4b9f3c@order=ord_xxx"],
+      "schema": {
+        "type": "object",
+        "required": ["id", "orderNumber", "status"],
+        "properties": {
+          "id": {"type": "string"},
+          "orderNumber": {"type": "string"},
+          "status": {"type": "string"},
+          "amount": {"type": "number"},
+          "netAmount": {"type": ["number", "null"]},
+          "vatAmount": {"type": ["number", "null"]},
+          "currency": {"type": "string"},
+          "discountAmount": {"type": "number"},
+          "couponCode": {"type": ["string", "null"]},
+          "productId": {"type": "string"},
+          "productName": {"type": "string"},
+          "productSlug": {"type": "string"},
+          "quantity": {"type": "number"},
+          "fulfillmentType": {"type": ["string", "null"]},
+          "buyerEmail": {"type": "string"},
+          "buyerCountry": {"type": ["string", "null"]},
+          "paymentProvider": {"type": ["string", "null"]},
+          "isGift": {"type": "boolean"},
+          "granted": {"type": "boolean"},
+          "deliveryStatus": {"type": ["string", "null"]},
+          "serials": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["id", "productId", "status"],
+              "properties": {
+                "id": {"type": "string"},
+                "productId": {"type": "string"},
+                "status": {"type": "string"},
+                "deliveredAt": {"type": ["string", "null"]},
+                "replacedById": {"type": ["string", "null"]}
+              }
+            }
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "productId": {"type": "string"},
+                "name": {"type": "string"},
+                "price": {"type": ["number", "null"]},
+                "quantity": {"type": "number"},
+                "customFields": {"type": "object"}
+              }
+            }
+          },
+          "metadata": {"type": "object"},
+          "externalRef": {"type": ["string", "null"]},
+          "createdAt": {"type": "string"},
+          "updatedAt": {"type": "string"},
+          "completedAt": {"type": ["string", "null"]}
+        }
+      }
+    },
+    {
+      "type": "product",
+      "description": "Skalp 店铺商品，可按内部 ID 或 slug 读取",
+      "ref_syntax": "skalp-8c4b9f3c@product=<idOrSlug>",
+      "examples": ["skalp-8c4b9f3c@product=prod_xxx"],
+      "schema": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": {"type": "string"},
+          "storeId": {"type": "string"},
+          "name": {"type": "string"},
+          "slug": {"type": "string"},
+          "description": {"type": "string"},
+          "shortDescription": {"type": ["string", "null"]},
+          "price": {"type": "number"},
+          "comparePrice": {"type": ["number", "null"]},
+          "currency": {"type": "string"},
+          "prices": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "currency": {"type": "string"},
+                "price": {"type": "number"}
+              }
+            }
+          },
+          "status": {"type": "string"},
+          "productType": {"type": "string"},
+          "billingInterval": {"type": ["string", "null"]},
+          "fulfillmentType": {"type": ["string", "null"]},
+          "game": {"type": ["string", "null"]},
+          "category": {"type": "string"},
+          "tags": {"type": "array", "items": {"type": "string"}},
+          "images": {"type": "array", "items": {"type": "string"}},
+          "stock": {"type": ["number", "null"]},
+          "salesCount": {"type": "number"},
+          "rating": {"type": ["number", "null"]},
+          "reviewCount": {"type": "number"},
+          "url": {"type": "string"},
+          "createdAt": {"type": "string"},
+          "updatedAt": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "store",
+      "description": "当前 API 密钥所绑定的 Skalp 店铺；地址固定为 store=current",
+      "ref_syntax": "skalp-8c4b9f3c@store=current",
+      "examples": ["skalp-8c4b9f3c@store=current"],
+      "schema": {
+        "type": "object",
+        "required": ["id", "name", "slug", "currency"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "slug": {"type": "string"},
+          "currency": {"type": "string"},
+          "url": {"type": ["string", "null"]}
+        }
+      }
+    }
+  ]
+}
