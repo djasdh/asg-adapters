@@ -1,0 +1,27 @@
+search:
+  sources:
+    simafri_suite_account:
+      type: mcp
+      adapter_only: true
+      tool: suite_account
+      transport:
+        type: http
+        url: "https://mcp.simafri.com/v1/mcp"
+        headers:
+          Authorization: "env:SIMAFRI_MCP_TOKEN"
+      timeout_ms: 30000
+    simafri_suite_domains:
+      type: mcp
+      adapter_only: true
+      tool: suite_domains
+      transport:
+        type: http
+        url: "https://mcp.simafri.com/v1/mcp"
+        headers:
+          Authorization: "env:SIMAFRI_MCP_TOKEN"
+      timeout_ms: 30000
+extensions:
+  simafri-6d835f7d:
+    mcp_sources:
+      - simafri_suite_account
+      - simafri_suite_domains

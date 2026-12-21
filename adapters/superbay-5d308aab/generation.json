@@ -1,0 +1,18 @@
+{
+  "adapterId": "superbay-5d308aab",
+  "revision": "64045d9a474ca8a7ad85997d4d664c298a7de2bb",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2791,
+      "output": 2171,
+      "reasoning": 8139,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 76660
+}

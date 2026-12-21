@@ -1,0 +1,41 @@
+search:
+  sources:
+    green_jobs_hq_search:
+      type: mcp
+      adapter_only: true
+      tool: search_green_jobs
+      transport:
+        type: http
+        url: https://mcp.greenjobshq.com
+      timeout_ms: 30000
+    green_jobs_hq_job:
+      type: mcp
+      adapter_only: true
+      tool: get_green_job
+      transport:
+        type: http
+        url: https://mcp.greenjobshq.com
+      timeout_ms: 30000
+    green_jobs_hq_company:
+      type: mcp
+      adapter_only: true
+      tool: get_green_company
+      transport:
+        type: http
+        url: https://mcp.greenjobshq.com
+      timeout_ms: 30000
+    green_jobs_hq_overview:
+      type: mcp
+      adapter_only: true
+      tool: green_jobs_overview
+      transport:
+        type: http
+        url: https://mcp.greenjobshq.com
+      timeout_ms: 30000
+extensions:
+  green-jobs-hq-db53c0a7:
+    mcp_sources:
+      - green_jobs_hq_search
+      - green_jobs_hq_job
+      - green_jobs_hq_company
+      - green_jobs_hq_overview

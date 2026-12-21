@@ -1,0 +1,18 @@
+{
+  "adapterId": "green-jobs-hq-db53c0a7",
+  "revision": "1a6253d8ca3b29975a537df71c87eae9314bee7d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5035,
+      "output": 5225,
+      "reasoning": 42348,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 322736
+}

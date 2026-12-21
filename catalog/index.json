@@ -6361,6 +6361,32 @@
     "status": "untested"
   },
   {
+    "adapterId": "pallyy-bcba7dcf",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "pallyysocial/pallyy-agent",
+    "url": "https://app.pallyy.com/mcp",
+    "objects": [
+      "post",
+      "note",
+      "review"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "simafri-6d835f7d",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "simafri/simafri-mcp",
+    "url": "https://mcp.simafri.com/v1/mcp",
+    "objects": [
+      "user",
+      "email",
+      "domain"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -7011,6 +7037,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "sharepdf-56e155fe",
+    "platforms": [
+      "who"
+    ],
+    "domain": "public",
+    "repo": "vempushq/sharepdf-mcp",
+    "url": "https://sharepdf.app/mcp",
+    "objects": [
+      "account",
+      "documents"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -7282,6 +7322,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "green-jobs-hq-db53c0a7",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "freeman14/green-jobs-hq-mcp",
+    "url": "https://mcp.greenjobshq.com",
+    "objects": [
+      "overview",
+      "job",
+      "company"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -7446,6 +7499,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "skins-6e27ce31",
+    "platforms": [
+      "steam"
+    ],
+    "domain": "entertainment",
+    "repo": "apiskins/mcp",
+    "url": "https://api.apiskins.com/mcp",
+    "objects": [
+      "product",
+      "price",
+      "inventory"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "wwai-bio-microscope-5eb07791",
     "platforms": [],
     "domain": "other",
@@ -7552,6 +7620,19 @@
     "objects": [
       "issue",
       "review"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "superbay-5d308aab",
+    "platforms": [],
+    "domain": "other",
+    "repo": "leadbay/superbay-plugin",
+    "url": "https://superbay.ai/mcp",
+    "objects": [
+      "answer",
+      "chat",
+      "group"
     ],
     "status": "failed"
   }

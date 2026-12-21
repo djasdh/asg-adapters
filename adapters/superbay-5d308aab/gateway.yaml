@@ -1,0 +1,32 @@
+search:
+  sources:
+    superbay_5d308aab_me:
+      type: mcp
+      adapter_only: true
+      tool: me
+      transport:
+        type: http
+        url: "https://superbay.ai/mcp"
+      timeout_ms: 30000
+    superbay_5d308aab_my_messages:
+      type: mcp
+      adapter_only: true
+      tool: my_messages
+      transport:
+        type: http
+        url: "https://superbay.ai/mcp"
+      timeout_ms: 30000
+    superbay_5d308aab_my_groups:
+      type: mcp
+      adapter_only: true
+      tool: my_groups
+      transport:
+        type: http
+        url: "https://superbay.ai/mcp"
+      timeout_ms: 30000
+extensions:
+  superbay-5d308aab:
+    mcp_sources:
+      - superbay_5d308aab_me
+      - superbay_5d308aab_my_messages
+      - superbay_5d308aab_my_groups

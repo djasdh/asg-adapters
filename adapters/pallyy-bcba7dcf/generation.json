@@ -1,0 +1,18 @@
+{
+  "adapterId": "pallyy-bcba7dcf",
+  "revision": "f0069c30609598d4aa7e4e5fdd8c1d558b60e112",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 1942,
+      "output": 2279,
+      "reasoning": 7264,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 70155
+}

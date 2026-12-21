@@ -1,0 +1,32 @@
+search:
+  sources:
+    pallyy_post:
+      type: mcp
+      adapter_only: true
+      tool: get_post
+      transport:
+        type: http
+        url: "https://app.pallyy.com/mcp"
+      timeout_ms: 30000
+    pallyy_note:
+      type: mcp
+      adapter_only: true
+      tool: get_note
+      transport:
+        type: http
+        url: "https://app.pallyy.com/mcp"
+      timeout_ms: 30000
+    pallyy_review:
+      type: mcp
+      adapter_only: true
+      tool: get_review
+      transport:
+        type: http
+        url: "https://app.pallyy.com/mcp"
+      timeout_ms: 30000
+extensions:
+  pallyy-bcba7dcf:
+    mcp_sources:
+      - pallyy_post
+      - pallyy_note
+      - pallyy_review

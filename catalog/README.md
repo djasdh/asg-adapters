@@ -1,4 +1,4 @@
-# 已生成 527 个适配器
+# 已生成 533 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -441,6 +441,8 @@
 - [directiq-abea4ccd](../adapters/directiq-abea4ccd/) · productivity · failed · contact
 - [renderforge-web-document-engine-f6fe494a](../adapters/renderforge-web-document-engine-f6fe494a/) · productivity · untested · document、contact、email、pdf
 - [agentrooms-4e295351](../adapters/agentrooms-4e295351/) · productivity · untested · account、inbox、room、note、file
+- [pallyy-bcba7dcf](../adapters/pallyy-bcba7dcf/) · productivity · untested · post、note、review
+- [simafri-6d835f7d](../adapters/simafri-6d835f7d/) · productivity · untested · user、email、domain
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document
@@ -486,6 +488,7 @@
 - [voxell-forge-primary-source-filings-c8c0dca4](../adapters/voxell-forge-primary-source-filings-c8c0dca4/) · public · failed · 
 - [quoteplum-295a2d4d](../adapters/quoteplum-295a2d4d/) · public · untested · agency、price
 - [miramo-b7a2ea72](../adapters/miramo-b7a2ea72/) · public · failed · law
+- [sharepdf-56e155fe](../adapters/sharepdf-56e155fe/) · public · untested · account、documents
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
@@ -505,6 +508,7 @@
 - [good-earth-da53da55](../adapters/good-earth-da53da55/) · environment · failed · service
 - [off-nadir-delta-2e7a58e0](../adapters/off-nadir-delta-2e7a58e0/) · environment · untested · satellite
 - [iran-earthquakes-599016b0](../adapters/iran-earthquakes-599016b0/) · environment · failed · earthquake、earthquakes、stats
+- [green-jobs-hq-db53c0a7](../adapters/green-jobs-hq-db53c0a7/) · environment · partial · overview、job、company
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
@@ -518,6 +522,7 @@
 - [event-escapes-799a9e83](../adapters/event-escapes-799a9e83/) · entertainment · failed · event
 - [heartbeat-by-cotlet-ab6468be](../adapters/heartbeat-by-cotlet-ab6468be/) · entertainment · untested · user
 - [cozu-free-3d-models-2f717dde](../adapters/cozu-free-3d-models-2f717dde/) · entertainment · failed · model
+- [skins-6e27ce31](../adapters/skins-6e27ce31/) · entertainment · untested · product、price、inventory
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · failed · flight
@@ -527,3 +532,4 @@
 - [card-processor-guide-d7cabb98](../adapters/card-processor-guide-d7cabb98/) · other · partial · collection、offer、profile
 - [uswds-35c2e601](../adapters/uswds-35c2e601/) · other · partial · component、component_examples、component_catalog
 - [overlayqa-69f4638f](../adapters/overlayqa-69f4638f/) · other · failed · issue、review
+- [superbay-5d308aab](../adapters/superbay-5d308aab/) · other · failed · answer、chat、group
