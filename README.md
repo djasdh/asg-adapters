@@ -4,6 +4,8 @@
 
 **[浏览适配器](catalog/README.md) · [机器目录](catalog/index.json) · [首批选材](batches/001/selection.jsonl) · [运行进度](batches/001/report.md) · [Actions](https://github.com/djasdh/asg-adapters/actions)**
 
+仓库分发协议草案见 [ASG Adapter Repository Protocol V1（草案，尚未实现）](https://github.com/djasdh/agent_search_gateway/blob/dev/docs/adapter-repository-contract.md)。当前“直接读取”方式保持不变。
+
 ## 直接读取
 
 把目标目录中的 `asg-extension.json` 与 `index.mjs` 放入 ASG 安装根的 `data/extensions/<adapterId>/`。将 `gateway.yaml` 的 `search.sources` 和 `extensions` 按键合并到本机配置，按适配器说明准备上游环境并重启网关。纯配置来源只需合并配置。
