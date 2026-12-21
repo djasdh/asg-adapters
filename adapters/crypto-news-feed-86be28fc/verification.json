@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "crypto-news-feed-86be28fc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "crypto-news-feed-86be28fc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "crypto-news-feed-86be28fc@news=latest",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "crypto-news-feed-86be28fc",
+  "reason": "检查失败",
+  "elapsedMs": 917
+}

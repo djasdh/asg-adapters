@@ -1,0 +1,18 @@
+{
+  "adapterId": "hyperodds-b3e1842d",
+  "revision": "c3871fadea012d84ae01b31850da83353abae21c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3793,
+      "output": 1327,
+      "reasoning": 2181,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 28923
+}

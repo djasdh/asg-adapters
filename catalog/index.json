@@ -329,6 +329,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "nordicmcp-google-mail-5356537f",
+    "platforms": [
+      "google",
+      "gmail",
+      "stripe"
+    ],
+    "domain": "web",
+    "repo": "pefman/nordicmcp.eu",
+    "url": "https://nordicmcp.eu/mcp/google-mail/{token}",
+    "objects": [
+      "message"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -357,6 +372,18 @@
     "url": "https://doesitworkin.com/mcp",
     "objects": [
       "map"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "memecub-bfdbda44",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "liyupi/memecub",
+    "url": "https://memecub.com/mcp",
+    "objects": [
+      "meme",
+      "category"
     ],
     "status": "failed"
   },
@@ -572,6 +599,17 @@
     "status": "failed"
   },
   {
+    "adapterId": "hyperodds-b3e1842d",
+    "platforms": [],
+    "domain": "research",
+    "repo": "usehyperodds/hyperodds-mcp",
+    "url": "https://api.usehyperodds.com/mcp",
+    "objects": [
+      "stock"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -657,6 +695,20 @@
     "url": "https://api.boscolabs.dev/mcp?tools=search_sec_filings,search_sec_insider_trades,get_sec_ownership,get_sec_financials,search_sec_companies_by_financials,plan_records_query",
     "objects": [
       "filing"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "crypto-news-feed-86be28fc",
+    "platforms": [
+      "github",
+      "coingecko"
+    ],
+    "domain": "finance",
+    "repo": "Br0ski777/crypto-news-x402",
+    "url": "https://crypto-news.api.klymax402.com/mcp",
+    "objects": [
+      "news"
     ],
     "status": "failed"
   },
@@ -1034,5 +1086,23 @@
       "event"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "penny-records-real-estate-constructi-8ce3a72f",
+    "platforms": [
+      "sec-edgar",
+      "crossref",
+      "openalex",
+      "epa",
+      "who",
+      "clinicaltrials"
+    ],
+    "domain": "geo",
+    "repo": "bz18holdings/penny-records-mcp",
+    "url": "https://api.pennyrecords.com/topics/places/mcp",
+    "objects": [
+      "place"
+    ],
+    "status": "untested"
   }
 ]

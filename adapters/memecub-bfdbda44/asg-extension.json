@@ -1,0 +1,43 @@
+{
+  "id": "memecub-bfdbda44",
+  "name": "memecub 表情包",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "meme",
+      "description": "按关键词搜索得到的单个表情包条目，地址由查询词和该次查询中的名次组成",
+      "ref_syntax": "memecub-bfdbda44@meme=<encodeURIComponent(query)>/<rank>",
+      "examples": [
+        "memecub-bfdbda44@meme=facepalm/1",
+        "memecub-bfdbda44@meme=%E6%97%A0%E8%AF%AD/1"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "category",
+      "description": "memecub 表情包库的分类列表",
+      "ref_syntax": "memecub-bfdbda44@categories=all",
+      "examples": [
+        "memecub-bfdbda44@categories=all"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:memecub-bfdbda44",
+      "name": "memecub 表情包搜索",
+      "description": "按情绪、反应或角色搜索中英文表情包与反应梗图"
+    }
+  ]
+}

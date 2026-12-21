@@ -1,0 +1,14 @@
+search:
+  sources:
+    crypto_news_feed_get_latest_news:
+      type: mcp
+      adapter_only: true
+      tool: crypto_get_latest_news
+      transport:
+        type: http
+        url: "https://crypto-news.api.klymax402.com/mcp"
+      timeout_ms: 30000
+extensions:
+  crypto-news-feed-86be28fc:
+    mcp_sources:
+      - crypto_news_feed_get_latest_news

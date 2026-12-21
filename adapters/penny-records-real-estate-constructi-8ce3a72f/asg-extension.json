@@ -1,0 +1,29 @@
+{
+  "id": "penny-records-real-estate-constructi-8ce3a72f",
+  "name": "Penny Records：房地产、建筑与地点",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "place",
+      "description": "按完整地址查询地点信息（上游 get_flood_zone：洪水区及地址相关地点数据，通常附带来源链接）。上游调用一般需要有效的 Penny Records API Key。",
+      "ref_syntax": "penny-records-real-estate-constructi-8ce3a72f@place=<完整街道地址>",
+      "examples": [
+        "penny-records-real-estate-constructi-8ce3a72f@place=10 Ocean Ave, Milford, CT 06460"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "Penny Records get_flood_zone 返回的 JSON 对象，具体字段以上游实际响应为准。",
+        "properties": {
+          "sources": {
+            "type": "array",
+            "description": "上游返回的数据来源链接列表（若响应包含该字段）。"
+          }
+        }
+      }
+    }
+  ]
+}

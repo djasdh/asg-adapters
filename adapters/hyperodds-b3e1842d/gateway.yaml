@@ -1,0 +1,13 @@
+search:
+  sources:
+    hyperodds_stock:
+      type: mcp
+      adapter_only: true
+      tool: odds_lighter_snapshot
+      transport:
+        type: http
+        url: "https://api.usehyperodds.com/mcp"
+      timeout_ms: 30000
+extensions:
+  hyperodds-b3e1842d:
+    mcp_sources: [hyperodds_stock]

@@ -1,0 +1,57 @@
+{
+  "id": "crypto-news-feed-86be28fc",
+  "name": "加密新闻动态",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "Crypto News Feed 的最新加密新闻快照，可读取全部币种或按代币符号筛选。文章随上游更新而变化，行内文章没有独立的冷启动地址。",
+      "ref_syntax": "crypto-news-feed-86be28fc@news=<latest|token:SYMBOL>",
+      "examples": [
+        "crypto-news-feed-86be28fc@news=latest",
+        "crypto-news-feed-86be28fc@news=token:BTC"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "token": {
+            "type": ["string", "null"],
+            "description": "筛选使用的代币符号；读取全部新闻时为 null"
+          },
+          "total": {
+            "type": "number",
+            "description": "上游返回的匹配新闻总数，缺失时为本次返回的文章数"
+          },
+          "articles": {
+            "type": "array",
+            "description": "新闻文章行内数据",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": { "type": "string" },
+                "url": { "type": "string" },
+                "source": { "type": "string" },
+                "publishedAt": { "type": "string" },
+                "sentiment": {
+                  "type": "number",
+                  "description": "情绪分数，-1 至 +1，负数偏空、正数偏多"
+                },
+                "mentionedTokens": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                },
+                "category": { "type": "string" }
+              },
+              "required": ["title", "url"]
+            }
+          }
+        },
+        "required": ["token", "total", "articles"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "hyperodds-b3e1842d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "hyperodds-b3e1842d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "hyperodds-b3e1842d@stock=NVDA"
+    }
+  ],
+  "adapterId": "hyperodds-b3e1842d",
+  "elapsedMs": 1470
+}

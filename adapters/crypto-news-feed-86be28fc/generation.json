@@ -1,0 +1,18 @@
+{
+  "adapterId": "crypto-news-feed-86be28fc",
+  "revision": "abb9d9d824d9aa3c7fc002b83f924e23dc202c5f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4267,
+      "output": 2198,
+      "reasoning": 4631,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 44450
+}

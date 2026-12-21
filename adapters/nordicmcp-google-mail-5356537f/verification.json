@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "nordicmcp-google-mail-5356537f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "nordicmcp-google-mail-5356537f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "nordicmcp-google-mail-5356537f@message=18f2a1b3c4d5e6f7",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:nordicmcp-google-mail-5356537f",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "nordicmcp-google-mail-5356537f",
+  "reason": "检查失败",
+  "elapsedMs": 1196
+}
