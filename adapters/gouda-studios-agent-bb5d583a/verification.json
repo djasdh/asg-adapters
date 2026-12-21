@@ -1,0 +1,89 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "gouda-studios-agent-bb5d583a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:GOUDA_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gouda_contact",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gouda_review",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gouda_transcript",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gouda_trend",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "gouda-studios-agent-bb5d583a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gouda-studios-agent-bb5d583a@contact=https%3A%2F%2Fwww.apple.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gouda-studios-agent-bb5d583a@review=app=Spotify&store=both&country=us&language=en&sort=newest&limit=20",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gouda-studios-agent-bb5d583a@transcript=dQw4w9WgXcQ",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gouda-studios-agent-bb5d583a@trend=term=ai%20agents&geo=US&timeRange=today%2012-m",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "gouda-studios-agent-bb5d583a",
+  "version": "0.1.0",
+  "packageSha256": "9c6b3179ebcad9262e737ff5131ae6c6dff4ede4b31dd2d25102c2f3350e9291",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 960
+}

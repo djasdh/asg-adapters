@@ -1,0 +1,13 @@
+search:
+  sources:
+    hf_blog_data_session_query:
+      type: mcp
+      adapter_only: true
+      tool: data_session_query
+      transport:
+        type: http
+        url: "https://a2awire.com/mcp/data/hfblogwatch-hugging-face-blog-official-announcements-community-posts-b7c9f8/http"
+      timeout_ms: 30000
+extensions:
+  hugging-face-blog-announcements-buy-4f686d21:
+    mcp_sources: [hf_blog_data_session_query]

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "social2api-5e6c190a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "social2api-mcp"
+    ],
+    "credentials": [
+      "SOCIAL2API_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4a0a43debfef1ddb7bd329b609ad6d56e1aa026facd9fc651fc4836329d00c21",
+    "index.mjs": "585a998ace8aaa83c70a506fcfc21ae15e79de3a17b4f6ed2f5dfbd0ee0dc9ec",
+    "gateway.yaml": "9b0ffcf364be6169a4becb3338224fcf66f881f55b62bcca55079de764ce59ca"
+  }
+}

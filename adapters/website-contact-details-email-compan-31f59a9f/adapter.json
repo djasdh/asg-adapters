@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "website-contact-details-email-compan-31f59a9f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4833e0bae3b0b35788efe2b3adcb55a0b0c5bf01e00d8e9eba920695c112d2b7",
+    "index.mjs": "51d5e7e799769c69a94a696ff9d48770c346dc30856f9c45c0c8ac2561ac788d",
+    "gateway.yaml": "c2eb29f3bcae12dcd25ff440401a6aa2e8c8e74a5d4eecd87d50d8ae77e747bb"
+  }
+}

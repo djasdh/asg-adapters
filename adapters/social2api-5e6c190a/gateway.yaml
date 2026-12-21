@@ -1,0 +1,18 @@
+search:
+  sources:
+    social2api_channels_live:
+      type: mcp
+      adapter_only: true
+      tool: social_live
+      transport:
+        type: stdio
+        command: social2api-mcp
+        args: []
+        env:
+          SOCIAL2API_API_KEY: "env:SOCIAL2API_API_KEY"
+          SOCIAL2API_MAX_ATTEMPTS: "1"
+      timeout_ms: 130000
+extensions:
+  social2api-5e6c190a:
+    mcp_sources:
+      - social2api_channels_live

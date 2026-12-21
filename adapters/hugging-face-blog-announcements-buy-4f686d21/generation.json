@@ -1,0 +1,18 @@
+{
+  "adapterId": "hugging-face-blog-announcements-buy-4f686d21",
+  "revision": "0.1.0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2843,
+      "output": 3024,
+      "reasoning": 10039,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 71010
+}

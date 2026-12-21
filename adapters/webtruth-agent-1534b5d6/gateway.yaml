@@ -1,0 +1,21 @@
+search:
+  sources:
+    webtruth_agent_catalog:
+      type: mcp
+      adapter_only: true
+      tool: get_service_catalog
+      transport:
+        type: http
+        url: "https://webtruth.carisdevil.workers.dev/mcp"
+      timeout_ms: 30000
+    webtruth_agent_citations:
+      type: mcp
+      adapter_only: true
+      tool: verify_citations
+      transport:
+        type: http
+        url: "https://webtruth.carisdevil.workers.dev/mcp"
+      timeout_ms: 60000
+extensions:
+  webtruth-agent-1534b5d6:
+    mcp_sources: [webtruth_agent_catalog, webtruth_agent_citations]

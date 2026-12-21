@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "gouda-studios-agent-bb5d583a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GOUDA_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "3b73ca6438e03a07ba91fc54e5a263b806a694cc846d510664af2346ff8daedf",
+    "index.mjs": "8b51ff575e169ddaef5eb805ac4ef6c504cfe7f34e51accfd58f4ec2f216adc0",
+    "gateway.yaml": "7ac082586a5072b6f6179345df6e41c292a08f50aa8c0998ae06f75a564877a9"
+  }
+}

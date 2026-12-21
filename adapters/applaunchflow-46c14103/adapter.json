@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "applaunchflow-46c14103",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APPLAUNCHFLOW_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ce4fb0a950c20586cf839363356602f3723442035a0ef15294f81bbc58206e19",
+    "index.mjs": "4ff48b200ef37a1ed2bdb712b0c5ad36aabe45ba8ed066dabafe4767992fc22f",
+    "gateway.yaml": "ecc6543aa213cf100c1f67d84e80991489c03d6a1787dacbaea7709a28e0aeec"
+  }
+}

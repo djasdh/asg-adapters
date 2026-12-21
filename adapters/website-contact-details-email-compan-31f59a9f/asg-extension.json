@@ -1,0 +1,60 @@
+{
+  "id": "website-contact-details-email-compan-31f59a9f",
+  "name": "网站联系方式与企业档案",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "按域名读取的网站联系人档案：上游一次提取返回该域名的邮箱、电话、社交资料、邮件安全配置、技术栈及联系/定价/招聘链接等原始字段。data 顶层包含 domain、index 或上游原始字段。",
+      "ref_syntax": "company=<domain>",
+      "examples": ["company=salesforce.com"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "domain": {
+            "type": "string",
+            "description": "规范化后的域名"
+          }
+        },
+        "required": ["domain"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "email",
+      "description": "某个域名档案中的单个邮箱记录，按上游 emails 数组的零基下标定位。返回 domain、index、address 以及上游邮箱条目的其余字段。",
+      "ref_syntax": "email=<domain>/<index>",
+      "examples": ["email=salesforce.com/0"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "domain": { "type": "string" },
+          "index": { "type": "integer", "minimum": 0 },
+          "address": { "type": "string" }
+        },
+        "required": ["domain", "index"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "contact",
+      "description": "某个域名档案中的单个电话联系方式，按上游 phones 数组的零基下标定位。社交资料和其他字段保留在 company 对象中。",
+      "ref_syntax": "contact=<domain>/phone/<index>",
+      "examples": ["contact=salesforce.com/phone/0"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "domain": { "type": "string" },
+          "index": { "type": "integer", "minimum": 0 },
+          "phone": { "type": "string" }
+        },
+        "required": ["domain", "index"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

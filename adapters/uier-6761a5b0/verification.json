@@ -1,0 +1,77 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "uier-6761a5b0"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:UIER_MCP_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:uier_list_proof_files",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:uier_list_proof_threads",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "uier-6761a5b0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "uier-6761a5b0@file=project_example/asset_example",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "uier-6761a5b0@files=project_example",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "uier-6761a5b0@thread=project_example/asset_example/thread_example",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "uier-6761a5b0@threads=project_example/asset_example",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "uier-6761a5b0",
+  "version": "0.1.0",
+  "packageSha256": "e2ad58871f6fd687d679b2919521fe7e5f6a37166f9f5598ee80b87dd8081b91",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 571
+}

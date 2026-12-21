@@ -2314,6 +2314,113 @@
     ]
   },
   {
+    "adapterId": "applaunchflow-46c14103",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "ynnickw/applaunchflow-mcp",
+    "url": "https://mcp.applaunchflow.com/mcp",
+    "objects": [
+      "store",
+      "listing",
+      "release",
+      "review",
+      "comment"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "AppLaunchFlow",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "14b6007c2b47292f9833b10d4f6d482be90e6727999e2de253b108d13c086f65",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APPLAUNCHFLOW_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "applaunchflow-46c14103",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "项目的应用商店连接与检查视图，包含上游 inspect_store 返回的关联账号、版本、构建、语言、任务、评论等数据。",
+          "refSyntax": "applaunchflow-46c14103@store=<projectId>",
+          "examples": [
+            "applaunchflow-46c14103@store=a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "applaunchflow-46c14103",
+        "capability": {
+          "type": "listing",
+          "searchable": false,
+          "description": "项目的应用商店文案（ASO copy / store listing）。",
+          "refSyntax": "applaunchflow-46c14103@listing=<projectId>",
+          "examples": [
+            "applaunchflow-46c14103@listing=a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "applaunchflow-46c14103",
+        "capability": {
+          "type": "release",
+          "searchable": false,
+          "description": "项目在应用商店侧的发布概览：从 inspect_store 响应中抽取版本、构建、任务等发布相关数组。",
+          "refSyntax": "applaunchflow-46c14103@release=<projectId>",
+          "examples": [
+            "applaunchflow-46c14103@release=a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "applaunchflow-46c14103",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "项目在应用商店中的用户评论列表（从 inspect_store 响应中抽取）。",
+          "refSyntax": "applaunchflow-46c14103@review=<projectId>",
+          "examples": [
+            "applaunchflow-46c14103@review=a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "applaunchflow-46c14103",
+        "capability": {
+          "type": "comment",
+          "searchable": false,
+          "description": "用户评论下的回复/评论（从 inspect_store 响应的评论对象与回复字段中抽取）。",
+          "refSyntax": "applaunchflow-46c14103@comment=<projectId>",
+          "examples": [
+            "applaunchflow-46c14103@comment=a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:applaunchflow",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "habit tracker",
+            "photo editor"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "apple-app-store-podcast-reviews-cd0ef849",
     "platforms": [
       "github",
@@ -12662,6 +12769,89 @@
     ]
   },
   {
+    "adapterId": "gouda-studios-agent-bb5d583a",
+    "platforms": [
+      "google",
+      "sec-edgar",
+      "youtube",
+      "vercel"
+    ],
+    "domain": "finance",
+    "repo": "goudastudios/gouda-studios-agent-tools",
+    "url": "https://gouda-studios-agent-tools.vercel.app/mcp",
+    "objects": [
+      "contact",
+      "review",
+      "transcript",
+      "trend"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Gouda Studios Agent Tools",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9c6b3179ebcad9262e737ff5131ae6c6dff4ede4b31dd2d25102c2f3350e9291",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "GOUDA_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "gouda-studios-agent-bb5d583a",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "按网站域名或 URL 读取公开联系信息，包括邮箱、电话、社交链接、地址和扫描页面。",
+          "refSyntax": "gouda-studios-agent-bb5d583a@contact=<encoded website URL or domain>",
+          "examples": [
+            "gouda-studios-agent-bb5d583a@contact=https%3A%2F%2Fwww.apple.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gouda-studios-agent-bb5d583a",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "按应用名称、应用商店、国家、语言和排序读取一页应用评价。上游没有独立评论 ID，因此评论行内嵌在本对象的 items 中。",
+          "refSyntax": "gouda-studios-agent-bb5d583a@review=app=<app>&store=<both|appStore|googlePlay>&country=<cc>&language=<ll>&sort=<newest|mostRelevant>&limit=<1-500>",
+          "examples": [
+            "gouda-studios-agent-bb5d583a@review=app=Spotify&store=both&country=us&language=en&sort=newest&limit=20"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gouda-studios-agent-bb5d583a",
+        "capability": {
+          "type": "transcript",
+          "searchable": false,
+          "description": "按 YouTube 视频 ID 读取字幕文本、时间戳片段、语言和生成方式。",
+          "refSyntax": "gouda-studios-agent-bb5d583a@transcript=<11-character YouTube video id>",
+          "examples": [
+            "gouda-studios-agent-bb5d583a@transcript=dQw4w9WgXcQ"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gouda-studios-agent-bb5d583a",
+        "capability": {
+          "type": "trend",
+          "searchable": false,
+          "description": "按搜索词、地区和时区范围读取 Google Trends 兴趣随时间、地区分布和相关查询。",
+          "refSyntax": "gouda-studios-agent-bb5d583a@trend=term=<encoded keyword>&geo=<country or region>&timeRange=<Google Trends time range>",
+          "examples": [
+            "gouda-studios-agent-bb5d583a@trend=term=ai%20agents&geo=US&timeRange=today%2012-m"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "greenhired-d9f74461",
     "platforms": [],
     "domain": "environment",
@@ -13740,6 +13930,64 @@
           "examples": [
             "hsk-chinese-vocabulary-09195bc8@order=好",
             "hsk-chinese-vocabulary-09195bc8@order=学习"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "hugging-face-blog-announcements-buy-4f686d21",
+    "platforms": [
+      "huggingface",
+      "science",
+      "openai",
+      "google",
+      "github",
+      "crates",
+      "pypi",
+      "pubmed",
+      "npm",
+      "noaa",
+      "fda",
+      "usgs",
+      "devto",
+      "theverge",
+      "apnews",
+      "feishu",
+      "hackernews",
+      "producthunt",
+      "nasa",
+      "aws",
+      "arstechnica",
+      "techcrunch",
+      "medium"
+    ],
+    "domain": "data",
+    "repo": "ee324/a2awire",
+    "url": "https://a2awire.com/mcp/data/hfblogwatch-hugging-face-blog-official-announcements-community-posts-b7c9f8/http",
+    "objects": [
+      "feed"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Hugging Face Blog Announcements（hfblogwatch）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b93ae4f5ad28db8dce6ed391b3975cfd73b69e415863cb20a2fb1c001ae960ab",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "hugging-face-blog-announcements-buy-4f686d21",
+        "capability": {
+          "type": "feed",
+          "searchable": false,
+          "description": "Hugging Face 官方博客公告流。读取返回当前查询得到的一页公告条目；没有独立可寻址地址的条目直接内嵌在 data.posts 中。",
+          "refSyntax": "hugging-face-blog-announcements-buy-4f686d21@feed=<经过 URL 编码的 feed 地址>",
+          "examples": [
+            "hugging-face-blog-announcements-buy-4f686d21@feed=https%3A%2F%2Fhuggingface.co%2Fblog%2Ffeed.xml"
           ]
         }
       }
@@ -18875,6 +19123,56 @@
           "refSyntax": "merchgraph-421508d7@price=<日元价格>/<重量克>/<两位国家代码>",
           "examples": [
             "merchgraph-421508d7@price=8000/400/US"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "mercoa-by-usefulapi-2542150c",
+    "platforms": [
+      "apnews"
+    ],
+    "domain": "news",
+    "repo": "m190/usefulapi-mcp",
+    "url": "https://mercoa.usefulapi.io/mcp",
+    "objects": [
+      "bill",
+      "transaction"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Mercoa 账单与交易",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0e4419491b7d155b80b1b95d56e69f7459c547e471ff3be3edd30bb06daa931c",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "mercoa-by-usefulapi-2542150c",
+        "capability": {
+          "type": "bill",
+          "searchable": false,
+          "description": "Mercoa 应付/应收账单，对应上游发票对象；通过发票 ID 直接读取。",
+          "refSyntax": "mercoa-by-usefulapi-2542150c@bill=<invoiceId>",
+          "examples": [
+            "mercoa-by-usefulapi-2542150c@bill=8a7f3c2e-4b1d-4f6a-9c3e-2d5b7a901234"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "mercoa-by-usefulapi-2542150c",
+        "capability": {
+          "type": "transaction",
+          "searchable": false,
+          "description": "Mercoa 交易对象；通过交易 ID 直接读取。",
+          "refSyntax": "mercoa-by-usefulapi-2542150c@transaction=<transactionId>",
+          "examples": [
+            "mercoa-by-usefulapi-2542150c@transaction=1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f"
           ]
         }
       }
@@ -27539,6 +27837,60 @@
     ]
   },
   {
+    "adapterId": "social2api-5e6c190a",
+    "platforms": [
+      "douyin",
+      "wechat",
+      "xiaohongshu"
+    ],
+    "domain": "chinese",
+    "repo": "social2api-dev/social2api-mcp",
+    "url": "https://social2api.com/mcp",
+    "objects": [
+      "channel"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Social2API 视频号",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1b4b5a3f711fc8e02afe79a5ee97af6eb5174ad8e55d2c388b1b569a704c62f6",
+    "requires": {
+      "commands": [
+        "social2api-mcp"
+      ],
+      "credentials": [
+        "SOCIAL2API_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "social2api-5e6c190a",
+        "capability": {
+          "type": "channel",
+          "searchable": false,
+          "description": "微信视频号内容候选。每条候选保留上游 channels 任务返回的原始记录，地址同时记录查询词、该次查询的 limit 和候选序号，用于冷启动重新定位。",
+          "refSyntax": "social2api-5e6c190a@channel=query=<urlencoded>&limit=<n>&index=<n>",
+          "examples": [
+            "social2api-5e6c190a@channel=query=%E9%AA%91%E8%A1%8C&limit=1&index=0"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:social2api-5e6c190a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "城市骑行"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "soundcloud-and-by-cotlet-d49e10fa",
     "platforms": [
       "soundcloud"
@@ -31005,6 +31357,86 @@
     ]
   },
   {
+    "adapterId": "uier-6761a5b0",
+    "platforms": [
+      "threads"
+    ],
+    "domain": "social",
+    "repo": "signalco-io/uier",
+    "url": "https://uier.io/api/mcp",
+    "objects": [
+      "file",
+      "files",
+      "thread",
+      "threads"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "uier 文件与反馈线程",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e2ad58871f6fd687d679b2919521fe7e5f6a37166f9f5598ee80b87dd8081b91",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "UIER_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "uier-6761a5b0",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "uier 项目中的一个已发布证明文件（proof asset），包含其当前版本标识等上游返回信息。评论/回复不在文件对象内，需通过 links.threads 读取该文件的反馈线程。",
+          "refSyntax": "uier-6761a5b0@file=<projectId>/<assetId>",
+          "examples": [
+            "uier-6761a5b0@file=project_example/asset_example"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "uier-6761a5b0",
+        "capability": {
+          "type": "files",
+          "searchable": false,
+          "description": "某个 uier 项目下的一页可访问证明文件集合。data.items 为 file 引用记录；links.next 提供下一页。",
+          "refSyntax": "uier-6761a5b0@files=<projectId>[?cursor=<cursor>]",
+          "examples": [
+            "uier-6761a5b0@files=project_example"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "uier-6761a5b0",
+        "capability": {
+          "type": "thread",
+          "searchable": false,
+          "description": "某个 uier 证明文件上的一条反馈线程，包含该线程的上游原始数据（讨论/回复随线程返回，不单独建对象）。",
+          "refSyntax": "uier-6761a5b0@thread=<projectId>/<assetId>/<threadId>",
+          "examples": [
+            "uier-6761a5b0@thread=project_example/asset_example/thread_example"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "uier-6761a5b0",
+        "capability": {
+          "type": "threads",
+          "searchable": false,
+          "description": "某个 uier 证明文件上的一页可见反馈线程集合。data.items 为 thread 引用记录；links.next 提供下一页。",
+          "refSyntax": "uier-6761a5b0@threads=<projectId>/<assetId>[?cursor=<cursor>]",
+          "examples": [
+            "uier-6761a5b0@threads=project_example/asset_example"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "uk-companies-house-leads-92d74387",
     "platforms": [
       "apify",
@@ -31924,6 +32356,44 @@
           "refSyntax": "vietcodex-unified-credit-gateway-582a4e0a@pdf=<百分号编码的 JSON 参数对象>",
           "examples": [
             "vietcodex-unified-credit-gateway-582a4e0a@pdf=%7B%22pdf_url%22%3A%22https%3A%2F%2Fexample.com%2Fdocument.pdf%22%7D"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "viroo-ai-64927a13",
+    "platforms": [
+      "tiktok"
+    ],
+    "domain": "multimedia",
+    "repo": "zina26/viroo-plugins",
+    "url": "https://viroo.ai/api/mcp",
+    "objects": [
+      "workflow"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "viroo.ai 视频工作流",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c916ff59b0953d038e5e7b4937edc5a972192735f43cc6ee0fa9c19c5cbad8de",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "viroo-ai-64927a13",
+        "capability": {
+          "type": "workflow",
+          "searchable": false,
+          "description": "viroo.ai 官方视频制作工作流说明，包含推荐步骤、工具选择、提示词写法、默认参数、费用确认与任务状态处理建议。",
+          "refSyntax": "viroo-ai-64927a13@workflow=<name>",
+          "examples": [
+            "viroo-ai-64927a13@workflow=ugc-ad",
+            "viroo-ai-64927a13@workflow=product-video",
+            "viroo-ai-64927a13@workflow=tiktok-video"
           ]
         }
       }
@@ -32947,6 +33417,73 @@
     ]
   },
   {
+    "adapterId": "website-contact-details-email-compan-31f59a9f",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "Shoomaii/shoomaii-mcp-servers",
+    "url": "https://shoomaii--contact-info-dossier.apify.actor/mcp",
+    "objects": [
+      "company",
+      "email",
+      "contact"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "网站联系方式与企业档案",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "71709d406fe9dc415b236629c01a411266cc12ede131d2f3375e06bd49db7e38",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "website-contact-details-email-compan-31f59a9f",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "按域名读取的网站联系人档案：上游一次提取返回该域名的邮箱、电话、社交资料、邮件安全配置、技术栈及联系/定价/招聘链接等原始字段。data 顶层包含 domain、index 或上游原始字段。",
+          "refSyntax": "company=<domain>",
+          "examples": [
+            "company=salesforce.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "website-contact-details-email-compan-31f59a9f",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "某个域名档案中的单个邮箱记录，按上游 emails 数组的零基下标定位。返回 domain、index、address 以及上游邮箱条目的其余字段。",
+          "refSyntax": "email=<domain>/<index>",
+          "examples": [
+            "email=salesforce.com/0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "website-contact-details-email-compan-31f59a9f",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "某个域名档案中的单个电话联系方式，按上游 phones 数组的零基下标定位。社交资料和其他字段保留在 company 对象中。",
+          "refSyntax": "contact=<domain>/phone/<index>",
+          "examples": [
+            "contact=salesforce.com/phone/0"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "website-rag-markdown-crawler-contact-7b5d4374",
     "platforms": [
       "apify",
@@ -33050,6 +33587,75 @@
           "refSyntax": "website-screenshot-e6b4c0ec@screenshot=<base64url(URL)>",
           "examples": [
             "website-screenshot-e6b4c0ec@screenshot=aHR0cHM6Ly9leGFtcGxlLmNvbS8"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "webtruth-agent-1534b5d6",
+    "platforms": [
+      "doi",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "gangerji/webtruth-agent-api",
+    "url": "https://webtruth.carisdevil.workers.dev/mcp",
+    "objects": [
+      "api",
+      "citation"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "WebTruth Agent API",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c0191e7eba570ef05076b4a1ab4cce8267e0c86eda4c3be942365c1a569d87a7",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "webtruth-agent-1534b5d6",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "WebTruth 服务目录中的一个 API 条目，保留上游目录返回的价格、输入 Schema、示例等字段。",
+          "refSyntax": "webtruth-agent-1534b5d6@api=<tool_name>",
+          "examples": [
+            "webtruth-agent-1534b5d6@api=inspect_domain_intel",
+            "webtruth-agent-1534b5d6@api=audit_agent_readiness",
+            "webtruth-agent-1534b5d6@api=verify_citations",
+            "webtruth-agent-1534b5d6@api=verify_academic"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "webtruth-agent-1534b5d6",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "针对一个页面地址和声明或引文的核验结果，包含可见正文匹配与隐藏提示注入扫描结果；上游 verify_citations 按次通过 x402 收费。",
+          "refSyntax": "webtruth-agent-1534b5d6@citation=<URL编码的页面地址>|<URL编码的声明或引文>",
+          "examples": [
+            "webtruth-agent-1534b5d6@citation=https%3A%2F%2Fexample.com%2F|Example%20Domain"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:webtruth",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "verify citations",
+            "domain intel",
+            "academic DOI",
+            "agent readiness"
           ]
         }
       }

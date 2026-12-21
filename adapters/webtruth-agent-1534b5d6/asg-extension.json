@@ -1,0 +1,43 @@
+{
+  "id": "webtruth-agent-1534b5d6",
+  "name": "WebTruth Agent API",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:webtruth",
+      "name": "WebTruth 服务目录",
+      "description": "搜索 WebTruth Agent API 免费服务目录中的 API 条目"
+    }
+  ],
+  "objects": [
+    {
+      "type": "api",
+      "description": "WebTruth 服务目录中的一个 API 条目，保留上游目录返回的价格、输入 Schema、示例等字段。",
+      "ref_syntax": "webtruth-agent-1534b5d6@api=<tool_name>",
+      "examples": [
+        "webtruth-agent-1534b5d6@api=inspect_domain_intel",
+        "webtruth-agent-1534b5d6@api=audit_agent_readiness",
+        "webtruth-agent-1534b5d6@api=verify_citations",
+        "webtruth-agent-1534b5d6@api=verify_academic"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "citation",
+      "description": "针对一个页面地址和声明或引文的核验结果，包含可见正文匹配与隐藏提示注入扫描结果；上游 verify_citations 按次通过 x402 收费。",
+      "ref_syntax": "webtruth-agent-1534b5d6@citation=<URL编码的页面地址>|<URL编码的声明或引文>",
+      "examples": [
+        "webtruth-agent-1534b5d6@citation=https%3A%2F%2Fexample.com%2F|Example%20Domain"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

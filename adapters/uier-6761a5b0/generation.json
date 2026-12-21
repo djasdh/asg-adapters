@@ -1,0 +1,18 @@
+{
+  "adapterId": "uier-6761a5b0",
+  "revision": "81aa8b5e89b13ed9ae60c0ecd918024248e904ef",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 52733,
+      "output": 5302,
+      "reasoning": 13768,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 88380
+}

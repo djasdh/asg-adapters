@@ -1,4 +1,4 @@
-# 已生成 551 个适配器
+# 已生成 560 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -36,6 +36,7 @@
 - [app-release-regression-churn-radar-i-a5a45e53](../adapters/app-release-regression-churn-radar-i-a5a45e53/) · web · untested · store、release、review
 - [app-sallim-contract-compass-a9345c4e](../adapters/app-sallim-contract-compass-a9345c4e/) · public · untested · contract、law
 - [apparelhub-6cadabad](../adapters/apparelhub-6cadabad/) · commerce · untested · channel、product、store
+- [applaunchflow-46c14103](../adapters/applaunchflow-46c14103/) · developer · untested · store、listing、release、review、comment
 - [apple-app-store-podcast-reviews-cd0ef849](../adapters/apple-app-store-podcast-reviews-cd0ef849/) · commerce · untested · store、podcast、review
 - [apps66-file-media-inspector-3676568e](../adapters/apps66-file-media-inspector-3676568e/) · multimedia · failed · file、audio、game、subtitle
 - [appstorepulse-x402-178955e9](../adapters/appstorepulse-x402-178955e9/) · commerce · failed · product、review、search-result
@@ -210,6 +211,7 @@
 - [google-patents-prior-art-claims-0eab23f5](../adapters/google-patents-prior-art-claims-0eab23f5/) · web · untested · patent
 - [google-workspace-taylor](../adapters/google-workspace-taylor/) · productivity · untested · document、email、calendar
 - [got-a-plan-trip-planner-d47edf45](../adapters/got-a-plan-trip-planner-d47edf45/) · developer · untested · trip
+- [gouda-studios-agent-bb5d583a](../adapters/gouda-studios-agent-bb5d583a/) · finance · untested · contact、review、transcript、trend
 - [greenhired-d9f74461](../adapters/greenhired-d9f74461/) · environment · untested · job、jobs、job-categories、my-account、my-profile、my-applications、my-saved-jobs、my-company、company-jobs
 - [group-aicare-aicare-67c144cd](../adapters/group-aicare-aicare-67c144cd/) · chinese · untested · detection、job
 - [gyanu-mayank-s-portfolio-ccb7c621](../adapters/gyanu-mayank-s-portfolio-ccb7c621/) · finance · failed · portfolio、project、pull-request
@@ -226,6 +228,7 @@
 - [hi-new-3f45452f](../adapters/hi-new-3f45452f/) · geo · untested · address、group、message、notification
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · untested · trend
 - [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
+- [hugging-face-blog-announcements-buy-4f686d21](../adapters/hugging-face-blog-announcements-buy-4f686d21/) · data · failed · feed
 - [hyperground-public-read-accountless-18c18756](../adapters/hyperground-public-read-accountless-18c18756/) · commerce · failed · group、post、user
 - [hyperodds-b3e1842d](../adapters/hyperodds-b3e1842d/) · research · passed · stock
 - [igdataapi-public-instagram-data-f97c1f3c](../adapters/igdataapi-public-instagram-data-f97c1f3c/) · data · untested · profile、post、short-video、comment
@@ -308,6 +311,7 @@
 - [meirra-27afcc7e](../adapters/meirra-27afcc7e/) · web · untested · account、job、jobs
 - [mending-sounds-ai-film-commercial-au-ba076787](../adapters/mending-sounds-ai-film-commercial-au-ba076787/) · multimedia · untested · movie、recipe、price
 - [merchgraph-421508d7](../adapters/merchgraph-421508d7/) · entertainment · untested · listing、price
+- [mercoa-by-usefulapi-2542150c](../adapters/mercoa-by-usefulapi-2542150c/) · news · failed · bill、transaction
 - [messagio-ef7004fa](../adapters/messagio-ef7004fa/) · productivity · untested · email
 - [meter-rides-3749e5da](../adapters/meter-rides-3749e5da/) · commerce · untested · fleet、booking、bookings
 - [microlink-by-usefulapi-2d14902a](../adapters/microlink-by-usefulapi-2d14902a/) · web · untested · web-page、screenshot、pdf
@@ -442,6 +446,7 @@
 - [sleep-with-the-earth-bf66e433](../adapters/sleep-with-the-earth-bf66e433/) · environment · untested · place、note
 - [slothflowlabs-duckle-d172012f](../adapters/slothflowlabs-duckle-d172012f/) · developer · untested · component
 - [sluicebox-youtube-threads-and-reddit-696b1cda](../adapters/sluicebox-youtube-threads-and-reddit-696b1cda/) · social · untested · actor
+- [social2api-5e6c190a](../adapters/social2api-5e6c190a/) · chinese · untested · channel
 - [soundcloud-and-by-cotlet-d49e10fa](../adapters/soundcloud-and-by-cotlet-d49e10fa/) · multimedia · untested · api
 - [source-foshan-furniture-4f1113e9](../adapters/source-foshan-furniture-4f1113e9/) · chinese · untested · hs_lookup、cbm_estimate、visa_entry_check
 - [sparkflights-6656d058](../adapters/sparkflights-6656d058/) · geo · failed · route
@@ -495,6 +500,7 @@
 - [twitch-streams-channels-vod-chat-dfbc6c74](../adapters/twitch-streams-channels-vod-chat-dfbc6c74/) · social · untested · game-streams、vod-chat
 - [twitter-scraper-x-tweets-x-posts-pro-9eebbdd0](../adapters/twitter-scraper-x-tweets-x-posts-pro-9eebbdd0/) · web · untested · post、profile、user、follower
 - [ugooto-ugaeo-4d127475](../adapters/ugooto-ugaeo-4d127475/) · chinese · failed · platform、collection
+- [uier-6761a5b0](../adapters/uier-6761a5b0/) · social · untested · file、files、thread、threads
 - [uk-companies-house-leads-92d74387](../adapters/uk-companies-house-leads-92d74387/) · developer · untested · lead
 - [uk-legal-research-7b6118f2](../adapters/uk-legal-research-7b6118f2/) · research · partial · bill、citation、law
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
@@ -509,6 +515,7 @@
 - [vidogrid-956c5fc9](../adapters/vidogrid-956c5fc9/) · developer · untested · image、music-track、video
 - [vidtidy-video-0cd26f85](../adapters/vidtidy-video-0cd26f85/) · multimedia · untested · video、transcript
 - [vietcodex-unified-credit-gateway-582a4e0a](../adapters/vietcodex-unified-credit-gateway-582a4e0a/) · multimedia · untested · api、audio、video、pdf
+- [viroo-ai-64927a13](../adapters/viroo-ai-64927a13/) · multimedia · failed · workflow
 - [viventii-events-leisure-pois-tickets-1176e02f](../adapters/viventii-events-leisure-pois-tickets-1176e02f/) · entertainment · untested · event、place、ticket
 - [vox-by-leefast-68576a3c](../adapters/vox-by-leefast-68576a3c/) · multimedia · untested · locale_catalog、credit_balance
 - [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide
@@ -525,8 +532,10 @@
 - [web3text-feed-x402-web-to-markdown-r-350a760d](../adapters/web3text-feed-x402-web-to-markdown-r-350a760d/) · finance · failed · page、rss-feed、crypto、repository
 - [webshot-404073bb](../adapters/webshot-404073bb/) · web · untested · screenshot、pdf
 - [website-contact-decision-maker-email-a62933cf](../adapters/website-contact-decision-maker-email-a62933cf/) · web · untested · contact
+- [website-contact-details-email-compan-31f59a9f](../adapters/website-contact-details-email-compan-31f59a9f/) · web · untested · company、email、contact
 - [website-rag-markdown-crawler-contact-7b5d4374](../adapters/website-rag-markdown-crawler-contact-7b5d4374/) · web · untested · contact、email、model
 - [website-screenshot-e6b4c0ec](../adapters/website-screenshot-e6b4c0ec/) · web · untested · screenshot
+- [webtruth-agent-1534b5d6](../adapters/webtruth-agent-1534b5d6/) · research · failed · api、citation
 - [webz-io-news-answers-2466a8ed](../adapters/webz-io-news-answers-2466a8ed/) · news · untested · answer
 - [wechat-articles-jj](../adapters/wechat-articles-jj/) · chinese · untested · article
 - [weibo-qinyuanpei](../adapters/weibo-qinyuanpei/) · chinese · untested · post、user、trend、posts、trends

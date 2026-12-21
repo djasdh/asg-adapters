@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "uier-6761a5b0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "UIER_MCP_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a27307cf72ca05209bc6d2c6672ae9922f2822649a08af4c12b8bdef85e2a1b5",
+    "index.mjs": "7b2e0f64152130e9df7078177b5cfcf79988958bd0399ebc3c91d9a98d003027",
+    "gateway.yaml": "9e602fef91e144c858f61ea4eb8d4fd8375eb9f5618fdb720bd8bfe041b671a6"
+  }
+}

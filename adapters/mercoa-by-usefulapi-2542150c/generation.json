@@ -1,0 +1,18 @@
+{
+  "adapterId": "mercoa-by-usefulapi-2542150c",
+  "revision": "a4250347d1e5462965225848521c2f1ad880296f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 57380,
+      "output": 2931,
+      "reasoning": 6484,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 65016
+}

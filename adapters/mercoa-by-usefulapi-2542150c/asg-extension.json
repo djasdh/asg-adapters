@@ -1,0 +1,49 @@
+{
+  "id": "mercoa-by-usefulapi-2542150c",
+  "name": "Mercoa 账单与交易",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "bill",
+      "description": "Mercoa 应付/应收账单，对应上游发票对象；通过发票 ID 直接读取。",
+      "ref_syntax": "mercoa-by-usefulapi-2542150c@bill=<invoiceId>",
+      "examples": [
+        "mercoa-by-usefulapi-2542150c@bill=8a7f3c2e-4b1d-4f6a-9c3e-2d5b7a901234"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "上游发票 ID"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "transaction",
+      "description": "Mercoa 交易对象；通过交易 ID 直接读取。",
+      "ref_syntax": "mercoa-by-usefulapi-2542150c@transaction=<transactionId>",
+      "examples": [
+        "mercoa-by-usefulapi-2542150c@transaction=1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "上游交易 ID"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

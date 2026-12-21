@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "webtruth-agent-1534b5d6"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "webtruth-agent-1534b5d6"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "webtruth-agent-1534b5d6@api=inspect_domain_intel",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "webtruth-agent-1534b5d6@citation=https%3A%2F%2Fexample.com%2F|Example%20Domain",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:webtruth"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:webtruth",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "webtruth-agent-1534b5d6",
+  "version": "0.1.0",
+  "packageSha256": "c0191e7eba570ef05076b4a1ab4cce8267e0c86eda4c3be942365c1a569d87a7",
+  "reason": "检查失败",
+  "elapsedMs": 776
+}

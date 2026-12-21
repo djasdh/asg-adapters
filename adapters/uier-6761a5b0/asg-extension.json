@@ -1,0 +1,76 @@
+{
+  "id": "uier-6761a5b0",
+  "name": "uier 文件与反馈线程",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "file",
+      "description": "uier 项目中的一个已发布证明文件（proof asset），包含其当前版本标识等上游返回信息。评论/回复不在文件对象内，需通过 links.threads 读取该文件的反馈线程。",
+      "ref_syntax": "uier-6761a5b0@file=<projectId>/<assetId>",
+      "examples": [
+        "uier-6761a5b0@file=project_example/asset_example"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "files",
+      "description": "某个 uier 项目下的一页可访问证明文件集合。data.items 为 file 引用记录；links.next 提供下一页。",
+      "ref_syntax": "uier-6761a5b0@files=<projectId>[?cursor=<cursor>]",
+      "examples": [
+        "uier-6761a5b0@files=project_example"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": { "type": "array" },
+          "nextCursor": {}
+        },
+        "required": ["items"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "thread",
+      "description": "某个 uier 证明文件上的一条反馈线程，包含该线程的上游原始数据（讨论/回复随线程返回，不单独建对象）。",
+      "ref_syntax": "uier-6761a5b0@thread=<projectId>/<assetId>/<threadId>",
+      "examples": [
+        "uier-6761a5b0@thread=project_example/asset_example/thread_example"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "threads",
+      "description": "某个 uier 证明文件上的一页可见反馈线程集合。data.items 为 thread 引用记录；links.next 提供下一页。",
+      "ref_syntax": "uier-6761a5b0@threads=<projectId>/<assetId>[?cursor=<cursor>]",
+      "examples": [
+        "uier-6761a5b0@threads=project_example/asset_example"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": { "type": "array" },
+          "nextCursor": {}
+        },
+        "required": ["items"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

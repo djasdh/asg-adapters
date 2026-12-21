@@ -1,0 +1,18 @@
+{
+  "adapterId": "webtruth-agent-1534b5d6",
+  "revision": "d1cb5fcded66099f55d8820938b975539d6f487c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 13305,
+      "output": 4649,
+      "reasoning": 23473,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 162051
+}

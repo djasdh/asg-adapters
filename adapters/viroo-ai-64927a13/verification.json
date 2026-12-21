@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "viroo-ai-64927a13"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "viroo-ai-64927a13"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "viroo-ai-64927a13@workflow=ugc-ad",
+      "code": "MCP_UPSTREAM"
+    }
+  ],
+  "adapterId": "viroo-ai-64927a13",
+  "version": "0.1.0",
+  "packageSha256": "c916ff59b0953d038e5e7b4937edc5a972192735f43cc6ee0fa9c19c5cbad8de",
+  "reason": "检查失败",
+  "elapsedMs": 1896
+}
