@@ -1,4 +1,4 @@
-# 已生成 67 个适配器
+# 已生成 74 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -24,11 +24,13 @@
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
+- [checkchinatransit-china-24-240-hour-5a68f94d](../adapters/checkchinatransit-china-24-240-hour-5a68f94d/) · chinese · failed · transit、route
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
 - [soundcloud-and-by-cotlet-d49e10fa](../adapters/soundcloud-and-by-cotlet-d49e10fa/) · multimedia · untested · api
+- [sunoboard-4c265087](../adapters/sunoboard-4c265087/) · multimedia · failed · track、recent
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -37,6 +39,7 @@
 - [io-github-johnisanerd-google-scholar-2714774e](../adapters/io-github-johnisanerd-google-scholar-2714774e/) · research · failed · paper、citation、profile
 - [scix-nasa-ads-00971cad](../adapters/scix-nasa-ads-00971cad/) · research · failed · paper、citation、metric
 - [hyperodds-b3e1842d](../adapters/hyperodds-b3e1842d/) · research · passed · stock
+- [christian-open-library-fcbd8de7](../adapters/christian-open-library-fcbd8de7/) · research · failed · passage
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -44,10 +47,12 @@
 - [sec-edgar-filings-insider-trades-13f-77bdd52e](../adapters/sec-edgar-filings-insider-trades-13f-77bdd52e/) · finance · failed · filing
 - [crypto-news-feed-86be28fc](../adapters/crypto-news-feed-86be28fc/) · finance · failed · news
 - [vpsding-live-vps-stock-coupons-ip-pu-77af3c80](../adapters/vpsding-live-vps-stock-coupons-ip-pu-77af3c80/) · finance · failed · stock、coupon
+- [paw-pulse-81996d52](../adapters/paw-pulse-81996d52/) · finance · failed · monitor
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
 - [pain-spotter-e00f04a4](../adapters/pain-spotter-e00f04a4/) · developer · untested · product
+- [packages-01035bb5](../adapters/packages-01035bb5/) · developer · failed · package、model
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -56,6 +61,7 @@
 - [kineticist-1dcf900e](../adapters/kineticist-1dcf900e/) · news · failed · game、news、place
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
 - [versicherungs-news-kompakt-versicher-952a8e94](../adapters/versicherungs-news-kompakt-versicher-952a8e94/) · news · failed · versicherer
+- [ryujin-labs-f08d2f3e](../adapters/ryujin-labs-f08d2f3e/) · news · failed · event、news
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -67,3 +73,4 @@
 - [timeline-trips-places-a77a7624](../adapters/timeline-trips-places-a77a7624/) · geo · failed · location、place、event
 - [penny-records-real-estate-constructi-8ce3a72f](../adapters/penny-records-real-estate-constructi-8ce3a72f/) · geo · untested · place
 - [geml-a-plain-text-document-format-bu-22dba016](../adapters/geml-a-plain-text-document-format-bu-22dba016/) · geo · failed · document、file
+- [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix

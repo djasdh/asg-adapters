@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "christian-open-library-fcbd8de7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CHRISTIAN_OPEN_LIBRARY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:christian_open_library_search_library",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "christian-open-library-fcbd8de7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "christian-open-library-fcbd8de7@passage=true%20holiness%20Ryle~1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:christian-open-library-fcbd8de7",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "christian-open-library-fcbd8de7",
+  "reason": "检查失败",
+  "elapsedMs": 932
+}

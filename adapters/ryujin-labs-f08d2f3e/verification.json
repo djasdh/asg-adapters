@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ryujin-labs-f08d2f3e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ryujin-labs-f08d2f3e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ryujin-labs-f08d2f3e@event=upcoming",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ryujin-labs-f08d2f3e@news=latest",
+      "code": "UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "ryujin-labs-f08d2f3e",
+  "reason": "检查失败",
+  "elapsedMs": 626
+}

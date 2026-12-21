@@ -1,0 +1,18 @@
+{
+  "adapterId": "sunoboard-4c265087",
+  "revision": "935366723c844fad225775f2f8224122079cd287",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5360,
+      "output": 3838,
+      "reasoning": 8228,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 78066
+}

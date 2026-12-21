@@ -1,0 +1,18 @@
+{
+  "adapterId": "automatic-qa-32c8db18",
+  "revision": "e3d871ad0093f81ed6b0ff34f8e9388c8403b9dd",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4373,
+      "output": 3076,
+      "reasoning": 4604,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 88729
+}

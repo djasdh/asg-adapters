@@ -1,0 +1,49 @@
+search:
+  sources:
+    packages_pkg_versions:
+      type: mcp
+      adapter_only: true
+      tool: get_package_versions
+      transport:
+        type: http
+        url: "https://gen.pollinations.ai/mcp/packages"
+        headers:
+          Authorization: "env:POLLINATIONS_AUTHORIZATION"
+      timeout_ms: 30000
+    packages_pkg_vulns:
+      type: mcp
+      adapter_only: true
+      tool: get_package_vulnerabilities
+      transport:
+        type: http
+        url: "https://gen.pollinations.ai/mcp/packages"
+        headers:
+          Authorization: "env:POLLINATIONS_AUTHORIZATION"
+      timeout_ms: 30000
+    packages_hf_search:
+      type: mcp
+      adapter_only: true
+      tool: search_huggingface_models
+      transport:
+        type: http
+        url: "https://gen.pollinations.ai/mcp/packages"
+        headers:
+          Authorization: "env:POLLINATIONS_AUTHORIZATION"
+      timeout_ms: 30000
+    packages_hf_model:
+      type: mcp
+      adapter_only: true
+      tool: get_huggingface_model
+      transport:
+        type: http
+        url: "https://gen.pollinations.ai/mcp/packages"
+        headers:
+          Authorization: "env:POLLINATIONS_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  packages-01035bb5:
+    mcp_sources:
+      - packages_pkg_versions
+      - packages_pkg_vulns
+      - packages_hf_search
+      - packages_hf_model

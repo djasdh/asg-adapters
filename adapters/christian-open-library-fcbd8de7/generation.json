@@ -1,0 +1,18 @@
+{
+  "adapterId": "christian-open-library-fcbd8de7",
+  "revision": "f350f963681940af6c00fc8a19957d725c6c672e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3411,
+      "output": 3906,
+      "reasoning": 21002,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 161875
+}

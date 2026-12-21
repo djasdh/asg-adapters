@@ -1,0 +1,18 @@
+{
+  "adapterId": "checkchinatransit-china-24-240-hour-5a68f94d",
+  "revision": "32ae56e4d929b05a09ce01568195c38b592b3fdb",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3839,
+      "output": 2689,
+      "reasoning": 5928,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 97847
+}

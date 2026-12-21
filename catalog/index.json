@@ -388,6 +388,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "checkchinatransit-china-24-240-hour-5a68f94d",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "AbigailDavised/checkchinatransit-mcp",
+    "url": "https://checkchinatransit.com/api/mcp",
+    "objects": [
+      "transit",
+      "route"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -478,6 +490,20 @@
       "api"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "sunoboard-4c265087",
+    "platforms": [
+      "elevenlabs"
+    ],
+    "domain": "multimedia",
+    "repo": "YellowKode-Academy/suno-mcp",
+    "url": "https://mcp.sunoboard.com/mcp",
+    "objects": [
+      "track",
+      "recent"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -610,6 +636,19 @@
     "status": "passed"
   },
   {
+    "adapterId": "christian-open-library-fcbd8de7",
+    "platforms": [
+      "openlibrary"
+    ],
+    "domain": "research",
+    "repo": "Christian-open-library/Connector",
+    "url": "https://mcp.christianopenlibrary.org/mcp",
+    "objects": [
+      "passage"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -721,6 +760,20 @@
     "objects": [
       "stock",
       "coupon"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "paw-pulse-81996d52",
+    "platforms": [
+      "ollama",
+      "sec-edgar"
+    ],
+    "domain": "finance",
+    "repo": "dougal-paw/pawpulse",
+    "url": "https://pulse.dougalpaw.com/mcp",
+    "objects": [
+      "monitor"
     ],
     "status": "failed"
   },
@@ -848,6 +901,33 @@
       "product"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "packages-01035bb5",
+    "platforms": [
+      "huggingface",
+      "github",
+      "hackernews",
+      "rss",
+      "usgs",
+      "gmail",
+      "slack",
+      "render",
+      "arxiv",
+      "crossref",
+      "wikidata",
+      "wikipedia",
+      "worldbank",
+      "exa"
+    ],
+    "domain": "developer",
+    "repo": "pollinations/pollinations",
+    "url": "https://gen.pollinations.ai/mcp/packages",
+    "objects": [
+      "package",
+      "model"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "legalone-8e556b93",
@@ -982,6 +1062,18 @@
     "url": "https://mcp.versicherungs-news-kompakt.de/mcp",
     "objects": [
       "versicherer"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "ryujin-labs-f08d2f3e",
+    "platforms": [],
+    "domain": "news",
+    "repo": "ryujingroup/ryujin-labs-mcp",
+    "url": "https://www.ryujinlabs.org/api/mcp",
+    "objects": [
+      "event",
+      "news"
     ],
     "status": "failed"
   },
@@ -1147,5 +1239,18 @@
       "file"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "automatic-qa-32c8db18",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "Arclay-tn/automatic-qa-mcp",
+    "url": "https://automatic-qa.arclay.tn/mcp",
+    "objects": [
+      "scan",
+      "finding",
+      "fix"
+    ],
+    "status": "passed"
   }
 ]

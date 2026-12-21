@@ -1,0 +1,23 @@
+search:
+  sources:
+    ryujin_labs_f08d2f3e_upcoming_events:
+      type: mcp
+      adapter_only: true
+      tool: upcoming_events
+      transport:
+        type: http
+        url: https://www.ryujinlabs.org/api/mcp
+      timeout_ms: 30000
+    ryujin_labs_f08d2f3e_latest_news:
+      type: mcp
+      adapter_only: true
+      tool: latest_news
+      transport:
+        type: http
+        url: https://www.ryujinlabs.org/api/mcp
+      timeout_ms: 30000
+extensions:
+  ryujin-labs-f08d2f3e:
+    mcp_sources:
+      - ryujin_labs_f08d2f3e_upcoming_events
+      - ryujin_labs_f08d2f3e_latest_news

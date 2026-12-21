@@ -1,0 +1,41 @@
+search:
+  sources:
+    sunoboard_music_status:
+      type: mcp
+      adapter_only: true
+      tool: get_music_status
+      transport:
+        type: stdio
+        command: npx
+        args: ['-y', '@yellowkode/suno-mcp@1.1.4']
+        env:
+          SUNO_API_KEY: env:SUNO_API_KEY
+      timeout_ms: 30000
+    sunoboard_recent_music:
+      type: mcp
+      adapter_only: true
+      tool: list_recent_music
+      transport:
+        type: stdio
+        command: npx
+        args: ['-y', '@yellowkode/suno-mcp@1.1.4']
+        env:
+          SUNO_API_KEY: env:SUNO_API_KEY
+      timeout_ms: 30000
+    sunoboard_library_search:
+      type: mcp
+      adapter_only: true
+      tool: search_library
+      transport:
+        type: stdio
+        command: npx
+        args: ['-y', '@yellowkode/suno-mcp@1.1.4']
+        env:
+          SUNO_API_KEY: env:SUNO_API_KEY
+      timeout_ms: 30000
+extensions:
+  sunoboard-4c265087:
+    mcp_sources:
+      - sunoboard_music_status
+      - sunoboard_recent_music
+      - sunoboard_library_search
