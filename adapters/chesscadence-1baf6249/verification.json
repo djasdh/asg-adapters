@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "chesscadence-1baf6249"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "chesscadence-1baf6249"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "chesscadence-1baf6249@game=pgn%3A1.%20f3%20e5%202.%20g4%20Qh4%23%200-1",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "chesscadence-1baf6249@review=pgn%3A1.%20f3%20e5%202.%20g4%20Qh4%23%200-1",
+      "code": "OBJECT_INVALID_REF"
+    }
+  ],
+  "adapterId": "chesscadence-1baf6249",
+  "reason": "检查失败",
+  "elapsedMs": 632
+}

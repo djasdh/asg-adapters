@@ -1,0 +1,18 @@
+{
+  "adapterId": "arcade-fun-ce8e5eba",
+  "revision": "c6126dd50130f2515ca5c31d63c9af41732a363d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3797,
+      "output": 1648,
+      "reasoning": 6328,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 61326
+}

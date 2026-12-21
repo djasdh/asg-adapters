@@ -1,4 +1,4 @@
-# 已生成 560 个适配器
+# 已生成 565 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -547,6 +547,10 @@
 - [merchgraph-421508d7](../adapters/merchgraph-421508d7/) · entertainment · passed · listing、price
 - [com-mambabuilt-ticketmaster-event-pr-182b2725](../adapters/com-mambabuilt-ticketmaster-event-pr-182b2725/) · entertainment · failed · event
 - [mappex-game-design-steam-research-df78d703](../adapters/mappex-game-design-steam-research-df78d703/) · entertainment · untested · 
+- [arcade-fun-ce8e5eba](../adapters/arcade-fun-ce8e5eba/) · entertainment · failed · element
+- [chesscadence-1baf6249](../adapters/chesscadence-1baf6249/) · entertainment · failed · game、review
+- [byefine-a03aaa0f](../adapters/byefine-a03aaa0f/) · entertainment · failed · file、ticket
+- [bot-room-c61efdb5](../adapters/bot-room-c61efdb5/) · entertainment · failed · book、game
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · failed · flight
@@ -560,3 +564,4 @@
 - [promptdata-ec820bce](../adapters/promptdata-ec820bce/) · other · failed · answer、citation
 - [safety-65f534ed](../adapters/safety-65f534ed/) · other · failed · guide、contract、kit_catalog、search
 - [ci-treasure-hunt-6050c09f](../adapters/ci-treasure-hunt-6050c09f/) · other · failed · event、venue、contact
+- [multibase-knowledge-base-d02fd7a2](../adapters/multibase-knowledge-base-d02fd7a2/) · other · partial · article、release、api

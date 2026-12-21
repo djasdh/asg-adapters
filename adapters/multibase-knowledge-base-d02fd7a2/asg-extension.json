@@ -1,0 +1,51 @@
+{
+  "id": "multibase-knowledge-base-d02fd7a2",
+  "name": "Multibase 知识库",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:multibase-knowledge-base-d02fd7a2",
+      "name": "Multibase 知识库",
+      "description": "搜索 Multibase 帮助中心的公开文章与 API 操作（docs.multibase.io，只读）"
+    }
+  ],
+  "objects": [
+    {
+      "type": "article",
+      "description": "Multibase 帮助中心的公开文章，通过文章 slug 读取 Markdown 正文及元数据",
+      "ref_syntax": "multibase-knowledge-base-d02fd7a2@article=<slug>",
+      "examples": [
+        "multibase-knowledge-base-d02fd7a2@article=<article-slug>"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "release",
+      "description": "Multibase 帮助中心的公开更新日志条目，通过更新日志 slug 读取",
+      "ref_syntax": "multibase-knowledge-base-d02fd7a2@release=<slug>",
+      "examples": [
+        "multibase-knowledge-base-d02fd7a2@release=<changelog-slug>"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "api",
+      "description": "Multibase 已发布的 API 参考操作，可使用 operationId、slug 或 \"GET /path\" 形式定位",
+      "ref_syntax": "multibase-knowledge-base-d02fd7a2@api=<operation>",
+      "examples": [
+        "multibase-knowledge-base-d02fd7a2@api=<operation-slug>"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

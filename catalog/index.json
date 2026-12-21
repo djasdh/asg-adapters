@@ -7845,6 +7845,57 @@
     "status": "untested"
   },
   {
+    "adapterId": "arcade-fun-ce8e5eba",
+    "platforms": [
+      "github"
+    ],
+    "domain": "entertainment",
+    "repo": "theguysaccount/mcp-catalog",
+    "url": "https://arcade.fun/mcp",
+    "objects": [
+      "element"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "chesscadence-1baf6249",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "arul-alexander/chesscadence-mcp",
+    "url": "https://chesscadence.com/mcp",
+    "objects": [
+      "game",
+      "review"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "byefine-a03aaa0f",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "ByeFine/byefine-mcp",
+    "url": "https://byefine.com/api/mcp",
+    "objects": [
+      "file",
+      "ticket"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "bot-room-c61efdb5",
+    "platforms": [
+      "github"
+    ],
+    "domain": "entertainment",
+    "repo": "bjbeyond81/bjbeyond",
+    "url": "https://bjbeyond.it/api/bot-room/mcp",
+    "objects": [
+      "book",
+      "game"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "wwai-bio-microscope-5eb07791",
     "platforms": [],
     "domain": "other",
@@ -8005,5 +8056,18 @@
       "contact"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "multibase-knowledge-base-d02fd7a2",
+    "platforms": [],
+    "domain": "other",
+    "repo": "Multibase-io/multibase-mcp",
+    "url": "https://docs.multibase.io/mcp",
+    "objects": [
+      "article",
+      "release",
+      "api"
+    ],
+    "status": "partial"
   }
 ]

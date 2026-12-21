@@ -1,0 +1,18 @@
+{
+  "adapterId": "byefine-a03aaa0f",
+  "revision": "8c91299cd0e8fa9632bad752424f081b3c3765a8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3051,
+      "output": 4175,
+      "reasoning": 19917,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 271436
+}

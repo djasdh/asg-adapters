@@ -1,0 +1,23 @@
+search:
+  sources:
+    chesscadence_1baf6249_review_game:
+      type: mcp
+      adapter_only: true
+      tool: review_game
+      transport:
+        type: http
+        url: "https://chesscadence.com/mcp"
+      timeout_ms: 30000
+    chesscadence_1baf6249_review_pgn:
+      type: mcp
+      adapter_only: true
+      tool: review_pgn
+      transport:
+        type: http
+        url: "https://chesscadence.com/mcp"
+      timeout_ms: 30000
+extensions:
+  chesscadence-1baf6249:
+    mcp_sources:
+      - chesscadence_1baf6249_review_game
+      - chesscadence_1baf6249_review_pgn

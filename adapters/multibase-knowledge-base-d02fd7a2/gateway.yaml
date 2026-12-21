@@ -1,0 +1,41 @@
+search:
+  sources:
+    multibase_kb_search_kb:
+      type: mcp
+      adapter_only: true
+      tool: search_kb
+      transport:
+        type: http
+        url: "https://docs.multibase.io/mcp"
+      timeout_ms: 30000
+    multibase_kb_search_api:
+      type: mcp
+      adapter_only: true
+      tool: search_api
+      transport:
+        type: http
+        url: "https://docs.multibase.io/mcp"
+      timeout_ms: 30000
+    multibase_kb_get_article:
+      type: mcp
+      adapter_only: true
+      tool: get_article
+      transport:
+        type: http
+        url: "https://docs.multibase.io/mcp"
+      timeout_ms: 30000
+    multibase_kb_get_api_operation:
+      type: mcp
+      adapter_only: true
+      tool: get_api_operation
+      transport:
+        type: http
+        url: "https://docs.multibase.io/mcp"
+      timeout_ms: 30000
+extensions:
+  multibase-knowledge-base-d02fd7a2:
+    mcp_sources:
+      - multibase_kb_search_kb
+      - multibase_kb_search_api
+      - multibase_kb_get_article
+      - multibase_kb_get_api_operation
