@@ -1,0 +1,13 @@
+search:
+  sources:
+    december1st_insider_trades:
+      type: mcp
+      adapter_only: true
+      tool: insider_trades
+      transport:
+        type: http
+        url: "https://www.gethandora.com/house/insiders/mcp"
+      timeout_ms: 60000
+extensions:
+  december1st_insider_trades_44039a9d:
+    mcp_sources: [december1st_insider_trades]

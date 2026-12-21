@@ -1,0 +1,32 @@
+{
+  "id": "optimistfi-2115f945",
+  "name": "OptimistFi 永续合约新闻、股票研究与交易场所",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "OptimistFi 永续合约新闻室的报道。news=latest 返回最新一篇；也可用 news=<slug> 定位具体报道。",
+      "ref_syntax": "optimistfi-2115f945@news=<latest|slug>",
+      "examples": ["optimistfi-2115f945@news=latest"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "venue",
+      "description": "永续合约交易场所及其跨市场数据，按场所标识定位。",
+      "ref_syntax": "optimistfi-2115f945@venue=<slug>",
+      "examples": ["optimistfi-2115f945@venue=hyperliquid"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "stock",
+      "description": "美股公司的投资论点与财务研究视图，按股票代码定位。",
+      "ref_syntax": "optimistfi-2115f945@stock=<ticker>",
+      "examples": ["optimistfi-2115f945@stock=AAPL"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

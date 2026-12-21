@@ -1,0 +1,63 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "scoopkit-9c90654e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SCOOPKIT_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:scoopkit_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "scoopkit-9c90654e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "scoopkit-9c90654e@event=latest",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "scoopkit-9c90654e@news=latest",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:scoopkit-9c90654e",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "scoopkit-9c90654e",
+  "reason": "检查失败",
+  "elapsedMs": 1982
+}

@@ -1,0 +1,34 @@
+{
+  "id": "helmswap-23891676",
+  "name": "HelmSwap 行情与趋势",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "price",
+      "description": "按链和代币地址读取 HelmSwap 返回的实时价格或行情数据。",
+      "ref_syntax": "helmswap-23891676@price=<chain>:<token>",
+      "examples": [
+        "helmswap-23891676@price=ethereum:0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "trend",
+      "description": "读取指定链上的热门趋势代币列表。",
+      "ref_syntax": "helmswap-23891676@trend=<chain>",
+      "examples": [
+        "helmswap-23891676@trend=ethereum",
+        "helmswap-23891676@trend=solana"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

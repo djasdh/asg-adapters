@@ -1,0 +1,18 @@
+{
+  "adapterId": "mcp-4kcine-catalog-9a177c2d",
+  "revision": "c1b76e912e726026f0c8ba9f13caf3e4eac45525",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3386,
+      "output": 3138,
+      "reasoning": 9164,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 77530
+}

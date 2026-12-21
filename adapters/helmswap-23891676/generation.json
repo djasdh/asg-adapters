@@ -1,0 +1,18 @@
+{
+  "adapterId": "helmswap-23891676",
+  "revision": "0.2.5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 1861,
+      "output": 2301,
+      "reasoning": 12257,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 90922
+}

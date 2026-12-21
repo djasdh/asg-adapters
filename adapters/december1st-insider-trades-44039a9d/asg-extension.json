@@ -1,0 +1,24 @@
+{
+  "id": "december1st-insider-trades-44039a9d",
+  "name": "December1st Insider Trades",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "stock",
+      "description": "单只美股在 SEC Form 4 下的内部人买入与卖出汇总，并附申报文件链接",
+      "ref_syntax": "december1st-insider-trades-44039a9d@stock=<美股代码>",
+      "examples": [
+        "december1st-insider-trades-44039a9d@stock=AAPL",
+        "december1st-insider-trades-44039a9d@stock=MSFT"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的该股票内部人交易数据（含买卖汇总与 Form 4 申报链接），字段以上游实际响应为准"
+      }
+    }
+  ]
+}

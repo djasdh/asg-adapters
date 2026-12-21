@@ -1,0 +1,15 @@
+search:
+  sources:
+    webclaw_scrape:
+      type: mcp
+      adapter_only: true
+      tool: scrape
+      transport:
+        type: stdio
+        command: webclaw-mcp
+        args: []
+      timeout_ms: 60000
+extensions:
+  mcp-0xmassi-webclaw-d950bc73:
+    mcp_sources:
+      - webclaw_scrape

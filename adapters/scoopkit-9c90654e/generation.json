@@ -1,0 +1,18 @@
+{
+  "adapterId": "scoopkit-9c90654e",
+  "revision": "95a24e4c20ef68336f98a2f068254ff1dcdcf11e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2957,
+      "output": 4033,
+      "reasoning": 8263,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 146963
+}

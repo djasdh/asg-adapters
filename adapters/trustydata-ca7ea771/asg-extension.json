@@ -1,0 +1,38 @@
+{
+  "id": "trustydata-ca7ea771",
+  "name": "TrustyData 法国地址与企业",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "address",
+      "description": "经法国 BAN 官方参考库核验和规范化的地址结果。引用键为可再次核验的地址文本，冷启动读取时调用 verify_address。",
+      "ref_syntax": "trustydata-ca7ea771@address=<adresse>",
+      "examples": ["trustydata-ca7ea771@address=1 rue de la Paix, 75002 Paris"],
+      "schema": {
+        "type": "object",
+        "description": "verify_address 返回的地址核验结果"
+      }
+    },
+    {
+      "type": "company",
+      "description": "法国 SIRENE 登记的企业或机构检索记录。引用键为 9 位 SIREN 或 14 位 SIRET，冷启动读取时以该编号精确匹配 search_company 的结果。",
+      "ref_syntax": "trustydata-ca7ea771@company=<siren|siret>",
+      "examples": ["trustydata-ca7ea771@company=441639465"],
+      "schema": {
+        "type": "object",
+        "description": "search_company 返回的匹配企业或机构记录"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:trustydata-ca7ea771",
+      "name": "TrustyData 法国地址与企业检索",
+      "description": "检索 BAN 法国地址和 SIRENE 法国企业，返回可直接解析的地址或企业引用。"
+    }
+  ]
+}

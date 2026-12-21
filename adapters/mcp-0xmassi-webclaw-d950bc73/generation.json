@@ -1,0 +1,18 @@
+{
+  "adapterId": "mcp-0xmassi-webclaw-d950bc73",
+  "revision": "0af17bee1b61d4ad685a5fa88971db6476b5864c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3254,
+      "output": 2890,
+      "reasoning": 15271,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 111858
+}

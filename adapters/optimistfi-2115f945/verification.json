@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "optimistfi-2115f945"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "optimistfi-2115f945"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "optimistfi-2115f945@news=latest",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "optimistfi-2115f945@venue=hyperliquid",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "optimistfi-2115f945@stock=AAPL",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "optimistfi-2115f945",
+  "reason": "检查失败",
+  "elapsedMs": 668
+}

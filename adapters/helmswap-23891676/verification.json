@@ -1,0 +1,44 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "helmswap-23891676"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "helmswap-23891676"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "helmswap-23891676@price=ethereum:0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "helmswap-23891676@trend=ethereum"
+    }
+  ],
+  "adapterId": "helmswap-23891676",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 1925
+}
