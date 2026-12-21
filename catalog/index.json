@@ -6318,6 +6318,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "directiq-abea4ccd",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "directiq/mcp",
+    "url": "https://mcp.directiq.com/mcp",
+    "objects": [
+      "contact"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6587,6 +6598,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "cleanparse-a2a-document-table-extrac-89e14acb",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "ZhannaBee/a2a-doc-extractor-api",
+    "url": "https://cleanparse-a2a-api.onrender.com/mcp",
+    "objects": [
+      "document",
+      "table"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -6851,6 +6876,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "dos-legal-core-vietnamese-law-75110adf",
+    "platforms": [],
+    "domain": "public",
+    "repo": "DOS/Luat",
+    "url": "https://api.dos.ai/mcp/law",
+    "objects": [
+      "law",
+      "citation"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -7054,6 +7091,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "ocean-of-jobs-32bc55ed",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "guyvolvo/oceanofjobs",
+    "url": "https://oceanofjobs.com/mcp",
+    "objects": [
+      "company",
+      "listing"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -7181,6 +7232,17 @@
       "score",
       "trending",
       "new_profiles"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "event-escapes-799a9e83",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "eventescapes/eventescapes-mcp-server",
+    "url": "https://mcp.eventescapes.com/mcp",
+    "objects": [
+      "event"
     ],
     "status": "failed"
   },

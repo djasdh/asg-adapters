@@ -1,0 +1,17 @@
+search:
+  sources:
+    dos_legal_core_search:
+      type: mcp
+      adapter_only: true
+      tool: search_law
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@dos.ai/law@0.24.0", "dos-law-check", "mcp-proxy"]
+        env:
+          DOS_API_KEY: "env:DOS_API_KEY"
+      timeout_ms: 45000
+extensions:
+  dos-legal-core-vietnamese-law-75110adf:
+    mcp_sources:
+      - dos_legal_core_search

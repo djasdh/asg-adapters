@@ -1,0 +1,18 @@
+{
+  "adapterId": "cleanparse-a2a-document-table-extrac-89e14acb",
+  "revision": "26c5dbe511780315dbaa716f8dc645b5e1f5f389",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2976,
+      "output": 3346,
+      "reasoning": 10000,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 143985
+}

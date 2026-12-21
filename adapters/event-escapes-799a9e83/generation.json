@@ -1,0 +1,18 @@
+{
+  "adapterId": "event-escapes-799a9e83",
+  "revision": "60fdf9fcdac0f465aea7e6671d92c2a5afee3aa0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3188,
+      "output": 2209,
+      "reasoning": 5063,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 79247
+}

@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "directiq-abea4ccd"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:DIRECTIQ_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "directiq-abea4ccd"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "directiq-abea4ccd@contact=12345678",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "directiq-abea4ccd",
+  "reason": "检查失败",
+  "elapsedMs": 641
+}

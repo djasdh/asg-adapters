@@ -1,0 +1,27 @@
+search:
+  sources:
+    cleanparse_a2a_extract_document:
+      type: mcp
+      adapter_only: true
+      tool: extract_document
+      transport:
+        type: http
+        url: "https://cleanparse-a2a-api.onrender.com/mcp"
+        headers:
+          X-API-Key: "env:CLEANPARSE_API_KEY"
+      timeout_ms: 60000
+    cleanparse_a2a_extract_tables:
+      type: mcp
+      adapter_only: true
+      tool: extract_tables
+      transport:
+        type: http
+        url: "https://cleanparse-a2a-api.onrender.com/mcp"
+        headers:
+          X-API-Key: "env:CLEANPARSE_API_KEY"
+      timeout_ms: 60000
+extensions:
+  cleanparse_a2a_document_table_extrac_89e14acb:
+    mcp_sources:
+      - cleanparse_a2a_extract_document
+      - cleanparse_a2a_extract_tables

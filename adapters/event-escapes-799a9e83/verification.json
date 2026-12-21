@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "event-escapes-799a9e83"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "event-escapes-799a9e83"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "event-escapes-799a9e83@event=58b8e350-aea2-41c7-bcc3-bfd0d3335f01",
+      "code": "UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "event-escapes-799a9e83",
+  "reason": "检查失败",
+  "elapsedMs": 7926
+}
