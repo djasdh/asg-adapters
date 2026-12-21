@@ -1,0 +1,23 @@
+search:
+  sources:
+    capturebatch_d6967b26_get_url_history:
+      type: mcp
+      adapter_only: true
+      tool: get_url_history
+      transport:
+        type: http
+        url: "https://mcp.capturebatch.com/mcp"
+      timeout_ms: 30000
+    capturebatch_d6967b26_get_capture:
+      type: mcp
+      adapter_only: true
+      tool: get_capture
+      transport:
+        type: http
+        url: "https://mcp.capturebatch.com/mcp"
+      timeout_ms: 30000
+extensions:
+  capturebatch-d6967b26:
+    mcp_sources:
+      - capturebatch_d6967b26_get_url_history
+      - capturebatch_d6967b26_get_capture

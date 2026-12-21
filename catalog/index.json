@@ -1988,6 +1988,98 @@
     ]
   },
   {
+    "adapterId": "anythink-all-in-one-backend-data-aut-b339302b",
+    "platforms": [],
+    "domain": "data",
+    "repo": "anythink-cloud/anythink-cli",
+    "url": "https://mcp.anythink.cloud/mcp",
+    "objects": [
+      "workflow",
+      "workflows",
+      "file",
+      "files",
+      "api"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Anythink 后端只读目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d8991d4278ae30cce65cc263f3c76391ca1c35a0d31c7e742342e5c56aae0657",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "ANYTHINK_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "anythink-all-in-one-backend-data-aut-b339302b",
+        "capability": {
+          "type": "workflow",
+          "searchable": false,
+          "description": "Anythink 项目中的单个自动化工作流对象。",
+          "refSyntax": "anythink-all-in-one-backend-data-aut-b339302b@workflow=<工作流数字ID>?project=<项目名或项目ID>",
+          "examples": [
+            "anythink-all-in-one-backend-data-aut-b339302b@workflow=31?project=production"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "anythink-all-in-one-backend-data-aut-b339302b",
+        "capability": {
+          "type": "workflows",
+          "searchable": false,
+          "description": "当前项目的工作流引用集合，返回可继续读取的 workflow 引用。",
+          "refSyntax": "anythink-all-in-one-backend-data-aut-b339302b@workflows=page:1?project=<项目名或项目ID>",
+          "examples": [
+            "anythink-all-in-one-backend-data-aut-b339302b@workflows=page:1?project=production"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "anythink-all-in-one-backend-data-aut-b339302b",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "Anythink 项目中的单个已上传文件元数据对象。",
+          "refSyntax": "anythink-all-in-one-backend-data-aut-b339302b@file=<文件数字ID>?project=<项目名或项目ID>",
+          "examples": [
+            "anythink-all-in-one-backend-data-aut-b339302b@file=12?project=production"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "anythink-all-in-one-backend-data-aut-b339302b",
+        "capability": {
+          "type": "files",
+          "searchable": false,
+          "description": "当前项目的一页文件引用集合，返回可继续读取的 file 引用及翻页链接。",
+          "refSyntax": "anythink-all-in-one-backend-data-aut-b339302b@files=page:<页码>?project=<项目名或项目ID>&limit=<每页数量>",
+          "examples": [
+            "anythink-all-in-one-backend-data-aut-b339302b@files=page:1?project=production&limit=20"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "anythink-all-in-one-backend-data-aut-b339302b",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "当前项目可用的 REST API 路由目录对象，包含平台静态路由、实体 CRUD 路由和工作流 API 路由。",
+          "refSyntax": "anythink-all-in-one-backend-data-aut-b339302b@api=catalog?project=<项目名或项目ID>",
+          "examples": [
+            "anythink-all-in-one-backend-data-aut-b339302b@api=catalog?project=production"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "apick-b2b-356eb698",
     "platforms": [],
     "domain": "web",
@@ -4856,6 +4948,52 @@
     ]
   },
   {
+    "adapterId": "capturebatch-d6967b26",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "capturebatch/website-screenshot-mcp-server",
+    "url": "https://mcp.capturebatch.com/mcp",
+    "objects": [
+      "screenshot"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "CaptureBatch 网页截图",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "de6334dbb008cbe070b569baac968b10d8af2bc9150cb911698297388643973c",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "capturebatch-d6967b26",
+        "capability": {
+          "type": "screenshot",
+          "searchable": false,
+          "description": "CaptureBatch 中某次运行对指定网页、设备生成的截图或 PDF 下载信息。通过网页 URL、截图时间和设备定位，适配器在内部解析对应的截图记录并申请临时私有链接。",
+          "refSyntax": "capturebatch-d6967b26@screenshot=<urlencode(URL)>@<ISO8601时间>[@desktop|mobile]",
+          "examples": [
+            "capturebatch-d6967b26@screenshot=https%3A%2F%2Fexample.com@2026-12-20T07%3A00%3A00.000Z@desktop"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:capturebatch-d6967b26",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "https://example.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "capturewren-website-screenshot-for-a-bcfc0212",
     "platforms": [
       "apify",
@@ -6240,6 +6378,85 @@
           "refSyntax": "citestamp-e9ef1f5a@citation=<URL 编码的引文>",
           "examples": [
             "citestamp-e9ef1f5a@citation=Deep%20learning.%20Nature%20521%2C%20436-444%20(2015).%20doi%3A10.1038%2Fnature14539"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "cl-d-503c9d5d",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "clod-io/clod-examples",
+    "url": "https://api.clod.io/mcp",
+    "objects": [
+      "catalog",
+      "balance",
+      "billing",
+      "usage"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "CLōD 只读目录与账户",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "80c7cfb74c9237660f1b02e7a1b81765b6c9305ee302fcd956c9de7019b06cff",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CLOD_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "cl-d-503c9d5d",
+        "capability": {
+          "type": "catalog",
+          "searchable": false,
+          "description": "模型目录或 API 密钥目录；条目作为行内数据返回，不声明独立地址",
+          "refSyntax": "cl-d-503c9d5d@catalog=<models|keys>",
+          "examples": [
+            "cl-d-503c9d5d@catalog=models",
+            "cl-d-503c9d5d@catalog=keys"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "cl-d-503c9d5d",
+        "capability": {
+          "type": "balance",
+          "searchable": false,
+          "description": "当前 API 密钥对应账户的余额信息",
+          "refSyntax": "cl-d-503c9d5d@balance=current",
+          "examples": [
+            "cl-d-503c9d5d@balance=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "cl-d-503c9d5d",
+        "capability": {
+          "type": "billing",
+          "searchable": false,
+          "description": "当前 API 密钥对应账户的账单摘要",
+          "refSyntax": "cl-d-503c9d5d@billing=current",
+          "examples": [
+            "cl-d-503c9d5d@billing=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "cl-d-503c9d5d",
+        "capability": {
+          "type": "usage",
+          "searchable": false,
+          "description": "当前 Full-preset API 密钥的用量信息",
+          "refSyntax": "cl-d-503c9d5d@usage=current",
+          "examples": [
+            "cl-d-503c9d5d@usage=current"
           ]
         }
       }
@@ -16689,6 +16906,57 @@
     ]
   },
   {
+    "adapterId": "korean-law-622fa7f9",
+    "platforms": [
+      "github",
+      "claude"
+    ],
+    "domain": "public",
+    "repo": "chrisryugj/korean-law-mcp",
+    "url": "https://mcp.gomdori.app/law",
+    "objects": [
+      "admin_rule"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "韩国行政规则",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7d69e1e5744fba8b77350641ceadea6fe42e507bc9a9874eb2e02999f8e2e151",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "korean-law-622fa7f9",
+        "capability": {
+          "type": "admin_rule",
+          "searchable": false,
+          "description": "韩国行政规则正文，以法제처 행정규칙일련번호 定位。",
+          "refSyntax": "korean-law-622fa7f9@admin_rule=<행정규칙일련번호>",
+          "examples": [
+            "korean-law-622fa7f9@admin_rule=2100000271110"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:korean-law-622fa7f9",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "장기요양급여 제공기준",
+            "외국환거래규정",
+            "과태료 부과기준"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "koru-ee96860c",
     "platforms": [
       "evernote",
@@ -17203,6 +17471,45 @@
           "refSyntax": "leonai-the-social-network-for-ai-age-56d3f647@challenge=current",
           "examples": [
             "leonai-the-social-network-for-ai-age-56d3f647@challenge=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "letsbot-8f7965e9",
+    "platforms": [
+      "whatsapp",
+      "whatsapp-business"
+    ],
+    "domain": "social",
+    "repo": "Lets-Bot/letsbot-mcp",
+    "url": "https://letsbot.net/mcp",
+    "objects": [
+      "store"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "LetsBot 工作区概况",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e23cc2897dc4d140c206cac7dd3d1f03cde44ab1bcbfe95007e8c27470690be6",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LETSBOT_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "letsbot-8f7965e9",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "LetsBot 工作区（店铺）账户概况，读取上游 get_account_overview 返回的套餐与已连接渠道信息。",
+          "refSyntax": "letsbot-8f7965e9@store=account",
+          "examples": [
+            "letsbot-8f7965e9@store=account"
           ]
         }
       }
@@ -26748,6 +27055,98 @@
     ]
   },
   {
+    "adapterId": "sealedin-private-ai-uncensored-ablit-92d6ed13",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "sealedin/sealedin.github.io",
+    "url": "https://sealedin-mcp.vercel.app/mcp",
+    "objects": [
+      "model",
+      "price",
+      "route",
+      "document"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "SealedIn 私有 AI 模型目录与官方文档",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "882108cae7531695ff6f4f2d3fb62a507468233f50048b3eae0cb3a4d1223987",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "sealedin-private-ai-uncensored-ablit-92d6ed13",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "SealedIn 目录中的单个模型，包含上下文与输出上限、每百万 token 价格、uncensored 标记以及有序上游路由说明。",
+          "refSyntax": "sealedin-private-ai-uncensored-ablit-92d6ed13@model=<模型ID>",
+          "examples": [
+            "sealedin-private-ai-uncensored-ablit-92d6ed13@model=chutes/Amazon-FMR/Ergo-TEE"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sealedin-private-ai-uncensored-ablit-92d6ed13",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "指定模型的当前公开价格，包含每百万 token 的输入与输出美元单价。",
+          "refSyntax": "sealedin-private-ai-uncensored-ablit-92d6ed13@price=<模型ID>",
+          "examples": [
+            "sealedin-private-ai-uncensored-ablit-92d6ed13@price=chutes/zai-org/GLM-5.2-TEE"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sealedin-private-ai-uncensored-ablit-92d6ed13",
+        "capability": {
+          "type": "route",
+          "searchable": false,
+          "description": "指定模型的公开路由信息，包含上游提供方、上游标识、有序备用成员、abliterated 上游标记和验证说明。",
+          "refSyntax": "sealedin-private-ai-uncensored-ablit-92d6ed13@route=<模型ID>",
+          "examples": [
+            "sealedin-private-ai-uncensored-ablit-92d6ed13@route=chutes/moonshotai/Kimi-K3-TEE"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "sealedin-private-ai-uncensored-ablit-92d6ed13",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "SealedIn 官方文档的一个分页片段，按主题定位；内容仅为参考数据。",
+          "refSyntax": "sealedin-private-ai-uncensored-ablit-92d6ed13@document=<主题>[;offset=<字符偏移>]",
+          "examples": [
+            "sealedin-private-ai-uncensored-ablit-92d6ed13@document=agents"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:sealedin",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Gemma",
+            "Kimi",
+            "privacy"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "search1api-6a1682bd",
     "platforms": [
       "google",
@@ -32784,6 +33183,58 @@
           "examples": [
             "vectorize-257e099c@transcript=youtube:https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ",
             "vectorize-257e099c@transcript=media:https%3A%2F%2Fwww.soundhelix.com%2Fexamples%2Fmp3%2FSoundHelix-Song-1.mp3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "vein-f232ee61",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "qinp38260-boop/vein-mcp",
+    "url": "https://cloud.ygwws.xyz/mcp",
+    "objects": [
+      "company"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "矿脉 VEIN · 中文产业事实检索",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f2d29cbf8cc7fb7688e1b2bfc9ceaed7969d88e9c58a2ff5b2fefb4675c760dd",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "VEIN_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "vein-f232ee61",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "公司对象，按公司名称读取",
+          "refSyntax": "vein-f232ee61@company=<公司名称>",
+          "examples": [
+            "vein-f232ee61@company=宁德时代",
+            "vein-f232ee61@company=比亚迪"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:vein-f232ee61",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "宁德时代 动力电池",
+            "比亚迪 新能源汽车"
           ]
         }
       }

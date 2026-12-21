@@ -1,0 +1,18 @@
+{
+  "adapterId": "letsbot-8f7965e9",
+  "revision": "7a64a908dbde49e67eb3bcdf99ded4440be1e3cb",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4265,
+      "output": 1820,
+      "reasoning": 3741,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 35063
+}

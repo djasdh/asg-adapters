@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "capturebatch-d6967b26"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "capturebatch-d6967b26"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "capturebatch-d6967b26@screenshot=https%3A%2F%2Fexample.com@2026-12-20T07%3A00%3A00.000Z@desktop",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:capturebatch-d6967b26"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:capturebatch-d6967b26",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "capturebatch-d6967b26",
+  "version": "0.1.0",
+  "packageSha256": "de6334dbb008cbe070b569baac968b10d8af2bc9150cb911698297388643973c",
+  "reason": "检查失败",
+  "elapsedMs": 1052
+}

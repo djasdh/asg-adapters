@@ -1,0 +1,41 @@
+search:
+  sources:
+    sealedin_list_models:
+      type: mcp
+      adapter_only: true
+      tool: sealedin_list_models
+      transport:
+        type: http
+        url: "https://sealedin-mcp.vercel.app/mcp"
+      timeout_ms: 30000
+    sealedin_get_model:
+      type: mcp
+      adapter_only: true
+      tool: sealedin_get_model
+      transport:
+        type: http
+        url: "https://sealedin-mcp.vercel.app/mcp"
+      timeout_ms: 30000
+    sealedin_read_docs:
+      type: mcp
+      adapter_only: true
+      tool: sealedin_read_docs
+      transport:
+        type: http
+        url: "https://sealedin-mcp.vercel.app/mcp"
+      timeout_ms: 30000
+    sealedin_search_docs:
+      type: mcp
+      adapter_only: true
+      tool: sealedin_search_docs
+      transport:
+        type: http
+        url: "https://sealedin-mcp.vercel.app/mcp"
+      timeout_ms: 30000
+extensions:
+  "sealedin-private-ai-uncensored-ablit-92d6ed13":
+    mcp_sources:
+      - sealedin_list_models
+      - sealedin_get_model
+      - sealedin_read_docs
+      - sealedin_search_docs

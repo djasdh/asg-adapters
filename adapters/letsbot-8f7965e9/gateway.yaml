@@ -1,0 +1,16 @@
+search:
+  sources:
+    letsbot_8f7965e9_account_overview:
+      type: mcp
+      adapter_only: true
+      tool: get_account_overview
+      transport:
+        type: http
+        url: https://letsbot.net/mcp
+        headers:
+          Authorization: "env:LETSBOT_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  letsbot-8f7965e9:
+    mcp_sources:
+      - letsbot_8f7965e9_account_overview

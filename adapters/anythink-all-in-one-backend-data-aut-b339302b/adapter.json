@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "anythink-all-in-one-backend-data-aut-b339302b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ANYTHINK_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "9a6274448a76719bc802265a044338988b5630ca321cce68f4f1f8e91c745b2f",
+    "index.mjs": "5287f28ed9a3099fb5e0692aa720178aa09b55759d601d4ca1c7e6c4d0ebe5bd",
+    "gateway.yaml": "e2c24da68a8a1032e2b1d70db2f4fdfec6bb0b768a69cdedc5f5dd046cca5bb4"
+  }
+}

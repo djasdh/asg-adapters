@@ -1,0 +1,18 @@
+{
+  "adapterId": "capturebatch-d6967b26",
+  "revision": "aea553f6d92a09d1fc47a6cf604da9791f1b1c6c",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 8177,
+      "output": 4436,
+      "reasoning": 9712,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 62818
+}

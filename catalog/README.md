@@ -1,4 +1,4 @@
-# 已生成 571 个适配器
+# 已生成 578 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -31,6 +31,7 @@
 - [amber-finance-f175b804](../adapters/amber-finance-f175b804/) · finance · partial · company、filing、stock
 - [amit-automations-for-apify-cac4863b](../adapters/amit-automations-for-apify-cac4863b/) · developer · untested · contact、dataset、subtitle
 - [antiwave-personal-voice-writing-stud-b511a786](../adapters/antiwave-personal-voice-writing-stud-b511a786/) · chinese · untested · account、recent
+- [anythink-all-in-one-backend-data-aut-b339302b](../adapters/anythink-all-in-one-backend-data-aut-b339302b/) · data · untested · workflow、workflows、file、files、api
 - [apick-b2b-356eb698](../adapters/apick-b2b-356eb698/) · web · untested · package、email
 - [apify-external-business-intelligence-11961876](../adapters/apify-external-business-intelligence-11961876/) · news · untested · news、store
 - [app-business-review-2ff66fb3](../adapters/app-business-review-2ff66fb3/) · developer · untested · review、inventory、user
@@ -77,6 +78,7 @@
 - [canopy-fe274e8b](../adapters/canopy-fe274e8b/) · commerce · untested · product、price
 - [capit-net-30f4b650](../adapters/capit-net-30f4b650/) · social · untested · city、album、chat、email
 - [captapi-6ec9ab4d](../adapters/captapi-6ec9ab4d/) · social · untested · comment、profile、transcript
+- [capturebatch-d6967b26](../adapters/capturebatch-d6967b26/) · productivity · failed · screenshot
 - [capturewren-website-screenshot-for-a-bcfc0212](../adapters/capturewren-website-screenshot-for-a-bcfc0212/) · web · untested · capture
 - [cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7](../adapters/cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7/) · chinese · untested · iching_hexagram、almanac、bazi_benchmark
 - [cartaregistada-pt-9c625e47](../adapters/cartaregistada-pt-9c625e47/) · research · untested · senders、letters、batches
@@ -101,6 +103,7 @@
 - [citation-doctor-6cae3c5f](../adapters/citation-doctor-6cae3c5f/) · research · untested · citation、document
 - [citepulse-3ddd325e](../adapters/citepulse-3ddd325e/) · research · untested · citation、paper
 - [citestamp-e9ef1f5a](../adapters/citestamp-e9ef1f5a/) · research · failed · paper、citation
+- [cl-d-503c9d5d](../adapters/cl-d-503c9d5d/) · multimedia · untested · catalog、balance、billing、usage
 - [claimcite-citation-quote-verifier-30eab9b2](../adapters/claimcite-citation-quote-verifier-30eab9b2/) · research · untested · citation
 - [clearly-workspace-0f3150cd](../adapters/clearly-workspace-0f3150cd/) · productivity · untested · workspace、task、music-track
 - [clearsync-deterministic-csv-normaliz-a8924a55](../adapters/clearsync-deterministic-csv-normaliz-a8924a55/) · developer · untested · schema、product
@@ -272,6 +275,7 @@
 - [kineticad-cnc-parts-ef4a990d](../adapters/kineticad-cnc-parts-ef4a990d/) · commerce · failed · file
 - [kling-ai-china-267a0c59](../adapters/kling-ai-china-267a0c59/) · chinese · failed · user
 - [korea-filings-radar-verified-event-d-d9dbdccc](../adapters/korea-filings-radar-verified-event-d-d9dbdccc/) · entertainment · untested · filing、event、contract
+- [korean-law-622fa7f9](../adapters/korean-law-622fa7f9/) · public · failed · admin_rule
 - [koru-ee96860c](../adapters/koru-ee96860c/) · productivity · untested · document、note、file
 - [krelve-google-news-real-time-a7a0663c](../adapters/krelve-google-news-real-time-a7a0663c/) · news · untested · 
 - [kurokit-1e0250bd](../adapters/kurokit-1e0250bd/) · web · untested · event、collection、rss-feed、api
@@ -280,6 +284,7 @@
 - [lastscanned-package-container-tracki-10727880](../adapters/lastscanned-package-container-tracki-10727880/) · geo · untested · package、carrier
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [leonai-the-social-network-for-ai-age-56d3f647](../adapters/leonai-the-social-network-for-ai-age-56d3f647/) · social · partial · feed、challenge
+- [letsbot-8f7965e9](../adapters/letsbot-8f7965e9/) · social · untested · store
 - [letsfg-flights-hotels-9a9c0e23](../adapters/letsfg-flights-hotels-9a9c0e23/) · developer · untested · flight_search、hotel_search
 - [levea-autonomous-ai-video-editor-37-df527091](../adapters/levea-autonomous-ai-video-editor-37-df527091/) · multimedia · untested · video、subtitle
 - [levelrail-973c2120](../adapters/levelrail-973c2120/) · developer · untested · database、databases、deployment、deployments
@@ -431,6 +436,7 @@
 - [scrapemapsapi-ef4c1408](../adapters/scrapemapsapi-ef4c1408/) · geo · untested · map、place、review、reviews
 - [screenfire-626df305](../adapters/screenfire-626df305/) · multimedia · untested · overview、collection、product、screen
 - [screenshot-scout-7ee4e063](../adapters/screenshot-scout-7ee4e063/) · web · untested · screenshot、image、pdf、webpage
+- [sealedin-private-ai-uncensored-ablit-92d6ed13](../adapters/sealedin-private-ai-uncensored-ablit-92d6ed13/) · developer · partial · model、price、route、document
 - [search1api-6a1682bd](../adapters/search1api-6a1682bd/) · geo · failed · news、article
 - [sec-edgar-financials-insider-trading-0c9cf507](../adapters/sec-edgar-financials-insider-trading-0c9cf507/) · finance · untested · form
 - [sec-form-d-watch-new-funding-rounds-e6d9d3ee](../adapters/sec-form-d-watch-new-funding-rounds-e6d9d3ee/) · finance · untested · form
@@ -521,6 +527,7 @@
 - [valkiria-social-media-a72abd86](../adapters/valkiria-social-media-a72abd86/) · social · untested · post、collection
 - [vectorial-data-market-news-macro-eve-b51efe33](../adapters/vectorial-data-market-news-macro-eve-b51efe33/) · finance · failed · news、event、stock
 - [vectorize-257e099c](../adapters/vectorize-257e099c/) · multimedia · untested · image、screenshot、pdf、transcript
+- [vein-f232ee61](../adapters/vein-f232ee61/) · chinese · untested · company
 - [verify-china-supplier-supplier-check-05a2c2e9](../adapters/verify-china-supplier-supplier-check-05a2c2e9/) · chinese · untested · company
 - [vgenv-video-d6e9ed77](../adapters/vgenv-video-d6e9ed77/) · multimedia · failed · video、project
 - [vidogrid-956c5fc9](../adapters/vidogrid-956c5fc9/) · developer · untested · image、music-track、video

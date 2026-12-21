@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "korean-law-622fa7f9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "korean-law-622fa7f9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "korean-law-622fa7f9@admin_rule=2100000271110",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:korean-law-622fa7f9"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:korean-law-622fa7f9",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "korean-law-622fa7f9",
+  "version": "0.1.0",
+  "packageSha256": "7d69e1e5744fba8b77350641ceadea6fe42e507bc9a9874eb2e02999f8e2e151",
+  "reason": "检查失败",
+  "elapsedMs": 586
+}

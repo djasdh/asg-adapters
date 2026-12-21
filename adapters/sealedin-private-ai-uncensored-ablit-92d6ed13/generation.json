@@ -1,0 +1,18 @@
+{
+  "adapterId": "sealedin-private-ai-uncensored-ablit-92d6ed13",
+  "revision": "bc0c108c81eea32d7ba2c09f891b4aff56b98b73",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 53024,
+      "output": 6659,
+      "reasoning": 24770,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 173281
+}

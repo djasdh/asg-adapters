@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "letsbot-8f7965e9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LETSBOT_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:letsbot_8f7965e9_account_overview",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "letsbot-8f7965e9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "letsbot-8f7965e9@store=account",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "letsbot-8f7965e9",
+  "version": "0.1.0",
+  "packageSha256": "e23cc2897dc4d140c206cac7dd3d1f03cde44ab1bcbfe95007e8c27470690be6",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 765
+}

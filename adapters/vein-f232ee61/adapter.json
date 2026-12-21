@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "vein-f232ee61",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "VEIN_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "22bd22362fead2669acd6b81936f081c1de6813acb04730a521c079d27cbc1d3",
+    "index.mjs": "aff6526e9078710c1134bcecb7e9b1cb609b7aff2d00d3d1a61324723b02194e",
+    "gateway.yaml": "b1454373bfecbc68263694b606027c336b6c73c5ae3d9372160f6b85ae84e5d3"
+  }
+}

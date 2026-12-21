@@ -1,0 +1,95 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "cl-d-503c9d5d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CLOD_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:clod_list_models",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:clod_list_keys",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:clod_get_balance",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:clod_get_billing_summary",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:clod_get_usage",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "cl-d-503c9d5d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "cl-d-503c9d5d@catalog=models",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "cl-d-503c9d5d@balance=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "cl-d-503c9d5d@billing=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "cl-d-503c9d5d@usage=current",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "cl-d-503c9d5d",
+  "version": "0.1.0",
+  "packageSha256": "80c7cfb74c9237660f1b02e7a1b81765b6c9305ee302fcd956c9de7019b06cff",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 965
+}

@@ -1,0 +1,21 @@
+search:
+  sources:
+    korean_law_admin_rule_search:
+      type: mcp
+      adapter_only: true
+      tool: search_admin_rule
+      transport:
+        type: http
+        url: "https://mcp.gomdori.app/law"
+      timeout_ms: 30000
+    korean_law_admin_rule_get:
+      type: mcp
+      adapter_only: true
+      tool: get_admin_rule
+      transport:
+        type: http
+        url: "https://mcp.gomdori.app/law"
+      timeout_ms: 30000
+extensions:
+  korean-law-622fa7f9:
+    mcp_sources: [korean_law_admin_rule_search, korean_law_admin_rule_get]

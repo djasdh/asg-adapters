@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "korean-law-622fa7f9",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "aab96b8d67019ec428efebd896da9fba894991c367aee0db1a569c1651adeabc",
+    "index.mjs": "b0f966569fe48c22af49bd3b2a25202e567cb2a9c990da0b09c5d2d784561d2e",
+    "gateway.yaml": "fa5ebf29d4f5b1ed87981784b0fe240c6dd324b2ccb0589236d6f24c5e0b6155"
+  }
+}
