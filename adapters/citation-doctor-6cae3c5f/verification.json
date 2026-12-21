@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "citation-doctor-6cae3c5f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:citation_doctor_check_citations",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "citation-doctor-6cae3c5f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "citation-doctor-6cae3c5f@citation=https%3A%2F%2Fexample.com%2F",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "citation-doctor-6cae3c5f@document=See%20https%3A%2F%2Fexample.com%2F%20and%20https%3A%2F%2Fwww.python.org%2F",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "citation-doctor-6cae3c5f",
+  "version": "0.1.0",
+  "packageSha256": "2f716959c804530c4a505a58ee7e42ab4a3f6350f26752d8cea5ebdfeecfd58e",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 665
+}

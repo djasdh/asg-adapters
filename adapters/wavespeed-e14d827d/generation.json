@@ -1,0 +1,18 @@
+{
+  "adapterId": "wavespeed-e14d827d",
+  "revision": "ccd7c2d0af0741a417b2c4a366927bd3ef382171",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 55714,
+      "output": 3819,
+      "reasoning": 10350,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 80516
+}

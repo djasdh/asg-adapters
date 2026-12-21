@@ -1,0 +1,56 @@
+{
+  "id": "flowwall-ai-821a312e",
+  "name": "FlowWall AI",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:flowwall-ai-821a312e",
+      "name": "FlowWall AI 搜索",
+      "description": "检索 FlowWall 的工作流技能、账号画布、视频模型和公共 TTS 声音，返回可继续读取的候选引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "audio",
+      "description": "FlowWall 语音目录中的声音对象：公共 TTS 声音目录、账号声音目录，或目录中的单个声音。只读，不创建语音、不运行 TTS。",
+      "ref_syntax": "flowwall-ai-821a312e@audio=voices:public 或 flowwall-ai-821a312e@audio=voices:mine 或 flowwall-ai-821a312e@audio=voice:<voice_id>",
+      "examples": [
+        "flowwall-ai-821a312e@audio=voices:public"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "目录地址返回 source、total、items（每项含 ref、text、voice_id）；单个声音地址返回上游声音记录并补充 voice_id。"
+      }
+    },
+    {
+      "type": "video",
+      "description": "FlowWall 实时视频模型目录中的单个模型详情，来自 get_node_kind_details(kind=\"video\", model)。不包含生成任务或生成结果。",
+      "ref_syntax": "flowwall-ai-821a312e@video=model:<model_id>",
+      "examples": [
+        "flowwall-ai-821a312e@video=model:seedance_2_5",
+        "flowwall-ai-821a312e@video=model:kling_4_5_preview"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_node_kind_details 返回的视频模型详情对象。"
+      }
+    },
+    {
+      "type": "workflow",
+      "description": "FlowWall 工作流对象：服务器托管的工作流技能（mcp:、system:、ref:、pack: 标识）或账号的 Flow 画布。只读，不修改画布，不执行节点。",
+      "ref_syntax": "flowwall-ai-821a312e@workflow=skill:<skill_id> 或 flowwall-ai-821a312e@workflow=flow:<flow_id>",
+      "examples": [
+        "flowwall-ai-821a312e@workflow=skill:mcp:flowwall-canvas-architect",
+        "flowwall-ai-821a312e@workflow=skill:mcp:flowwall-audio-voice-studio"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "技能地址返回 get_skill 内容对象；画布地址返回 get_canvas(detail=\"compact\") 内容对象。"
+      }
+    }
+  ]
+}

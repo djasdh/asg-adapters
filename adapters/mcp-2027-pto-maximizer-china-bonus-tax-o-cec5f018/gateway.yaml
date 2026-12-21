@@ -1,0 +1,13 @@
+search:
+  sources:
+    pto_subtitle:
+      type: mcp
+      adapter_only: true
+      tool: get_subtitle
+      transport:
+        type: http
+        url: "https://gaoyaguo.eu.cc/mcp/pto-2027"
+      timeout_ms: 30000
+extensions:
+  mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018:
+    mcp_sources: [pto_subtitle]

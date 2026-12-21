@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "wavespeed-e14d827d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "WAVESPEED_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7956d0cab12f608470002236b177b31966c46af316a769289085d4eb3c417b61",
+    "index.mjs": "713b1c2dadd07ac8170ee8daba1f7245fb0a0dcb83dfc0daed58f4d47fc73c12",
+    "gateway.yaml": "e3b71b8e29ce44c19231fc4749644681a90dadb542bd49bf1799150abe4cfed4"
+  }
+}

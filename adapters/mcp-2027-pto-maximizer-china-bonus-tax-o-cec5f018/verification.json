@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018@subtitle=default",
+      "code": "OBJECT_INVALID_REF"
+    }
+  ],
+  "adapterId": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018",
+  "version": "0.1.0",
+  "packageSha256": "79d23c9d8cfd5e71e02319505e5018b56ed5f959a819d1cd592b0473c407706a",
+  "reason": "检查失败",
+  "elapsedMs": 827
+}

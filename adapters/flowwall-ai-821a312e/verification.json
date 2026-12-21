@@ -1,0 +1,118 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "flowwall-ai-821a312e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:FLOWWALL_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:flowwall_list_skills",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:flowwall_list_node_kinds",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:flowwall_list_tts_voices",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:flowwall_list_my_voices",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:flowwall_get_skill",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:flowwall_get_node_kind_details",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:flowwall_list_flows",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:flowwall_get_canvas",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "flowwall-ai-821a312e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "flowwall-ai-821a312e@audio=voices:public",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "flowwall-ai-821a312e@video=model:seedance_2_5",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "flowwall-ai-821a312e@workflow=skill:mcp:flowwall-canvas-architect",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:flowwall-ai-821a312e"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:flowwall-ai-821a312e",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "flowwall-ai-821a312e",
+  "version": "0.1.0",
+  "packageSha256": "152b56cd4bbe263d0003e9b03b485438527f1f9fcbc311651658692d869432d8",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 824
+}

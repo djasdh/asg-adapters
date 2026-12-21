@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "taplio-for-linkedin-570ac9ec",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "61d28d046fedaefb5e5e1ae84f4ad079dbade2e5c7bea7ff70455ed018acdb40",
+    "index.mjs": "57fd62bd3a7079a746fcb4a26c071eb2952f68889140e2e3a93f21971de96703",
+    "gateway.yaml": "c20a59d02403a61dbb6080da82c3ee4a45664a495b16192a14ad5f7908b53aa2"
+  }
+}

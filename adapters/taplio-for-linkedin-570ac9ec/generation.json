@@ -1,0 +1,18 @@
+{
+  "adapterId": "taplio-for-linkedin-570ac9ec",
+  "revision": "af3aeb272ea978e6c04ad58592ae4af0dcaf9494",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 14730,
+      "output": 9709,
+      "reasoning": 34123,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 254916
+}

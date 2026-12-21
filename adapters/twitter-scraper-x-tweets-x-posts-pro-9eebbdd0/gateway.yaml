@@ -1,0 +1,16 @@
+search:
+  sources:
+    scweet_x_actor:
+      type: mcp
+      adapter_only: true
+      tool: altimis--scweet
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=altimis/scweet"
+        headers:
+          Authorization: "env:APIFY_MCP_AUTHORIZATION"
+      timeout_ms: 180000
+extensions:
+  twitter-scraper-x-tweets-x-posts-pro-9eebbdd0:
+    mcp_sources:
+      - scweet_x_actor

@@ -1,0 +1,18 @@
+{
+  "adapterId": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018",
+  "revision": "e2a1e03123aefb1da47865c406c52817170c287a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 14050,
+      "output": 1886,
+      "reasoning": 4267,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 41270
+}

@@ -5858,6 +5858,58 @@
     ]
   },
   {
+    "adapterId": "citation-doctor-6cae3c5f",
+    "platforms": [
+      "github"
+    ],
+    "domain": "research",
+    "repo": "CatfishOteil/citation-doctor",
+    "url": "https://mcp.twodollarshelf.com/mcp",
+    "objects": [
+      "citation",
+      "document"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Citation Doctor",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "2f716959c804530c4a505a58ee7e42ab4a3f6350f26752d8cea5ebdfeecfd58e",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "citation-doctor-6cae3c5f",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "单个 URL 引用的解析检查结果：live / moved / dead / blocked / unreachable，含 HTTP 状态码、重定向后的地址或失败原因。",
+          "refSyntax": "citation-doctor-6cae3c5f@citation=<percent-encoded URL>",
+          "examples": [
+            "citation-doctor-6cae3c5f@citation=https%3A%2F%2Fexample.com%2F"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "citation-doctor-6cae3c5f",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "对一段文档文本中提取出的全部 http/https URL 做解析检查后的报告：按 URL 列出裁决，并给出各裁决计数。",
+          "refSyntax": "citation-doctor-6cae3c5f@document=<percent-encoded document text>",
+          "examples": [
+            "citation-doctor-6cae3c5f@document=See%20https%3A%2F%2Fexample.com%2F%20and%20https%3A%2F%2Fwww.python.org%2F"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "citepulse-3ddd325e",
     "platforms": [
       "github"
@@ -10813,6 +10865,88 @@
           "refSyntax": "flowleap-patent-ai-d77a4652@portfolio=<url-encoded-applicant>",
           "examples": [
             "flowleap-patent-ai-d77a4652@portfolio=Samsung%20Electronics"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "flowwall-ai-821a312e",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "flowwallai/flowwall-mcp",
+    "url": "https://www.flowwall.ai/api/mcp",
+    "objects": [
+      "audio",
+      "video",
+      "workflow"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "FlowWall AI",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "152b56cd4bbe263d0003e9b03b485438527f1f9fcbc311651658692d869432d8",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "FLOWWALL_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "flowwall-ai-821a312e",
+        "capability": {
+          "type": "audio",
+          "searchable": false,
+          "description": "FlowWall 语音目录中的声音对象：公共 TTS 声音目录、账号声音目录，或目录中的单个声音。只读，不创建语音、不运行 TTS。",
+          "refSyntax": "flowwall-ai-821a312e@audio=voices:public 或 flowwall-ai-821a312e@audio=voices:mine 或 flowwall-ai-821a312e@audio=voice:<voice_id>",
+          "examples": [
+            "flowwall-ai-821a312e@audio=voices:public"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "flowwall-ai-821a312e",
+        "capability": {
+          "type": "video",
+          "searchable": false,
+          "description": "FlowWall 实时视频模型目录中的单个模型详情，来自 get_node_kind_details(kind=\"video\", model)。不包含生成任务或生成结果。",
+          "refSyntax": "flowwall-ai-821a312e@video=model:<model_id>",
+          "examples": [
+            "flowwall-ai-821a312e@video=model:seedance_2_5",
+            "flowwall-ai-821a312e@video=model:kling_4_5_preview"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "flowwall-ai-821a312e",
+        "capability": {
+          "type": "workflow",
+          "searchable": false,
+          "description": "FlowWall 工作流对象：服务器托管的工作流技能（mcp:、system:、ref:、pack: 标识）或账号的 Flow 画布。只读，不修改画布，不执行节点。",
+          "refSyntax": "flowwall-ai-821a312e@workflow=skill:<skill_id> 或 flowwall-ai-821a312e@workflow=flow:<flow_id>",
+          "examples": [
+            "flowwall-ai-821a312e@workflow=skill:mcp:flowwall-canvas-architect",
+            "flowwall-ai-821a312e@workflow=skill:mcp:flowwall-audio-voice-studio"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:flowwall-ai-821a312e",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "video",
+            "storyboard",
+            "voice"
           ]
         }
       }
@@ -18137,6 +18271,40 @@
     ]
   },
   {
+    "adapterId": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "287523023qq-hue/pto-maximizer-2027",
+    "url": "https://gaoyaguo.eu.cc/mcp/pto-2027",
+    "objects": [
+      "subtitle"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "2027 PTO Maximizer 字幕信息",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "79d23c9d8cfd5e71e02319505e5018b56ed5f959a819d1cd592b0473c407706a",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018",
+        "capability": {
+          "type": "subtitle",
+          "searchable": false,
+          "description": "上游提供的 2027 PTO Maximizer 字幕/副标题信息对象。",
+          "refSyntax": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018@subtitle=<id>",
+          "examples": [
+            "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018@subtitle=default"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "mcp-e02ddf8e",
     "platforms": [
       "claude",
@@ -21765,6 +21933,72 @@
     ]
   },
   {
+    "adapterId": "pocket-archive-a4f93d7e",
+    "platforms": [
+      "pocket"
+    ],
+    "domain": "productivity",
+    "repo": "ShisunXia/pocket-archive-mcp",
+    "url": "https://api.pocketarchive.io/mcp",
+    "objects": [
+      "contract",
+      "document"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Pocket Archive",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "013db015e770d9b0e7f7d7a7718f75865c7c1a75561fc32e4a28d2c1f2661aee",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "POCKET_ARCHIVE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "pocket-archive-a4f93d7e",
+        "capability": {
+          "type": "contract",
+          "searchable": false,
+          "description": "Pocket Archive 中的合同类文档，按文档 ID 读取",
+          "refSyntax": "pocket-archive-a4f93d7e@contract=<documentId>",
+          "examples": [
+            "pocket-archive-a4f93d7e@contract=doc_123"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "pocket-archive-a4f93d7e",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "Pocket Archive 中的文档，按文档 ID 读取",
+          "refSyntax": "pocket-archive-a4f93d7e@document=<documentId>",
+          "examples": [
+            "pocket-archive-a4f93d7e@document=doc_123"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:pocket-archive",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Costco receipts",
+            "lease agreement",
+            "warranty"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "pocketsflow-b3d3c292",
     "platforms": [
       "github"
@@ -22563,6 +22797,70 @@
             "postfast-fbe443ab@collection=conversations:page:0",
             "postfast-fbe443ab@collection=comments:8a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d:page:0",
             "postfast-fbe443ab@collection=answers:8a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d:page:0"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "pressbox-news-wire-154557c1",
+    "platforms": [
+      "github"
+    ],
+    "domain": "news",
+    "repo": "simms2/pressbox-ai-integrations",
+    "url": "https://pressbox.com/mcp",
+    "objects": [
+      "news",
+      "release"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Pressbox News Wire",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "fd6174c8f32a6278cba78adf508854957e1dbddd51620a44916b1b72b6348ebc",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "pressbox-news-wire-154557c1",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "Pressbox 公开新闻稿集合：可为最新发布，也可为按关键词检索的结果页；集合项通过 release 引用定位。",
+          "refSyntax": "pressbox-news-wire-154557c1@news=latest 或 pressbox-news-wire-154557c1@news=q=<URL编码关键词>",
+          "examples": [
+            "pressbox-news-wire-154557c1@news=latest"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "pressbox-news-wire-154557c1",
+        "capability": {
+          "type": "release",
+          "searchable": false,
+          "description": "Pressbox 已发布新闻稿对象。支持用上游返回的发布 ID 冷启动读取，也支持明确读取 latest。",
+          "refSyntax": "pressbox-news-wire-154557c1@release=<发布ID> 或 pressbox-news-wire-154557c1@release=latest",
+          "examples": [
+            "pressbox-news-wire-154557c1@release=latest"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:pressbox-news-wire-154557c1",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "renewable energy press release",
+            "AI startup funding announcement",
+            "new product launch news"
           ]
         }
       }
@@ -28380,6 +28678,100 @@
     ]
   },
   {
+    "adapterId": "taplio-for-linkedin-570ac9ec",
+    "platforms": [
+      "linkedin",
+      "github"
+    ],
+    "domain": "social",
+    "repo": "TaplioOfficial/taplio-linkedin-mcp",
+    "url": "https://mcp.taplio.com/",
+    "objects": [
+      "post",
+      "comment",
+      "reaction",
+      "collection"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Taplio for LinkedIn 只读适配器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e01733213c3b4c88d7333e7ff6bda0bb15fbd1e478b8fc052c54312af9fb0351",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "taplio-for-linkedin-570ac9ec",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "领英帖子（Taplio 中已排期、发送中或已发送的帖子，按 Taplio id 或 LinkedIn urn 定位）",
+          "refSyntax": "taplio-for-linkedin-570ac9ec@post=<id-or-urn>",
+          "examples": [
+            "taplio-for-linkedin-570ac9ec@post=urn:li:activity:123"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "taplio-for-linkedin-570ac9ec",
+        "capability": {
+          "type": "comment",
+          "searchable": false,
+          "description": "当前账号在他人帖子下发表的评论（按 comment_urn 定位）",
+          "refSyntax": "taplio-for-linkedin-570ac9ec@comment=<comment_urn>",
+          "examples": [
+            "taplio-for-linkedin-570ac9ec@comment=urn:li:comment:123"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "taplio-for-linkedin-570ac9ec",
+        "capability": {
+          "type": "reaction",
+          "searchable": false,
+          "description": "当前账号对指定帖子或评论最近一次排队点赞的状态",
+          "refSyntax": "taplio-for-linkedin-570ac9ec@reaction=<post|comment>=<urn>",
+          "examples": [
+            "taplio-for-linkedin-570ac9ec@reaction=post=urn:li:activity:123",
+            "taplio-for-linkedin-570ac9ec@reaction=comment=urn:li:comment:123"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "taplio-for-linkedin-570ac9ec",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "分页集合：当前账号的帖子列表或已发表评论列表",
+          "refSyntax": "taplio-for-linkedin-570ac9ec@collection=<posts|comments>[?<参数>]",
+          "examples": [
+            "taplio-for-linkedin-570ac9ec@collection=posts",
+            "taplio-for-linkedin-570ac9ec@collection=comments"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:taplio-for-linkedin-570ac9ec",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "linkedin ghostwriting",
+            "AI agents for B2B SaaS"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "taskade-327445c9",
     "platforms": [
       "github"
@@ -30004,6 +30396,100 @@
     ]
   },
   {
+    "adapterId": "twitter-scraper-x-tweets-x-posts-pro-9eebbdd0",
+    "platforms": [
+      "twitter",
+      "apify"
+    ],
+    "domain": "web",
+    "repo": "Altimis/Scweet",
+    "url": "https://mcp.apify.com/?tools=altimis/scweet",
+    "objects": [
+      "post",
+      "profile",
+      "user",
+      "follower"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "X/Twitter 公开内容（Scweet 托管 MCP）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "6520e7c262e35770777099707294799b313f45a00dcb5b641e37902f43658e12",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "twitter-scraper-x-tweets-x-posts-pro-9eebbdd0",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "一条 X/Twitter 帖子（推文），包含作者摘要、正文、时间、互动计数、媒体和关联引用。",
+          "refSyntax": "post=<tweet_id>",
+          "examples": [
+            "post=2090227249551483321"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "twitter-scraper-x-tweets-x-posts-pro-9eebbdd0",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "X/Twitter 账号资料，包含简介、计数、验证状态、头像、横幅和置顶帖子等字段。",
+          "refSyntax": "profile=<handle>",
+          "examples": [
+            "profile=NASA"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "twitter-scraper-x-tweets-x-posts-pro-9eebbdd0",
+        "capability": {
+          "type": "user",
+          "searchable": false,
+          "description": "X/Twitter 账号身份摘要，供帖子作者、关注者或搜索结果中引用同一账号。",
+          "refSyntax": "user=<handle>",
+          "examples": [
+            "user=NASA"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "twitter-scraper-x-tweets-x-posts-pro-9eebbdd0",
+        "capability": {
+          "type": "follower",
+          "searchable": false,
+          "description": "某个 X/Twitter 账号的一页关注关系用户集合，items 中为可解析的 user 引用。",
+          "refSyntax": "follower=<handle>/<followers|following>",
+          "examples": [
+            "follower=NASA/followers"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:scweet-x",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "bitcoin lang:en since:2026-11-01",
+            "AI agents from:OpenAI"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ugooto-ugaeo-4d127475",
     "platforms": [
       "zhihu",
@@ -31437,6 +31923,59 @@
           "examples": [
             "analytics",
             "demo project"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "wavespeed-e14d827d",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "WaveSpeedAI/mcp-server",
+    "url": "https://api.wavespeed.ai/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "WaveSpeed 模型目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "5c7878221e8d854bf427b308279c911f4640ea94a3a30df53db5b9d0509e06f3",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "WAVESPEED_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "wavespeed-e14d827d",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "WaveSpeed 实时模型目录中的模型及其请求参数 Schema",
+          "refSyntax": "wavespeed-e14d827d@model=<model_id>",
+          "examples": [
+            "wavespeed-e14d827d@model=bytedance/seedream-v5.0-pro",
+            "wavespeed-e14d827d@model=google/nano-banana-2.1/edit"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:wavespeed-e14d827d",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "seedream",
+            "seedance video",
+            "nano banana image"
           ]
         }
       }

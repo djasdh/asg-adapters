@@ -1,0 +1,80 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "wavespeed-e14d827d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:WAVESPEED_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:wavespeed_e14d827d_get_model_schema"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:wavespeed_e14d827d_list_models"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wavespeed_e14d827d_list_models",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wavespeed_e14d827d_get_model_schema",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "wavespeed-e14d827d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wavespeed-e14d827d@model=bytedance/seedream-v5.0-pro",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:wavespeed-e14d827d"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:wavespeed-e14d827d",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "wavespeed-e14d827d",
+  "version": "0.1.0",
+  "packageSha256": "5c7878221e8d854bf427b308279c911f4640ea94a3a30df53db5b9d0509e06f3",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 760
+}

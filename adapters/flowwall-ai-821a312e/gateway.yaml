@@ -1,0 +1,93 @@
+search:
+  sources:
+    flowwall_list_skills:
+      type: mcp
+      adapter_only: true
+      tool: list_skills
+      transport:
+        type: http
+        url: "https://www.flowwall.ai/api/mcp"
+        headers:
+          Authorization: "env:FLOWWALL_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+    flowwall_list_node_kinds:
+      type: mcp
+      adapter_only: true
+      tool: list_node_kinds
+      transport:
+        type: http
+        url: "https://www.flowwall.ai/api/mcp"
+        headers:
+          Authorization: "env:FLOWWALL_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+    flowwall_list_tts_voices:
+      type: mcp
+      adapter_only: true
+      tool: list_tts_voices
+      transport:
+        type: http
+        url: "https://www.flowwall.ai/api/mcp"
+        headers:
+          Authorization: "env:FLOWWALL_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+    flowwall_list_my_voices:
+      type: mcp
+      adapter_only: true
+      tool: list_my_voices
+      transport:
+        type: http
+        url: "https://www.flowwall.ai/api/mcp"
+        headers:
+          Authorization: "env:FLOWWALL_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+    flowwall_get_skill:
+      type: mcp
+      adapter_only: true
+      tool: get_skill
+      transport:
+        type: http
+        url: "https://www.flowwall.ai/api/mcp"
+        headers:
+          Authorization: "env:FLOWWALL_MCP_AUTHORIZATION"
+      timeout_ms: 60000
+    flowwall_get_node_kind_details:
+      type: mcp
+      adapter_only: true
+      tool: get_node_kind_details
+      transport:
+        type: http
+        url: "https://www.flowwall.ai/api/mcp"
+        headers:
+          Authorization: "env:FLOWWALL_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+    flowwall_list_flows:
+      type: mcp
+      adapter_only: true
+      tool: list_flows
+      transport:
+        type: http
+        url: "https://www.flowwall.ai/api/mcp"
+        headers:
+          Authorization: "env:FLOWWALL_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+    flowwall_get_canvas:
+      type: mcp
+      adapter_only: true
+      tool: get_canvas
+      transport:
+        type: http
+        url: "https://www.flowwall.ai/api/mcp"
+        headers:
+          Authorization: "env:FLOWWALL_MCP_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  flowwall-ai-821a312e:
+    mcp_sources:
+      - flowwall_list_skills
+      - flowwall_list_node_kinds
+      - flowwall_list_tts_voices
+      - flowwall_list_my_voices
+      - flowwall_get_skill
+      - flowwall_get_node_kind_details
+      - flowwall_list_flows
+      - flowwall_get_canvas

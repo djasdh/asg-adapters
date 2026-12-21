@@ -1,0 +1,22 @@
+{
+  "id": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018",
+  "name": "2027 PTO Maximizer 字幕信息",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "subtitle",
+      "description": "上游提供的 2027 PTO Maximizer 字幕/副标题信息对象。",
+      "ref_syntax": "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018@subtitle=<id>",
+      "examples": [
+        "mcp-2027-pto-maximizer-china-bonus-tax-o-cec5f018@subtitle=default"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

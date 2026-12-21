@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "citation-doctor-6cae3c5f",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a3fbb1d280815fe33ba0d367ebc5a64fce9528afc7be11656964e3106c14d1a0",
+    "index.mjs": "4579754e5ddfb8182f3c7945299559e6ec5e3bf4138c9dc9860f668c2af7de47",
+    "gateway.yaml": "7ab76c1b7f4efd059c8bc7943f94bbdf04dbc971a8aeecb1de77c3bb4d4a352b"
+  }
+}

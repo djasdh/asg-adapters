@@ -1,0 +1,18 @@
+{
+  "adapterId": "flowwall-ai-821a312e",
+  "revision": "666ac09ceea3295b242cd6396111291fbe964c3e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 50505,
+      "output": 8189,
+      "reasoning": 35192,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 269354
+}

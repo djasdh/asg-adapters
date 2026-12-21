@@ -1,0 +1,33 @@
+search:
+  sources:
+    pressbox_search_news:
+      type: mcp
+      adapter_only: true
+      tool: search_pressbox_news
+      transport:
+        type: http
+        url: "https://pressbox.com/mcp"
+      timeout_ms: 30000
+    pressbox_latest_news:
+      type: mcp
+      adapter_only: true
+      tool: latest_pressbox_news
+      transport:
+        type: http
+        url: "https://pressbox.com/mcp"
+      timeout_ms: 30000
+    pressbox_get_release:
+      type: mcp
+      adapter_only: true
+      tool: get_pressbox_release
+      transport:
+        type: http
+        url: "https://pressbox.com/mcp"
+      timeout_ms: 30000
+
+extensions:
+  "pressbox-news-wire-154557c1":
+    mcp_sources:
+      - pressbox_search_news
+      - pressbox_latest_news
+      - pressbox_get_release
