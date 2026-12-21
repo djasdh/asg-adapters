@@ -1,0 +1,38 @@
+search:
+  sources:
+    google_maps_openscraper_get_balance:
+      type: mcp
+      adapter_only: true
+      tool: get_balance
+      transport:
+        type: http
+        url: "https://mcp.openscraper.ai/mcp"
+        headers:
+          Authorization: "env:OPENSCRAPER_API_KEY"
+      timeout_ms: 30000
+    google_maps_openscraper_list_runs:
+      type: mcp
+      adapter_only: true
+      tool: list_runs
+      transport:
+        type: http
+        url: "https://mcp.openscraper.ai/mcp"
+        headers:
+          Authorization: "env:OPENSCRAPER_API_KEY"
+      timeout_ms: 30000
+    google_maps_openscraper_list_schedules:
+      type: mcp
+      adapter_only: true
+      tool: list_schedules
+      transport:
+        type: http
+        url: "https://mcp.openscraper.ai/mcp"
+        headers:
+          Authorization: "env:OPENSCRAPER_API_KEY"
+      timeout_ms: 30000
+extensions:
+  google-maps-openscraper-3ff00d85:
+    mcp_sources:
+      - google_maps_openscraper_get_balance
+      - google_maps_openscraper_list_runs
+      - google_maps_openscraper_list_schedules

@@ -1,0 +1,50 @@
+{
+  "id": "autoreels-faceless-ai-video-channels-18c54844",
+  "name": "AutoReels 视频系列与视频",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "tv-show",
+      "description": "AutoReels 中已创建的视频系列，对应上游的 series 记录；可查看状态、排期、目标平台及发布结果。",
+      "ref_syntax": "autoreels-faceless-ai-video-channels-18c54844@tv-show=<series-id>",
+      "examples": [
+        "autoreels-faceless-ai-video-channels-18c54844@tv-show=YOUR_SERIES_ID"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "video",
+      "description": "AutoReels 中排队、已发布或失败的视频记录；通过上游视频列表定位指定视频。",
+      "ref_syntax": "autoreels-faceless-ai-video-channels-18c54844@video=<video-id>",
+      "examples": [
+        "autoreels-faceless-ai-video-channels-18c54844@video=YOUR_VIDEO_ID"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "collection",
+      "description": "AutoReels 可列举集合：series 为视频系列集合，videos 为视频集合。items 中的每个引用均可独立解析。",
+      "ref_syntax": "autoreels-faceless-ai-video-channels-18c54844@collection=<series|videos>",
+      "examples": [
+        "autoreels-faceless-ai-video-channels-18c54844@collection=series",
+        "autoreels-faceless-ai-video-channels-18c54844@collection=videos"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  ]
+}

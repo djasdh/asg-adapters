@@ -1,0 +1,18 @@
+{
+  "adapterId": "coupang-korea-studio-001-d6997213",
+  "revision": "8d0131e73ee6aa9198ecf277d8f03d166aaae931",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7140,
+      "output": 7034,
+      "reasoning": 21950,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 241515
+}

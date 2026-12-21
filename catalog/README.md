@@ -1,4 +1,4 @@
-# 已生成 74 个适配器
+# 已生成 79 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -21,6 +21,7 @@
 - [geoseo-46413571](../adapters/geoseo-46413571/) · web · untested · page、citation
 - [chenjim-jim-search-docker-ebfe2046](../adapters/chenjim-jim-search-docker-ebfe2046/) · web · failed · document
 - [nordicmcp-google-mail-5356537f](../adapters/nordicmcp-google-mail-5356537f/) · web · failed · message
+- [forgekit-website-contact-email-socia-858aa0c0](../adapters/forgekit-website-contact-email-socia-858aa0c0/) · web · untested · contact
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -31,6 +32,7 @@
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
 - [soundcloud-and-by-cotlet-d49e10fa](../adapters/soundcloud-and-by-cotlet-d49e10fa/) · multimedia · untested · api
 - [sunoboard-4c265087](../adapters/sunoboard-4c265087/) · multimedia · failed · track、recent
+- [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -62,11 +64,13 @@
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
 - [versicherungs-news-kompakt-versicher-952a8e94](../adapters/versicherungs-news-kompakt-versicher-952a8e94/) · news · failed · versicherer
 - [ryujin-labs-f08d2f3e](../adapters/ryujin-labs-f08d2f3e/) · news · failed · event、news
+- [aegis-risk-events-d5f75aac](../adapters/aegis-risk-events-d5f75aac/) · news · untested · event、collection
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
 - [cmssy-ec43a59a](../adapters/cmssy-ec43a59a/) · commerce · failed · form、order、product
 - [filltrace-0055653c](../adapters/filltrace-0055653c/) · commerce · failed · book、order、price
+- [coupang-korea-studio-001-d6997213](../adapters/coupang-korea-studio-001-d6997213/) · commerce · failed · product、price、stock
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -74,3 +78,4 @@
 - [penny-records-real-estate-constructi-8ce3a72f](../adapters/penny-records-real-estate-constructi-8ce3a72f/) · geo · untested · place
 - [geml-a-plain-text-document-format-bu-22dba016](../adapters/geml-a-plain-text-document-format-bu-22dba016/) · geo · failed · document、file
 - [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix
+- [google-maps-openscraper-3ff00d85](../adapters/google-maps-openscraper-3ff00d85/) · geo · untested · balance、runs、schedules

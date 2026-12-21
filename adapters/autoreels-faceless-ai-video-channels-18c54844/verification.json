@@ -1,0 +1,69 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "autoreels-faceless-ai-video-channels-18c54844"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:AUTOREELS_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:autoreels_list_series",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:autoreels_list_videos",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "autoreels-faceless-ai-video-channels-18c54844"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "autoreels-faceless-ai-video-channels-18c54844@tv-show=YOUR_SERIES_ID",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "autoreels-faceless-ai-video-channels-18c54844@video=YOUR_VIDEO_ID",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "autoreels-faceless-ai-video-channels-18c54844@collection=series",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "autoreels-faceless-ai-video-channels-18c54844",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1002
+}

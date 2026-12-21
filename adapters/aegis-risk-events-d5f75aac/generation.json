@@ -1,0 +1,18 @@
+{
+  "adapterId": "aegis-risk-events-d5f75aac",
+  "revision": "4ca6c8da3190c11e6d2c4b95aab0dbad5a3fd60d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3103,
+      "output": 4153,
+      "reasoning": 9716,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 103367
+}

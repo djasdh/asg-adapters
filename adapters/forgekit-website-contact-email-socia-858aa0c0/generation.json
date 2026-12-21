@@ -1,0 +1,18 @@
+{
+  "adapterId": "forgekit-website-contact-email-socia-858aa0c0",
+  "revision": "8a3e74719874c8920dffbdc8ff8e7a44320b632e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3255,
+      "output": 2141,
+      "reasoning": 6319,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 62990
+}

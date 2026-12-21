@@ -1,0 +1,56 @@
+{
+  "id": "aegis-risk-events-d5f75aac",
+  "name": "AEGIS 风险事件",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:aegis-risk-events-d5f75aac",
+      "name": "AEGIS 风险事件",
+      "description": "按语义查询近期安全风险事件，返回事件引用与摘要；需要 AEGIS API Key。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "event",
+      "description": "从新闻中抽取的安全风险事件，包含日期、地点、类别、重要性、描述和来源链接。",
+      "ref_syntax": "aegis-risk-events-d5f75aac@event=<event_id>",
+      "examples": [
+        "aegis-risk-events-d5f75aac@event=evt_123"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_event 返回的完整事件记录，字段随上游响应透传。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "collection",
+      "description": "事件搜索结果集合，支持按语义查询词检索并使用上游游标翻页。",
+      "ref_syntax": "aegis-risk-events-d5f75aac@collection=events?q=<关键词>&cursor=<游标>",
+      "examples": [
+        "aegis-risk-events-d5f75aac@collection=events?q=protest"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ]
+}

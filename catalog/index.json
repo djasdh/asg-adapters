@@ -344,6 +344,24 @@
     "status": "failed"
   },
   {
+    "adapterId": "forgekit-website-contact-email-socia-858aa0c0",
+    "platforms": [
+      "apify",
+      "cloudflare",
+      "github",
+      "youtube",
+      "threads",
+      "shopify"
+    ],
+    "domain": "web",
+    "repo": "forgekit-mcp/mcp-servers",
+    "url": "https://forgekit--website-contact-email-phone-extractor.apify.actor/mcp",
+    "objects": [
+      "contact"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -504,6 +522,24 @@
       "recent"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "autoreels-faceless-ai-video-channels-18c54844",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "xindex2/autoreels-mcp",
+    "url": "https://autoreels.ai/mcp",
+    "objects": [
+      "tv-show",
+      "video",
+      "collection"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -1078,6 +1114,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "aegis-risk-events-d5f75aac",
+    "platforms": [],
+    "domain": "news",
+    "repo": "inttech-solutions/events-mcp",
+    "url": "https://mcp.int-tech.solutions",
+    "objects": [
+      "event",
+      "collection"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -1151,6 +1199,22 @@
       "book",
       "order",
       "price"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "coupang-korea-studio-001-d6997213",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "studio001inc/coupang-korea-mcp",
+    "url": "https://coupang-korea-mcp.studio001.dev/mcp",
+    "objects": [
+      "product",
+      "price",
+      "stock"
     ],
     "status": "failed"
   },
@@ -1252,5 +1316,22 @@
       "fix"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "google-maps-openscraper-3ff00d85",
+    "platforms": [
+      "google",
+      "google-maps",
+      "excel"
+    ],
+    "domain": "geo",
+    "repo": "openscraper-ai/openscraper-google-maps-mcp",
+    "url": "https://mcp.openscraper.ai/mcp",
+    "objects": [
+      "balance",
+      "runs",
+      "schedules"
+    ],
+    "status": "untested"
   }
 ]

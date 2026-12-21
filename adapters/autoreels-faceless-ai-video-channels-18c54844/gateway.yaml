@@ -1,0 +1,27 @@
+search:
+  sources:
+    autoreels_list_series:
+      type: mcp
+      adapter_only: true
+      tool: list_series
+      transport:
+        type: http
+        url: "https://autoreels.ai/mcp"
+        headers:
+          Authorization: "env:AUTOREELS_API_KEY"
+      timeout_ms: 30000
+    autoreels_list_videos:
+      type: mcp
+      adapter_only: true
+      tool: list_videos
+      transport:
+        type: http
+        url: "https://autoreels.ai/mcp"
+        headers:
+          Authorization: "env:AUTOREELS_API_KEY"
+      timeout_ms: 30000
+extensions:
+  autoreels-faceless-ai-video-channels-18c54844:
+    mcp_sources:
+      - autoreels_list_series
+      - autoreels_list_videos
