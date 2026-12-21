@@ -1,0 +1,32 @@
+search:
+  sources:
+    databook_nyc_get_contract:
+      type: mcp
+      adapter_only: true
+      tool: get_contract
+      transport:
+        type: http
+        url: "https://api.databook.nyc/mcp"
+      timeout_ms: 30000
+    databook_nyc_get_law:
+      type: mcp
+      adapter_only: true
+      tool: get_law
+      transport:
+        type: http
+        url: "https://api.databook.nyc/mcp"
+      timeout_ms: 30000
+    databook_nyc_get_project:
+      type: mcp
+      adapter_only: true
+      tool: get_capital_project
+      transport:
+        type: http
+        url: "https://api.databook.nyc/mcp"
+      timeout_ms: 30000
+extensions:
+  databook-nyc-35af2e6b:
+    mcp_sources:
+      - databook_nyc_get_contract
+      - databook_nyc_get_law
+      - databook_nyc_get_project

@@ -1,0 +1,39 @@
+search:
+  sources:
+    wraps_list_contacts:
+      type: mcp
+      adapter_only: true
+      tool: list_contacts
+      transport:
+        type: http
+        url: https://api.wraps.dev/mcp
+        headers:
+          Authorization: "env:WRAPS_API_KEY"
+      timeout_ms: 30000
+    wraps_list_domains:
+      type: mcp
+      adapter_only: true
+      tool: list_domains
+      transport:
+        type: http
+        url: https://api.wraps.dev/mcp
+        headers:
+          Authorization: "env:WRAPS_API_KEY"
+      timeout_ms: 30000
+    wraps_list_aws_accounts:
+      type: mcp
+      adapter_only: true
+      tool: list_aws_accounts
+      transport:
+        type: http
+        url: https://api.wraps.dev/mcp
+        headers:
+          Authorization: "env:WRAPS_API_KEY"
+      timeout_ms: 30000
+
+extensions:
+  dev-wraps-email-89990a48:
+    mcp_sources:
+      - wraps_list_contacts
+      - wraps_list_domains
+      - wraps_list_aws_accounts

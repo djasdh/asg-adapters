@@ -1,0 +1,40 @@
+{
+  "id": "fermat-360-d41af59f",
+  "name": "Fermat 360 荷兰法律问答",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "answer",
+      "description": "Fermat 360 针对荷兰法律问题生成的回答，通常包含编号引用的判例、立法与欧盟法来源。以回答所属的 gesprek_id 定位，也可用于后续追问。",
+      "ref_syntax": "fermat-360-d41af59f@answer=<gesprek_id>",
+      "examples": [
+        "fermat-360-d41af59f@answer=8f14e45f-ea2b-4c3d-9a7f-2b6d1c9e8a10"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "gesprek_id": {
+            "type": "string",
+            "description": "上游会话标识；适配器保证返回值包含该字段"
+          },
+          "antwoord": {
+            "type": "string",
+            "description": "荷兰语回答正文（上游以结构化对象返回时可能使用其原生字段名）"
+          }
+        },
+        "required": ["gesprek_id"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:fermat-360-d41af59f",
+      "name": "Fermat 360 法律问答",
+      "description": "向 Fermat 360 提出一个荷兰法律问题，返回一条带编号引文的回答引用。默认使用 Basis，每次查询会消耗账户额度并在上游记录问答历史。"
+    }
+  ]
+}

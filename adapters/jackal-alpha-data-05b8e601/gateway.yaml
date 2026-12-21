@@ -1,0 +1,38 @@
+search:
+  sources:
+    jackal_docs_to_markdown:
+      type: mcp
+      adapter_only: true
+      tool: jackalalpha--docs-to-markdown
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=jackalalpha/docs-to-markdown"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+    jackal_email_verifier_lite:
+      type: mcp
+      adapter_only: true
+      tool: jackalalpha--email-verifier-lite
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=jackalalpha/email-verifier-lite"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+    jackal_career_site_jobs_scraper:
+      type: mcp
+      adapter_only: true
+      tool: jackalalpha--career-site-jobs-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=jackalalpha/career-site-jobs-scraper"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+extensions:
+  jackal-alpha-data-05b8e601:
+    mcp_sources:
+      - jackal_docs_to_markdown
+      - jackal_email_verifier_lite
+      - jackal_career_site_jobs_scraper

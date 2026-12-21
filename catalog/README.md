@@ -1,4 +1,4 @@
-# 已生成 489 个适配器
+# 已生成 494 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -64,6 +64,7 @@
 - [website-rag-markdown-crawler-contact-7b5d4374](../adapters/website-rag-markdown-crawler-contact-7b5d4374/) · web · untested · contact、email、model
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
 - [saltcrate-oracle-web-search-extracti-badd02a6](../adapters/saltcrate-oracle-web-search-extracti-badd02a6/) · web · partial · vulnerability
+- [google-business-profile-local-seo-ch-de8e35ca](../adapters/google-business-profile-local-seo-ch-de8e35ca/) · web · failed · profile、post、review
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -433,6 +434,7 @@
 - [llmtomd-d7a6abfe](../adapters/llmtomd-d7a6abfe/) · productivity · failed · document
 - [orangescrum-62968cf5](../adapters/orangescrum-62968cf5/) · productivity · untested · project、release、task、user
 - [mos-systems-7a543536](../adapters/mos-systems-7a543536/) · productivity · failed · contact、document、project、contacts、projects
+- [dev-wraps-email-89990a48](../adapters/dev-wraps-email-89990a48/) · productivity · failed · contact、domain、account
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document
@@ -445,6 +447,8 @@
 - [suprsend-a9d85c48](../adapters/suprsend-a9d85c48/) · data · untested · user、workflow、notification
 - [xrplme-paid-data-apis-for-ai-agents-f1fd81eb](../adapters/xrplme-paid-data-apis-for-ai-agents-f1fd81eb/) · data · partial · country、country_list、pricing、weather、company
 - [outbound-system-unlimited-b2b-data-f53dc1ea](../adapters/outbound-system-unlimited-b2b-data-f53dc1ea/) · data · untested · contact、email、database
+- [jackal-alpha-data-05b8e601](../adapters/jackal-alpha-data-05b8e601/) · data · untested · email、pdf、post
+- [databook-nyc-35af2e6b](../adapters/databook-nyc-35af2e6b/) · data · failed · contract、law、project
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · failed · law、article、citation
@@ -461,6 +465,7 @@
 - [lintelly-hr-deutschland-2aeef4f3](../adapters/lintelly-hr-deutschland-2aeef4f3/) · public · failed · contract、law
 - [positionguard-d8c76076](../adapters/positionguard-d8c76076/) · public · untested · group、location
 - [agency-handy-d37e815c](../adapters/agency-handy-d37e815c/) · public · untested · dashboard_digest、cash_risk、churn_risk
+- [fermat-360-d41af59f](../adapters/fermat-360-d41af59f/) · public · failed · answer
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle

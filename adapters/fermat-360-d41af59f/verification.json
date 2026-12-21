@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "fermat-360-d41af59f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:FERMAT360_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "fermat-360-d41af59f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "fermat-360-d41af59f@answer=8f14e45f-ea2b-4c3d-9a7f-2b6d1c9e8a10",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:fermat-360-d41af59f",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "fermat-360-d41af59f",
+  "reason": "检查失败",
+  "elapsedMs": 635
+}

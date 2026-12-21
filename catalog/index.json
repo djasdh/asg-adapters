@@ -960,6 +960,22 @@
     "status": "partial"
   },
   {
+    "adapterId": "google-business-profile-local-seo-ch-de8e35ca",
+    "platforms": [
+      "google",
+      "google-business"
+    ],
+    "domain": "web",
+    "repo": "itsbenraymond/gbp-local-seo-mcp",
+    "url": "https://mcp.kangaroogrowth.com.au/mcp",
+    "objects": [
+      "profile",
+      "post",
+      "review"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -6248,6 +6264,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "dev-wraps-email-89990a48",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "wraps-team/wraps-js",
+    "url": "https://api.wraps.dev/mcp",
+    "objects": [
+      "contact",
+      "domain",
+      "account"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6435,6 +6464,36 @@
       "database"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "jackal-alpha-data-05b8e601",
+    "platforms": [
+      "apify",
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "data",
+    "repo": "jackalalpha/apify-actor-examples",
+    "url": "https://mcp.apify.com?tools=jackalalpha/docs-to-markdown,jackalalpha/career-site-jobs-scraper,jackalalpha/website-technology-detector,jackalalpha/domain-availability-rdap,jackalalpha/sec-edgar-filings-financial-facts,jackalalpha/bulk-seo-page-speed-audit,jackalalpha/email-verifier-lite,jackalalpha/phone-validator,jackalalpha/tech-stack-from-job-posts",
+    "objects": [
+      "email",
+      "pdf",
+      "post"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "databook-nyc-35af2e6b",
+    "platforms": [],
+    "domain": "data",
+    "repo": "sarapis/databook",
+    "url": "https://api.databook.nyc/mcp",
+    "objects": [
+      "contract",
+      "law",
+      "project"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "flowleap-patent-ai-d77a4652",
@@ -6660,6 +6719,17 @@
       "churn_risk"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "fermat-360-d41af59f",
+    "platforms": [],
+    "domain": "public",
+    "repo": "Kuifje23/fermat360-mcp",
+    "url": "https://fermat360.nl/mcp",
+    "objects": [
+      "answer"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
