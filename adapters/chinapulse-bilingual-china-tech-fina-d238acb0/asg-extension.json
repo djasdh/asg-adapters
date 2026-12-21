@@ -1,0 +1,63 @@
+{
+  "id": "chinapulse-bilingual-china-tech-fina-d238acb0",
+  "name": "ChinaPulse 中英双语中国科技财经资讯",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "ChinaPulse 分类新闻快照，按上游 category 获取财经、科技或开发者资讯；data.content 为上游返回的原始结构化数据或文本。",
+      "ref_syntax": "chinapulse-bilingual-china-tech-fina-d238acb0@news=<category>",
+      "examples": [
+        "chinapulse-bilingual-china-tech-fina-d238acb0@news=finance",
+        "chinapulse-bilingual-china-tech-fina-d238acb0@news=tech",
+        "chinapulse-bilingual-china-tech-fina-d238acb0@news=dev"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["category", "lang", "content"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": ["finance", "tech", "dev"]
+          },
+          "lang": {
+            "type": "string",
+            "const": "both"
+          },
+          "content": {
+            "description": "上游 get_china_pulse 返回的原始内容，可能为 JSON 对象、数组或文本。"
+          }
+        }
+      }
+    },
+    {
+      "type": "trend",
+      "description": "ChinaPulse 实时热点趋势快照，对应上游 trending 分类；data.content 为上游返回的原始结构化数据或文本。",
+      "ref_syntax": "chinapulse-bilingual-china-tech-fina-d238acb0@trend=<category>",
+      "examples": [
+        "chinapulse-bilingual-china-tech-fina-d238acb0@trend=trending"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["category", "lang", "content"],
+        "properties": {
+          "category": {
+            "type": "string",
+            "const": "trending"
+          },
+          "lang": {
+            "type": "string",
+            "const": "both"
+          },
+          "content": {
+            "description": "上游 get_china_pulse 返回的原始内容，可能为 JSON 对象、数组或文本。"
+          }
+        }
+      }
+    }
+  ]
+}

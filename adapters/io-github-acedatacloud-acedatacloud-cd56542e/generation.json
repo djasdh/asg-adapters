@@ -1,0 +1,18 @@
+{
+  "adapterId": "io-github-acedatacloud-acedatacloud-cd56542e",
+  "revision": "1a3b2052c08c87a552fd3e9a1a906cf76e24e69e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6959,
+      "output": 1825,
+      "reasoning": 3816,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 39697
+}

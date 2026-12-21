@@ -621,6 +621,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "chinapulse-bilingual-china-tech-fina-d238acb0",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "bbscs/chinapulse-api",
+    "url": "https://pulse.cnpulse.cn/mcp",
+    "objects": [
+      "news",
+      "trend"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1258,6 +1270,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "chatacademia-0fd92958",
+    "platforms": [],
+    "domain": "research",
+    "repo": "orchestero/chatacademia-claude-plugin",
+    "url": "https://api.chatacademia.com/mcp/registry",
+    "objects": [
+      "paper",
+      "citation"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -1825,6 +1849,20 @@
     "status": "partial"
   },
   {
+    "adapterId": "io-github-acedatacloud-acedatacloud-cd56542e",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "AceDataCloud/AceDataCloudMCP",
+    "url": "https://mcp.acedata.cloud/mcp",
+    "objects": [
+      "api",
+      "user"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -2318,6 +2356,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "marklens-business-records-3367cc87",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "ss1304/marklens-mcp",
+    "url": "https://marklens.ai/api/mcp",
+    "objects": [
+      "profile",
+      "price",
+      "answer"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -2559,6 +2610,24 @@
     "objects": [
       "address",
       "company"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "maps-agent-bfbb6675",
+    "platforms": [
+      "google",
+      "google-maps"
+    ],
+    "domain": "geo",
+    "repo": "maps-agent/mcp",
+    "url": "https://maps-agent.com/mcp",
+    "objects": [
+      "term",
+      "page",
+      "ranking",
+      "ranking_plans",
+      "changelog"
     ],
     "status": "failed"
   }

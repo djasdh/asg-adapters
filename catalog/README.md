@@ -1,4 +1,4 @@
-# 已生成 165 个适配器
+# 已生成 170 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -40,6 +40,7 @@
 - [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
 - [wanjige-ai-15b75a83](../adapters/wanjige-ai-15b75a83/) · chinese · untested · weather、tax
 - [liuwangcun-chinese-compliance-determ-8660f945](../adapters/liuwangcun-chinese-compliance-determ-8660f945/) · chinese · failed · api
+- [chinapulse-bilingual-china-tech-fina-d238acb0](../adapters/chinapulse-bilingual-china-tech-fina-d238acb0/) · chinese · untested · news、trend
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -82,6 +83,7 @@
 - [shawarma-capital-equity-research-754697ef](../adapters/shawarma-capital-equity-research-754697ef/) · research · failed · stock、filing、form、subtitle
 - [ai-business-research-tenders-policie-55d978c8](../adapters/ai-business-research-tenders-policie-55d978c8/) · research · untested · tender、policy、datasheet、job、podcast
 - [optimistfi-2115f945](../adapters/optimistfi-2115f945/) · research · failed · news、venue、stock
+- [chatacademia-0fd92958](../adapters/chatacademia-0fd92958/) · research · failed · paper、citation
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -114,6 +116,7 @@
 - [clearsync-deterministic-csv-normaliz-a8924a55](../adapters/clearsync-deterministic-csv-normaliz-a8924a55/) · developer · untested · schema、product
 - [fetter-e9f1b8cb](../adapters/fetter-e9f1b8cb/) · developer · passed · package、vulnerability
 - [helmswap-23891676](../adapters/helmswap-23891676/) · developer · partial · price、trend
+- [io-github-acedatacloud-acedatacloud-cd56542e](../adapters/io-github-acedatacloud-acedatacloud-cd56542e/) · developer · failed · api、user
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -148,6 +151,7 @@
 - [ai-pricing-guru-3151bb54](../adapters/ai-pricing-guru-3151bb54/) · commerce · passed · model、price、catalog
 - [canopy-fe274e8b](../adapters/canopy-fe274e8b/) · commerce · untested · product、price
 - [apple-app-store-podcast-reviews-cd0ef849](../adapters/apple-app-store-podcast-reviews-cd0ef849/) · commerce · untested · store、podcast、review
+- [marklens-business-records-3367cc87](../adapters/marklens-business-records-3367cc87/) · commerce · failed · profile、price、answer
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -165,3 +169,4 @@
 - [zip-codes-com-location-intelligence-6361af9c](../adapters/zip-codes-com-location-intelligence-6361af9c/) · geo · untested · location、address
 - [gmapsscraper-216c330d](../adapters/gmapsscraper-216c330d/) · geo · failed · place、map、email
 - [trustydata-ca7ea771](../adapters/trustydata-ca7ea771/) · geo · failed · address、company
+- [maps-agent-bfbb6675](../adapters/maps-agent-bfbb6675/) · geo · failed · term、page、ranking、ranking_plans、changelog

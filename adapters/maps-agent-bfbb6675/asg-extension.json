@@ -1,0 +1,56 @@
+{
+  "id": "maps-agent-bfbb6675",
+  "name": "Maps Agent 本地商家知识库",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "term",
+      "description": "Maps Agent 术语表词条，按术语名称读取定义、摘要和引用页面。",
+      "ref_syntax": "maps-agent-bfbb6675@term=<术语>",
+      "examples": ["maps-agent-bfbb6675@term=map%20pack"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "page",
+      "description": "Maps Agent 完整知识页面。page=term: 先通过术语查询取得页面 id，再用 fetch 读取；page=id: 直接按页面 id 读取，供搜索结果引用。",
+      "ref_syntax": "maps-agent-bfbb6675@page=term:<术语> 或 maps-agent-bfbb6675@page=id:<页面id>",
+      "examples": ["maps-agent-bfbb6675@page=term:map%20pack"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "ranking",
+      "description": "Maps Agent 发布的排名影响因素说明，支持 Google 地图结果与 AI 回答两个范围。",
+      "ref_syntax": "maps-agent-bfbb6675@ranking=<maps|ai_answers>",
+      "examples": [
+        "maps-agent-bfbb6675@ranking=maps",
+        "maps-agent-bfbb6675@ranking=ai_answers"
+      ],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "ranking_plans",
+      "description": "Maps Agent 当前套餐、价格、可用状态与计费条款。",
+      "ref_syntax": "maps-agent-bfbb6675@plans=current",
+      "examples": ["maps-agent-bfbb6675@plans=current"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "changelog",
+      "description": "Google Business Profile、Google Maps 与本地搜索的最新变更记录。",
+      "ref_syntax": "maps-agent-bfbb6675@changelog=latest",
+      "examples": ["maps-agent-bfbb6675@changelog=latest"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:maps-agent-bfbb6675",
+      "name": "Maps Agent 知识搜索",
+      "description": "检索 Maps Agent 关于 Google Maps、Google Business Profile 和本地商家的公开知识页面。"
+    }
+  ]
+}

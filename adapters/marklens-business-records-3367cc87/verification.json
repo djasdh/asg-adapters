@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "marklens-business-records-3367cc87"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "marklens-business-records-3367cc87"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "marklens-business-records-3367cc87@profile=marklens.ai",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "marklens-business-records-3367cc87@price=marklens.ai",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "marklens-business-records-3367cc87@answer=marklens.ai",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:marklens-business-records-3367cc87"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:marklens-business-records-3367cc87",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "marklens-business-records-3367cc87",
+  "reason": "检查失败",
+  "elapsedMs": 779
+}

@@ -1,0 +1,39 @@
+{
+  "id": "io-github-acedatacloud-acedatacloud-cd56542e",
+  "name": "AceDataCloud 平台管理",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "api",
+      "description": "AceDataCloud 平台上的服务或 API，可按服务别名或 UUID 查询公开信息。",
+      "ref_syntax": "io-github-acedatacloud-acedatacloud-cd56542e@api=<服务别名或UUID>",
+      "examples": [
+        "io-github-acedatacloud-acedatacloud-cd56542e@api=suno"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_service 返回的服务对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "user",
+      "description": "当前已认证的 AceDataCloud 账户资料。",
+      "ref_syntax": "io-github-acedatacloud-acedatacloud-cd56542e@user=me",
+      "examples": [
+        "io-github-acedatacloud-acedatacloud-cd56542e@user=me"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_user_info 返回的账户资料对象。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "maps-agent-bfbb6675"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "maps-agent-bfbb6675"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "maps-agent-bfbb6675@term=map%20pack",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "maps-agent-bfbb6675@page=term:map%20pack",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "maps-agent-bfbb6675@ranking=maps",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "maps-agent-bfbb6675@plans=current",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "maps-agent-bfbb6675@changelog=latest",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:maps-agent-bfbb6675"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:maps-agent-bfbb6675",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "maps-agent-bfbb6675",
+  "reason": "检查失败",
+  "elapsedMs": 741
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "marklens-business-records-3367cc87",
+  "revision": "198f8d11169e0cf3f1bb72ba4dbb75328e3b9e2f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2344,
+      "output": 3796,
+      "reasoning": 14905,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 111456
+}

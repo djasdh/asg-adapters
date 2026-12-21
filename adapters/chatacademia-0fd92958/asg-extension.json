@@ -1,0 +1,71 @@
+{
+  "id": "chatacademia-0fd92958",
+  "name": "ChatAcademia 学术研究",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "ChatAcademia 检索到的学术论文，使用 DOI 或 arXiv 标识寻址",
+      "ref_syntax": "chatacademia-0fd92958@paper=<DOI 或 arXiv 标识>",
+      "examples": [
+        "chatacademia-0fd92958@paper=10.1038/nature14539"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["identifier"],
+        "properties": {
+          "identifier": {
+            "type": "string",
+            "description": "规范化后的 DOI 或 arXiv 标识"
+          },
+          "doi": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "authors": {},
+          "year": {},
+          "venue": {
+            "type": "string"
+          },
+          "abstract": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "type": "citation",
+      "description": "针对一个 DOI 的引用核验结果",
+      "ref_syntax": "chatacademia-0fd92958@citation=<DOI>",
+      "examples": [
+        "chatacademia-0fd92958@citation=10.1038/nature14539"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["identifier"],
+        "properties": {
+          "identifier": {
+            "type": "string",
+            "description": "被核验的 DOI"
+          },
+          "citation": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:chatacademia-0fd92958",
+      "name": "ChatAcademia 论文检索",
+      "description": "通过 ChatAcademia 检索学术论文，返回可寻址的论文引用"
+    }
+  ]
+}

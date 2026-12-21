@@ -1,0 +1,39 @@
+{
+  "id": "marklens-business-records-3367cc87",
+  "name": "MarkLens 企业记录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:marklens-business-records-3367cc87",
+      "name": "marklens-business-records-3367cc87",
+      "description": "按企业名称或网站查找 MarkLens 已发布的企业记录，返回可冷启动读取的企业资料引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "企业公开发布的资料，包括角色、所在地、简介、资质、专长和链接。",
+      "ref_syntax": "marklens-business-records-3367cc87@profile=<record_id_or_website>",
+      "examples": ["marklens-business-records-3367cc87@profile=marklens.ai"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "price",
+      "description": "企业公开发布的价格；上游表示未发布价格时，data 中为说明性 note。",
+      "ref_syntax": "marklens-business-records-3367cc87@price=<record_id_or_website>",
+      "examples": ["marklens-business-records-3367cc87@price=marklens.ai"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "answer",
+      "description": "企业公开发布的常见问题与回答。",
+      "ref_syntax": "marklens-business-records-3367cc87@answer=<record_id_or_website>",
+      "examples": ["marklens-business-records-3367cc87@answer=marklens.ai"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

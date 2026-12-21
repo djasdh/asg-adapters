@@ -1,0 +1,59 @@
+search:
+  sources:
+    maps_agent_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: http
+        url: "https://maps-agent.com/mcp"
+      timeout_ms: 30000
+    maps_agent_fetch:
+      type: mcp
+      adapter_only: true
+      tool: fetch
+      transport:
+        type: http
+        url: "https://maps-agent.com/mcp"
+      timeout_ms: 30000
+    maps_agent_define_term:
+      type: mcp
+      adapter_only: true
+      tool: define_term
+      transport:
+        type: http
+        url: "https://maps-agent.com/mcp"
+      timeout_ms: 30000
+    maps_agent_get_ranking_factors:
+      type: mcp
+      adapter_only: true
+      tool: get_ranking_factors
+      transport:
+        type: http
+        url: "https://maps-agent.com/mcp"
+      timeout_ms: 30000
+    maps_agent_get_plans:
+      type: mcp
+      adapter_only: true
+      tool: get_plans
+      transport:
+        type: http
+        url: "https://maps-agent.com/mcp"
+      timeout_ms: 30000
+    maps_agent_get_changes:
+      type: mcp
+      adapter_only: true
+      tool: get_changes
+      transport:
+        type: http
+        url: "https://maps-agent.com/mcp"
+      timeout_ms: 30000
+extensions:
+  maps-agent-bfbb6675:
+    mcp_sources:
+      - maps_agent_search
+      - maps_agent_fetch
+      - maps_agent_define_term
+      - maps_agent_get_ranking_factors
+      - maps_agent_get_plans
+      - maps_agent_get_changes
