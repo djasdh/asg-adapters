@@ -1,0 +1,18 @@
+{
+  "adapterId": "eurocompute-index-a23295cd",
+  "revision": "4080157f719640e3867caa6bc3a0cbd48874903f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3776,
+      "output": 3756,
+      "reasoning": 22460,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 178165
+}

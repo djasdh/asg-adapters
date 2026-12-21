@@ -1,0 +1,34 @@
+{
+  "id": "io-github-aetherwave-studio-aetherwa-83ac3925",
+  "name": "AetherWave Studio 只读目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "catalog",
+      "description": "AetherWave Studio 的只读目录，包括图片模型、视频模型、母带预设和已保存角色列表。",
+      "ref_syntax": "aetherwave@catalog=<name>",
+      "examples": [
+        "aetherwave@catalog=image_models",
+        "aetherwave@catalog=video_models",
+        "aetherwave@catalog=master_presets",
+        "aetherwave@catalog=characters"
+      ],
+      "schema": {}
+    },
+    {
+      "type": "account",
+      "description": "AetherWave Studio 当前 API 密钥对应账户的积分余额与套餐信息。",
+      "ref_syntax": "aetherwave@account=default",
+      "examples": [
+        "aetherwave@account=default"
+      ],
+      "schema": {}
+    }
+  ]
+}

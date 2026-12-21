@@ -1,4 +1,4 @@
-# 已生成 382 个适配器
+# 已生成 387 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -85,6 +85,7 @@
 - [cn-hotrank-115c6036](../adapters/cn-hotrank-115c6036/) · chinese · failed · trend
 - [group-aicare-aicare-67c144cd](../adapters/group-aicare-aicare-67c144cd/) · chinese · untested · detection、job
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · failed · trend
+- [zhouchunyuan-cn-dailyhot-8be06290](../adapters/zhouchunyuan-cn-dailyhot-8be06290/) · chinese · untested · trend、news
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -151,6 +152,7 @@
 - [vectorize-257e099c](../adapters/vectorize-257e099c/) · multimedia · untested · image、screenshot、pdf、transcript
 - [vidtidy-video-0cd26f85](../adapters/vidtidy-video-0cd26f85/) · multimedia · untested · video、transcript
 - [modelrunner-36aab17a](../adapters/modelrunner-36aab17a/) · multimedia · failed · model
+- [io-github-aetherwave-studio-aetherwa-83ac3925](../adapters/io-github-aetherwave-studio-aetherwa-83ac3925/) · multimedia · failed · catalog、account
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -230,6 +232,7 @@
 - [crypto-swap-no-kyc-2bcd87dc](../adapters/crypto-swap-no-kyc-2bcd87dc/) · finance · partial · crypto、price
 - [onchain-watch-774f4abf](../adapters/onchain-watch-774f4abf/) · finance · untested · price、crypto
 - [sec-form-d-crypto-etf-intelligence-73430655](../adapters/sec-form-d-crypto-etf-intelligence-73430655/) · finance · partial · formd_preview、formd_preview_filing、formd_filing、company、crypto_delta_sample、crypto_etf_latest
+- [eurocompute-index-a23295cd](../adapters/eurocompute-index-a23295cd/) · finance · failed · api、carbon、model、stock
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -264,6 +267,7 @@
 - [lutsum-am-armenia-intelligence-874c47a4](../adapters/lutsum-am-armenia-intelligence-874c47a4/) · developer · failed · company
 - [happycluster-architecture-jobs-bde3c5ff](../adapters/happycluster-architecture-jobs-bde3c5ff/) · developer · failed · studio
 - [app-business-review-2ff66fb3](../adapters/app-business-review-2ff66fb3/) · developer · failed · review、inventory、user
+- [vidogrid-956c5fc9](../adapters/vidogrid-956c5fc9/) · developer · untested · image、music-track、video
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -381,4 +385,5 @@
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document
 - [rdx-data-network-ae4e7364](../adapters/rdx-data-network-ae4e7364/) · data · partial · catalog、crypto
 - [igdataapi-public-instagram-data-f97c1f3c](../adapters/igdataapi-public-instagram-data-f97c1f3c/) · data · untested · profile、post、short-video、comment
+- [ultranaut-b1fd3868](../adapters/ultranaut-b1fd3868/) · data · failed · email、file、image、pdf
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio

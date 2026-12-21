@@ -1233,6 +1233,23 @@
     "status": "failed"
   },
   {
+    "adapterId": "zhouchunyuan-cn-dailyhot-8be06290",
+    "platforms": [
+      "bilibili",
+      "hackernews",
+      "zhihu",
+      "baidu",
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "zhouchunyuan-cn/dailyhot-mcp",
+    "objects": [
+      "trend",
+      "news"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -2161,6 +2178,20 @@
     "url": "https://mcp.modelrunner.run/mcp",
     "objects": [
       "model"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "io-github-aetherwave-studio-aetherwa-83ac3925",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "AetherWave-Studio/aetherwave-mcp",
+    "url": "https://mcp.aetherwavestudio.com/mcp",
+    "objects": [
+      "catalog",
+      "account"
     ],
     "status": "failed"
   },
@@ -3299,6 +3330,20 @@
     "status": "partial"
   },
   {
+    "adapterId": "eurocompute-index-a23295cd",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "computebench/eurocompute-index",
+    "url": "https://mcp.eurocomputeindex.com/mcp",
+    "objects": [
+      "api",
+      "carbon",
+      "model",
+      "stock"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3880,6 +3925,21 @@
       "user"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "vidogrid-956c5fc9",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "vidogrid/vidogrid-mcp",
+    "url": "https://mcp.vidogrid.org/mcp",
+    "objects": [
+      "image",
+      "music-track",
+      "video"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "legalone-8e556b93",
@@ -5539,6 +5599,22 @@
       "comment"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "ultranaut-b1fd3868",
+    "platforms": [
+      "duckdb"
+    ],
+    "domain": "data",
+    "repo": "pragme-ai/ultranaut-mcp",
+    "url": "https://app.ultranaut.ai/api/mcp",
+    "objects": [
+      "email",
+      "file",
+      "image",
+      "pdf"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "flowleap-patent-ai-d77a4652",

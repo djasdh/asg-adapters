@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "vidogrid-956c5fc9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:VIDOGRID_ACCESS_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:vidogrid_get_task",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "vidogrid-956c5fc9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "vidogrid-956c5fc9@image=00000000-0000-4000-8000-000000000001",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "vidogrid-956c5fc9@music-track=00000000-0000-4000-8000-000000000002",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "vidogrid-956c5fc9@video=00000000-0000-4000-8000-000000000003",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "vidogrid-956c5fc9",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 602
+}
