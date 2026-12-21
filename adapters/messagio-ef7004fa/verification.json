@@ -1,0 +1,56 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "messagio-ef7004fa"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MESSAGIO_CUSTOMER_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:messagio_preview_message"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:messagio_preview_message",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "messagio-ef7004fa"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "messagio-ef7004fa@email=e30",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "messagio-ef7004fa",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 907
+}

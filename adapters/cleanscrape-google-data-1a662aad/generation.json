@@ -1,0 +1,18 @@
+{
+  "adapterId": "cleanscrape-google-data-1a662aad",
+  "revision": "2756e512d6431a6570914bca0f0d408b23446b37",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3687,
+      "output": 3601,
+      "reasoning": 5171,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 80366
+}

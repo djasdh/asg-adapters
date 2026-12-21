@@ -6305,6 +6305,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "messagio-ef7004fa",
+    "platforms": [
+      "github"
+    ],
+    "domain": "productivity",
+    "repo": "autopus-ai/messagio-mcp",
+    "url": "https://api.messag.io/v2/mcp",
+    "objects": [
+      "email"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6555,6 +6568,23 @@
       "transcript"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "cleanscrape-google-data-1a662aad",
+    "platforms": [
+      "google",
+      "github",
+      "apify"
+    ],
+    "domain": "data",
+    "repo": "CleanScrape/mcp-servers",
+    "url": "https://mcp.apify.com/?tools=cleanscrape/google-trends-scraper,cleanscrape/google-trends-trending-now,cleanscrape/google-news-scraper,cleanscrape/google-shopping-scraper,cleanscrape/google-flights-scraper,cleanscrape/google-hotels-scraper",
+    "objects": [
+      "flight",
+      "news",
+      "trend"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "flowleap-patent-ai-d77a4652",
@@ -6808,6 +6838,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "the-profound-agency-2d42cf7d",
+    "platforms": [
+      "github"
+    ],
+    "domain": "public",
+    "repo": "Jfromtheroc/the-profound-agency",
+    "url": "https://theprofound.agency/api/mcp/",
+    "objects": [
+      "agency"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6994,6 +7037,19 @@
     "objects": [
       "carbon",
       "post"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "crp-6eb4b14f",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "z3green/carbon",
+    "url": "https://app.crp.eco/api/mcp",
+    "objects": [
+      "emission"
     ],
     "status": "failed"
   },
@@ -7210,6 +7266,19 @@
       "collection",
       "offer",
       "profile"
+    ],
+    "status": "partial"
+  },
+  {
+    "adapterId": "uswds-35c2e601",
+    "platforms": [],
+    "domain": "other",
+    "repo": "IHIutch/uswds-mcp",
+    "url": "https://uswds-mcp.com/mcp",
+    "objects": [
+      "component",
+      "component_examples",
+      "component_catalog"
     ],
     "status": "partial"
   }

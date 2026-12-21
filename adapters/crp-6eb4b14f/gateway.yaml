@@ -1,0 +1,25 @@
+search:
+  sources:
+    crp_query_emission_factors:
+      type: mcp
+      adapter_only: true
+      tool: query_emission_factors
+      transport:
+        type: http
+        url: "https://app.crp.eco/api/mcp"
+        headers:
+          Authorization: "env:CRP_API_KEY"
+      timeout_ms: 30000
+    crp_get_emission_factor:
+      type: mcp
+      adapter_only: true
+      tool: get_emission_factor
+      transport:
+        type: http
+        url: "https://app.crp.eco/api/mcp"
+        headers:
+          Authorization: "env:CRP_API_KEY"
+      timeout_ms: 30000
+extensions:
+  crp-6eb4b14f:
+    mcp_sources: [crp_query_emission_factors, crp_get_emission_factor]

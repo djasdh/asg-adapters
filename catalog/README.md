@@ -1,4 +1,4 @@
-# 已生成 501 个适配器
+# 已生成 506 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -437,6 +437,7 @@
 - [orangescrum-62968cf5](../adapters/orangescrum-62968cf5/) · productivity · untested · project、release、task、user
 - [mos-systems-7a543536](../adapters/mos-systems-7a543536/) · productivity · failed · contact、document、project、contacts、projects
 - [dev-wraps-email-89990a48](../adapters/dev-wraps-email-89990a48/) · productivity · failed · contact、domain、account
+- [messagio-ef7004fa](../adapters/messagio-ef7004fa/) · productivity · untested · email
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document
@@ -453,6 +454,7 @@
 - [databook-nyc-35af2e6b](../adapters/databook-nyc-35af2e6b/) · data · failed · contract、law、project
 - [tikdataapi-tiktok-data-ffb948c4](../adapters/tikdataapi-tiktok-data-ffb948c4/) · data · untested · profile、video、hashtag、comment
 - [plainprobe-data-via-apify-7a0c31e8](../adapters/plainprobe-data-via-apify-7a0c31e8/) · data · untested · company、pdf、transcript
+- [cleanscrape-google-data-1a662aad](../adapters/cleanscrape-google-data-1a662aad/) · data · failed · flight、news、trend
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · failed · law、article、citation
@@ -471,6 +473,7 @@
 - [agency-handy-d37e815c](../adapters/agency-handy-d37e815c/) · public · untested · dashboard_digest、cash_risk、churn_risk
 - [fermat-360-d41af59f](../adapters/fermat-360-d41af59f/) · public · failed · answer
 - [pasal-id-indonesian-law-a81d94a5](../adapters/pasal-id-indonesian-law-a81d94a5/) · public · failed · law、article、citation
+- [the-profound-agency-2d42cf7d](../adapters/the-profound-agency-2d42cf7d/) · public · failed · agency
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
@@ -484,6 +487,7 @@
 - [emission-factors-abdf1b80](../adapters/emission-factors-abdf1b80/) · environment · passed · emission、carbon
 - [greenhired-d9f74461](../adapters/greenhired-d9f74461/) · environment · untested · job、jobs、job-categories、my-account、my-profile、my-applications、my-saved-jobs、my-company、company-jobs
 - [carbon-b8bd9b07](../adapters/carbon-b8bd9b07/) · environment · failed · carbon、post
+- [crp-6eb4b14f](../adapters/crp-6eb4b14f/) · environment · failed · emission
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
@@ -501,3 +505,4 @@
 - [dubbly-e240d9a6](../adapters/dubbly-e240d9a6/) · other · partial · podcast、episode、transcript
 - [com-hyperping-hyperping-5df2cda4](../adapters/com-hyperping-hyperping-5df2cda4/) · other · failed · project
 - [card-processor-guide-d7cabb98](../adapters/card-processor-guide-d7cabb98/) · other · partial · collection、offer、profile
+- [uswds-35c2e601](../adapters/uswds-35c2e601/) · other · partial · component、component_examples、component_catalog
