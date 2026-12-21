@@ -1,0 +1,15 @@
+search:
+  sources:
+    soundcloud_cotlet_insights:
+      type: mcp
+      adapter_only: true
+      tool: get_insights
+      transport:
+        type: http
+        url: "https://cotlet.dev/mcp/v1/soundcloud"
+        headers:
+          Authorization: "env:COTLET_API_KEY"
+      timeout_ms: 30000
+extensions:
+  soundcloud-and-by-cotlet-d49e10fa:
+    mcp_sources: [soundcloud_cotlet_insights]

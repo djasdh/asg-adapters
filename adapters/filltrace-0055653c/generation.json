@@ -1,0 +1,18 @@
+{
+  "adapterId": "filltrace-0055653c",
+  "revision": "b03fcee47b6486d73d83a334e6fb73f450d66c06",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3607,
+      "output": 4461,
+      "reasoning": 13333,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 144914
+}

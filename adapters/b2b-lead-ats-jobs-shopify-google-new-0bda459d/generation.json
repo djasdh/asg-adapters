@@ -1,0 +1,18 @@
+{
+  "adapterId": "b2b-lead-ats-jobs-shopify-google-new-0bda459d",
+  "revision": "945f5ec4eef8431c34ee6569567c49b823438546",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4222,
+      "output": 6437,
+      "reasoning": 12220,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 212824
+}

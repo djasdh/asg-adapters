@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "filltrace-0055653c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "filltrace-0055653c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "filltrace@book=market_id:0",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "filltrace@order=market_id:0:BUY:100",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "filltrace@price=market_id:0:100:0.55",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:filltrace-0055653c"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:filltrace-0055653c",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "filltrace-0055653c",
+  "reason": "检查失败",
+  "elapsedMs": 816
+}

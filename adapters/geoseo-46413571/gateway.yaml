@@ -1,0 +1,31 @@
+search:
+  sources:
+    geoseo_46413571_audit_page:
+      type: mcp
+      adapter_only: true
+      tool: audit_page
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - "--from"
+          - "geoseo-mcp==0.4.0"
+          - "geoseo-mcp"
+      timeout_ms: 60000
+    geoseo_46413571_multi_llm_citation_check:
+      type: mcp
+      adapter_only: true
+      tool: multi_llm_citation_check
+      transport:
+        type: stdio
+        command: uvx
+        args:
+          - "--from"
+          - "geoseo-mcp==0.4.0"
+          - "geoseo-mcp"
+      timeout_ms: 180000
+extensions:
+  geoseo-46413571:
+    mcp_sources:
+      - geoseo_46413571_audit_page
+      - geoseo_46413571_multi_llm_citation_check

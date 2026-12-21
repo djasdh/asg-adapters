@@ -1,0 +1,57 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "geoseo-46413571"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:geoseo_46413571_audit_page",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:geoseo_46413571_multi_llm_citation_check",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "geoseo-46413571"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "geoseo-46413571@page=https%3A%2F%2Fexample.com",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "geoseo-46413571@citation=acme.com?q=best%20CRM%20for%20startups",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "geoseo-46413571",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 759
+}

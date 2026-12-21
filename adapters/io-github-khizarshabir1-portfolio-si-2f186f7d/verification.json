@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-khizarshabir1-portfolio-si-2f186f7d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-khizarshabir1-portfolio-si-2f186f7d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-khizarshabir1-portfolio-si-2f186f7d@price=NVDA",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-khizarshabir1-portfolio-si-2f186f7d@stock=NVDA",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-khizarshabir1-portfolio-si-2f186f7d@portfolio=NVDA",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "io-github-khizarshabir1-portfolio-si-2f186f7d",
+  "reason": "检查失败",
+  "elapsedMs": 722
+}

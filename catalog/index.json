@@ -295,6 +295,25 @@
     "status": "untested"
   },
   {
+    "adapterId": "geoseo-46413571",
+    "platforms": [
+      "bing",
+      "yandex",
+      "github",
+      "google",
+      "perplexity",
+      "naver",
+      "seznam"
+    ],
+    "domain": "web",
+    "repo": "Rachit8484/geoseo-mcp",
+    "objects": [
+      "page",
+      "citation"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -402,6 +421,19 @@
       "video",
       "image",
       "transcript"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "soundcloud-and-by-cotlet-d49e10fa",
+    "platforms": [
+      "soundcloud"
+    ],
+    "domain": "multimedia",
+    "repo": "cotletdev/soundcloud-api-mcp-server",
+    "url": "https://cotlet.dev/mcp/v1/soundcloud/connect",
+    "objects": [
+      "api"
     ],
     "status": "untested"
   },
@@ -564,6 +596,22 @@
       "candle"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "io-github-khizarshabir1-portfolio-si-2f186f7d",
+    "platforms": [
+      "github",
+      "yahoo-finance"
+    ],
+    "domain": "finance",
+    "repo": "KhizarShabir1/portfolio-signals-mcp",
+    "url": "https://portfolio-signals-mcp.fly.dev/mcp",
+    "objects": [
+      "price",
+      "stock",
+      "portfolio"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -780,6 +828,25 @@
     "status": "failed"
   },
   {
+    "adapterId": "b2b-lead-ats-jobs-shopify-google-new-0bda459d",
+    "platforms": [
+      "apify",
+      "google",
+      "google-news",
+      "shopify",
+      "github"
+    ],
+    "domain": "news",
+    "repo": "shashwat282002/b2b-data-mcp-tools",
+    "url": "https://mcp.apify.com/?tools=fetch-actor-details,shashwatbindal/b2b-website-contact-email-verifier,shashwatbindal/unified-ats-jobs-hiring-leads,shashwatbindal/google-news-rss-markdown-feed,shashwatbindal/shopify-store-catalog-intelligence,shashwatbindal/app-store-play-store-reviews",
+    "objects": [
+      "news",
+      "store",
+      "email"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -840,6 +907,19 @@
       "form",
       "order",
       "product"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "filltrace-0055653c",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "edtool79-collab/filltrace-mcp",
+    "url": "https://filltrace.citedcart.com/mcp",
+    "objects": [
+      "book",
+      "order",
+      "price"
     ],
     "status": "failed"
   },
