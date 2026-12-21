@@ -1,0 +1,18 @@
+{
+  "adapterId": "guth-14bc6789",
+  "revision": "214fb82a504df0077da6e3bcf7755ebf6734f120",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2370,
+      "output": 3423,
+      "reasoning": 9048,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 74268
+}

@@ -1,0 +1,41 @@
+search:
+  sources:
+    syro_dbb44bbe_get_product:
+      type: mcp
+      adapter_only: true
+      tool: get_product
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@syroai/syro-mcp-server@0.1.0"]
+        env:
+          SYRO_API_KEY: "env:SYRO_API_KEY"
+      timeout_ms: 180000
+    syro_dbb44bbe_get_review:
+      type: mcp
+      adapter_only: true
+      tool: get_review
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@syroai/syro-mcp-server@0.1.0"]
+        env:
+          SYRO_API_KEY: "env:SYRO_API_KEY"
+      timeout_ms: 180000
+    syro_dbb44bbe_get_workspace:
+      type: mcp
+      adapter_only: true
+      tool: get_workspace
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@syroai/syro-mcp-server@0.1.0"]
+        env:
+          SYRO_API_KEY: "env:SYRO_API_KEY"
+      timeout_ms: 180000
+extensions:
+  syro-dbb44bbe:
+    mcp_sources:
+      - syro_dbb44bbe_get_product
+      - syro_dbb44bbe_get_review
+      - syro_dbb44bbe_get_workspace

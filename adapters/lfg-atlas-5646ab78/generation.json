@@ -1,0 +1,18 @@
+{
+  "adapterId": "lfg-atlas-5646ab78",
+  "revision": "aef583422570ea048177a5115343a0f9d72019a7",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3413,
+      "output": 1432,
+      "reasoning": 2435,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 30784
+}

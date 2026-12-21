@@ -1,0 +1,32 @@
+search:
+  sources:
+    vertov_list_supported_models:
+      type: mcp
+      adapter_only: true
+      tool: list_supported_models
+      transport:
+        type: http
+        url: https://video-model-price-radar.pages.dev/mcp
+      timeout_ms: 30000
+    vertov_compare_model_providers:
+      type: mcp
+      adapter_only: true
+      tool: compare_model_providers
+      transport:
+        type: http
+        url: https://video-model-price-radar.pages.dev/mcp
+      timeout_ms: 30000
+    vertov_estimate_video_cost:
+      type: mcp
+      adapter_only: true
+      tool: estimate_video_cost
+      transport:
+        type: http
+        url: https://video-model-price-radar.pages.dev/mcp
+      timeout_ms: 30000
+extensions:
+  vertov-ai-video-model-pricing-radar-6899a957:
+    mcp_sources:
+      - vertov_list_supported_models
+      - vertov_compare_model_providers
+      - vertov_estimate_video_cost

@@ -1,0 +1,14 @@
+search:
+  sources:
+    with_postage_usps_get_mailing_options:
+      type: mcp
+      adapter_only: true
+      tool: get_mailing_options
+      transport:
+        type: http
+        url: https://withpostage.com/mcp
+      timeout_ms: 30000
+extensions:
+  with-postage-usps-letters-and-certif-6a223ea8:
+    mcp_sources:
+      - with_postage_usps_get_mailing_options

@@ -1,0 +1,90 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "syro-dbb44bbe"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SYRO_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:syro_dbb44bbe_get_product"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:syro_dbb44bbe_get_review"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:syro_dbb44bbe_get_workspace"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:syro_dbb44bbe_get_product",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:syro_dbb44bbe_get_review",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:syro_dbb44bbe_get_workspace",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "syro-dbb44bbe"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "syro-dbb44bbe@product=123",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "syro-dbb44bbe@review=456",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "syro-dbb44bbe@workspace=current",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "syro-dbb44bbe",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 643
+}

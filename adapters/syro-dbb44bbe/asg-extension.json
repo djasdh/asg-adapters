@@ -1,0 +1,32 @@
+{
+  "id": "syro-dbb44bbe",
+  "name": "Syro 工作区",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "product",
+      "description": "Syro 工作区中的商品，可按商品 ID 读取标题、价格和上架状态等只读信息。",
+      "ref_syntax": "syro-dbb44bbe@product=<商品ID>",
+      "examples": ["syro-dbb44bbe@product=123"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "review",
+      "description": "Syro 工作区中的商品或站点评价，可按评价 ID 读取只读内容。",
+      "ref_syntax": "syro-dbb44bbe@review=<评价ID>",
+      "examples": ["syro-dbb44bbe@review=456"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "workspace",
+      "description": "当前 API 密钥所绑定的 Syro 工作区信息，使用固定地址 current 表示当前工作区。",
+      "ref_syntax": "syro-dbb44bbe@workspace=<current>",
+      "examples": ["syro-dbb44bbe@workspace=current"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

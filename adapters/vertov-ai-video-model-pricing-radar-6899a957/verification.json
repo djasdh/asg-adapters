@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "vertov-ai-video-model-pricing-radar-6899a957"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "vertov-ai-video-model-pricing-radar-6899a957"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vertov-ai-video-model-pricing-radar-6899a957@model=wan-3",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vertov-ai-video-model-pricing-radar-6899a957@api=seedance-2-5/1080p",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vertov-ai-video-model-pricing-radar-6899a957@video=kling/720p/5x200",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:vertov-ai-video-model-pricing-radar-6899a957",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "vertov-ai-video-model-pricing-radar-6899a957",
+  "reason": "检查失败",
+  "elapsedMs": 635
+}

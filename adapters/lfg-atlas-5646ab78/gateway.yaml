@@ -1,0 +1,14 @@
+search:
+  sources:
+    lfg_atlas_5646ab78_find_groups:
+      type: mcp
+      adapter_only: true
+      tool: find_groups
+      transport:
+        type: http
+        url: "https://lfgatlas-bot.jonsimm36.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  lfg-atlas-5646ab78:
+    mcp_sources:
+      - lfg_atlas_5646ab78_find_groups

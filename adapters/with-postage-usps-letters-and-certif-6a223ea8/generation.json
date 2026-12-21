@@ -1,0 +1,18 @@
+{
+  "adapterId": "with-postage-usps-letters-and-certif-6a223ea8",
+  "revision": "a4b656c0b0afb6ad51a17eb5a5742364472a7437",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3171,
+      "output": 4071,
+      "reasoning": 9660,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 151666
+}

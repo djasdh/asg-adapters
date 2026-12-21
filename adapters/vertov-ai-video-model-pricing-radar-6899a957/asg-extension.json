@@ -1,0 +1,141 @@
+{
+  "id": "vertov-ai-video-model-pricing-radar-6899a957",
+  "name": "Vertov AI 视频模型 API 价格雷达",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "model",
+      "description": "Vertov 追踪的一个 AI 视频生成模型，包含各分辨率最低每秒价格、汇率、更新日期等信息。",
+      "ref_syntax": "vertov-ai-video-model-pricing-radar-6899a957@model=<slug>",
+      "examples": [
+        "vertov-ai-video-model-pricing-radar-6899a957@model=wan-3",
+        "vertov-ai-video-model-pricing-radar-6899a957@model=seedance-2-5"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游模型条目，并附带由模型名称派生的小写 slug。",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "上游模型显示名称，例如 Wan 3。"
+          },
+          "slug": {
+            "type": "string",
+            "description": "由模型名称派生的稳定地址片段，例如 wan-3。"
+          }
+        },
+        "required": [
+          "name",
+          "slug"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "api",
+      "description": "指定视频模型在指定分辨率下的 API 渠道报价对比，包含各渠道价格、相对官方的节省比例、算式与来源链接。",
+      "ref_syntax": "vertov-ai-video-model-pricing-radar-6899a957@api=<model-slug>/<resolution>",
+      "examples": [
+        "vertov-ai-video-model-pricing-radar-6899a957@api=seedance-2-5/1080p",
+        "vertov-ai-video-model-pricing-radar-6899a957@api=wan-3/720p"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "某模型某分辨率下的渠道报价对比。",
+        "properties": {
+          "model": {
+            "type": "string",
+            "description": "上游模型显示名称。"
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "480p",
+              "720p",
+              "1080p"
+            ]
+          },
+          "comparison": {
+            "description": "上游 compare_model_providers 返回的原始对比结果。"
+          },
+          "providers": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            },
+            "description": "从上游结果中识别出的渠道报价数组（若上游以数组字段返回）。"
+          }
+        },
+        "required": [
+          "model",
+          "resolution",
+          "comparison"
+        ],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "video",
+      "description": "指定模型、分辨率、单条时长和生成条数的视频生成预算估算，返回最便宜的若干个渠道方案及相对官方的节省金额。",
+      "ref_syntax": "vertov-ai-video-model-pricing-radar-6899a957@video=<model-slug>/<resolution>/<seconds_per_clip>x<clip_count>",
+      "examples": [
+        "vertov-ai-video-model-pricing-radar-6899a957@video=kling/720p/5x200",
+        "vertov-ai-video-model-pricing-radar-6899a957@video=seedance-2-5/1080p/5x20"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "一次批量视频生成预算估算场景。",
+        "properties": {
+          "model": {
+            "type": "string",
+            "description": "上游模型显示名称。"
+          },
+          "resolution": {
+            "type": "string",
+            "enum": [
+              "480p",
+              "720p",
+              "1080p"
+            ]
+          },
+          "seconds_per_clip": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 600
+          },
+          "clip_count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000
+          },
+          "estimate": {
+            "description": "上游 estimate_video_cost 返回的原始估算结果，包含 Top 3 方案、CNY/USD 金额和节省比例。"
+          }
+        },
+        "required": [
+          "model",
+          "resolution",
+          "seconds_per_clip",
+          "clip_count",
+          "estimate"
+        ],
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:vertov-ai-video-model-pricing-radar-6899a957",
+      "name": "Vertov 视频模型价格",
+      "description": "按模型名称搜索实时 AI 视频模型 API 价格，可带 480p、720p 或 1080p 分辨率关键词定位渠道报价对比。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "guth-14bc6789",
+  "name": "Guth 研究与新闻",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "Guth Commons 论文。通过上游 research_get 按论文 id 读取；地址中的 id 需做 URI 编码。",
+      "ref_syntax": "guth-14bc6789@paper=<id>",
+      "examples": ["guth-14bc6789@paper=<id>"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "dataset",
+      "description": "Guth Commons 数据集，包含起始数据行。通过上游 dataset_get 按数据集 id 读取；地址中的 id 需做 URI 编码。",
+      "ref_syntax": "guth-14bc6789@dataset=<id>",
+      "examples": ["guth-14bc6789@dataset=<id>"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "news",
+      "description": "Guth 当日 AI 新闻摘要。固定 id 为 today，通过 news_today 读取，内容随日期变化。",
+      "ref_syntax": "guth-14bc6789@news=today",
+      "examples": ["guth-14bc6789@news=today"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:guth-14bc6789",
+      "name": "Guth 研究资料",
+      "description": "检索 Guth Commons 的论文与数据集，仅返回带真实上游 id、可直接解析为 paper 或 dataset 引用的结果。"
+    }
+  ]
+}

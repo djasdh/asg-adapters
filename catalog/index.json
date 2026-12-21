@@ -390,6 +390,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "syro-dbb44bbe",
+    "platforms": [],
+    "domain": "web",
+    "repo": "syro-ai/syro-mcp-server",
+    "url": "https://api.syro.ai/api/v1/mcp",
+    "objects": [
+      "product",
+      "review",
+      "workspace"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -706,6 +719,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "vertov-ai-video-model-pricing-radar-6899a957",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "huanxingniao/vertov-mcp",
+    "url": "https://video-model-price-radar.pages.dev/mcp",
+    "objects": [
+      "model",
+      "api",
+      "video"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -894,6 +922,19 @@
     "url": "https://mcp.getresearch.ai/mcp",
     "objects": [],
     "status": "untested"
+  },
+  {
+    "adapterId": "guth-14bc6789",
+    "platforms": [],
+    "domain": "research",
+    "repo": "guthlabs/guth-mcp",
+    "url": "https://guthlabs.ai/mcp",
+    "objects": [
+      "paper",
+      "dataset",
+      "news"
+    ],
+    "status": "partial"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -1531,6 +1572,17 @@
     "status": "failed"
   },
   {
+    "adapterId": "lfg-atlas-5646ab78",
+    "platforms": [],
+    "domain": "news",
+    "repo": "gattling2563/lfg-atlas-mcp",
+    "url": "https://lfgatlas-bot.jonsimm36.workers.dev/mcp",
+    "objects": [
+      "group"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -1670,6 +1722,18 @@
       "venue"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "with-postage-usps-letters-and-certif-6a223ea8",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "dstrat28/with-postage-agents",
+    "url": "https://withpostage.com/mcp",
+    "objects": [
+      "price",
+      "collection"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "us-address-27b9bdbc",

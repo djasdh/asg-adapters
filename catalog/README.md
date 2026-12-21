@@ -1,4 +1,4 @@
-# 已生成 115 个适配器
+# 已生成 120 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -24,6 +24,7 @@
 - [forgekit-website-contact-email-socia-858aa0c0](../adapters/forgekit-website-contact-email-socia-858aa0c0/) · web · untested · contact
 - [com-mambabuilt-google-flights-fares-ef4c6fb5](../adapters/com-mambabuilt-google-flights-fares-ef4c6fb5/) · web · untested · route、flight
 - [dockhold-c5361e22](../adapters/dockhold-c5361e22/) · web · untested · collection、project、deployment、log
+- [syro-dbb44bbe](../adapters/syro-dbb44bbe/) · web · untested · product、review、workspace
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -45,6 +46,7 @@
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
 - [soluble-s-podcast-de-journalisme-de-4cc5189a](../adapters/soluble-s-podcast-de-journalisme-de-4cc5189a/) · multimedia · failed · podcast
 - [nppu-ai-image-video-faa752c6](../adapters/nppu-ai-image-video-faa752c6/) · multimedia · failed · api
+- [vertov-ai-video-model-pricing-radar-6899a957](../adapters/vertov-ai-video-model-pricing-radar-6899a957/) · multimedia · failed · model、api、video
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -57,6 +59,7 @@
 - [amz666-amazon-research-bcc7e975](../adapters/amz666-amazon-research-bcc7e975/) · research · failed · product、review、trend
 - [lacuna-research-1ba75bc0](../adapters/lacuna-research-1ba75bc0/) · research · failed · paper、route、venue、model、map
 - [allooloo-research-c2cd744c](../adapters/allooloo-research-c2cd744c/) · research · untested · 
+- [guth-14bc6789](../adapters/guth-14bc6789/) · research · partial · paper、dataset、news
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -93,6 +96,7 @@
 - [the-token-reporter-9af396d4](../adapters/the-token-reporter-9af396d4/) · news · failed · news、event、model、project
 - [pinpai1-press-release-4351de02](../adapters/pinpai1-press-release-4351de02/) · news · failed · media、collection、order、account
 - [startups-espa-olas-press-desk-3c58e586](../adapters/startups-espa-olas-press-desk-3c58e586/) · news · failed · agency、release
+- [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -103,6 +107,7 @@
 - [logbrew-26e8b792](../adapters/logbrew-26e8b792/) · commerce · untested · issue、log、product
 - [howtoplay-ro-romanian-board-game-pri-4ae92309](../adapters/howtoplay-ro-romanian-board-game-pri-4ae92309/) · commerce · failed · game、price
 - [upfront-b24ecb15](../adapters/upfront-b24ecb15/) · commerce · failed · event、venue
+- [with-postage-usps-letters-and-certif-6a223ea8](../adapters/with-postage-usps-letters-and-certif-6a223ea8/) · commerce · passed · price、collection
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
