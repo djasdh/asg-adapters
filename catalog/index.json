@@ -6329,6 +6329,38 @@
     "status": "failed"
   },
   {
+    "adapterId": "renderforge-web-document-engine-f6fe494a",
+    "platforms": [
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "productivity",
+    "repo": "PappyDev/renderforge-api-docs",
+    "url": "https://renderforgeapi.com/mcp",
+    "objects": [
+      "document",
+      "contact",
+      "email",
+      "pdf"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "agentrooms-4e295351",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "adamfromeden/agentrooms-connector",
+    "url": "https://agentrooms.app/mcp?ref=registry",
+    "objects": [
+      "account",
+      "inbox",
+      "room",
+      "note",
+      "file"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6888,6 +6920,31 @@
     "status": "untested"
   },
   {
+    "adapterId": "app-sallim-contract-compass-a9345c4e",
+    "platforms": [],
+    "domain": "public",
+    "repo": "sallim-app/contract-compass",
+    "url": "https://contract.sallim.app/mcp?via=official",
+    "objects": [
+      "contract",
+      "law"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "voxell-forge-primary-source-filings-c8c0dca4",
+    "platforms": [
+      "nasa",
+      "sec-edgar",
+      "uspto"
+    ],
+    "domain": "public",
+    "repo": "VoxellInc/forge-mcp",
+    "url": "https://api.voxell.ai/mcp",
+    "objects": [],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -7105,6 +7162,22 @@
     "status": "failed"
   },
   {
+    "adapterId": "gbif-biodiversity-esg-species-868a1c6e",
+    "platforms": [
+      "gbif",
+      "iucn",
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "theluckystrike/gbif-biodiversity-esg-species-mcp",
+    "url": "https://gbif-biodiversity-esg-species-mcp.lipmichal.workers.dev/mcp",
+    "objects": [
+      "species",
+      "dataset"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -7245,6 +7318,17 @@
       "event"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "heartbeat-by-cotlet-ab6468be",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "cotlet-connect/heartbeat-mcp",
+    "url": "https://cotlet.dev/mcp/v1/heartbeat/connect",
+    "objects": [
+      "user"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "wwai-bio-microscope-5eb07791",

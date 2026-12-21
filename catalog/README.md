@@ -1,4 +1,4 @@
-# 已生成 511 个适配器
+# 已生成 517 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -439,6 +439,8 @@
 - [dev-wraps-email-89990a48](../adapters/dev-wraps-email-89990a48/) · productivity · failed · contact、domain、account
 - [messagio-ef7004fa](../adapters/messagio-ef7004fa/) · productivity · untested · email
 - [directiq-abea4ccd](../adapters/directiq-abea4ccd/) · productivity · failed · contact
+- [renderforge-web-document-engine-f6fe494a](../adapters/renderforge-web-document-engine-f6fe494a/) · productivity · untested · document、contact、email、pdf
+- [agentrooms-4e295351](../adapters/agentrooms-4e295351/) · productivity · untested · account、inbox、room、note、file
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document
@@ -477,6 +479,8 @@
 - [pasal-id-indonesian-law-a81d94a5](../adapters/pasal-id-indonesian-law-a81d94a5/) · public · failed · law、article、citation
 - [the-profound-agency-2d42cf7d](../adapters/the-profound-agency-2d42cf7d/) · public · failed · agency
 - [dos-legal-core-vietnamese-law-75110adf](../adapters/dos-legal-core-vietnamese-law-75110adf/) · public · untested · law、citation
+- [app-sallim-contract-compass-a9345c4e](../adapters/app-sallim-contract-compass-a9345c4e/) · public · failed · contract、law
+- [voxell-forge-primary-source-filings-c8c0dca4](../adapters/voxell-forge-primary-source-filings-c8c0dca4/) · public · failed · 
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
@@ -492,6 +496,7 @@
 - [carbon-b8bd9b07](../adapters/carbon-b8bd9b07/) · environment · failed · carbon、post
 - [crp-6eb4b14f](../adapters/crp-6eb4b14f/) · environment · failed · emission
 - [ocean-of-jobs-32bc55ed](../adapters/ocean-of-jobs-32bc55ed/) · environment · failed · company、listing
+- [gbif-biodiversity-esg-species-868a1c6e](../adapters/gbif-biodiversity-esg-species-868a1c6e/) · environment · failed · species、dataset
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
@@ -503,6 +508,7 @@
 - [mangagen-script-to-manga-comics-and-f4df1edd](../adapters/mangagen-script-to-manga-comics-and-f4df1edd/) · entertainment · untested · credit、pricing
 - [rektlabs-token-risk-94fc2dd3](../adapters/rektlabs-token-risk-94fc2dd3/) · entertainment · failed · score、trending、new_profiles
 - [event-escapes-799a9e83](../adapters/event-escapes-799a9e83/) · entertainment · failed · event
+- [heartbeat-by-cotlet-ab6468be](../adapters/heartbeat-by-cotlet-ab6468be/) · entertainment · untested · user
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · failed · flight

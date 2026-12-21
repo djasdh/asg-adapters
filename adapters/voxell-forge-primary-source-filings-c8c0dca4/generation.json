@@ -1,0 +1,18 @@
+{
+  "adapterId": "voxell-forge-primary-source-filings-c8c0dca4",
+  "revision": "83dfcd9ba005ff481e3984cb2eb22d7bbdef2c3f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5851,
+      "output": 2311,
+      "reasoning": 10153,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 157612
+}

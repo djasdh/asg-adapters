@@ -1,0 +1,18 @@
+{
+  "id": "voxell-forge-primary-source-filings-c8c0dca4",
+  "name": "Voxell Forge 主源文件与专利检索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [],
+  "search_engines": [
+    {
+      "id": "gateway.search:voxell-forge-primary-source-filings-c8c0dca4",
+      "name": "voxell-forge-primary-source-filings-c8c0dca4",
+      "displayName": "Voxell Forge 主源文件与专利检索",
+      "description": "通过 Voxell Forge 的 query_verified_docs 只读检索 SEC EDGAR 文件与 USPTO 专利语料，返回上游基于原文的引用回答，并附公开在线演示链接。"
+    }
+  ]
+}

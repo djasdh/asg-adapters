@@ -1,0 +1,18 @@
+{
+  "adapterId": "gbif-biodiversity-esg-species-868a1c6e",
+  "revision": "1.0.1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 1712,
+      "output": 4054,
+      "reasoning": 13235,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 116697
+}
