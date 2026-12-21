@@ -1,0 +1,95 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@collection=datasets"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@dataset=GHCND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@station=GHCND:USW00094728"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@observation=GHCND:USW00094728|2024-01-01|2024-01-07",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@storm=2023-0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@disaster=0"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:io-github-cyanheads-noaa-climate-b463ac30"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "gateway.search:io-github-cyanheads-noaa-climate-b463ac30",
+      "code": "NO_CANDIDATES"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@dataset=GHCND"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@dataset=GSOM"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@dataset=GSOY"
+    },
+    {
+      "kind": "item-resolve",
+      "status": "passed",
+      "ref": "io-github-cyanheads-noaa-climate-b463ac30@dataset=NEXRAD2"
+    }
+  ],
+  "adapterId": "io-github-cyanheads-noaa-climate-b463ac30",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 10203
+}

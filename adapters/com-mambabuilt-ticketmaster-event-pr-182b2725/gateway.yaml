@@ -1,0 +1,17 @@
+search:
+  sources:
+    mambabuilt_ticketmaster_event_prices:
+      type: mcp
+      adapter_only: true
+      tool: get_ticketmaster_event_prices
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@mambalabsdev/mcp-ticketmaster-event-prices@1.0.5"]
+        env:
+          APIFY_TOKEN: "env:APIFY_TOKEN"
+      timeout_ms: 1920000
+extensions:
+  com-mambabuilt-ticketmaster-event-pr-182b2725:
+    mcp_sources:
+      - mambabuilt_ticketmaster_event_prices

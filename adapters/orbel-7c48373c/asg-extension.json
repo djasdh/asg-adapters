@@ -1,0 +1,32 @@
+{
+  "id": "orbel-7c48373c",
+  "name": "ORBEL 东南亚投资法问答",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:orbel-7c48373c",
+      "name": "ORBEL 投资法问答",
+      "description": "按东南亚司法辖区检索 ORBEL 关于投资法律的简短问答，并返回可独立读取的答案引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "answer",
+      "description": "ORBEL 对东南亚投资法问题的简短回答，包含所依据的法律及最后核查日期。",
+      "ref_syntax": "orbel-7c48373c@answer=id:<答案 ID> 或 orbel-7c48373c@answer=q:<司法辖区>/<URL 编码的问题>",
+      "examples": [
+        "orbel-7c48373c@answer=q:Myanmar/What%20approvals%20might%20a%20foreign%20investor%20need%20to%20set%20up%20a%20manufacturing%20company%20in%20Myanmar%3F",
+        "orbel-7c48373c@answer=q:Indonesia/What%20are%20the%20foreign%20ownership%20rules%20for%20a%20trading%20company%3F"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "保留 ORBEL get_answer 返回的答案对象；通常包含答案正文、所依据的法律和最后核查日期。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

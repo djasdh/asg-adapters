@@ -6753,6 +6753,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "portugal-public-data-7a08edbd",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "ThiagoJacobLannes/portugal-mcp",
+    "url": "https://mcp.thiagolannes.com/portugal",
+    "objects": [
+      "contract",
+      "transit",
+      "weather"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -7117,6 +7132,30 @@
     "status": "passed"
   },
   {
+    "adapterId": "orbel-7c48373c",
+    "platforms": [],
+    "domain": "public",
+    "repo": "graids/orbel-mcp",
+    "url": "https://orbellegal.com/mcp",
+    "objects": [
+      "answer"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "japan-gov-subsidies-e-gov-law-v2-202-a5fb15da",
+    "platforms": [
+      "github"
+    ],
+    "domain": "public",
+    "repo": "yatagarasu-lab/streamcraft-jp-gov-mcp",
+    "url": "https://fortune-linebot-rrwjs5trvq-an.a.run.app/mcp",
+    "objects": [
+      "law"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -7442,6 +7481,41 @@
     "status": "untested"
   },
   {
+    "adapterId": "airnow-7f0fe732",
+    "platforms": [
+      "airnow",
+      "epa",
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "pipeworx-io/mcp-airnow",
+    "url": "https://gateway.pipeworx.io/airnow/mcp",
+    "objects": [
+      "air-quality",
+      "forecast"
+    ],
+    "status": "passed"
+  },
+  {
+    "adapterId": "io-github-cyanheads-noaa-climate-b463ac30",
+    "platforms": [
+      "noaa",
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "cyanheads/noaa-climate-mcp-server",
+    "url": "https://noaa-climate.caseyjhand.com/mcp",
+    "objects": [
+      "collection",
+      "dataset",
+      "station",
+      "observation",
+      "storm",
+      "disaster"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -7632,6 +7706,33 @@
       "event",
       "place",
       "ticket"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "merchgraph-421508d7",
+    "platforms": [
+      "github"
+    ],
+    "domain": "entertainment",
+    "repo": "marleyhereicome-cpu/kh-merch-graph",
+    "url": "https://mcp.merchgraph.app/mcp",
+    "objects": [
+      "listing",
+      "price"
+    ],
+    "status": "passed"
+  },
+  {
+    "adapterId": "com-mambabuilt-ticketmaster-event-pr-182b2725",
+    "platforms": [
+      "ticketmaster"
+    ],
+    "domain": "entertainment",
+    "repo": "mambalabsdev/mcp-ticketmaster-event-prices",
+    "url": "https://mcp.mambabuilt.com/ticketmaster-event-prices/mcp",
+    "objects": [
+      "event"
     ],
     "status": "failed"
   },

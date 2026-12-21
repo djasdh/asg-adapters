@@ -1,4 +1,4 @@
-# 已生成 544 个适配器
+# 已生成 551 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -467,6 +467,7 @@
 - [dataset-aggregate-pivot-654e3adf](../adapters/dataset-aggregate-pivot-654e3adf/) · data · untested · 
 - [web-data-f2b130b4](../adapters/web-data-f2b130b4/) · data · untested · company、price、rss-feed
 - [truvana-tech-card-processing-and-pos-b4be506c](../adapters/truvana-tech-card-processing-and-pos-b4be506c/) · data · failed · law
+- [portugal-public-data-7a08edbd](../adapters/portugal-public-data-7a08edbd/) · data · failed · contract、transit、weather
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · failed · law、article、citation
@@ -494,6 +495,8 @@
 - [sharepdf-56e155fe](../adapters/sharepdf-56e155fe/) · public · untested · account、documents
 - [io-github-yl124915300-dot-civic-poli-99fd0746](../adapters/io-github-yl124915300-dot-civic-poli-99fd0746/) · public · partial · alert、form
 - [conduit-law-injury-settlement-calcul-a05ca786](../adapters/conduit-law-injury-settlement-calcul-a05ca786/) · public · passed · law、filing
+- [orbel-7c48373c](../adapters/orbel-7c48373c/) · public · failed · answer
+- [japan-gov-subsidies-e-gov-law-v2-202-a5fb15da](../adapters/japan-gov-subsidies-e-gov-law-v2-202-a5fb15da/) · public · failed · law
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
@@ -517,6 +520,8 @@
 - [intelliform-by-chemenova-567fb9e8](../adapters/intelliform-by-chemenova-567fb9e8/) · environment · failed · carbon
 - [ortho-earth-3ff2db9c](../adapters/ortho-earth-3ff2db9c/) · environment · failed · facts、setup、api、apps
 - [io-github-uxjulie-climate-sustainabi-3d42131d](../adapters/io-github-uxjulie-climate-sustainabi-3d42131d/) · environment · untested · climate、carbon
+- [airnow-7f0fe732](../adapters/airnow-7f0fe732/) · environment · passed · air-quality、forecast
+- [io-github-cyanheads-noaa-climate-b463ac30](../adapters/io-github-cyanheads-noaa-climate-b463ac30/) · environment · partial · collection、dataset、station、observation、storm、disaster
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
@@ -532,6 +537,8 @@
 - [cozu-free-3d-models-2f717dde](../adapters/cozu-free-3d-models-2f717dde/) · entertainment · failed · model
 - [skins-6e27ce31](../adapters/skins-6e27ce31/) · entertainment · untested · product、price、inventory
 - [viventii-events-leisure-pois-tickets-1176e02f](../adapters/viventii-events-leisure-pois-tickets-1176e02f/) · entertainment · failed · event、place、ticket
+- [merchgraph-421508d7](../adapters/merchgraph-421508d7/) · entertainment · passed · listing、price
+- [com-mambabuilt-ticketmaster-event-pr-182b2725](../adapters/com-mambabuilt-ticketmaster-event-pr-182b2725/) · entertainment · failed · event
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · failed · flight

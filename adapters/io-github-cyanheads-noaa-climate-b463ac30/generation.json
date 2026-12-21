@@ -1,0 +1,18 @@
+{
+  "adapterId": "io-github-cyanheads-noaa-climate-b463ac30",
+  "revision": "62317174a5b23ece58ee54ca834e9f91963970f8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7118,
+      "output": 7543,
+      "reasoning": 25684,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 329518
+}
