@@ -1,0 +1,88 @@
+{
+  "id": "vectorize-257e099c",
+  "name": "Vectorize 媒体处理",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "image",
+      "description": "通过 Vectorize 将公开 PNG、JPG 或 WebP 图片转换为 SVG。",
+      "ref_syntax": "vectorize-257e099c@image=<encodeURIComponent(公开图片 URL)>",
+      "examples": [
+        "vectorize-257e099c@image=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F47%2FPNG_transparency_demonstration_1.png"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 vectorize_image 的结果；文本结果规范化为 {text}，图片内容规范化为 {images}，结构化结果原样保留。",
+        "properties": {
+          "text": {"type": "string"},
+          "images": {
+            "type": "array",
+            "items": {"type": "object"}
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "screenshot",
+      "description": "通过 Vectorize 为公开网页生成截图。",
+      "ref_syntax": "vectorize-257e099c@screenshot=<encodeURIComponent(公开网页 URL)>",
+      "examples": [
+        "vectorize-257e099c@screenshot=https%3A%2F%2Fexample.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 screenshot_url 的结果；图片内容、文本或结构化结果按统一规则规范化。",
+        "properties": {
+          "text": {"type": "string"},
+          "images": {
+            "type": "array",
+            "items": {"type": "object"}
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "通过 Vectorize 将公开网页渲染为 PDF。",
+      "ref_syntax": "vectorize-257e099c@pdf=<encodeURIComponent(公开网页 URL)>",
+      "examples": [
+        "vectorize-257e099c@pdf=https%3A%2F%2Fexample.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 url_to_pdf 的结果；文本、资源或结构化结果按统一规则规范化。",
+        "properties": {
+          "text": {"type": "string"},
+          "images": {
+            "type": "array",
+            "items": {"type": "object"}
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "transcript",
+      "description": "通过 Vectorize 读取 YouTube 字幕，或转写公开音频、视频 URL 的内容。",
+      "ref_syntax": "vectorize-257e099c@transcript=youtube:<encodeURIComponent(YouTube URL)> 或 vectorize-257e099c@transcript=media:<encodeURIComponent(公开音视频 URL)>",
+      "examples": [
+        "vectorize-257e099c@transcript=youtube:https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ",
+        "vectorize-257e099c@transcript=media:https%3A%2F%2Fwww.soundhelix.com%2Fexamples%2Fmp3%2FSoundHelix-Song-1.mp3"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_youtube_transcript 或 transcribe_media 的结果；纯文本结果规范化为 {text}，结构化结果原样保留。",
+        "properties": {
+          "text": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "cliplink-douyin-wechat-channels-mp4-efba90cd",
+  "revision": "cb9292b54322853e6a0b955aa0c4841385ad24c5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2692,
+      "output": 1802,
+      "reasoning": 7926,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 79432
+}

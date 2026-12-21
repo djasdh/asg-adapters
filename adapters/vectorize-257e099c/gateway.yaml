@@ -1,0 +1,60 @@
+search:
+  sources:
+    vec_image_svg:
+      type: mcp
+      adapter_only: true
+      tool: vectorize_image
+      transport:
+        type: http
+        url: https://vectorize.com/api/mcp
+        headers:
+          Authorization: env:VECTORIZE_API_KEY
+      timeout_ms: 60000
+    vec_screenshot_url:
+      type: mcp
+      adapter_only: true
+      tool: screenshot_url
+      transport:
+        type: http
+        url: https://vectorize.com/api/mcp
+        headers:
+          Authorization: env:VECTORIZE_API_KEY
+      timeout_ms: 60000
+    vec_url_to_pdf:
+      type: mcp
+      adapter_only: true
+      tool: url_to_pdf
+      transport:
+        type: http
+        url: https://vectorize.com/api/mcp
+        headers:
+          Authorization: env:VECTORIZE_API_KEY
+      timeout_ms: 90000
+    vec_youtube_transcript:
+      type: mcp
+      adapter_only: true
+      tool: get_youtube_transcript
+      transport:
+        type: http
+        url: https://vectorize.com/api/mcp
+        headers:
+          Authorization: env:VECTORIZE_API_KEY
+      timeout_ms: 120000
+    vec_transcribe_media:
+      type: mcp
+      adapter_only: true
+      tool: transcribe_media
+      transport:
+        type: http
+        url: https://vectorize.com/api/mcp
+        headers:
+          Authorization: env:VECTORIZE_API_KEY
+      timeout_ms: 120000
+extensions:
+  vectorize-257e099c:
+    mcp_sources:
+      - vec_image_svg
+      - vec_screenshot_url
+      - vec_url_to_pdf
+      - vec_youtube_transcript
+      - vec_transcribe_media

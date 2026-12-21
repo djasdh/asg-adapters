@@ -1,0 +1,29 @@
+{
+  "id": "china-company-registry-uscc-lookup-d8b9e119",
+  "name": "中国企业登记与统一社会信用代码查询",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "中国境内企业登记档案，按 18 位统一社会信用代码（USCC）定位，可包含中英文名称、成立日期等登记字段。",
+      "ref_syntax": "china-company-registry-uscc-lookup-d8b9e119@company=CN<18位统一社会信用代码>",
+      "examples": [
+        "china-company-registry-uscc-lookup-d8b9e119@company=CN914403001922038216"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:china-company-registry-uscc-lookup-d8b9e119",
+      "name": "china-company-registry-uscc-lookup-d8b9e119",
+      "description": "按中英文企业名称或统一社会信用代码搜索中国企业登记记录，返回可独立寻址的企业引用与简要信息。"
+    }
+  ]
+}

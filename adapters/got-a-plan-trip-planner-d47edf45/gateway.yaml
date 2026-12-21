@@ -1,0 +1,15 @@
+search:
+  sources:
+    got_a_plan_list_trips:
+      type: mcp
+      adapter_only: true
+      tool: list_trips
+      transport:
+        type: http
+        url: "https://gotaplan.app/mcp"
+        headers:
+          Authorization: "env:GOT_A_PLAN_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  got-a-plan-trip-planner-d47edf45:
+    mcp_sources: [got_a_plan_list_trips]

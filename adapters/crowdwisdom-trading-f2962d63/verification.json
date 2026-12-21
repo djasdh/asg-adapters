@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "crowdwisdom-trading-f2962d63"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "crowdwisdom-trading-f2962d63"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "crowdwisdom-trading-f2962d63@sentiment=daily:NVDA",
+      "code": "OBJECT_INVALID_REF"
+    }
+  ],
+  "adapterId": "crowdwisdom-trading-f2962d63",
+  "reason": "检查失败",
+  "elapsedMs": 631
+}

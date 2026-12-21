@@ -1064,6 +1064,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "china-company-registry-uscc-lookup-d8b9e119",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "TheCompanyAtlas/china-company-registry-mcp",
+    "url": "https://thecompanyatlas.com/mcp/company/china",
+    "objects": [
+      "company"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1366,6 +1379,20 @@
       "server_list"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "cliplink-douyin-wechat-channels-mp4-efba90cd",
+    "platforms": [
+      "douyin",
+      "wechat"
+    ],
+    "domain": "social",
+    "repo": "lingxiao10/cliplink-mcp",
+    "url": "https://apps.xfeixie.com/cliplink/mcp",
+    "objects": [
+      "quota"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -1873,6 +1900,22 @@
     "url": "https://beatapi.io/mcp",
     "objects": [
       "model"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "vectorize-257e099c",
+    "platforms": [
+      "youtube"
+    ],
+    "domain": "multimedia",
+    "repo": "clipartinc/vectorize-mcp",
+    "url": "https://vectorize.com/api/mcp",
+    "objects": [
+      "image",
+      "screenshot",
+      "pdf",
+      "transcript"
     ],
     "status": "untested"
   },
@@ -2849,6 +2892,17 @@
     "status": "failed"
   },
   {
+    "adapterId": "crowdwisdom-trading-f2962d63",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "CrowdWisdomTradingx402/crowdwisdomtrading-python",
+    "url": "https://api.crowdwisdomtrading.com/mcp",
+    "objects": [
+      "sentiment"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3364,6 +3418,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "got-a-plan-trip-planner-d47edf45",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "Nemphis7/pinroute-app",
+    "url": "https://gotaplan.app/mcp",
+    "objects": [
+      "trip"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -3859,6 +3926,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "gta6-times-cb04f7ed",
+    "platforms": [],
+    "domain": "news",
+    "repo": "vijaygopalbalasa/gta6times-mcp",
+    "url": "https://gta6times.com/mcp",
+    "objects": [
+      "news",
+      "news_feed",
+      "price"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -4317,6 +4397,21 @@
     "objects": [
       "stock",
       "store"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "elsinore-us-tiktok-shop-competitor-p-64c5d8db",
+    "platforms": [
+      "tiktok"
+    ],
+    "domain": "commerce",
+    "repo": "yeongjunyoo/elsinore-tiktok-shop-alerts",
+    "url": "https://api.elsinore.app/mcp",
+    "objects": [
+      "alert",
+      "price",
+      "product"
     ],
     "status": "failed"
   },

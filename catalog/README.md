@@ -1,4 +1,4 @@
-# 已生成 329 个适配器
+# 已生成 336 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -73,6 +73,7 @@
 - [openbox-china-futures-options-a-shar-50d330ed](../adapters/openbox-china-futures-options-a-shar-50d330ed/) · chinese · untested · price
 - [ai-supersubject-contivo-actuary-11b0f432](../adapters/ai-supersubject-contivo-actuary-11b0f432/) · chinese · failed · file
 - [pandawed-chinese-flashcards-hsk-9de0c37f](../adapters/pandawed-chinese-flashcards-hsk-9de0c37f/) · chinese · failed · article、collection
+- [china-company-registry-uscc-lookup-d8b9e119](../adapters/china-company-registry-uscc-lookup-d8b9e119/) · chinese · untested · company
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -95,6 +96,7 @@
 - [rabt-c79e2c50](../adapters/rabt-c79e2c50/) · social · untested · 
 - [moltter-42aa71b6](../adapters/moltter-42aa71b6/) · social · untested · post、comment、collection
 - [discortics-discord-fc8e1300](../adapters/discortics-discord-fc8e1300/) · social · failed · server、server_list
+- [cliplink-douyin-wechat-channels-mp4-efba90cd](../adapters/cliplink-douyin-wechat-channels-mp4-efba90cd/) · social · passed · quota
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -130,6 +132,7 @@
 - [io-github-runapi-builder-runapi-35929b38](../adapters/io-github-runapi-builder-runapi-35929b38/) · multimedia · failed · model、user
 - [vgenv-video-d6e9ed77](../adapters/vgenv-video-d6e9ed77/) · multimedia · failed · video、project
 - [pixverse-v7-beatapi-681a30b6](../adapters/pixverse-v7-beatapi-681a30b6/) · multimedia · untested · model
+- [vectorize-257e099c](../adapters/vectorize-257e099c/) · multimedia · untested · image、screenshot、pdf、transcript
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -197,6 +200,7 @@
 - [entityscout-secretary-of-state-busin-54f3d24f](../adapters/entityscout-secretary-of-state-busin-54f3d24f/) · finance · failed · company、filing
 - [sec-form-d-watch-new-funding-rounds-e6d9d3ee](../adapters/sec-form-d-watch-new-funding-rounds-e6d9d3ee/) · finance · untested · form
 - [startup-funding-tracker-8fd604ba](../adapters/startup-funding-tracker-8fd604ba/) · finance · failed · company、daily_filings
+- [crowdwisdom-trading-f2962d63](../adapters/crowdwisdom-trading-f2962d63/) · finance · failed · sentiment
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -226,6 +230,7 @@
 - [docloom-8b3afab9](../adapters/docloom-8b3afab9/) · developer · failed · pdf、table
 - [terminal-tax-8c0645a2](../adapters/terminal-tax-8c0645a2/) · developer · untested · 
 - [inferindex-7da44f95](../adapters/inferindex-7da44f95/) · developer · failed · model、price
+- [got-a-plan-trip-planner-d47edf45](../adapters/got-a-plan-trip-planner-d47edf45/) · developer · untested · trip
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -261,6 +266,7 @@
 - [cryptofeed402-92997296](../adapters/cryptofeed402-92997296/) · news · failed · news、feed
 - [topic-news-pr-distribution-8c02b882](../adapters/topic-news-pr-distribution-8c02b882/) · news · failed · news、pull-request
 - [cryptonews-is-1bfb42b4](../adapters/cryptonews-is-1bfb42b4/) · news · untested · news、crypto
+- [gta6-times-cb04f7ed](../adapters/gta6-times-cb04f7ed/) · news · partial · news、news_feed、price
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -294,6 +300,7 @@
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [e-commerce-store-leads-tech-enricher-a847a4a4](../adapters/e-commerce-store-leads-tech-enricher-a847a4a4/) · commerce · failed · store
 - [hamro-san-restaurant-retail-a2807706](../adapters/hamro-san-restaurant-retail-a2807706/) · commerce · failed · stock、store
+- [elsinore-us-tiktok-shop-competitor-p-64c5d8db](../adapters/elsinore-us-tiktok-shop-competitor-p-64c5d8db/) · commerce · failed · alert、price、product
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

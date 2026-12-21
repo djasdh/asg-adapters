@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "elsinore-us-tiktok-shop-competitor-p-64c5d8db"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "elsinore-us-tiktok-shop-competitor-p-64c5d8db"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "elsinore-us-tiktok-shop-competitor-p-64c5d8db@alert=cosrx-us",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "elsinore-us-tiktok-shop-competitor-p-64c5d8db@price=dream-pairs",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "elsinore-us-tiktok-shop-competitor-p-64c5d8db@product=cosrx-us",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "elsinore-us-tiktok-shop-competitor-p-64c5d8db",
+  "reason": "检查失败",
+  "elapsedMs": 629
+}

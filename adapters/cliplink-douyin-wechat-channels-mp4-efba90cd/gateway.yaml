@@ -1,0 +1,14 @@
+search:
+  sources:
+    cliplink_get_quota_efba90cd:
+      type: mcp
+      adapter_only: true
+      tool: get_quota
+      transport:
+        type: http
+        url: "https://apps.xfeixie.com/cliplink/mcp"
+      timeout_ms: 30000
+extensions:
+  cliplink-douyin-wechat-channels-mp4-efba90cd:
+    mcp_sources:
+      - cliplink_get_quota_efba90cd

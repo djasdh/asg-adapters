@@ -1,0 +1,23 @@
+search:
+  sources:
+    cwt_sentiment_today:
+      type: mcp
+      adapter_only: true
+      tool: get_crowd_sentiment_today
+      transport:
+        type: http
+        url: "https://api.crowdwisdomtrading.com/mcp"
+      timeout_ms: 30000
+    cwt_sentiment_week:
+      type: mcp
+      adapter_only: true
+      tool: get_crowd_sentiment_week
+      transport:
+        type: http
+        url: "https://api.crowdwisdomtrading.com/mcp"
+      timeout_ms: 30000
+extensions:
+  crowdwisdom-trading-f2962d63:
+    mcp_sources:
+      - cwt_sentiment_today
+      - cwt_sentiment_week

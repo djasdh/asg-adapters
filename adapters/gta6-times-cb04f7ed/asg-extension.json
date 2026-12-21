@@ -1,0 +1,61 @@
+{
+  "id": "gta6-times-cb04f7ed",
+  "name": "GTA6 Times",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "GTA6 Times 最新报道中的单篇报道，可按最新报道列表中的 slug 定位，或用 latest 指向当前最新一篇。",
+      "ref_syntax": "gta6-times-cb04f7ed@news=<slug|latest>",
+      "examples": ["gta6-times-cb04f7ed@news=latest"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_latest_news 返回的报道对象，保留其标题、链接、来源、标签、摘要等原始字段。"
+      }
+    },
+    {
+      "type": "news_feed",
+      "description": "GTA6 Times 当前最新报道列表，每一行都是可独立解析的 news 引用。",
+      "ref_syntax": "gta6-times-cb04f7ed@news_feed=latest",
+      "examples": ["gta6-times-cb04f7ed@news_feed=latest"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "price",
+      "description": "GTA6 Times 跟踪的某个国家或市场的 GTA 6 标准版与终极版价格及价格可信度。",
+      "ref_syntax": "gta6-times-cb04f7ed@price=<ISO 3166-1 alpha-2>",
+      "examples": ["gta6-times-cb04f7ed@price=US"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_price 返回的价格对象，保留其国家、币种、价格、确定程度与读取时间等原始字段。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:gta6-times-cb04f7ed",
+      "name": "GTA6 Times 最新报道",
+      "description": "在 GTA6 Times 当前最新报道中按关键词筛选，返回可独立解析的报道引用。"
+    }
+  ]
+}

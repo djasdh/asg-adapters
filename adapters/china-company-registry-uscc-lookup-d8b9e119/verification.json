@@ -1,0 +1,68 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "china-company-registry-uscc-lookup-d8b9e119"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:THECOMPANYATLAS_MCP_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:china_company_registry_get_company",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:china_company_registry_search_companies",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "china-company-registry-uscc-lookup-d8b9e119"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "china-company-registry-uscc-lookup-d8b9e119@company=CN914403001922038216",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:china-company-registry-uscc-lookup-d8b9e119"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:china-company-registry-uscc-lookup-d8b9e119",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "china-company-registry-uscc-lookup-d8b9e119",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 638
+}
