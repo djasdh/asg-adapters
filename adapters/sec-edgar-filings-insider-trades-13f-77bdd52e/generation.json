@@ -1,0 +1,18 @@
+{
+  "adapterId": "sec-edgar-filings-insider-trades-13f-77bdd52e",
+  "revision": "5391df746dbede04b5e3d3819bc0e960f9f153a5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2885,
+      "output": 2680,
+      "reasoning": 6727,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 59804
+}

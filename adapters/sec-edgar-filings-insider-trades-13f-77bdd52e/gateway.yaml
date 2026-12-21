@@ -1,0 +1,15 @@
+search:
+  sources:
+    sec_edgar_search_filings:
+      type: mcp
+      adapter_only: true
+      tool: search_sec_filings
+      transport:
+        type: http
+        url: "https://api.boscolabs.dev/mcp?tools=search_sec_filings,search_sec_insider_trades,get_sec_ownership,get_sec_financials,search_sec_companies_by_financials,plan_records_query"
+        headers:
+          Authorization: "env:BOSCOLABS_API_KEY"
+      timeout_ms: 30000
+extensions:
+  sec-edgar-filings-insider-trades-13f-77bdd52e:
+    mcp_sources: [sec_edgar_search_filings]

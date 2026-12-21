@@ -1,0 +1,13 @@
+search:
+  sources:
+    vnk_versicherer_suche:
+      type: mcp
+      adapter_only: true
+      tool: vnk_versicherer_suche
+      transport:
+        type: http
+        url: "https://mcp.versicherungs-news-kompakt.de/mcp"
+      timeout_ms: 30000
+extensions:
+  versicherungs-news-kompakt-versicher-952a8e94:
+    mcp_sources: [vnk_versicherer_suche]

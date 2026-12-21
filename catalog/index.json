@@ -314,6 +314,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "chenjim-jim-search-docker-ebfe2046",
+    "platforms": [
+      "docker",
+      "baidu",
+      "brave-search",
+      "tavily"
+    ],
+    "domain": "web",
+    "repo": "chenjim/jim-mcp-search-docker",
+    "objects": [
+      "document"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -541,6 +556,22 @@
     "status": "failed"
   },
   {
+    "adapterId": "scix-nasa-ads-00971cad",
+    "platforms": [
+      "nasa",
+      "nasa-ads",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "yipihey/scix-client",
+    "objects": [
+      "paper",
+      "citation",
+      "metric"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -610,6 +641,22 @@
       "price",
       "stock",
       "portfolio"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "sec-edgar-filings-insider-trades-13f-77bdd52e",
+    "platforms": [
+      "sec-edgar",
+      "github",
+      "eurlex",
+      "un"
+    ],
+    "domain": "finance",
+    "repo": "Bosco-Labs/bosco-labs-data",
+    "url": "https://api.boscolabs.dev/mcp?tools=search_sec_filings,search_sec_insider_trades,get_sec_ownership,get_sec_financials,search_sec_companies_by_financials,plan_records_query",
+    "objects": [
+      "filing"
     ],
     "status": "failed"
   },
@@ -845,6 +892,17 @@
       "email"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "versicherungs-news-kompakt-versicher-952a8e94",
+    "platforms": [],
+    "domain": "news",
+    "repo": "phoeser/versicherungs-news-kompakt",
+    "url": "https://mcp.versicherungs-news-kompakt.de/mcp",
+    "objects": [
+      "versicherer"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "taobao-tmall-c054536d",

@@ -1,3 +1,3 @@
 # 首批进度
 
-首批 1000 个来源；本轮 10 项；generated：55，failed：37。
+首批 1000 个来源；本轮 10 项；generated：59，failed：43。

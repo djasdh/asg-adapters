@@ -1,0 +1,63 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "chenjim-jim-search-docker-ebfe2046"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:JIM_SEARCH_MCP_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:jim_web_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:jim_web_scrape",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "chenjim-jim-search-docker-ebfe2046"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "chenjim-jim-search-docker-ebfe2046@document=aHR0cHM6Ly9leGFtcGxlLmNvbS8",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:chenjim-jim-search-docker-ebfe2046",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "chenjim-jim-search-docker-ebfe2046",
+  "reason": "检查失败",
+  "elapsedMs": 930
+}

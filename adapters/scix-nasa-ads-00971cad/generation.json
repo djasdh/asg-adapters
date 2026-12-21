@@ -1,0 +1,18 @@
+{
+  "adapterId": "scix-nasa-ads-00971cad",
+  "revision": "aadcce4cda84eb0246612ce06bf8f42dd44fb7dd",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5679,
+      "output": 4707,
+      "reasoning": 17704,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 171134
+}

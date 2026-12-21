@@ -1,0 +1,48 @@
+{
+  "id": "versicherungs-news-kompakt-versicher-952a8e94",
+  "name": "Versicherungs News Kompakt – Versicherer-Datenbank",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "versicherer",
+      "description": "德国保险集团概览：名称、总部、法律形式、业务领域、保费收入、增长和客户数，来自上游 vnk_versicherer_suche 的 Kurzprofil。",
+      "ref_syntax": "versicherungs-news-kompakt-versicher-952a8e94@versicherer=<URL 编码的集团名称>",
+      "examples": [
+        "versicherungs-news-kompakt-versicher-952a8e94@versicherer=Allianz",
+        "versicherungs-news-kompakt-versicher-952a8e94@versicherer=ERGO"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的保险集团概览；缺失值为 null，不进行推算。",
+        "properties": {
+          "id": { "type": "string", "description": "上游集团标识" },
+          "name": { "type": "string", "description": "集团名称" },
+          "sitz": { "type": ["string", "null"], "description": "总部所在地" },
+          "rechtsform": { "type": ["string", "null"], "description": "法律形式" },
+          "sparten": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "业务领域"
+          },
+          "jahr": { "type": ["integer", "null"], "description": "指标所属年度" },
+          "beitraege_mio_eur": { "type": ["number", "null"], "description": "保费收入，单位百万欧元" },
+          "wachstum_prozent": { "type": ["number", "null"], "description": "增长率，百分比" },
+          "kunden": { "type": ["number", "string", "null"], "description": "客户数，沿用上游表示" },
+          "steckbrief": { "type": "string", "description": "上游网站上的详细页面地址" }
+        },
+        "required": ["id", "name"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:versicherungs-news-kompakt-versicher-952a8e94",
+      "name": "Versicherer suchen",
+      "description": "按集团名称、品牌或总部所在地搜索德国保险集团，返回可解析的集团引用和概览。"
+    }
+  ]
+}

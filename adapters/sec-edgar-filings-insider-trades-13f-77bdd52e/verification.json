@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "sec-edgar-filings-insider-trades-13f-77bdd52e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:BOSCOLABS_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:sec_edgar_search_filings",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "sec-edgar-filings-insider-trades-13f-77bdd52e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "sec-edgar-filings-insider-trades-13f-77bdd52e@filing=0000320193-23-000106",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:sec-edgar-filings-insider-trades-13f-77bdd52e",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "sec-edgar-filings-insider-trades-13f-77bdd52e",
+  "reason": "检查失败",
+  "elapsedMs": 586
+}
