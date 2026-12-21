@@ -1,0 +1,16 @@
+search:
+  sources:
+    calori_313acd06_get_me:
+      type: mcp
+      adapter_only: true
+      tool: get_me
+      transport:
+        type: http
+        url: "https://mcp.calori.health/mcp"
+        headers:
+          Authorization: "env:CALORI_MCP_ACCESS_TOKEN"
+      timeout_ms: 30000
+extensions:
+  calori-313acd06:
+    mcp_sources:
+      - calori_313acd06_get_me

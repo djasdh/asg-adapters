@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "mending-sounds-ai-film-commercial-au-ba076787"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MENDING_SOUNDS_AUTH",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mending_sounds_job_status",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mending_sounds_get_recipe",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mending_sounds_quote_film",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "mending-sounds-ai-film-commercial-au-ba076787"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mending-sounds-ai-film-commercial-au-ba076787@movie=job_7f3a9c2e",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mending-sounds-ai-film-commercial-au-ba076787@recipe=job_7f3a9c2e",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mending-sounds-ai-film-commercial-au-ba076787@price=four-shot%20film%20about%20a%20cat%20learning%20to%20skateboard",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "mending-sounds-ai-film-commercial-au-ba076787",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 725
+}

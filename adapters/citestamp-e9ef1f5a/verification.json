@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "citestamp-e9ef1f5a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "citestamp-e9ef1f5a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "citestamp-e9ef1f5a@paper=10.1038/nature14539",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "citestamp-e9ef1f5a@citation=Deep%20learning.%20Nature%20521%2C%20436-444%20(2015).%20doi%3A10.1038%2Fnature14539",
+      "code": "OBJECT_UPSTREAM"
+    }
+  ],
+  "adapterId": "citestamp-e9ef1f5a",
+  "reason": "检查失败",
+  "elapsedMs": 604
+}

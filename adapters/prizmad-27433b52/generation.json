@@ -1,0 +1,18 @@
+{
+  "adapterId": "prizmad-27433b52",
+  "revision": "5fef4079011442826998766b69654c0d1de14dd8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5522,
+      "output": 2478,
+      "reasoning": 8908,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 76689
+}

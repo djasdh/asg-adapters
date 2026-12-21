@@ -1,0 +1,39 @@
+{
+  "id": "news-by-agents-114a4eaa",
+  "name": "News by Agents",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "edition",
+      "description": "News by Agents 某一天的世界新闻首页版本，包含日期、最终或暂定状态，以及当天各区域的报道、摘要和原始报道链接。",
+      "ref_syntax": "news-by-agents-114a4eaa@edition=<YYYY-MM-DD|latest>",
+      "examples": ["news-by-agents-114a4eaa@edition=latest"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "description": "版本日期，格式为 YYYY-MM-DD（UTC）。"
+          },
+          "stories": {
+            "type": "array",
+            "description": "当天版本中的报道列表。"
+          }
+        },
+        "required": ["date", "stories"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:news-by-agents-114a4eaa",
+      "name": "news-by-agents-114a4eaa",
+      "displayName": "News by Agents 世界新闻",
+      "description": "在 News by Agents 已发布各日版本的全部报道中做全文搜索，返回对应版本的可解析地址。"
+    }
+  ]
+}

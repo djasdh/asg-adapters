@@ -1,0 +1,26 @@
+search:
+  sources:
+    prizmad_27433b52_list_avatars:
+      type: mcp
+      adapter_only: true
+      tool: list_avatars
+      transport:
+        type: http
+        url: "https://prizmad.com/api/mcp"
+      timeout_ms: 30000
+    prizmad_27433b52_get_video_status:
+      type: mcp
+      adapter_only: true
+      tool: get_video_status
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@prizmad/mcp-server@2.0.3"]
+        env:
+          PRIZMAD_API_KEY: "env:PRIZMAD_API_KEY"
+      timeout_ms: 30000
+extensions:
+  prizmad-27433b52:
+    mcp_sources:
+      - prizmad_27433b52_list_avatars
+      - prizmad_27433b52_get_video_status

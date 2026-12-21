@@ -1,0 +1,18 @@
+{
+  "adapterId": "papergarden-99ae4d8f",
+  "revision": "ecdbe0a4853a3e91719b018d58a5d6edab5a87e1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3426,
+      "output": 2849,
+      "reasoning": 6705,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 66398
+}

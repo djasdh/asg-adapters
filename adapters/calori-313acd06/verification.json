@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "calori-313acd06"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CALORI_MCP_ACCESS_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:calori_313acd06_get_me",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "calori-313acd06"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "calori-313acd06@user=me",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "calori-313acd06",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 614
+}

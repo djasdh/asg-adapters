@@ -613,6 +613,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "prizmad-27433b52",
+    "platforms": [],
+    "domain": "web",
+    "repo": "prizmad/Prizmad-MCP-server",
+    "url": "https://prizmad.com/api/mcp",
+    "objects": [
+      "avatar",
+      "video"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -900,6 +912,17 @@
     "status": "failed"
   },
   {
+    "adapterId": "freepost-460f175d",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "Youhai020616/freepost-agent",
+    "url": "https://freepost.io/api/mcp",
+    "objects": [
+      "post"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1138,6 +1161,17 @@
       "thread"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "papergarden-99ae4d8f",
+    "platforms": [],
+    "domain": "social",
+    "repo": "ocluf/papergarden-mcp",
+    "url": "https://papergarden.ai/mcp",
+    "objects": [
+      "book"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -1550,6 +1584,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "mending-sounds-ai-film-commercial-au-ba076787",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "metagai/metag-mcp",
+    "url": "https://metag-ai.com/fengsheng/mcp",
+    "objects": [
+      "movie",
+      "recipe",
+      "price"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1901,6 +1948,18 @@
       "profile",
       "citation",
       "metric"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "citestamp-e9ef1f5a",
+    "platforms": [],
+    "domain": "research",
+    "repo": "citestamp/mcp",
+    "url": "https://mcp.citestamp.com/mcp",
+    "objects": [
+      "paper",
+      "citation"
     ],
     "status": "failed"
   },
@@ -3121,6 +3180,17 @@
     "status": "partial"
   },
   {
+    "adapterId": "news-by-agents-114a4eaa",
+    "platforms": [],
+    "domain": "news",
+    "repo": "makedotfun/news-mcp",
+    "url": "https://newsbyagents.com/mcp",
+    "objects": [
+      "edition"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -3468,6 +3538,17 @@
       "file"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "calori-313acd06",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "CaloriFood/calori-mcp",
+    "url": "https://mcp.calori.health/mcp",
+    "objects": [
+      "user"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "us-address-27b9bdbc",

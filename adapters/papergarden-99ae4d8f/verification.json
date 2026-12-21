@@ -1,0 +1,57 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "papergarden-99ae4d8f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:PAPERGARDEN_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:papergarden_99ae4d8f_get_book",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:papergarden_99ae4d8f_view_book",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "papergarden-99ae4d8f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "papergarden-99ae4d8f@book=abc123",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "papergarden-99ae4d8f",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 845
+}

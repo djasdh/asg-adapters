@@ -1,0 +1,16 @@
+search:
+  sources:
+    freepost_post:
+      type: mcp
+      adapter_only: true
+      tool: posts_get
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "freepost@0.3.1", "mcp"]
+        env:
+          FREEPOST_API_KEY: "env:FREEPOST_API_KEY"
+      timeout_ms: 30000
+extensions:
+  freepost-460f175d:
+    mcp_sources: [freepost_post]

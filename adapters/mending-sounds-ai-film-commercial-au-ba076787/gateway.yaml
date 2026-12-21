@@ -1,0 +1,38 @@
+search:
+  sources:
+    mending_sounds_job_status:
+      type: mcp
+      adapter_only: true
+      tool: job_status
+      transport:
+        type: http
+        url: https://metag-ai.com/fengsheng/mcp
+        headers:
+          Authorization: env:MENDING_SOUNDS_AUTH
+      timeout_ms: 30000
+    mending_sounds_get_recipe:
+      type: mcp
+      adapter_only: true
+      tool: get_recipe
+      transport:
+        type: http
+        url: https://metag-ai.com/fengsheng/mcp
+        headers:
+          Authorization: env:MENDING_SOUNDS_AUTH
+      timeout_ms: 30000
+    mending_sounds_quote_film:
+      type: mcp
+      adapter_only: true
+      tool: quote_film
+      transport:
+        type: http
+        url: https://metag-ai.com/fengsheng/mcp
+        headers:
+          Authorization: env:MENDING_SOUNDS_AUTH
+      timeout_ms: 30000
+extensions:
+  mending-sounds-ai-film-commercial-au-ba076787:
+    mcp_sources:
+      - mending_sounds_job_status
+      - mending_sounds_get_recipe
+      - mending_sounds_quote_film

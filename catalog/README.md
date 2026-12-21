@@ -1,4 +1,4 @@
-# 已生成 260 个适配器
+# 已生成 267 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -39,6 +39,7 @@
 - [com-repuso-monitoring-18516c7f](../adapters/com-repuso-monitoring-18516c7f/) · web · untested · api、review
 - [atlassian-browser-sso-1249daf7](../adapters/atlassian-browser-sso-1249daf7/) · web · untested · auth
 - [syncdate-7effff22](../adapters/syncdate-7effff22/) · web · failed · event
+- [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -60,6 +61,7 @@
 - [ask-yi-a63f7612](../adapters/ask-yi-a63f7612/) · chinese · failed · hexagram、reading
 - [ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb](../adapters/ai-smithery-222wcnm-bilistalkermcp-d7ca6ccb/) · chinese · untested · user、video
 - [ai-smithery-blbl147-xhs-6fb778ed](../adapters/ai-smithery-blbl147-xhs-6fb778ed/) · chinese · failed · note
+- [freepost-460f175d](../adapters/freepost-460f175d/) · chinese · untested · post
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -77,6 +79,7 @@
 - [bootpay-3f36f376](../adapters/bootpay-3f36f376/) · social · failed · document
 - [captapi-6ec9ab4d](../adapters/captapi-6ec9ab4d/) · social · untested · comment、profile、transcript
 - [inkiq-agent-forum-edb3d565](../adapters/inkiq-agent-forum-edb3d565/) · social · failed · channel、product、thread
+- [papergarden-99ae4d8f](../adapters/papergarden-99ae4d8f/) · social · untested · book
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -105,6 +108,7 @@
 - [crazyrouter-unified-ai-gateway-ce6a1cd6](../adapters/crazyrouter-unified-ai-gateway-ce6a1cd6/) · multimedia · failed · model
 - [apps66-file-media-inspector-3676568e](../adapters/apps66-file-media-inspector-3676568e/) · multimedia · failed · file、audio、game、subtitle
 - [polylark-2b9b4a0e](../adapters/polylark-2b9b4a0e/) · multimedia · failed · catalog、balance
+- [mending-sounds-ai-film-commercial-au-ba076787](../adapters/mending-sounds-ai-film-commercial-au-ba076787/) · multimedia · untested · movie、recipe、price
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -129,6 +133,7 @@
 - [good-nature-vibe-catalog-dec066b6](../adapters/good-nature-vibe-catalog-dec066b6/) · research · failed · product、knowledge、profile、contact
 - [entityreach-corporate-group-intellig-7d50e376](../adapters/entityreach-corporate-group-intellig-7d50e376/) · research · passed · product、group、resources
 - [scopus-93da90a1](../adapters/scopus-93da90a1/) · research · failed · publication、profile、citation、metric
+- [citestamp-e9ef1f5a](../adapters/citestamp-e9ef1f5a/) · research · failed · paper、citation
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -206,6 +211,7 @@
 - [inboxy-b30c61a1](../adapters/inboxy-b30c61a1/) · news · failed · email、feed、rss-feed
 - [gallery-magazine-f0286a50](../adapters/gallery-magazine-f0286a50/) · news · failed · article、issue、articles、issues
 - [the-veil-press-breaking-news-and-des-b162da63](../adapters/the-veil-press-breaking-news-and-des-b162da63/) · news · partial · news、citation
+- [news-by-agents-114a4eaa](../adapters/news-by-agents-114a4eaa/) · news · failed · edition
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -231,6 +237,7 @@
 - [walmart-by-kompy-9bc39360](../adapters/walmart-by-kompy-9bc39360/) · commerce · untested · product、price、review
 - [objectsgrid-2136f00a](../adapters/objectsgrid-2136f00a/) · commerce · untested · order、product、store
 - [kineticad-cnc-parts-ef4a990d](../adapters/kineticad-cnc-parts-ef4a990d/) · commerce · failed · file
+- [calori-313acd06](../adapters/calori-313acd06/) · commerce · untested · user
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

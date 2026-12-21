@@ -1,0 +1,18 @@
+{
+  "adapterId": "mending-sounds-ai-film-commercial-au-ba076787",
+  "revision": "83ee3010e7101d799065c80b87163b34d577eebb",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3817,
+      "output": 2477,
+      "reasoning": 4265,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 46302
+}

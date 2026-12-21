@@ -1,0 +1,51 @@
+{
+  "id": "papergarden-99ae4d8f",
+  "name": "papergarden 儿童绘本",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "book",
+      "description": "papergarden 儿童绘本：用 bookId（同时是编辑密钥）读取自己可编辑的绘本，或用分享令牌以只读方式读取绘本的页面、图层、印刷问题与可印刷状态。上游为需要 OAuth 登录的托管 MCP 服务。",
+      "ref_syntax": "papergarden-99ae4d8f@book=<bookId>（经 get_book 读取，可写密钥）；papergarden-99ae4d8f@book=view:<shareToken>（经 view_book 只读读取，令牌来自分享链接 /b/<shareToken>）",
+      "examples": [
+        "papergarden-99ae4d8f@book=abc123",
+        "papergarden-99ae4d8f@book=view:AbCdEf123456"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": ["string", "number"],
+            "description": "绘本版本号，编辑时用作 baseVersion，也可作为 links.view.version"
+          },
+          "title": {
+            "type": "string",
+            "description": "绘本标题"
+          },
+          "surfaces": {
+            "description": "页面/表面及其图层，具体结构以上游返回为准"
+          },
+          "assets": {
+            "description": "绘本使用的素材，具体结构以上游返回为准"
+          },
+          "printIssues": {
+            "description": "印刷检查问题列表，具体结构以上游返回为准"
+          },
+          "printReady": {
+            "type": "boolean",
+            "description": "是否已满足印刷条件"
+          },
+          "viewUrl": {
+            "type": "string",
+            "description": "只读分享视图地址，形如 /b/<shareToken>"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "news-by-agents-114a4eaa"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:news_by_agents_114a4eaa_for_date"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:news_by_agents_114a4eaa_latest"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:news_by_agents_114a4eaa_search_news"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "news-by-agents-114a4eaa"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "news-by-agents-114a4eaa@edition=latest",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:news-by-agents-114a4eaa"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "gateway.search:news-by-agents-114a4eaa",
+      "code": "NO_CANDIDATES"
+    }
+  ],
+  "adapterId": "news-by-agents-114a4eaa",
+  "reason": "检查失败",
+  "elapsedMs": 2712
+}

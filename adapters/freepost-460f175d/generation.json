@@ -1,0 +1,18 @@
+{
+  "adapterId": "freepost-460f175d",
+  "revision": "d724bb52b8f8b268bade1dc2e8082a198fd7c65d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3850,
+      "output": 2564,
+      "reasoning": 10393,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 154685
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mending-sounds-ai-film-commercial-au-ba076787",
+  "name": "缝声 Mending Sounds 影视音频后期",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "movie",
+      "description": "缝声中的一次影视/短片制作任务，可冷启动读取状态与已产出的文件信息（通过 job_status）。",
+      "ref_syntax": "mending-sounds-ai-film-commercial-au-ba076787@movie=<job_id>",
+      "examples": [
+        "mending-sounds-ai-film-commercial-au-ba076787@movie=job_7f3a9c2e"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "recipe",
+      "description": "某次制作对应的逐镜头提示词与旁白文档（通过 get_recipe），与 Studio 导出的文档同源。",
+      "ref_syntax": "mending-sounds-ai-film-commercial-au-ba076787@recipe=<job_id>",
+      "examples": [
+        "mending-sounds-ai-film-commercial-au-ba076787@recipe=job_7f3a9c2e"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "price",
+      "description": "对一段影片设想的免费报价单：0 积分、不创建任务，返回镜头清单与各档价格（通过 quote_film）。",
+      "ref_syntax": "mending-sounds-ai-film-commercial-au-ba076787@price=<URL 编码的影片简述>",
+      "examples": [
+        "mending-sounds-ai-film-commercial-au-ba076787@price=four-shot%20film%20about%20a%20cat%20learning%20to%20skateboard"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}
