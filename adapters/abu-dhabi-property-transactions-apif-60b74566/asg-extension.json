@@ -1,0 +1,37 @@
+{
+  "id": "abu-dhabi-property-transactions-apif-60b74566",
+  "name": "阿布扎比房产成交（ADREC）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "transactions",
+      "description": "按 Apify Actor 默认输入取得的阿布扎比 ADREC 房产成交记录批次；成交行内嵌在 data.rows 中。",
+      "ref_syntax": "abu-dhabi-property-transactions-apif-60b74566@transactions=default",
+      "examples": [
+        "abu-dhabi-property-transactions-apif-60b74566@transactions=default"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["rows", "count"],
+        "properties": {
+          "rows": {
+            "type": "array",
+            "description": "Actor 返回的成交记录，字段以 ADREC 数据源和 Actor 输出为准。",
+            "items": {
+              "type": "object"
+            }
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "本批次返回的记录数。"
+          }
+        }
+      }
+    }
+  ]
+}

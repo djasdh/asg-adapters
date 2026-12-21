@@ -1,0 +1,18 @@
+{
+  "adapterId": "championsport-ug-de11361d",
+  "revision": "0c3dd68ecdfbb9001241735a42416b822194e935",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2224,
+      "output": 3110,
+      "reasoning": 9013,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 96298
+}

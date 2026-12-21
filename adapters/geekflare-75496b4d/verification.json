@@ -1,0 +1,56 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "geekflare-75496b4d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:GEEKFLAIRE_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:geekflare_web_scrape"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:geekflare_web_scrape",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "geekflare-75496b4d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "geekflare-75496b4d@page=https%3A%2F%2Fexample.com",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "geekflare-75496b4d",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 943
+}

@@ -1,0 +1,49 @@
+search:
+  sources:
+    lsd_apple_maps:
+      type: mcp
+      adapter_only: true
+      tool: apple_maps
+      transport:
+        type: http
+        url: "https://mcp.localseodata.com/apple-bing/mcp"
+        headers:
+          Authorization: "env:LOCALSEODATA_AUTHORIZATION"
+      timeout_ms: 30000
+    lsd_bing_local:
+      type: mcp
+      adapter_only: true
+      tool: bing_local
+      transport:
+        type: http
+        url: "https://mcp.localseodata.com/apple-bing/mcp"
+        headers:
+          Authorization: "env:LOCALSEODATA_AUTHORIZATION"
+      timeout_ms: 30000
+    lsd_apple_business_profile:
+      type: mcp
+      adapter_only: true
+      tool: apple_business_profile
+      transport:
+        type: http
+        url: "https://mcp.localseodata.com/apple-bing/mcp"
+        headers:
+          Authorization: "env:LOCALSEODATA_AUTHORIZATION"
+      timeout_ms: 30000
+    lsd_bing_business_profile:
+      type: mcp
+      adapter_only: true
+      tool: bing_business_profile
+      transport:
+        type: http
+        url: "https://mcp.localseodata.com/apple-bing/mcp"
+        headers:
+          Authorization: "env:LOCALSEODATA_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  local-seo-data-apple-maps-and-bing-p-3fb74a49:
+    mcp_sources:
+      - lsd_apple_maps
+      - lsd_bing_local
+      - lsd_apple_business_profile
+      - lsd_bing_business_profile

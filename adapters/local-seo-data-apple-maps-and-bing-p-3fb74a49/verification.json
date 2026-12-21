@@ -1,0 +1,86 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "local-seo-data-apple-maps-and-bing-p-3fb74a49"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LOCALSEODATA_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lsd_apple_maps",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lsd_bing_local",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lsd_apple_business_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lsd_bing_business_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "local-seo-data-apple-maps-and-bing-p-3fb74a49"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "local-seo-data-apple-maps-and-bing-p-3fb74a49@map=apple?keyword=plumber&location=Denver%2C%20CO",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "local-seo-data-apple-maps-and-bing-p-3fb74a49@listing=apple?query=Plumber&location=Denver%2C%20CO",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:local-seo-data-apple-maps-and-bing-p-3fb74a49"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:local-seo-data-apple-maps-and-bing-p-3fb74a49",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "local-seo-data-apple-maps-and-bing-p-3fb74a49",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 618
+}

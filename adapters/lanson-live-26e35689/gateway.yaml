@@ -1,0 +1,38 @@
+search:
+  sources:
+    lanson_live_transcribe_audio:
+      type: mcp
+      adapter_only: true
+      tool: transcribe_audio
+      transport:
+        type: http
+        url: https://ctx.lansonai.com/live/mcp
+        headers:
+          Authorization: env:LANSON_LIVE_TOKEN
+      timeout_ms: 60000
+    lanson_live_transcribe_video:
+      type: mcp
+      adapter_only: true
+      tool: transcribe_video
+      transport:
+        type: http
+        url: https://ctx.lansonai.com/live/mcp
+        headers:
+          Authorization: env:LANSON_LIVE_TOKEN
+      timeout_ms: 60000
+    lanson_live_get_transcript:
+      type: mcp
+      adapter_only: true
+      tool: get_transcript
+      transport:
+        type: http
+        url: https://ctx.lansonai.com/live/mcp
+        headers:
+          Authorization: env:LANSON_LIVE_TOKEN
+      timeout_ms: 30000
+extensions:
+  lanson-live-26e35689:
+    mcp_sources:
+      - lanson_live_transcribe_audio
+      - lanson_live_transcribe_video
+      - lanson_live_get_transcript

@@ -1,4 +1,4 @@
-# 已生成 297 个适配器
+# 已生成 303 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -42,6 +42,7 @@
 - [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
 - [browserless-62a960c3](../adapters/browserless-62a960c3/) · web · untested · pdf、screenshot、workflow
 - [formsfort-e2d86531](../adapters/formsfort-e2d86531/) · web · failed · form
+- [geekflare-75496b4d](../adapters/geekflare-75496b4d/) · web · untested · page
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -121,6 +122,7 @@
 - [mending-sounds-ai-film-commercial-au-ba076787](../adapters/mending-sounds-ai-film-commercial-au-ba076787/) · multimedia · untested · movie、recipe、price
 - [goenhance-c54786f9](../adapters/goenhance-c54786f9/) · multimedia · partial · model、collection
 - [vibetool-ai-audio-generator-55010c81](../adapters/vibetool-ai-audio-generator-55010c81/) · multimedia · failed · api、audio、voice、speech-model、voice-category、voice-clone
+- [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -181,6 +183,7 @@
 - [vectorial-data-market-news-macro-eve-b51efe33](../adapters/vectorial-data-market-news-macro-eve-b51efe33/) · finance · failed · news、event、stock
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [web3text-feed-x402-web-to-markdown-r-350a760d](../adapters/web3text-feed-x402-web-to-markdown-r-350a760d/) · finance · failed · page、rss-feed、crypto、repository
+- [entityscout-secretary-of-state-busin-54f3d24f](../adapters/entityscout-secretary-of-state-busin-54f3d24f/) · finance · failed · company、filing
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -237,6 +240,7 @@
 - [market-news-b4ba7cb4](../adapters/market-news-b4ba7cb4/) · news · failed · news、coin、api
 - [vr-org-vr-ar-xr-reader-7bdae2d1](../adapters/vr-org-vr-ar-xr-reader-7bdae2d1/) · news · failed · news、event
 - [indonesian-news-153b2edf](../adapters/indonesian-news-153b2edf/) · news · untested · news、article
+- [championsport-ug-de11361d](../adapters/championsport-ug-de11361d/) · news · passed · news、table、collection
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -267,6 +271,7 @@
 - [farsirouter-5a4d251f](../adapters/farsirouter-5a4d251f/) · commerce · failed · model
 - [vpn-scouting-vpn-prices-renewals-14-99c0ac87](../adapters/vpn-scouting-vpn-prices-renewals-14-99c0ac87/) · commerce · failed · provider、collection、price_index
 - [ecomdrive-afede7a8](../adapters/ecomdrive-afede7a8/) · commerce · untested · store、order、inventory
+- [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -297,3 +302,4 @@
 - [reviewinc-4d80a083](../adapters/reviewinc-4d80a083/) · geo · failed · location、review
 - [dearkarl-2a5ca4ad](../adapters/dearkarl-2a5ca4ad/) · geo · untested · address、collection、file
 - [serpgrab-google-search-maps-and-jobs-3ad23d13](../adapters/serpgrab-google-search-maps-and-jobs-3ad23d13/) · geo · failed · web_search、maps_search
+- [local-seo-data-apple-maps-and-bing-p-3fb74a49](../adapters/local-seo-data-apple-maps-and-bing-p-3fb74a49/) · geo · untested · map、listing

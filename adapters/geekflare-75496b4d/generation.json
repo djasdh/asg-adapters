@@ -1,0 +1,18 @@
+{
+  "adapterId": "geekflare-75496b4d",
+  "revision": "9f26083c260ca31ce56a99034d76bb2e46675422",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5813,
+      "output": 1297,
+      "reasoning": 3538,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 34512
+}

@@ -649,6 +649,17 @@
     "status": "failed"
   },
   {
+    "adapterId": "geekflare-75496b4d",
+    "platforms": [],
+    "domain": "web",
+    "repo": "geekflare/geekflare-api-mcp",
+    "url": "https://mcp.geekflare.com/mcp",
+    "objects": [
+      "page"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1750,6 +1761,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "lanson-live-26e35689",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "lansonai/lanson-context-mcp",
+    "url": "https://ctx.lansonai.com/live/mcp",
+    "objects": [
+      "audio",
+      "video",
+      "transcript"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -2619,6 +2645,21 @@
       "rss-feed",
       "crypto",
       "repository"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "entityscout-secretary-of-state-busin-54f3d24f",
+    "platforms": [
+      "apify",
+      "sec-edgar"
+    ],
+    "domain": "finance",
+    "repo": "flintiva/entityscout-mcp",
+    "url": "https://flintiva--secretary-of-state-business-search.apify.actor/mcp",
+    "objects": [
+      "company",
+      "filing"
     ],
     "status": "failed"
   },
@@ -3532,6 +3573,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "championsport-ug-de11361d",
+    "platforms": [],
+    "domain": "news",
+    "repo": "jansmolka99-arch/championsport-ug-mcp",
+    "url": "https://championsport.ug/api/mcp",
+    "objects": [
+      "news",
+      "table",
+      "collection"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -3940,6 +3994,30 @@
       "store",
       "order",
       "inventory"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "abu-dhabi-property-transactions-apif-60b74566",
+    "platforms": [
+      "apify",
+      "github",
+      "facebook",
+      "instagram",
+      "tiktok",
+      "rss",
+      "spotify",
+      "openai",
+      "google",
+      "ft",
+      "duckdb",
+      "linkedin"
+    ],
+    "domain": "commerce",
+    "repo": "datadmon/apify-data-actors-examples",
+    "url": "https://mcp.apify.com/?tools=data_daemon/abu-dhabi-property-transactions",
+    "objects": [
+      "transactions"
     ],
     "status": "untested"
   },
@@ -4359,5 +4437,24 @@
       "maps_search"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "local-seo-data-apple-maps-and-bing-p-3fb74a49",
+    "platforms": [
+      "bing",
+      "github",
+      "google",
+      "claude",
+      "openai",
+      "perplexity"
+    ],
+    "domain": "geo",
+    "repo": "localseodata/mcp-server",
+    "url": "https://mcp.localseodata.com/apple-bing/mcp",
+    "objects": [
+      "map",
+      "listing"
+    ],
+    "status": "untested"
   }
 ]

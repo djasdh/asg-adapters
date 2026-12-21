@@ -1,0 +1,32 @@
+search:
+  sources:
+    championsport_ug_de11361d_get_article:
+      type: mcp
+      adapter_only: true
+      tool: get_article
+      transport:
+        type: http
+        url: "https://championsport.ug/api/mcp"
+      timeout_ms: 30000
+    championsport_ug_de11361d_list_latest_articles:
+      type: mcp
+      adapter_only: true
+      tool: list_latest_articles
+      transport:
+        type: http
+        url: "https://championsport.ug/api/mcp"
+      timeout_ms: 30000
+    championsport_ug_de11361d_get_upl_table:
+      type: mcp
+      adapter_only: true
+      tool: get_upl_table
+      transport:
+        type: http
+        url: "https://championsport.ug/api/mcp"
+      timeout_ms: 30000
+extensions:
+  championsport-ug-de11361d:
+    mcp_sources:
+      - championsport_ug_de11361d_get_article
+      - championsport_ug_de11361d_list_latest_articles
+      - championsport_ug_de11361d_get_upl_table

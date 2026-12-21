@@ -1,0 +1,15 @@
+search:
+  sources:
+    abu_dhabi_property_transactions:
+      type: mcp
+      adapter_only: true
+      tool: data_daemon--abu-dhabi-property-transactions
+      transport:
+        type: http
+        url: 'https://mcp.apify.com/?tools=data_daemon/abu-dhabi-property-transactions'
+        headers:
+          Authorization: 'env:APIFY_AUTHORIZATION'
+      timeout_ms: 180000
+extensions:
+  abu-dhabi-property-transactions-apif-60b74566:
+    mcp_sources: [abu_dhabi_property_transactions]

@@ -1,0 +1,50 @@
+{
+  "id": "entityscout-secretary-of-state-busin-54f3d24f",
+  "name": "EntityScout 企业登记与 KYB",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:entityscout-secretary-of-state-busin-54f3d24f",
+      "name": "EntityScout 企业登记搜索",
+      "description": "按企业名称检索 EntityScout 中的美国州、英国等企业登记记录，返回可解析的企业引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "企业登记与 KYB 记录。引用以企业名称及可选国家/司法辖区组成，解析时重新调用企业搜索并按名称精确匹配。",
+      "ref_syntax": "entityscout-secretary-of-state-busin-54f3d24f@company=<country|->:<jurisdiction|->:<url-encoded-name>",
+      "examples": [
+        "entityscout-secretary-of-state-busin-54f3d24f@company=-:-:Apple%20Inc."
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的企业记录对象，保留原始字段。"
+      }
+    },
+    {
+      "type": "filing",
+      "description": "最新新设企业、地方牌照及 SEC Form D 等动态申报线索列表。上游材料未给出逐条稳定标识，因此记录内嵌返回，不伪造单条引用。",
+      "ref_syntax": "entityscout-secretary-of-state-busin-54f3d24f@filing=latest",
+      "examples": [
+        "entityscout-secretary-of-state-busin-54f3d24f@filing=latest"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ]
+}

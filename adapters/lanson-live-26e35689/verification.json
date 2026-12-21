@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lanson-live-26e35689"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LANSON_LIVE_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lanson_live_transcribe_audio",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lanson_live_transcribe_video",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:lanson_live_get_transcript",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lanson-live-26e35689"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lanson-live-26e35689@audio=https%3A%2F%2Fexample.com%2Fsample.mp3",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lanson-live-26e35689@video=https%3A%2F%2Fexample.com%2Fsample.mp4",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "lanson-live-26e35689@transcript=tr_sample_001",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "lanson-live-26e35689",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 619
+}

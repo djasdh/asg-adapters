@@ -1,0 +1,32 @@
+{
+  "id": "geekflare-75496b4d",
+  "name": "Geekflare 网页抓取",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "page",
+      "description": "由 Geekflare webScrape 抓取的网页内容，以经过 URL 编码的目标网址寻址。",
+      "ref_syntax": "geekflare-75496b4d@page=<encodeURIComponent(url)>",
+      "examples": [
+        "geekflare-75496b4d@page=https%3A%2F%2Fexample.com"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "规范化后的目标网页地址"
+          },
+          "content": {
+            "description": "上游返回的 Markdown 文本或 structuredContent"
+          }
+        },
+        "required": ["url", "content"]
+      }
+    }
+  ]
+}

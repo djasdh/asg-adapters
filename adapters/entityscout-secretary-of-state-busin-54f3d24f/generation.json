@@ -1,0 +1,18 @@
+{
+  "adapterId": "entityscout-secretary-of-state-busin-54f3d24f",
+  "revision": "ae1ba1af55168b12f26eea766c45edac847132f2",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3378,
+      "output": 3716,
+      "reasoning": 14519,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 140514
+}
