@@ -3260,6 +3260,54 @@
     ]
   },
   {
+    "adapterId": "b2b-website-lead-contact-tech-stack-e75289e2",
+    "platforms": [],
+    "domain": "web",
+    "repo": "shahnazsantamariaeboc-del/b2b-lead-contact-tech-enricher",
+    "url": "https://novalabs.bot.cd/mcp/b2b-leads",
+    "objects": [
+      "company",
+      "email"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "B2B 公司线索与角色邮箱",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f2a6cfef1821e1f85e95d19ab3333fb3d1d137c82c290f5855289bac5631755c",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "b2b-website-lead-contact-tech-stack-e75289e2",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "按公司域名富集得到的公司档案，包含上游返回的线索评分、技术栈、社交账号、招聘信号、邮箱基础设施和联系人摘要。",
+          "refSyntax": "b2b-website-lead-contact-tech-stack-e75289e2@company=<domain>",
+          "examples": [
+            "b2b-website-lead-contact-tech-stack-e75289e2@company=linear.app"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "b2b-website-lead-contact-tech-stack-e75289e2",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "公司富集结果中的单个邮箱联系人；可用 primary 选择上游声明的主外发邮箱，也可用完整邮箱地址精确定位。",
+          "refSyntax": "b2b-website-lead-contact-tech-stack-e75289e2@email=<domain>/<primary|email>",
+          "examples": [
+            "b2b-website-lead-contact-tech-stack-e75289e2@email=linear.app/primary"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "bar-chart-race-video-maker-csv-to-mp-9d6dbaa2",
     "platforms": [
       "apify",
@@ -6022,6 +6070,45 @@
     ]
   },
   {
+    "adapterId": "claimcite-citation-quote-verifier-30eab9b2",
+    "platforms": [
+      "github",
+      "arxiv"
+    ],
+    "domain": "research",
+    "repo": "wasabihu/claimcite",
+    "url": "https://schematic-boletus-5iu--claimcite-citation-verifier.apify.actor/mcp",
+    "objects": [
+      "citation"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "claimcite 引文核验",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "373a8f98210ad3a55068bd88308b2858ea30c049bf75a90542f0f63437891854",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "claimcite-citation-quote-verifier-30eab9b2",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "对单条 DOI、PMID 或 arXiv 引文进行存在性、撤稿、元数据与引文文本匹配核查；可选附带一段待核对引文，返回上游 JSON 核查报告。",
+          "refSyntax": "claimcite-citation-quote-verifier-30eab9b2@citation=<doi:DOI|pmid:PMID|arxiv:ARXIV_ID>[?quote=<URL编码文本>&lang=zh|en]",
+          "examples": [
+            "claimcite-citation-quote-verifier-30eab9b2@citation=doi:10.1038/nature14539"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "clearly-workspace-0f3150cd",
     "platforms": [],
     "domain": "productivity",
@@ -8202,6 +8289,99 @@
           "examples": [
             "debitura-cross-border-debt-collectio-d0371f2d@coverage=US",
             "debitura-cross-border-debt-collectio-d0371f2d@coverage=DE"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "desktop-steward-ea9a1d11",
+    "platforms": [
+      "claude",
+      "openai"
+    ],
+    "domain": "developer",
+    "repo": "desktopsteward/desktop-steward",
+    "url": "https://relay.desktopsteward.com/mcp",
+    "objects": [
+      "file",
+      "pdf",
+      "folder",
+      "file_search"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Desktop Steward 本机文件",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e2a491a0f06de4b033c90961abb72374b7e7b2c67212b12929148f783ca00d7a",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "desktop-steward-ea9a1d11",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "本机可读文件夹中的一个文件内容页，可冷启动读取，可翻页。",
+          "refSyntax": "desktop-steward-ea9a1d11@file=<URL编码路径>[&offset=N&limit=M]",
+          "examples": [
+            "desktop-steward-ea9a1d11@file=~%2FDownloads%2Fnotes.txt"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "desktop-steward-ea9a1d11",
+        "capability": {
+          "type": "pdf",
+          "searchable": false,
+          "description": "本机可读文件夹中的一个 PDF 文档内容页；文本提取依赖包含 PDF 阅读器的完整版 Desktop Steward。",
+          "refSyntax": "desktop-steward-ea9a1d11@pdf=<URL编码路径>[&offset=N&limit=M]",
+          "examples": [
+            "desktop-steward-ea9a1d11@pdf=~%2FDocuments%2Fstatement.pdf"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "desktop-steward-ea9a1d11",
+        "capability": {
+          "type": "folder",
+          "searchable": false,
+          "description": "一个可读文件夹的目录页，集合项是指向子文件夹或文件的可解析引用。",
+          "refSyntax": "desktop-steward-ea9a1d11@folder=<URL编码路径>[&depth=N]",
+          "examples": [
+            "desktop-steward-ea9a1d11@folder=~%2FDownloads"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "desktop-steward-ea9a1d11",
+        "capability": {
+          "type": "file_search",
+          "searchable": false,
+          "description": "在指定已授权文件夹中按文件名或文件内容搜索得到的一页候选文件引用。",
+          "refSyntax": "desktop-steward-ea9a1d11@file_search=folder=<URL编码路径>&q=<URL编码关键词>&in=name|content[&max=N]",
+          "examples": [
+            "desktop-steward-ea9a1d11@file_search=folder=~%2FDownloads&q=report&in=name&max=20"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:desktop-steward-ea9a1d11",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "invoice",
+            "report.pdf",
+            "budget 2026"
           ]
         }
       }
@@ -11341,6 +11521,69 @@
     ]
   },
   {
+    "adapterId": "gate-news-4d994295",
+    "platforms": [
+      "github"
+    ],
+    "domain": "news",
+    "repo": "gate/gate-mcp",
+    "url": "https://api.gatemcp.ai/mcp/news",
+    "objects": [
+      "news",
+      "event"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Gate 新闻资讯",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "533026d11fe453f30db74abd33956ff7a03ceeab55026cc03df2053db3eb3689",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "gate-news-4d994295",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "按关键词检索到的 Gate 新闻资讯结果页，或结果中的单条资讯",
+          "refSyntax": "gate-news-4d994295@news=<base64url(query)>[.<8位小写十六进制哈希>]",
+          "examples": [
+            "gate-news-4d994295@news=Qml0Y29pbg"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gate-news-4d994295",
+        "capability": {
+          "type": "event",
+          "searchable": false,
+          "description": "最新市场事件列表页，或指定市场事件详情",
+          "refSyntax": "gate-news-4d994295@event=latest|<base64url(event_id)>",
+          "examples": [
+            "gate-news-4d994295@event=latest"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:gate-news",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "BTC 最新消息",
+            "以太坊 ETF 动态"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "geekflare-75496b4d",
     "platforms": [],
     "domain": "web",
@@ -13144,6 +13387,95 @@
           "refSyntax": "henrycrawl-youtube-42db8655@usage=current",
           "examples": [
             "henrycrawl-youtube-42db8655@usage=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "hermoso-social-media-manager-0e606f99",
+    "platforms": [
+      "github",
+      "google",
+      "linkedin",
+      "linkedin-ads",
+      "facebook",
+      "instagram",
+      "tiktok",
+      "tiktok-ads"
+    ],
+    "domain": "social",
+    "repo": "hermoso-ai/hermoso",
+    "url": "https://app.hermoso.ai/mcp?tools=app-social&src=registry",
+    "objects": [
+      "channel",
+      "post",
+      "collection",
+      "inbox"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Hermoso 社交媒体管理",
+    "description": "Hermoso Social Media Manager 的只读适配器：读取已连接渠道、帖子、帖子详情与评论/私信收件箱。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ea68842f6c5a6a7024b394355ac16683a9df56ce50c0a39eb8c8b8ba996aa263",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "HERMOSO_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "hermoso-social-media-manager-0e606f99",
+        "capability": {
+          "type": "channel",
+          "searchable": false,
+          "description": "Hermoso 中已连接的社交渠道/账号。",
+          "refSyntax": "hermoso-social-media-manager-0e606f99@channel=<channelId>",
+          "examples": [
+            "hermoso-social-media-manager-0e606f99@channel=123456789"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "hermoso-social-media-manager-0e606f99",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "一条 Hermoso 帖子的详情。",
+          "refSyntax": "hermoso-social-media-manager-0e606f99@post=<postId>",
+          "examples": [
+            "hermoso-social-media-manager-0e606f99@post=123456789"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "hermoso-social-media-manager-0e606f99",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "只读列表页：渠道列表、帖子列表。data.items 为指向 channel/post 的引用记录，帖子列表可通过 links.next 翻页。",
+          "refSyntax": "hermoso-social-media-manager-0e606f99@collection=channels | posts[:cursor=<token>]",
+          "examples": [
+            "hermoso-social-media-manager-0e606f99@collection=channels",
+            "hermoso-social-media-manager-0e606f99@collection=posts"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "hermoso-social-media-manager-0e606f99",
+        "capability": {
+          "type": "inbox",
+          "searchable": false,
+          "description": "评论与私信收件箱的一页内容；每条记录没有独立业务地址，直接内嵌在 data.items 中。",
+          "refSyntax": "hermoso-social-media-manager-0e606f99@inbox=first | cursor=<token>",
+          "examples": [
+            "hermoso-social-media-manager-0e606f99@inbox=first"
           ]
         }
       }
@@ -23956,6 +24288,70 @@
     ]
   },
   {
+    "adapterId": "relaticle-2f578ea3",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "relaticle/relaticle",
+    "url": "https://mcp.relaticle.com",
+    "objects": [
+      "company",
+      "note",
+      "task"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Relaticle CRM",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0de4c1c82330509ee79d80c1a385ce2ff57f9736e5aa370481bb55b710af359b",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "RELATICLE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "relaticle-2f578ea3",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "Relaticle 公司集合页。page:<n> 读取 ListCompaniesTool 一页；id:<id> 读取 GetCompanyTool 指定公司并包装为单项页。data.items 每项含可解析 ref、单行 text 和完整记录 data。",
+          "refSyntax": "relaticle-2f578ea3@company=page:<n>|id:<id>",
+          "examples": [
+            "relaticle-2f578ea3@company=page:1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "relaticle-2f578ea3",
+        "capability": {
+          "type": "note",
+          "searchable": false,
+          "description": "Relaticle 笔记集合页。page:<n> 读取 ListNotesTool 一页；id:<id> 读取 GetNoteTool 指定笔记并包装为单项页。data.items 每项含可解析 ref、单行 text 和完整记录 data。",
+          "refSyntax": "relaticle-2f578ea3@note=page:<n>|id:<id>",
+          "examples": [
+            "relaticle-2f578ea3@note=page:1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "relaticle-2f578ea3",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "Relaticle 任务集合页。page:<n> 读取 ListTasksTool 一页；id:<id> 读取 GetTaskTool 指定任务并包装为单项页。data.items 每项含可解析 ref、单行 text 和完整记录 data。",
+          "refSyntax": "relaticle-2f578ea3@task=page:<n>|id:<id>",
+          "examples": [
+            "relaticle-2f578ea3@task=page:1"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "relaycade-cac670ba",
     "platforms": [],
     "domain": "web",
@@ -28617,6 +29013,55 @@
           "refSyntax": "syro-dbb44bbe@workspace=<current>",
           "examples": [
             "syro-dbb44bbe@workspace=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "talkhao-ca527cd7",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "yojowa/talkhao-plugin",
+    "url": "https://talkhao.ai/mcp",
+    "objects": [
+      "audio"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Talkhao 中文词语",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "46a303e529f748c14fb91f7016783a0b6fbbdbc9401bdd543259ab9546847c9d",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "talkhao-ca527cd7",
+        "capability": {
+          "type": "audio",
+          "searchable": false,
+          "description": "一个中文词语的 Talkhao 查询卡片，包含拼音、释义、HSK 等级、笔画等上游返回内容。",
+          "refSyntax": "talkhao-ca527cd7@audio=<中文词语、拼音或释义>",
+          "examples": [
+            "talkhao-ca527cd7@audio=你好",
+            "talkhao-ca527cd7@audio=意见"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:talkhao-ca527cd7",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "意见",
+            "feedback 用中文怎么说",
+            "pinyin yi jian"
           ]
         }
       }

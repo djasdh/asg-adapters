@@ -1,0 +1,95 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "relaticle-2f578ea3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:RELATICLE_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:relaticle_get_company",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:relaticle_list_companies",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:relaticle_get_note",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:relaticle_list_notes",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:relaticle_get_task",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:relaticle_list_tasks",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "relaticle-2f578ea3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "relaticle-2f578ea3@company=page:1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "relaticle-2f578ea3@note=page:1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "relaticle-2f578ea3@task=page:1",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "relaticle-2f578ea3",
+  "version": "0.1.0",
+  "packageSha256": "0de4c1c82330509ee79d80c1a385ce2ff57f9736e5aa370481bb55b710af359b",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 927
+}

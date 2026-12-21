@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "hermoso-social-media-manager-0e606f99",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "HERMOSO_MCP_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7236e51b343d79ce4cecc32aafe57e6414b2fc703be4d3823bfbe5f1dbc8974a",
+    "index.mjs": "59c8af189573b47f544ba4493b6d97439e41c12b1eafd87e773cdf2314c437dc",
+    "gateway.yaml": "a7402aa3c06cbcc5fa8fd3631b2192d611756c9362d3d28141ddaf57c2f60091"
+  }
+}

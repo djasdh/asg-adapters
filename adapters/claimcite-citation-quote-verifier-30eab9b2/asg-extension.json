@@ -1,0 +1,54 @@
+{
+  "id": "claimcite-citation-quote-verifier-30eab9b2",
+  "name": "claimcite 引文核验",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "citation",
+      "description": "对单条 DOI、PMID 或 arXiv 引文进行存在性、撤稿、元数据与引文文本匹配核查；可选附带一段待核对引文，返回上游 JSON 核查报告。",
+      "ref_syntax": "claimcite-citation-quote-verifier-30eab9b2@citation=<doi:DOI|pmid:PMID|arxiv:ARXIV_ID>[?quote=<URL编码文本>&lang=zh|en]",
+      "examples": [
+        "claimcite-citation-quote-verifier-30eab9b2@citation=doi:10.1038/nature14539"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["doi", "pmid", "arxiv"]
+              },
+              "id": {
+                "type": "string"
+              },
+              "quote": {
+                "type": ["string", "null"]
+              },
+              "lang": {
+                "type": "string",
+                "enum": ["zh", "en"]
+              }
+            },
+            "required": ["kind", "id", "quote", "lang"]
+          },
+          "summary": {
+            "type": ["object", "null"]
+          },
+          "coverage": {
+            "type": ["object", "null"]
+          },
+          "finding": {
+            "type": "object"
+          }
+        },
+        "required": ["query", "summary", "coverage", "finding"]
+      }
+    }
+  ]
+}

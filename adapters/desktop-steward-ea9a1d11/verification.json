@@ -1,0 +1,70 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "desktop-steward-ea9a1d11"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "desktop-steward-ea9a1d11"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "desktop-steward-ea9a1d11@file=~%2FDownloads%2Fnotes.txt",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "desktop-steward-ea9a1d11@pdf=~%2FDocuments%2Fstatement.pdf",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "desktop-steward-ea9a1d11@folder=~%2FDownloads",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "desktop-steward-ea9a1d11@file_search=folder=~%2FDownloads&q=report&in=name&max=20",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:desktop-steward-ea9a1d11"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:desktop-steward-ea9a1d11",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "desktop-steward-ea9a1d11",
+  "version": "0.1.0",
+  "packageSha256": "e2a491a0f06de4b033c90961abb72374b7e7b2c67212b12929148f783ca00d7a",
+  "reason": "检查失败",
+  "elapsedMs": 928
+}

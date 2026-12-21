@@ -1,0 +1,14 @@
+search:
+  sources:
+    b2b_lead_enrich_company_domain:
+      type: mcp
+      adapter_only: true
+      tool: enrich_company_domain
+      transport:
+        type: http
+        url: "https://novalabs.bot.cd/mcp/b2b-leads"
+      timeout_ms: 30000
+extensions:
+  b2b-website-lead-contact-tech-stack-e75289e2:
+    mcp_sources:
+      - b2b_lead_enrich_company_domain

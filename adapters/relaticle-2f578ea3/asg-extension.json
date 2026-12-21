@@ -1,0 +1,196 @@
+{
+  "id": "relaticle-2f578ea3",
+  "name": "Relaticle CRM",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "Relaticle 公司集合页。page:<n> 读取 ListCompaniesTool 一页；id:<id> 读取 GetCompanyTool 指定公司并包装为单项页。data.items 每项含可解析 ref、单行 text 和完整记录 data。",
+      "ref_syntax": "relaticle-2f578ea3@company=page:<n>|id:<id>",
+      "examples": [
+        "relaticle-2f578ea3@company=page:1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "data": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "ref",
+                "text",
+                "data"
+              ]
+            }
+          },
+          "page": {
+            "type": "integer"
+          },
+          "per_page": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "next_page": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "per_page",
+          "total",
+          "has_more",
+          "next_page"
+        ]
+      }
+    },
+    {
+      "type": "note",
+      "description": "Relaticle 笔记集合页。page:<n> 读取 ListNotesTool 一页；id:<id> 读取 GetNoteTool 指定笔记并包装为单项页。data.items 每项含可解析 ref、单行 text 和完整记录 data。",
+      "ref_syntax": "relaticle-2f578ea3@note=page:<n>|id:<id>",
+      "examples": [
+        "relaticle-2f578ea3@note=page:1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "data": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "ref",
+                "text",
+                "data"
+              ]
+            }
+          },
+          "page": {
+            "type": "integer"
+          },
+          "per_page": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "next_page": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "per_page",
+          "total",
+          "has_more",
+          "next_page"
+        ]
+      }
+    },
+    {
+      "type": "task",
+      "description": "Relaticle 任务集合页。page:<n> 读取 ListTasksTool 一页；id:<id> 读取 GetTaskTool 指定任务并包装为单项页。data.items 每项含可解析 ref、单行 text 和完整记录 data。",
+      "ref_syntax": "relaticle-2f578ea3@task=page:<n>|id:<id>",
+      "examples": [
+        "relaticle-2f578ea3@task=page:1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "data": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "ref",
+                "text",
+                "data"
+              ]
+            }
+          },
+          "page": {
+            "type": "integer"
+          },
+          "per_page": {
+            "type": "integer"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "next_page": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "per_page",
+          "total",
+          "has_more",
+          "next_page"
+        ]
+      }
+    }
+  ]
+}

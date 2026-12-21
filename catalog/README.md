@@ -1,4 +1,4 @@
-# 已生成 544 个适配器
+# 已生成 551 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -51,6 +51,7 @@
 - [autorag-dazzi-cec3dcf3](../adapters/autorag-dazzi-cec3dcf3/) · developer · untested · file
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
+- [b2b-website-lead-contact-tech-stack-e75289e2](../adapters/b2b-website-lead-contact-tech-stack-e75289e2/) · web · failed · company、email
 - [bar-chart-race-video-maker-csv-to-mp-9d6dbaa2](../adapters/bar-chart-race-video-maker-csv-to-mp-9d6dbaa2/) · multimedia · untested · video
 - [bayselonarrend-openintegrations-3d385d78](../adapters/bayselonarrend-openintegrations-3d385d78/) · social · failed · method、library、catalog
 - [bereshit-press-free-illustrated-tora-9b32c4fb](../adapters/bereshit-press-free-illustrated-tora-9b32c4fb/) · news · passed · book、illustration
@@ -98,6 +99,7 @@
 - [citation-doctor-6cae3c5f](../adapters/citation-doctor-6cae3c5f/) · research · untested · citation、document
 - [citepulse-3ddd325e](../adapters/citepulse-3ddd325e/) · research · untested · citation、paper
 - [citestamp-e9ef1f5a](../adapters/citestamp-e9ef1f5a/) · research · failed · paper、citation
+- [claimcite-citation-quote-verifier-30eab9b2](../adapters/claimcite-citation-quote-verifier-30eab9b2/) · research · untested · citation
 - [clearly-workspace-0f3150cd](../adapters/clearly-workspace-0f3150cd/) · productivity · untested · workspace、task、music-track
 - [clearsync-deterministic-csv-normaliz-a8924a55](../adapters/clearsync-deterministic-csv-normaliz-a8924a55/) · developer · untested · schema、product
 - [cliplink-douyin-wechat-channels-mp4-efba90cd](../adapters/cliplink-douyin-wechat-channels-mp4-efba90cd/) · social · passed · quota
@@ -137,6 +139,7 @@
 - [databook-nyc-35af2e6b](../adapters/databook-nyc-35af2e6b/) · data · untested · contract、law、project
 - [dearkarl-2a5ca4ad](../adapters/dearkarl-2a5ca4ad/) · geo · untested · address、collection、file
 - [debitura-cross-border-debt-collectio-d0371f2d](../adapters/debitura-cross-border-debt-collectio-d0371f2d/) · productivity · untested · coverage
+- [desktop-steward-ea9a1d11](../adapters/desktop-steward-ea9a1d11/) · developer · failed · file、pdf、folder、file_search
 - [dev-snaplab-snaplab-d37d5aed](../adapters/dev-snaplab-snaplab-d37d5aed/) · web · untested · screenshot、pdf、image、usage
 - [discortics-discord-fc8e1300](../adapters/discortics-discord-fc8e1300/) · social · failed · server、server_list
 - [docforge-ai-agent-suite-apify-0acb1589](../adapters/docforge-ai-agent-suite-apify-0acb1589/) · public · untested · filing、rss-feed、table
@@ -187,6 +190,7 @@
 - [frenchie-fbd36036](../adapters/frenchie-fbd36036/) · developer · untested · file、image、transcript
 - [gallery-magazine-f0286a50](../adapters/gallery-magazine-f0286a50/) · news · failed · article、issue、articles、issues
 - [game-industry-library-28ec2836](../adapters/game-industry-library-28ec2836/) · entertainment · untested · article、filing、game
+- [gate-news-4d994295](../adapters/gate-news-4d994295/) · news · failed · news、event
 - [geekflare-75496b4d](../adapters/geekflare-75496b4d/) · web · untested · page
 - [geml-a-plain-text-document-format-bu-22dba016](../adapters/geml-a-plain-text-document-format-bu-22dba016/) · geo · failed · document、file
 - [gemmein-06faecde](../adapters/gemmein-06faecde/) · productivity · untested · document
@@ -217,6 +221,7 @@
 - [heatmapseo-9a594f38](../adapters/heatmapseo-9a594f38/) · geo · failed · business、agency、map
 - [helmswap-23891676](../adapters/helmswap-23891676/) · developer · partial · price、trend
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
+- [hermoso-social-media-manager-0e606f99](../adapters/hermoso-social-media-manager-0e606f99/) · social · untested · channel、post、collection、inbox
 - [heurion-clinical-deep-review-eccbd94b](../adapters/heurion-clinical-deep-review-eccbd94b/) · research · failed · review、comment、table、slide、citation、document
 - [hi-new-3f45452f](../adapters/hi-new-3f45452f/) · geo · untested · address、group、message、notification
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · untested · trend
@@ -389,6 +394,7 @@
 - [reddit-buddy](../adapters/reddit-buddy/) · social · untested · post、comment
 - [regimeapi-quant-signals-89c9146c](../adapters/regimeapi-quant-signals-89c9146c/) · finance · passed · crypto、macro-data
 - [regulations-gov-2c373eb7](../adapters/regulations-gov-2c373eb7/) · social · untested · regulation、comment、document
+- [relaticle-2f578ea3](../adapters/relaticle-2f578ea3/) · productivity · untested · company、note、task
 - [relaycade-cac670ba](../adapters/relaycade-cac670ba/) · web · partial · game、group、review
 - [release-and-data-qa-687fb40a](../adapters/release-and-data-qa-687fb40a/) · data · untested · answer、review
 - [renderdeck-7467365d](../adapters/renderdeck-7467365d/) · social · untested · collection、theme
@@ -459,6 +465,7 @@
 - [synthcue-programmable-audio-ad14c3b7](../adapters/synthcue-programmable-audio-ad14c3b7/) · multimedia · untested · voice_catalog、credit_balance
 - [synup-5a965cc1](../adapters/synup-5a965cc1/) · geo · untested · location、listing、review、post
 - [syro-dbb44bbe](../adapters/syro-dbb44bbe/) · web · untested · product、review、workspace
+- [talkhao-ca527cd7](../adapters/talkhao-ca527cd7/) · chinese · failed · audio
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [taplio-for-linkedin-570ac9ec](../adapters/taplio-for-linkedin-570ac9ec/) · social · failed · post、comment、reaction、collection
 - [taskade-327445c9](../adapters/taskade-327445c9/) · developer · untested · project、task

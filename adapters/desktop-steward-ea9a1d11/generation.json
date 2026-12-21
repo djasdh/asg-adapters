@@ -1,0 +1,18 @@
+{
+  "adapterId": "desktop-steward-ea9a1d11",
+  "revision": "9e0253d131350e6e5e79395bc8b62258d317d1f1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 33881,
+      "output": 7957,
+      "reasoning": 28569,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 161536
+}

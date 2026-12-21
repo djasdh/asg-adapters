@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "desktop-steward-ea9a1d11",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "9758dfa80bd92fdc2e35e953f7a70777ea189976986d951db68d59f762c15fec",
+    "index.mjs": "db7509aed2f49eb7db935ad62aacf0b11e6f75ee86c90319b5efb3b947ebbfe9",
+    "gateway.yaml": "658731bb0ddcb3d31bd2aafd66736795d7b98ab338c1f25591888d14caa4ead8"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "gate-news-4d994295",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "378d6753aa4483c995eda89b8fe77f3cd2a814a0fc83cf33486454dfa9132d8a",
+    "index.mjs": "1750c9844b9894fe7b5aa87c3c6f1c293b760572125f018746cea42a2fa70f1b",
+    "gateway.yaml": "d368cd8dae66467250c306732be24d4cb2ff71abc17ef24e92ea2eb2cf0aa7f8"
+  }
+}

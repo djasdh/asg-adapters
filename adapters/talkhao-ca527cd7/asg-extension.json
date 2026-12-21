@@ -1,0 +1,40 @@
+{
+  "id": "talkhao-ca527cd7",
+  "name": "Talkhao 中文词语",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:talkhao-ca527cd7",
+      "name": "talkhao-ca527cd7",
+      "description": "通过 Talkhao 的 look_up_word 查询中文词语的拼音、释义、HSK 等级与笔画信息。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "audio",
+      "description": "一个中文词语的 Talkhao 查询卡片，包含拼音、释义、HSK 等级、笔画等上游返回内容。",
+      "ref_syntax": "talkhao-ca527cd7@audio=<中文词语、拼音或释义>",
+      "examples": [
+        "talkhao-ca527cd7@audio=你好",
+        "talkhao-ca527cd7@audio=意见"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "用于调用上游 look_up_word 的查询文本。"
+          },
+          "result": {
+            "description": "上游 look_up_word 返回的原始结构化内容或文本内容。"
+          }
+        },
+        "required": ["query", "result"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "hermoso-social-media-manager-0e606f99",
+  "name": "Hermoso 社交媒体管理",
+  "description": "Hermoso Social Media Manager 的只读适配器：读取已连接渠道、帖子、帖子详情与评论/私信收件箱。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "channel",
+      "description": "Hermoso 中已连接的社交渠道/账号。",
+      "ref_syntax": "hermoso-social-media-manager-0e606f99@channel=<channelId>",
+      "examples": [
+        "hermoso-social-media-manager-0e606f99@channel=123456789"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "post",
+      "description": "一条 Hermoso 帖子的详情。",
+      "ref_syntax": "hermoso-social-media-manager-0e606f99@post=<postId>",
+      "examples": [
+        "hermoso-social-media-manager-0e606f99@post=123456789"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "collection",
+      "description": "只读列表页：渠道列表、帖子列表。data.items 为指向 channel/post 的引用记录，帖子列表可通过 links.next 翻页。",
+      "ref_syntax": "hermoso-social-media-manager-0e606f99@collection=channels | posts[:cursor=<token>]",
+      "examples": [
+        "hermoso-social-media-manager-0e606f99@collection=channels",
+        "hermoso-social-media-manager-0e606f99@collection=posts"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "inbox",
+      "description": "评论与私信收件箱的一页内容；每条记录没有独立业务地址，直接内嵌在 data.items 中。",
+      "ref_syntax": "hermoso-social-media-manager-0e606f99@inbox=first | cursor=<token>",
+      "examples": [
+        "hermoso-social-media-manager-0e606f99@inbox=first"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "talkhao-ca527cd7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "talkhao-ca527cd7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "talkhao-ca527cd7@audio=你好",
+      "code": "OBJECT_UNAVAILABLE"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:talkhao-ca527cd7"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:talkhao-ca527cd7",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "talkhao-ca527cd7",
+  "version": "0.1.0",
+  "packageSha256": "46a303e529f748c14fb91f7016783a0b6fbbdbc9401bdd543259ab9546847c9d",
+  "reason": "检查失败",
+  "elapsedMs": 636
+}

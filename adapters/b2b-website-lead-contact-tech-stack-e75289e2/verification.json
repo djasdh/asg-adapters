@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "b2b-website-lead-contact-tech-stack-e75289e2"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "b2b-website-lead-contact-tech-stack-e75289e2"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "b2b-website-lead-contact-tech-stack-e75289e2@company=linear.app",
+      "code": "OBJECT_READ_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "b2b-website-lead-contact-tech-stack-e75289e2@email=linear.app/primary",
+      "code": "OBJECT_READ_FAILED"
+    }
+  ],
+  "adapterId": "b2b-website-lead-contact-tech-stack-e75289e2",
+  "version": "0.1.0",
+  "packageSha256": "f2a6cfef1821e1f85e95d19ab3333fb3d1d137c82c290f5855289bac5631755c",
+  "reason": "检查失败",
+  "elapsedMs": 795
+}

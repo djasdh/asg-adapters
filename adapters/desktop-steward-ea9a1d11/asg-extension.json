@@ -1,0 +1,133 @@
+{
+  "id": "desktop-steward-ea9a1d11",
+  "name": "Desktop Steward 本机文件",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:desktop-steward-ea9a1d11",
+      "name": "Desktop Steward 文件名搜索",
+      "description": "在用户已授权给 Desktop Steward 的可读文件夹中按文件名搜索；需要本机应用在线并完成中继登录。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "file",
+      "description": "本机可读文件夹中的一个文件内容页，可冷启动读取，可翻页。",
+      "ref_syntax": "desktop-steward-ea9a1d11@file=<URL编码路径>[&offset=N&limit=M]",
+      "examples": [
+        "desktop-steward-ea9a1d11@file=~%2FDownloads%2Fnotes.txt"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["path", "kind", "hasMore"],
+        "properties": {
+          "path": {"type": "string"},
+          "kind": {"type": "string", "enum": ["text", "image", "note"]},
+          "content": {"type": "string"},
+          "lineStart": {"type": "integer"},
+          "lineEnd": {"type": "integer"},
+          "totalLines": {"type": "integer"},
+          "hasMore": {"type": "boolean"},
+          "mimeType": {"type": "string"},
+          "base64": {"type": "string"},
+          "message": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "本机可读文件夹中的一个 PDF 文档内容页；文本提取依赖包含 PDF 阅读器的完整版 Desktop Steward。",
+      "ref_syntax": "desktop-steward-ea9a1d11@pdf=<URL编码路径>[&offset=N&limit=M]",
+      "examples": [
+        "desktop-steward-ea9a1d11@pdf=~%2FDocuments%2Fstatement.pdf"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["path", "kind", "hasMore"],
+        "properties": {
+          "path": {"type": "string"},
+          "kind": {"type": "string", "enum": ["text", "note"]},
+          "content": {"type": "string"},
+          "lineStart": {"type": "integer"},
+          "lineEnd": {"type": "integer"},
+          "totalLines": {"type": "integer"},
+          "hasMore": {"type": "boolean"},
+          "message": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "folder",
+      "description": "一个可读文件夹的目录页，集合项是指向子文件夹或文件的可解析引用。",
+      "ref_syntax": "desktop-steward-ea9a1d11@folder=<URL编码路径>[&depth=N]",
+      "examples": [
+        "desktop-steward-ea9a1d11@folder=~%2FDownloads"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["path", "items"],
+        "properties": {
+          "path": {"type": "string"},
+          "depth": {"type": "integer"},
+          "truncated": {"type": "boolean"},
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref", "text"],
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          },
+          "unavailable": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "file_search",
+      "description": "在指定已授权文件夹中按文件名或文件内容搜索得到的一页候选文件引用。",
+      "ref_syntax": "desktop-steward-ea9a1d11@file_search=folder=<URL编码路径>&q=<URL编码关键词>&in=name|content[&max=N]",
+      "examples": [
+        "desktop-steward-ea9a1d11@file_search=folder=~%2FDownloads&q=report&in=name&max=20"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["folder", "query", "in", "items"],
+        "properties": {
+          "folder": {"type": "string"},
+          "query": {"type": "string"},
+          "in": {"type": "string", "enum": ["name", "content"]},
+          "total": {"type": ["integer", "null"]},
+          "truncated": {"type": "boolean"},
+          "note": {"type": "string"},
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref", "text"],
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

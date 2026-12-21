@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "relaticle-2f578ea3",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "RELATICLE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "0895b06da403b4d9d91087d5b4149458802863b72080d15981794eda0cd5354a",
+    "index.mjs": "8ca3a0ef969f3452f490ff5cb87d41b67f49347a79a18beb7a86e2fbb0918331",
+    "gateway.yaml": "470ac49ce491718234553185a3a3b337bf7dd0bc51ced5eed3d9a97a700e902f"
+  }
+}

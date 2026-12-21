@@ -1,0 +1,47 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "claimcite-citation-quote-verifier-30eab9b2"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:claimcite_check_citations",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "claimcite-citation-quote-verifier-30eab9b2"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "claimcite-citation-quote-verifier-30eab9b2@citation=doi:10.1038/nature14539",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "claimcite-citation-quote-verifier-30eab9b2",
+  "version": "0.1.0",
+  "packageSha256": "373a8f98210ad3a55068bd88308b2858ea30c049bf75a90542f0f63437891854",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 671
+}

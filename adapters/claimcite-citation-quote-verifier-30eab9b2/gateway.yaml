@@ -1,0 +1,14 @@
+search:
+  sources:
+    claimcite_check_citations:
+      type: mcp
+      adapter_only: true
+      tool: check_citations
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "claimcite==0.11.1", "claimcite", "mcp"]
+      timeout_ms: 120000
+extensions:
+  claimcite-citation-quote-verifier-30eab9b2:
+    mcp_sources: [claimcite_check_citations]

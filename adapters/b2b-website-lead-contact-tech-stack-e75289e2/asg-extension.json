@@ -1,0 +1,57 @@
+{
+  "id": "b2b-website-lead-contact-tech-stack-e75289e2",
+  "name": "B2B 公司线索与角色邮箱",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "按公司域名富集得到的公司档案，包含上游返回的线索评分、技术栈、社交账号、招聘信号、邮箱基础设施和联系人摘要。",
+      "ref_syntax": "b2b-website-lead-contact-tech-stack-e75289e2@company=<domain>",
+      "examples": [
+        "b2b-website-lead-contact-tech-stack-e75289e2@company=linear.app"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["domain", "companyName"],
+        "properties": {
+          "domain": { "type": "string", "description": "规范化后的公司域名" },
+          "companyName": { "type": "string", "description": "公司名称，上游缺失时回退为域名" },
+          "description": { "type": "string" },
+          "leadQualityScore": { "type": "number" },
+          "leadTier": { "type": "string" },
+          "techStack": { "type": "array", "items": { "type": "string" } },
+          "socialProfiles": { "type": "object" },
+          "contactSummary": { "type": "object" },
+          "emailInfrastructure": { "type": "object" },
+          "hiringAndAts": { "type": "object" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "email",
+      "description": "公司富集结果中的单个邮箱联系人；可用 primary 选择上游声明的主外发邮箱，也可用完整邮箱地址精确定位。",
+      "ref_syntax": "b2b-website-lead-contact-tech-stack-e75289e2@email=<domain>/<primary|email>",
+      "examples": [
+        "b2b-website-lead-contact-tech-stack-e75289e2@email=linear.app/primary"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["email", "companyDomain"],
+        "properties": {
+          "email": { "type": "string", "description": "规范化后的邮箱地址" },
+          "companyDomain": { "type": "string", "description": "用于富集该公司邮箱的域名" },
+          "role": { "type": "string", "description": "上游给出的角色分类，如 founder_exec、sales_gtm" },
+          "category": { "type": "string" },
+          "primary": { "type": "boolean", "description": "是否为上游 primaryOutboundEmail" },
+          "source": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

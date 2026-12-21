@@ -1,0 +1,89 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "hermoso-social-media-manager-0e606f99"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:HERMOSO_MCP_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:hermoso_social_list_channels",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:hermoso_social_list_posts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:hermoso_social_get_post",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:hermoso_social_list_inbox",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "hermoso-social-media-manager-0e606f99"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "hermoso-social-media-manager-0e606f99@channel=123456789",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "hermoso-social-media-manager-0e606f99@post=123456789",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "hermoso-social-media-manager-0e606f99@collection=channels",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "hermoso-social-media-manager-0e606f99@inbox=first",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "hermoso-social-media-manager-0e606f99",
+  "version": "0.1.0",
+  "packageSha256": "ea68842f6c5a6a7024b394355ac16683a9df56ce50c0a39eb8c8b8ba996aa263",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 813
+}

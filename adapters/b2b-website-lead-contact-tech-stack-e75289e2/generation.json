@@ -1,0 +1,18 @@
+{
+  "adapterId": "b2b-website-lead-contact-tech-stack-e75289e2",
+  "revision": "70158eb4c6003d0676f80709af244a888b228650",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 13401,
+      "output": 4475,
+      "reasoning": 12746,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 99102
+}

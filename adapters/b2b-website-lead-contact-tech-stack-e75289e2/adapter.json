@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "b2b-website-lead-contact-tech-stack-e75289e2",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "af727554dd842921bd5acf5bd5ccf65576c6f6c4e09a59c094af1e760176236f",
+    "index.mjs": "d216e3d4290adfe9d9cb4e985eab6e47140ece4dde6a0d685a2c84aa34844fbd",
+    "gateway.yaml": "0051602782778854a09f66020556d9bff173998c3a0014679d04383d5b7cae06"
+  }
+}
