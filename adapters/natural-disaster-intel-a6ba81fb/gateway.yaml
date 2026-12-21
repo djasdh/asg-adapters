@@ -1,0 +1,26 @@
+search:
+  sources:
+    disaster_fema_declarations:
+      type: mcp
+      adapter_only: true
+      tool: disaster_search_fema_declarations
+      transport: {type: http, url: "https://natural-disaster-intel-mcp.apify.actor/mcp"}
+      timeout_ms: 30000
+    disaster_weather_alerts:
+      type: mcp
+      adapter_only: true
+      tool: disaster_get_weather_alerts
+      transport: {type: http, url: "https://natural-disaster-intel-mcp.apify.actor/mcp"}
+      timeout_ms: 30000
+    disaster_earthquakes:
+      type: mcp
+      adapter_only: true
+      tool: disaster_search_earthquakes
+      transport: {type: http, url: "https://natural-disaster-intel-mcp.apify.actor/mcp"}
+      timeout_ms: 30000
+extensions:
+  natural-disaster-intel-a6ba81fb:
+    mcp_sources:
+      - disaster_fema_declarations
+      - disaster_weather_alerts
+      - disaster_earthquakes

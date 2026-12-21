@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "green-screen-memes-d86a3927",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GSM_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "d83d4200c274af2f6978809c528e343184fc86c2a67ee80a5f200d7c4d23da0c",
+    "index.mjs": "4c17bb4223329f7b6e18789530e0f99788a2f4521bc02dddd4a334171c221a81",
+    "gateway.yaml": "fd968643aa28aea9b5494a52a96339554874f9177e23fe8b882fe32baa38cabd"
+  }
+}

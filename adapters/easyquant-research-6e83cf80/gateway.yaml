@@ -1,0 +1,21 @@
+search:
+  sources:
+    easyquant_screen:
+      type: mcp
+      adapter_only: true
+      tool: screen
+      transport:
+        type: http
+        url: "https://trade.goeasyquant.com/api/agent/v1/mcp"
+      timeout_ms: 60000
+    easyquant_job:
+      type: mcp
+      adapter_only: true
+      tool: get_job
+      transport:
+        type: http
+        url: "https://trade.goeasyquant.com/api/agent/v1/mcp"
+      timeout_ms: 30000
+extensions:
+  easyquant-research-6e83cf80:
+    mcp_sources: [easyquant_screen, easyquant_job]

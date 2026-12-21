@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "velocour-a9ec7abb"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "velocour-a9ec7abb"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "velocour-a9ec7abb@delivery=1",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "velocour-a9ec7abb@delivery-list=all",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:velocour"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:velocour",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "velocour-a9ec7abb",
+  "version": "0.1.0",
+  "packageSha256": "b561df86c2711c9a27184b5f7b2498127a32717c56a4bf04b04be0057b0f4c34",
+  "reason": "检查失败",
+  "elapsedMs": 888
+}

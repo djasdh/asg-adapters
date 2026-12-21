@@ -1,0 +1,18 @@
+{
+  "adapterId": "quadfile-efd0da32",
+  "revision": "7614ccbe1b9d6bfdf97d80e97f96d41238cca0c5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 55598,
+      "output": 3601,
+      "reasoning": 7318,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 64874
+}

@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "quadfile-efd0da32"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "quadfile-efd0da32"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "quadfile-efd0da32@school=harvard",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:quadfile-efd0da32"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:quadfile-efd0da32",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "quadfile-efd0da32",
+  "version": "0.1.0",
+  "packageSha256": "dc50a57373c5ce153b73347306eebc30798e9a6a1e366e28219a2523ee081ebf",
+  "reason": "检查失败",
+  "elapsedMs": 626
+}

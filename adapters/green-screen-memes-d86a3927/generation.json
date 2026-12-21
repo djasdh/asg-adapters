@@ -1,0 +1,18 @@
+{
+  "adapterId": "green-screen-memes-d86a3927",
+  "revision": "39628a2639effdeb53651e15d81d4d202a09f1e8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 39097,
+      "output": 5534,
+      "reasoning": 13708,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 107486
+}

@@ -1,0 +1,35 @@
+{
+  "id": "bidsparq-ffdf86f7",
+  "name": "BidSparq 采购联系人与合同工具",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "contact",
+      "description": "BidSparq 买方采购官员联系人档案；通过上游联系人 ID 冷启动读取。",
+      "ref_syntax": "bidsparq-ffdf86f7@contact=<contact_id>",
+      "examples": [
+        "bidsparq-ffdf86f7@contact=1"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "contract",
+      "description": "BidSparq 联邦合同工具/合同车辆详情，包括 GWAC、GSA Schedule/FSS、BPA、IDC、BOA 等类型；通过上游车辆 ID 冷启动读取。",
+      "ref_syntax": "bidsparq-ffdf86f7@contract=<vehicle_id>",
+      "examples": [
+        "bidsparq-ffdf86f7@contract=1"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

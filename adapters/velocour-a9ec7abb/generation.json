@@ -1,0 +1,18 @@
+{
+  "adapterId": "velocour-a9ec7abb",
+  "revision": "2a7f08f264eadc229fe32fe898e889e39912c70e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3966,
+      "output": 3234,
+      "reasoning": 8787,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 72800
+}

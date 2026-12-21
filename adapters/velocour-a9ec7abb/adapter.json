@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "velocour-a9ec7abb",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "3b4d51c76dbc28daa03670184cf203ef697a8206d06eb90670c2cdbcf506911d",
+    "index.mjs": "0709ad79cc7b32325fb1b623d4e5054edb1b257d448c98fb4a379416f881a5cb",
+    "gateway.yaml": "454adf2a078fa09043f37854af8883a4fd44f60787e83a30773dd1dfea565a5c"
+  }
+}

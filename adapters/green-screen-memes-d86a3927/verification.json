@@ -1,0 +1,106 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "green-screen-memes-d86a3927"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:GSM_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:green_screen_memes_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:green_screen_memes_clip",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:green_screen_memes_trending",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:green_screen_memes_tags",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:green_screen_memes_usage",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "green-screen-memes-d86a3927"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "green-screen-memes-d86a3927@meme=Shocked%20cat%20with%20big%20eyes%20",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "green-screen-memes-d86a3927@trending",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "green-screen-memes-d86a3927@tags",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "green-screen-memes-d86a3927@usage",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:green-screen-memes-d86a3927"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:green-screen-memes-d86a3927",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "green-screen-memes-d86a3927",
+  "version": "0.1.0",
+  "packageSha256": "5a1eb7a557a59e0f1f2c8218a4c1d70d2a5ae33bc4f4cd1a2db8035bad8b5e1f",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 595
+}

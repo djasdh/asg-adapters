@@ -1,0 +1,14 @@
+search:
+  sources:
+    quadfile_search_schools:
+      type: mcp
+      adapter_only: true
+      tool: search_schools
+      transport:
+        type: http
+        url: https://www.quadfile.org/api/mcp
+      timeout_ms: 30000
+extensions:
+  quadfile-efd0da32:
+    mcp_sources:
+      - quadfile_search_schools

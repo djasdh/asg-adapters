@@ -1,0 +1,23 @@
+search:
+  sources:
+    qpm_796b3fca_organizations_list:
+      type: mcp
+      adapter_only: true
+      tool: organizations_list
+      transport:
+        type: http
+        url: "https://qpm.solutions/api/mcp"
+      timeout_ms: 30000
+    qpm_796b3fca_resolve_entity:
+      type: mcp
+      adapter_only: true
+      tool: resolve_entity
+      transport:
+        type: http
+        url: "https://qpm.solutions/api/mcp"
+      timeout_ms: 30000
+extensions:
+  qpm-796b3fca:
+    mcp_sources:
+      - qpm_796b3fca_organizations_list
+      - qpm_796b3fca_resolve_entity

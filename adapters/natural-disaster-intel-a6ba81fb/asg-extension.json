@@ -1,0 +1,99 @@
+{
+  "id": "natural-disaster-intel-a6ba81fb",
+  "name": "自然灾害情报",
+  "description": "只读查询 NOAA 天气预警、USGS 地震与 FEMA 灾害声明。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "alert",
+      "description": "按州及可选严重程度、紧迫性、事件类型查询 NOAA 天气预警。结果页中的预警记录直接内嵌在 data.items 中，不提供单独记录地址。",
+      "ref_syntax": "natural-disaster-intel-a6ba81fb@alert=<州代码或 ALL>[?severity=<严重程度>&urgency=<紧迫性>&event=<事件类型>&limit=<1-100>]",
+      "examples": [
+        "natural-disaster-intel-a6ba81fb@alert=CA"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "object"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": ["query", "total", "count", "items"]
+      }
+    },
+    {
+      "type": "earthquake",
+      "description": "查询最近 USGS 地震，可按震级范围、日期范围、预警级别和条数过滤。结果页中的地震记录直接内嵌在 data.items 中，不提供单独记录地址。",
+      "ref_syntax": "natural-disaster-intel-a6ba81fb@earthquake=latest[?minMagnitude=<数值>&maxMagnitude=<数值>&startDate=<YYYY-MM-DD>&endDate=<YYYY-MM-DD>&alertLevel=<级别>&limit=<1-100>]",
+      "examples": [
+        "natural-disaster-intel-a6ba81fb@earthquake=latest?minMagnitude=4&limit=10"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "object"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": ["query", "total", "count", "items"]
+      }
+    },
+    {
+      "type": "event",
+      "description": "按年份及可选州、事件类型查询 FEMA 灾害声明。结果页中的声明记录直接内嵌在 data.items 中，不提供单独记录地址。",
+      "ref_syntax": "natural-disaster-intel-a6ba81fb@event=<YYYY|YYYY-YYYY|all>[?states=<州代码>&incidentTypes=<事件类型>&limit=<1-100>]",
+      "examples": [
+        "natural-disaster-intel-a6ba81fb@event=2025?states=CA&incidentTypes=Fire&limit=10"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "object"
+          },
+          "total": {
+            "type": "integer"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": ["query", "total", "count", "items"]
+      }
+    }
+  ]
+}

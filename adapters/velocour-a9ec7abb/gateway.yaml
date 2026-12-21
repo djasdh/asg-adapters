@@ -1,0 +1,27 @@
+search:
+  sources:
+    velocour_list_deliveries:
+      type: mcp
+      adapter_only: true
+      tool: list_deliveries
+      transport:
+        type: http
+        url: "https://velocour.com/mcp"
+        headers:
+          Authorization: "Bearer env:VELOCOUR_API_KEY"
+      timeout_ms: 30000
+    velocour_get_delivery:
+      type: mcp
+      adapter_only: true
+      tool: get_delivery
+      transport:
+        type: http
+        url: "https://velocour.com/mcp"
+        headers:
+          Authorization: "Bearer env:VELOCOUR_API_KEY"
+      timeout_ms: 30000
+extensions:
+  velocour-a9ec7abb:
+    mcp_sources:
+      - velocour_list_deliveries
+      - velocour_get_delivery

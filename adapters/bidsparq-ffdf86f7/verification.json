@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "bidsparq-ffdf86f7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:BIDSPARQ_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:bidsparq_contact_profile"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:bidsparq_contract_vehicle"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:bidsparq_contact_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:bidsparq_contract_vehicle",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "bidsparq-ffdf86f7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "bidsparq-ffdf86f7@contact=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "bidsparq-ffdf86f7@contract=1",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "bidsparq-ffdf86f7",
+  "version": "0.1.0",
+  "packageSha256": "5b627ef2e8ada205caec4e1daed07d781fd7145cd34b1369d3bafee46669c2f0",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1286
+}

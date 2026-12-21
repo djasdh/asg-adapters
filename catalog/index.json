@@ -4165,6 +4165,58 @@
     ]
   },
   {
+    "adapterId": "bidsparq-ffdf86f7",
+    "platforms": [],
+    "domain": "public",
+    "repo": "bidsparq/bidsparq-mcp-server",
+    "url": "https://bidsparq.com/mcp",
+    "objects": [
+      "contact",
+      "contract"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "BidSparq 采购联系人与合同工具",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "5b627ef2e8ada205caec4e1daed07d781fd7145cd34b1369d3bafee46669c2f0",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "BIDSPARQ_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "bidsparq-ffdf86f7",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "BidSparq 买方采购官员联系人档案；通过上游联系人 ID 冷启动读取。",
+          "refSyntax": "bidsparq-ffdf86f7@contact=<contact_id>",
+          "examples": [
+            "bidsparq-ffdf86f7@contact=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "bidsparq-ffdf86f7",
+        "capability": {
+          "type": "contract",
+          "searchable": false,
+          "description": "BidSparq 联邦合同工具/合同车辆详情，包括 GWAC、GSA Schedule/FSS、BPA、IDC、BOA 等类型；通过上游车辆 ID 冷启动读取。",
+          "refSyntax": "bidsparq-ffdf86f7@contract=<vehicle_id>",
+          "examples": [
+            "bidsparq-ffdf86f7@contract=1"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "bilibili-mcp",
     "platforms": [
       "bilibili"
@@ -5991,6 +6043,53 @@
             "china-macro-849efd14@rate=shibor",
             "china-macro-849efd14@rate=shibor&days=30",
             "china-macro-849efd14@rate=yield_curve&periods=20"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "china-med-voyage-verified-hospital-d-0ee1c630",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "pgz-github/chinamedvoyage",
+    "url": "https://www.chinamedvoyage.com/mcp",
+    "objects": [
+      "hospital"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "中国就医通 — 认证医院目录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "578830d23e016330231d726203b5c733b255aca74cb14333d7960cbc7092cf45",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "china-med-voyage-verified-hospital-d-0ee1c630",
+        "capability": {
+          "type": "hospital",
+          "searchable": false,
+          "description": "经认证的中国医院及其城市、专科和保险直付信息",
+          "refSyntax": "china-med-voyage-verified-hospital-d-0ee1c630@hospital=<医院标识>",
+          "examples": [
+            "china-med-voyage-verified-hospital-d-0ee1c630@hospital=pumch"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:china-med-voyage-verified-hospital-d-0ee1c630",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Beijing cardiology insurance direct billing",
+            "上海 肿瘤 保险直付"
           ]
         }
       }
@@ -10190,6 +10289,69 @@
     ]
   },
   {
+    "adapterId": "easyquant-research-6e83cf80",
+    "platforms": [
+      "github"
+    ],
+    "domain": "research",
+    "repo": "openalpha-dev/easyquant-research",
+    "url": "https://trade.goeasyquant.com/api/agent/v1/mcp",
+    "objects": [
+      "stock",
+      "etf"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "EasyQuant Research",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "cc7707d958435d618cae336e8430dc97814742121abe1bcf9c61bdf27b2e1d0b",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "easyquant-research-6e83cf80",
+        "capability": {
+          "type": "stock",
+          "searchable": false,
+          "description": "EasyQuant 条件选股结果中的一页个股记录（A 股），引用携带条件、日期、排序与代码，可直接冷启动重读。",
+          "refSyntax": "easyquant-research-6e83cf80@stock=<url-encoded-params>",
+          "examples": [
+            "easyquant-research-6e83cf80@stock=code=600519.SH&market=cn_stock&condition=close%20%3E%200&rank_by=amount&top_n=1000&limit=1000"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "easyquant-research-6e83cf80",
+        "capability": {
+          "type": "etf",
+          "searchable": false,
+          "description": "EasyQuant 条件选股结果中的一页场内 ETF 记录，引用携带条件、日期、排序与代码，可直接冷启动重读。",
+          "refSyntax": "easyquant-research-6e83cf80@etf=<url-encoded-params>",
+          "examples": [
+            "easyquant-research-6e83cf80@etf=code=510300.SH&market=cn_etf&condition=close%20%3E%200&rank_by=amount&top_n=1000&limit=1000"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:easyquant-research-6e83cf80",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "(pe_ttm > 0) * (pe_ttm < 15) * (dv_ttm > 3)",
+            "etf: MA(amount, 20) > 1e8"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "echoteka-audio-mastering-for-ai-song-aae4a0e4",
     "platforms": [],
     "domain": "multimedia",
@@ -14048,6 +14210,98 @@
           "refSyntax": "gouda-studios-agent-bb5d583a@trend=term=<encoded keyword>&geo=<country or region>&timeRange=<Google Trends time range>",
           "examples": [
             "gouda-studios-agent-bb5d583a@trend=term=ai%20agents&geo=US&timeRange=today%2012-m"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "green-screen-memes-d86a3927",
+    "platforms": [],
+    "domain": "social",
+    "repo": "green-screen-memes/green-screen-memes-api",
+    "url": "https://api.greenscreenmemes.app/mcp",
+    "objects": [
+      "meme",
+      "collection",
+      "tags",
+      "usage"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Green Screen Memes 片段与趋势",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "5a1eb7a557a59e0f1f2c8218a4c1d70d2a5ae33bc4f4cd1a2db8035bad8b5e1f",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "GSM_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "green-screen-memes-d86a3927",
+        "capability": {
+          "type": "meme",
+          "searchable": false,
+          "description": "一条绿幕表情包片段，含片段元数据、带签名的媒体链接及上游返回的合成配方。",
+          "refSyntax": "green-screen-memes-d86a3927@meme=<id>（id 需 percent-encode）",
+          "examples": [
+            "green-screen-memes-d86a3927@meme=Shocked%20cat%20with%20big%20eyes%20"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "green-screen-memes-d86a3927",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "Green Screen Memes 应用内当前热门片段的一页集合，集合项为 meme 引用记录。",
+          "refSyntax": "green-screen-memes-d86a3927@trending",
+          "examples": [
+            "green-screen-memes-d86a3927@trending"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "green-screen-memes-d86a3927",
+        "capability": {
+          "type": "tags",
+          "searchable": false,
+          "description": "库中最常使用的标签词表，用于构造搜索词；条目保留上游返回结构。",
+          "refSyntax": "green-screen-memes-d86a3927@tags",
+          "examples": [
+            "green-screen-memes-d86a3927@tags"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "green-screen-memes-d86a3927",
+        "capability": {
+          "type": "usage",
+          "searchable": false,
+          "description": "当前 API key 对应套餐、本月调用量与视频下载余额。",
+          "refSyntax": "green-screen-memes-d86a3927@usage",
+          "examples": [
+            "green-screen-memes-d86a3927@usage"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:green-screen-memes-d86a3927",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "shocked cat",
+            "side eye",
+            "slow clap"
           ]
         }
       }
@@ -22140,6 +22394,80 @@
     ]
   },
   {
+    "adapterId": "natural-disaster-intel-a6ba81fb",
+    "platforms": [
+      "noaa",
+      "usgs",
+      "github",
+      "federal-register",
+      "sec-edgar",
+      "clinicaltrials",
+      "fda",
+      "nih",
+      "usaspending",
+      "epa"
+    ],
+    "domain": "environment",
+    "repo": "martc03/gov-mcp-servers",
+    "url": "https://natural-disaster-intel-mcp.apify.actor/mcp",
+    "objects": [
+      "alert",
+      "earthquake",
+      "event"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "自然灾害情报",
+    "description": "只读查询 NOAA 天气预警、USGS 地震与 FEMA 灾害声明。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c06c3fbcd61d2a10dd0a754dd3b84aec0e69857f249c771ed80119b3b91a2b5c",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "natural-disaster-intel-a6ba81fb",
+        "capability": {
+          "type": "alert",
+          "searchable": false,
+          "description": "按州及可选严重程度、紧迫性、事件类型查询 NOAA 天气预警。结果页中的预警记录直接内嵌在 data.items 中，不提供单独记录地址。",
+          "refSyntax": "natural-disaster-intel-a6ba81fb@alert=<州代码或 ALL>[?severity=<严重程度>&urgency=<紧迫性>&event=<事件类型>&limit=<1-100>]",
+          "examples": [
+            "natural-disaster-intel-a6ba81fb@alert=CA"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "natural-disaster-intel-a6ba81fb",
+        "capability": {
+          "type": "earthquake",
+          "searchable": false,
+          "description": "查询最近 USGS 地震，可按震级范围、日期范围、预警级别和条数过滤。结果页中的地震记录直接内嵌在 data.items 中，不提供单独记录地址。",
+          "refSyntax": "natural-disaster-intel-a6ba81fb@earthquake=latest[?minMagnitude=<数值>&maxMagnitude=<数值>&startDate=<YYYY-MM-DD>&endDate=<YYYY-MM-DD>&alertLevel=<级别>&limit=<1-100>]",
+          "examples": [
+            "natural-disaster-intel-a6ba81fb@earthquake=latest?minMagnitude=4&limit=10"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "natural-disaster-intel-a6ba81fb",
+        "capability": {
+          "type": "event",
+          "searchable": false,
+          "description": "按年份及可选州、事件类型查询 FEMA 灾害声明。结果页中的声明记录直接内嵌在 data.items 中，不提供单独记录地址。",
+          "refSyntax": "natural-disaster-intel-a6ba81fb@event=<YYYY|YYYY-YYYY|all>[?states=<州代码>&incidentTypes=<事件类型>&limit=<1-100>]",
+          "examples": [
+            "natural-disaster-intel-a6ba81fb@event=2025?states=CA&incidentTypes=Fire&limit=10"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "needle-fe9d0660",
     "platforms": [
       "hackernews"
@@ -26900,6 +27228,130 @@
           "description": "通用网页搜索",
           "examples": [
             "Apify MCP server documentation"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "qpm-796b3fca",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "qpm-ai/qpm-mcp",
+    "url": "https://qpm.solutions/api/mcp",
+    "objects": [
+      "company",
+      "project",
+      "task",
+      "workspace"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "QPM 公司管理",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b35245e081edea9fbd2d7dcb05269224a35b76306fdd37444b1eff1295dbaf96",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "qpm-796b3fca",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "QPM 中当前授权账号可访问的公司/组织；通过 organizations_list 精确匹配名称、key、slug 或 id。",
+          "refSyntax": "qpm-796b3fca@company=<组织名称或标识>",
+          "examples": [
+            "qpm-796b3fca@company=DEMO"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "qpm-796b3fca",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "QPM 项目；通过 resolve_entity 按项目 key、名称或标识解析。",
+          "refSyntax": "qpm-796b3fca@project=<项目 key 或标识>",
+          "examples": [
+            "qpm-796b3fca@project=Website"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "qpm-796b3fca",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "QPM 工作项（任务）；通过 resolve_entity 按任务 key 或标识解析，例如 DEMO-1。",
+          "refSyntax": "qpm-796b3fca@task=<任务 key 或标识>",
+          "examples": [
+            "qpm-796b3fca@task=DEMO-1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "qpm-796b3fca",
+        "capability": {
+          "type": "workspace",
+          "searchable": false,
+          "description": "QPM 工作区/组织空间；通过 organizations_list 精确匹配工作区名称、key、slug 或 id。",
+          "refSyntax": "qpm-796b3fca@workspace=<工作区名称或标识>",
+          "examples": [
+            "qpm-796b3fca@workspace=DEMO"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "quadfile-efd0da32",
+    "platforms": [],
+    "domain": "data",
+    "repo": "bolewood/quadfile",
+    "url": "https://www.quadfile.org/api/mcp",
+    "objects": [
+      "school"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Quadfile 美国高校 CDS",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "dc50a57373c5ce153b73347306eebc30798e9a6a1e366e28219a2523ee081ebf",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "quadfile-efd0da32",
+        "capability": {
+          "type": "school",
+          "searchable": false,
+          "description": "美国高校及其 Common Data Set 覆盖信息；通过精确 school_id 读取",
+          "refSyntax": "quadfile-efd0da32@school=<school_id>",
+          "examples": [
+            "quadfile-efd0da32@school=harvard"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:quadfile-efd0da32",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Harvard University Common Data Set",
+            "麻省理工学院 本科招生 CDS",
+            "Notre Dame"
           ]
         }
       }
@@ -35521,6 +35973,67 @@
     ]
   },
   {
+    "adapterId": "velocour-a9ec7abb",
+    "platforms": [],
+    "domain": "other",
+    "repo": "nextauralabs/velocour-mcp",
+    "url": "https://velocour.com/mcp",
+    "objects": [
+      "delivery",
+      "delivery-list"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Velocour 配送",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b561df86c2711c9a27184b5f7b2498127a32717c56a4bf04b04be0057b0f4c34",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "velocour-a9ec7abb",
+        "capability": {
+          "type": "delivery",
+          "searchable": false,
+          "description": "Velocour 配送单（只读）",
+          "refSyntax": "velocour-a9ec7abb@delivery=<id>",
+          "examples": [
+            "velocour-a9ec7abb@delivery=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "velocour-a9ec7abb",
+        "capability": {
+          "type": "delivery-list",
+          "searchable": false,
+          "description": "Velocour 配送单一页集合（只读）",
+          "refSyntax": "velocour-a9ec7abb@delivery-list=all",
+          "examples": [
+            "velocour-a9ec7abb@delivery-list=all"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:velocour",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "pending delivery",
+            "配送单状态"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "verify-china-supplier-supplier-check-05a2c2e9",
     "platforms": [
       "github"
@@ -37063,6 +37576,85 @@
           "refSyntax": "website-contact-finder-tech-stack-em-23a8aa18@email=<email>",
           "examples": [
             "website-contact-finder-tech-stack-em-23a8aa18@email=hello@velasca.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "website-contact-finder-waypost-data-b0e3a317",
+    "platforms": [
+      "apify"
+    ],
+    "domain": "web",
+    "repo": "waypost-data/business-leads-mcp",
+    "url": "https://mcp.apify.com/?tools=waypost-data/website-contact-finder",
+    "objects": [
+      "company",
+      "contact",
+      "email"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Waypost 网站商务联系方式查找",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1258ed8c0171570c42f08735f9260a396bb01ff7c06e644db7516f1ef43d6e66",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "website-contact-finder-waypost-data-b0e3a317",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "按公司网站域名标识的网站查询结果，包含规范化后的公开业务邮箱、电话、社交链接以及上游返回的原始字段；不包含员工个人邮箱。",
+          "refSyntax": "website-contact-finder-waypost-data-b0e3a317@company=<domain>",
+          "examples": [
+            "website-contact-finder-waypost-data-b0e3a317@company=waypostdata.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "website-contact-finder-waypost-data-b0e3a317",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "某一公司网站上的公开商务联系渠道集合，包括业务邮箱、电话和社交链接，不包含个人邮箱。",
+          "refSyntax": "website-contact-finder-waypost-data-b0e3a317@contact=<domain>",
+          "examples": [
+            "website-contact-finder-waypost-data-b0e3a317@contact=waypostdata.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "website-contact-finder-waypost-data-b0e3a317",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "从指定公司网站记录中精确匹配的一条公开业务邮箱。",
+          "refSyntax": "website-contact-finder-waypost-data-b0e3a317@email=<domain>/<url-encoded-email>",
+          "examples": [
+            "website-contact-finder-waypost-data-b0e3a317@email=waypostdata.com/support%40waypostdata.com"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:website-contact-finder-waypost-data-b0e3a317",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "waypostdata.com",
+            "waypostdata.com, apify.com"
           ]
         }
       }

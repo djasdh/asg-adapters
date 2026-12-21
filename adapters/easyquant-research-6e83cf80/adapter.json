@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "easyquant-research-6e83cf80",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "79f96ba3a68732cbf17ffd17f4e3b4299d12cdebbd5c3f04f8f3f7830bac49bf",
+    "index.mjs": "d3148551498ffb27eaae3ac700029bd0bacf0a06e5c553fc9e19440ab8ff93f5",
+    "gateway.yaml": "80f3647a75debf4ef7ff5b85ed27d77a0c2717b8df7f56bb815c043e6c795eda"
+  }
+}

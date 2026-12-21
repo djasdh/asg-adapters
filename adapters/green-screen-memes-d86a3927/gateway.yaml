@@ -1,0 +1,60 @@
+search:
+  sources:
+    green_screen_memes_search:
+      type: mcp
+      adapter_only: true
+      tool: search_green_screens
+      transport:
+        type: http
+        url: "https://api.greenscreenmemes.app/mcp"
+        headers:
+          Authorization: "env:GSM_API_KEY"
+      timeout_ms: 30000
+    green_screen_memes_clip:
+      type: mcp
+      adapter_only: true
+      tool: get_green_screen
+      transport:
+        type: http
+        url: "https://api.greenscreenmemes.app/mcp"
+        headers:
+          Authorization: "env:GSM_API_KEY"
+      timeout_ms: 30000
+    green_screen_memes_trending:
+      type: mcp
+      adapter_only: true
+      tool: get_trending
+      transport:
+        type: http
+        url: "https://api.greenscreenmemes.app/mcp"
+        headers:
+          Authorization: "env:GSM_API_KEY"
+      timeout_ms: 30000
+    green_screen_memes_tags:
+      type: mcp
+      adapter_only: true
+      tool: list_tags
+      transport:
+        type: http
+        url: "https://api.greenscreenmemes.app/mcp"
+        headers:
+          Authorization: "env:GSM_API_KEY"
+      timeout_ms: 30000
+    green_screen_memes_usage:
+      type: mcp
+      adapter_only: true
+      tool: get_usage
+      transport:
+        type: http
+        url: "https://api.greenscreenmemes.app/mcp"
+        headers:
+          Authorization: "env:GSM_API_KEY"
+      timeout_ms: 30000
+extensions:
+  green-screen-memes-d86a3927:
+    mcp_sources:
+      - green_screen_memes_search
+      - green_screen_memes_clip
+      - green_screen_memes_trending
+      - green_screen_memes_tags
+      - green_screen_memes_usage

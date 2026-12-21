@@ -1,0 +1,29 @@
+search:
+  sources:
+    bidsparq_contact_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_contact_profile
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "bidsparq-mcp-server@0.1.10"]
+        env:
+          BIDSPARQ_API_KEY: "env:BIDSPARQ_API_KEY"
+      timeout_ms: 30000
+    bidsparq_contract_vehicle:
+      type: mcp
+      adapter_only: true
+      tool: get_vehicle_details
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "bidsparq-mcp-server@0.1.10"]
+        env:
+          BIDSPARQ_API_KEY: "env:BIDSPARQ_API_KEY"
+      timeout_ms: 30000
+extensions:
+  bidsparq-ffdf86f7:
+    mcp_sources:
+      - bidsparq_contact_profile
+      - bidsparq_contract_vehicle
