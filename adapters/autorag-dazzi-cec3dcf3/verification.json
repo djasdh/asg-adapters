@@ -1,0 +1,80 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "autorag-dazzi-cec3dcf3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:AUTORAG_CONFIG",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:autorag_dazzi_read"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:autorag_dazzi_search"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:autorag_dazzi_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:autorag_dazzi_read",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "autorag-dazzi-cec3dcf3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "autorag-dazzi-cec3dcf3@file=README.md",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:autorag-dazzi-cec3dcf3"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:autorag-dazzi-cec3dcf3",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "autorag-dazzi-cec3dcf3",
+  "version": "0.1.0",
+  "packageSha256": "e55959e3aea167046b4938545ca555b94d461fed2b791d0ce9dfddc0cb31e329",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 596
+}

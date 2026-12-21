@@ -380,6 +380,42 @@
     ]
   },
   {
+    "adapterId": "agent-loadout-7d0edf92",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "agentloadout/mcp",
+    "url": "https://mcp.agentloadout.com/mcp",
+    "objects": [
+      "account"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Agent Loadout",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bcf2899117f58bde463068dbc35d5f24bf68a1b23c9dd2ad01d873f7eea8af77",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "LOADOUT_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "agent-loadout-7d0edf92",
+        "capability": {
+          "type": "account",
+          "searchable": false,
+          "description": "当前 Loadout 账户状态，包含套餐与积分余额；仅支持单例地址 me。",
+          "refSyntax": "agent-loadout-7d0edf92@account=me",
+          "examples": [
+            "agent-loadout-7d0edf92@account=me"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "agent-native-chat-3ea8c8a0",
     "platforms": [
       "threads",
@@ -2963,6 +2999,60 @@
     ]
   },
   {
+    "adapterId": "autorag-dazzi-cec3dcf3",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "Marker-Inc-Korea/AutoRAG",
+    "url": "https://relay.dazziapp.com/mcp",
+    "objects": [
+      "file"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "AutoRAG / Dazzi 本地知识库",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "e55959e3aea167046b4938545ca555b94d461fed2b791d0ce9dfddc0cb31e329",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "AUTORAG_CONFIG"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "autorag-dazzi-cec3dcf3",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "AutoRAG 可读的解析后文档镜像或已配置搜索根目录内的纯文本文件；数据为 autorag.read 的只读响应。",
+          "refSyntax": "autorag-dazzi-cec3dcf3@file=<percent-encoded path>",
+          "examples": [
+            "autorag-dazzi-cec3dcf3@file=README.md"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:autorag-dazzi-cec3dcf3",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "季度预算会议的决定",
+            "部署手册中的回滚步骤",
+            "邮件里关于合同续签的讨论"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "autoreels-faceless-ai-video-channels-18c54844",
     "platforms": [
       "instagram",
@@ -3613,6 +3703,58 @@
           ],
           "examples": [
             "AI Agent 教程"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "bird-9cff8ad9",
+    "platforms": [
+      "whatsapp"
+    ],
+    "domain": "social",
+    "repo": "messagebird/bird-ai",
+    "url": "https://mcp.bird.com",
+    "objects": [
+      "email_thread",
+      "email_message"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Bird 邮件",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7494c85ede7809edc4c4641ceb6a786974d2343ce1e2bdbd0b45bcad35c75d36",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "BIRD_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "bird-9cff8ad9",
+        "capability": {
+          "type": "email_thread",
+          "searchable": false,
+          "description": "Bird 邮箱中的一个邮件线程，读取指定线程的元数据。",
+          "refSyntax": "bird-9cff8ad9@email_thread=<thread_id>",
+          "examples": [
+            "bird-9cff8ad9@email_thread=eth_example"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "bird-9cff8ad9",
+        "capability": {
+          "type": "email_message",
+          "searchable": false,
+          "description": "邮件线程中的一封邮件，读取指定邮件的元数据并合并其正文。",
+          "refSyntax": "bird-9cff8ad9@email_message=<thread_id>/<message_id>",
+          "examples": [
+            "bird-9cff8ad9@email_message=eth_example/ems_example"
           ]
         }
       }
@@ -10364,6 +10506,57 @@
     ]
   },
   {
+    "adapterId": "firmkit-c0f012bc",
+    "platforms": [
+      "stripe"
+    ],
+    "domain": "finance",
+    "repo": "janwilmake/openpolsia",
+    "url": "https://firmkit.cc/mcp",
+    "objects": [
+      "company"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Firmkit",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "94f0ff9bee0d49a243876eb8efa13296ab2d7e57c0d11d114c6be8e742be7ea6",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "FIRMKIT_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "firmkit-c0f012bc",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "Firmkit 创始人名下的一家公司及其当前 whoami 上下文",
+          "refSyntax": "firmkit-c0f012bc@company=<slug-or-id>",
+          "examples": [
+            "firmkit-c0f012bc@company=your-company-slug"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:firmkit-c0f012bc",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "acme",
+            "my company"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "fishpond-company-intel-10c901d2",
     "platforms": [
       "apify",
@@ -11308,6 +11501,85 @@
           "refSyntax": "glucobeat-c701cd55@profile=me",
           "examples": [
             "glucobeat-c701cd55@profile=me"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "gmaps-lead-finder-267c001f",
+    "platforms": [
+      "google",
+      "google-maps"
+    ],
+    "domain": "web",
+    "repo": "gmaps-lead-finder/google-maps-scraper",
+    "url": "https://gmapsleadfinder.com/mcp",
+    "objects": [
+      "map",
+      "review",
+      "image"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "GMaps Lead Finder（Google Maps 商家线索）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f6dae3828ccbe9c1f66cf8611204fddb7ea2e3286963dc0840afb97edc411df5",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "GMAPS_LEAD_FINDER_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "gmaps-lead-finder-267c001f",
+        "capability": {
+          "type": "map",
+          "searchable": false,
+          "description": "Google Maps 商家线索记录，来自一次单关键词线索任务的结果行。keyword 形式可冷启动发起任务并定位到指定结果行；job 形式可精确定位既有任务中的结果行。",
+          "refSyntax": "gmaps-lead-finder-267c001f@map=keyword:<URL编码的关键词>/<从0开始的索引> 或 gmaps-lead-finder-267c001f@map=job:<UUID>/<从0开始的索引>",
+          "examples": [
+            "gmaps-lead-finder-267c001f@map=keyword:dentists%20in%20Austin%20TX/0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gmaps-lead-finder-267c001f",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "某个 Google Maps 地点的评论记录分页集合。place 形式冷启动一次单地点评论任务并返回第一页；job 形式读取既有任务的一页，供 links.next/prev 使用。评论行没有独立地址，内嵌在 data.items 中。",
+          "refSyntax": "gmaps-lead-finder-267c001f@review=place:<URL编码的地点URL、分享短链或 business_id> 或 gmaps-lead-finder-267c001f@review=job:<UUID>[?cursor=<游标>]",
+          "examples": [
+            "gmaps-lead-finder-267c001f@review=place:https%3A%2F%2Fwww.google.com%2Fmaps%2Fplace%2FGoogleplex"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gmaps-lead-finder-267c001f",
+        "capability": {
+          "type": "image",
+          "searchable": false,
+          "description": "某个 Google Maps 地点的照片记录分页集合。place 形式冷启动一次单地点照片任务并返回第一页；job 形式读取既有任务的一页，供 links.next/prev 使用。照片行没有独立地址，内嵌在 data.items 中。",
+          "refSyntax": "gmaps-lead-finder-267c001f@image=place:<URL编码的地点URL、分享短链、business_id 或 Place ID> 或 gmaps-lead-finder-267c001f@image=job:<UUID>[?cursor=<游标>]",
+          "examples": [
+            "gmaps-lead-finder-267c001f@image=place:https%3A%2F%2Fwww.google.com%2Fmaps%2Fplace%2FGoogleplex"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:gmaps-lead-finder-267c001f",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "dentists in Austin TX"
           ]
         }
       }
@@ -14490,6 +14762,58 @@
     ]
   },
   {
+    "adapterId": "jasonjarvan-zhihu-collections-ecf38259",
+    "platforms": [
+      "zhihu",
+      "claude"
+    ],
+    "domain": "chinese",
+    "repo": "JasonJarvan/Zhihu-Collections-MCP",
+    "objects": [
+      "collection"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "知乎收藏夹",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "191a039d62ba6c7f3bc24df67fd156db17c7e8666d229f4e56d1755344c6730d",
+    "requires": {
+      "commands": [
+        "python3"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "jasonjarvan-zhihu-collections-ecf38259",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "知乎收藏夹。读取上游返回的文章计数和文章标题预览，标题预览最多 5 条。",
+          "refSyntax": "jasonjarvan-zhihu-collections-ecf38259@collection=<id>",
+          "examples": [
+            "jasonjarvan-zhihu-collections-ecf38259@collection=343826248"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:jasonjarvan-zhihu-collections-ecf38259",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "技术",
+            "人工智能",
+            "职场"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "joxo-23187666",
     "platforms": [],
     "domain": "social",
@@ -14559,6 +14883,45 @@
           "examples": [
             "deploy",
             "review"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "json-schema-enforcer-atom-b87211ca",
+    "platforms": [
+      "rss"
+    ],
+    "domain": "news",
+    "repo": "nrupala/atom-services",
+    "url": "https://atoms.pipavia.com/mcp/json-schema-enforcer",
+    "objects": [
+      "verdict"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "JSON Schema 校验裁决",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "41e9e31d734964c4fd5e525f0eb46739a1da8b04dce75ed60606294bfad208e8",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "ATOMS_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "json-schema-enforcer-atom-b87211ca",
+        "capability": {
+          "type": "verdict",
+          "searchable": false,
+          "description": "一次 JSON Schema 校验的完整裁决对象，包含全部违规项、执行检查数、未支持关键字列表和摘要。",
+          "refSyntax": "json-schema-enforcer-atom-b87211ca@verdict=<percent-encoded JSON object {\"payload\":...,\"schema\":{...}}>",
+          "examples": [
+            "json-schema-enforcer-atom-b87211ca@verdict=%7B%22payload%22%3A3%2C%22schema%22%3A%7B%22type%22%3A%22integer%22%7D%7D",
+            "json-schema-enforcer-atom-b87211ca@verdict=%7B%22payload%22%3A%22three%22%2C%22schema%22%3A%7B%22type%22%3A%22integer%22%7D%7D"
           ]
         }
       }
@@ -28571,6 +28934,82 @@
           "examples": [
             "project update",
             "invoice"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "tokentide-dd7b6e85",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "mds-main/tokentide-plugins",
+    "url": "https://api.tokentide.app/mcp",
+    "objects": [
+      "model",
+      "price",
+      "table"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Tokentide 模型与潮汐定价",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "715acd9e08add5067d92361f6299dfe48dab1172600973ab486a34fc7af07549",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "tokentide-dd7b6e85",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "Tokentide 模型目录中的单个模型条目（能力、限制与定价元数据）",
+          "refSyntax": "tokentide-dd7b6e85@model=<model_id>",
+          "examples": [
+            "tokentide-dd7b6e85@model=muse-image-2"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "tokentide-dd7b6e85",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "指定模型的 Tokentide 定价信息（标准/低潮倍率、隐私层级、周期等）",
+          "refSyntax": "tokentide-dd7b6e85@price=<model_id>",
+          "examples": [
+            "tokentide-dd7b6e85@price=muse-image-2"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "tokentide-dd7b6e85",
+        "capability": {
+          "type": "table",
+          "searchable": false,
+          "description": "当前 Tokentide 市场与潮汐表（实时倍率、Low Tide 状态、当日时段价格表）",
+          "refSyntax": "tokentide-dd7b6e85@table=current",
+          "examples": [
+            "tokentide-dd7b6e85@table=current"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:tokentide-dd7b6e85",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "muse-image-2",
+            "kling video",
+            "lyria music"
           ]
         }
       }

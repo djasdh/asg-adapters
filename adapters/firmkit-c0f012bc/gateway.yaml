@@ -1,0 +1,27 @@
+search:
+  sources:
+    firmkit_whoami:
+      type: mcp
+      adapter_only: true
+      tool: whoami
+      transport:
+        type: http
+        url: "https://firmkit.cc/mcp"
+        headers:
+          Authorization: "env:FIRMKIT_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+    firmkit_list_companies:
+      type: mcp
+      adapter_only: true
+      tool: listCompanies
+      transport:
+        type: http
+        url: "https://firmkit.cc/mcp"
+        headers:
+          Authorization: "env:FIRMKIT_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  firmkit-c0f012bc:
+    mcp_sources:
+      - firmkit_whoami
+      - firmkit_list_companies

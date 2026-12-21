@@ -1,4 +1,4 @@
-# 已生成 524 个适配器
+# 已生成 532 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -6,6 +6,7 @@
 - [ads-e-commerce-seo-app-store-and-tra-cef64e1c](../adapters/ads-e-commerce-seo-app-store-and-tra-cef64e1c/) · commerce · untested · store、transcript、flight、pdf
 - [aegis-risk-events-d5f75aac](../adapters/aegis-risk-events-d5f75aac/) · news · untested · event、collection
 - [agency-handy-d37e815c](../adapters/agency-handy-d37e815c/) · public · untested · dashboard_digest、cash_risk、churn_risk
+- [agent-loadout-7d0edf92](../adapters/agent-loadout-7d0edf92/) · geo · untested · account
 - [agent-native-chat-3ea8c8a0](../adapters/agent-native-chat-3ea8c8a0/) · social · failed · thread
 - [agent-rynku-warsaw-stock-exchange-gp-9414e8ab](../adapters/agent-rynku-warsaw-stock-exchange-gp-9414e8ab/) · finance · passed · company、stock、earnings、price
 - [agentalerts-841147fa](../adapters/agentalerts-841147fa/) · finance · untested · alert、filing、crypto、price
@@ -46,6 +47,7 @@
 - [atlassian-browser-sso-1249daf7](../adapters/atlassian-browser-sso-1249daf7/) · web · untested · auth
 - [aureum-technology-website-7d631bc4](../adapters/aureum-technology-website-7d631bc4/) · web · untested · company、contact、price
 - [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix
+- [autorag-dazzi-cec3dcf3](../adapters/autorag-dazzi-cec3dcf3/) · developer · untested · file
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
 - [bar-chart-race-video-maker-csv-to-mp-9d6dbaa2](../adapters/bar-chart-race-video-maker-csv-to-mp-9d6dbaa2/) · multimedia · untested · video
@@ -55,6 +57,7 @@
 - [beycom-onetool-5c782c8e](../adapters/beycom-onetool-5c782c8e/) · web · untested · model、database、file
 - [bibigpt-youtube-video-summarizer-99ff1352](../adapters/bibigpt-youtube-video-summarizer-99ff1352/) · multimedia · untested · video、chapter、transcript
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
+- [bird-9cff8ad9](../adapters/bird-9cff8ad9/) · social · untested · email_thread、email_message
 - [bisibility-4d1241b2](../adapters/bisibility-4d1241b2/) · research · untested · project、project-list
 - [books-papers-7a9ffb85](../adapters/books-papers-7a9ffb85/) · research · failed · book、paper、citation
 - [bootpay-3f36f376](../adapters/bootpay-3f36f376/) · social · failed · document
@@ -170,6 +173,7 @@
 - [filltrace-0055653c](../adapters/filltrace-0055653c/) · commerce · failed · book、order、price
 - [finatic-portfolio-062cf498](../adapters/finatic-portfolio-062cf498/) · finance · passed · document
 - [firecrawl-official](../adapters/firecrawl-official/) · web · untested · web-page
+- [firmkit-c0f012bc](../adapters/firmkit-c0f012bc/) · finance · untested · company
 - [fishpond-company-intel-10c901d2](../adapters/fishpond-company-intel-10c901d2/) · finance · untested · company、profile、contact
 - [fitztoppicks-apis-calendars-recipes-231b9ce3](../adapters/fitztoppicks-apis-calendars-recipes-231b9ce3/) · geo · failed · recipe、place、location
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
@@ -187,6 +191,7 @@
 - [gettranscript-736f356d](../adapters/gettranscript-736f356d/) · multimedia · untested · transcript
 - [github-official](../adapters/github-official/) · developer · untested · repository、issue、commit
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
+- [gmaps-lead-finder-267c001f](../adapters/gmaps-lead-finder-267c001f/) · web · untested · map、review、image
 - [gmapsscraper-216c330d](../adapters/gmapsscraper-216c330d/) · geo · failed · place、map、email
 - [gnews-6d27b089](../adapters/gnews-6d27b089/) · news · untested · news、headlines
 - [golviva-59739af2](../adapters/golviva-59739af2/) · news · untested · table、news
@@ -236,7 +241,9 @@
 - [jackal-alpha-data-05b8e601](../adapters/jackal-alpha-data-05b8e601/) · data · untested · email、pdf、post
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · untested · law、article、citation
+- [jasonjarvan-zhihu-collections-ecf38259](../adapters/jasonjarvan-zhihu-collections-ecf38259/) · chinese · failed · collection
 - [joxo-23187666](../adapters/joxo-23187666/) · social · failed · project、collection、task
+- [json-schema-enforcer-atom-b87211ca](../adapters/json-schema-enforcer-atom-b87211ca/) · news · untested · verdict
 - [json2video-a204a138](../adapters/json2video-a204a138/) · multimedia · untested · account、template、video
 - [juegos-de-oferta-precios-de-juegos-64761f96](../adapters/juegos-de-oferta-precios-de-juegos-64761f96/) · commerce · failed · game、price、store
 - [jurimetriaes-jues-22d34f51](../adapters/jurimetriaes-jues-22d34f51/) · research · untested · citation、law、profile
@@ -457,6 +464,7 @@
 - [tilla-market-data-on-one-clock-95b03d97](../adapters/tilla-market-data-on-one-clock-95b03d97/) · finance · untested · market、quote、series
 - [tingdao-0221ec2f](../adapters/tingdao-0221ec2f/) · chinese · failed · 
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
+- [tokentide-dd7b6e85](../adapters/tokentide-dd7b6e85/) · commerce · failed · model、price、table
 - [top-qtrade-services-d4100eeb](../adapters/top-qtrade-services-d4100eeb/) · finance · passed · api、crypto、schema
 - [topic-news-pr-distribution-8c02b882](../adapters/topic-news-pr-distribution-8c02b882/) · news · failed · news、pull-request
 - [transcriptmagic-92325f96](../adapters/transcriptmagic-92325f96/) · social · untested · transcript

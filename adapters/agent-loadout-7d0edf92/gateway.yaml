@@ -1,0 +1,16 @@
+search:
+  sources:
+    agent_loadout_account_status:
+      type: mcp
+      adapter_only: true
+      tool: account_status
+      transport:
+        type: http
+        url: "https://mcp.agentloadout.com/mcp"
+        headers:
+          Authorization: "env:LOADOUT_API_KEY"
+      timeout_ms: 30000
+extensions:
+  agent-loadout-7d0edf92:
+    mcp_sources:
+      - agent_loadout_account_status

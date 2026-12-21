@@ -1,0 +1,34 @@
+{
+  "id": "firmkit-c0f012bc",
+  "name": "Firmkit",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:firmkit-c0f012bc",
+      "name": "Firmkit 公司",
+      "description": "在创始人可访问的 Firmkit 公司中按名称、标识或域名检索，返回可直接读取的公司引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "Firmkit 创始人名下的一家公司及其当前 whoami 上下文",
+      "ref_syntax": "firmkit-c0f012bc@company=<slug-or-id>",
+      "examples": ["firmkit-c0f012bc@company=your-company-slug"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "slug": {"type": "string"},
+          "name": {"type": "string"},
+          "company": {"type": "object"}
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

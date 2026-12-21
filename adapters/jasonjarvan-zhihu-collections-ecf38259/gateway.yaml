@@ -1,0 +1,25 @@
+search:
+  sources:
+    jasonjarvan_zhihu_search_collections:
+      type: mcp
+      adapter_only: true
+      tool: search_collections
+      transport:
+        type: stdio
+        command: python3
+        args: ["mcp_server.py"]
+      timeout_ms: 30000
+    jasonjarvan_zhihu_collection_info:
+      type: mcp
+      adapter_only: true
+      tool: get_collection_info
+      transport:
+        type: stdio
+        command: python3
+        args: ["mcp_server.py"]
+      timeout_ms: 120000
+extensions:
+  jasonjarvan-zhihu-collections-ecf38259:
+    mcp_sources:
+      - jasonjarvan_zhihu_search_collections
+      - jasonjarvan_zhihu_collection_info

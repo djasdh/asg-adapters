@@ -1,0 +1,18 @@
+{
+  "adapterId": "firmkit-c0f012bc",
+  "revision": "319c42ab10780ca734ed82f6d764fcbd061304b1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 56150,
+      "output": 3626,
+      "reasoning": 21878,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 152263
+}

@@ -1,0 +1,62 @@
+{
+  "id": "jasonjarvan-zhihu-collections-ecf38259",
+  "name": "知乎收藏夹",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "collection",
+      "description": "知乎收藏夹。读取上游返回的文章计数和文章标题预览，标题预览最多 5 条。",
+      "ref_syntax": "jasonjarvan-zhihu-collections-ecf38259@collection=<id>",
+      "examples": [
+        "jasonjarvan-zhihu-collections-ecf38259@collection=343826248"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "知乎收藏夹数字 ID"
+          },
+          "url": {
+            "type": "string",
+            "description": "知乎收藏夹页面 URL"
+          },
+          "articleCount": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "上游读取到的文章数量"
+          },
+          "previewTitles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "上游返回的文章标题预览，最多 5 条"
+          },
+          "previewTruncated": {
+            "type": "boolean",
+            "description": "文章数量是否多于标题预览条数"
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "articleCount",
+          "previewTitles",
+          "previewTruncated"
+        ]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:jasonjarvan-zhihu-collections-ecf38259",
+      "name": "知乎收藏夹搜索",
+      "description": "通过上游 search_collections 在已配置的收藏夹名称和 URL 中按关键词搜索候选收藏夹。"
+    }
+  ]
+}

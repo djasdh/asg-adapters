@@ -1,0 +1,29 @@
+{
+  "id": "autorag-dazzi-cec3dcf3",
+  "name": "AutoRAG / Dazzi 本地知识库",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:autorag-dazzi-cec3dcf3",
+      "name": "autorag-dazzi-cec3dcf3",
+      "description": "在 AutoRAG 已配置并完成刷新的语料中混合检索本地文件与数据源，返回可继续读取的文件候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "file",
+      "description": "AutoRAG 可读的解析后文档镜像或已配置搜索根目录内的纯文本文件；数据为 autorag.read 的只读响应。",
+      "ref_syntax": "autorag-dazzi-cec3dcf3@file=<percent-encoded path>",
+      "examples": [
+        "autorag-dazzi-cec3dcf3@file=README.md"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

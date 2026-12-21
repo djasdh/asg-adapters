@@ -1,0 +1,29 @@
+search:
+  sources:
+    autorag_dazzi_search:
+      type: mcp
+      adapter_only: true
+      tool: autorag.search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@autorag/librarian@2.18.0", "autorag-mcp"]
+        env:
+          AUTORAG_CONFIG: "env:AUTORAG_CONFIG"
+          AUTORAG_MCP_READ_ONLY: "1"
+      timeout_ms: 30000
+    autorag_dazzi_read:
+      type: mcp
+      adapter_only: true
+      tool: autorag.read
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "-p", "@autorag/librarian@2.18.0", "autorag-mcp"]
+        env:
+          AUTORAG_CONFIG: "env:AUTORAG_CONFIG"
+          AUTORAG_MCP_READ_ONLY: "1"
+      timeout_ms: 30000
+extensions:
+  autorag-dazzi-cec3dcf3:
+    mcp_sources: [autorag_dazzi_search, autorag_dazzi_read]

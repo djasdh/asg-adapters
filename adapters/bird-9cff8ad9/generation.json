@@ -1,0 +1,18 @@
+{
+  "adapterId": "bird-9cff8ad9",
+  "revision": "f1924a4c53a5a3a6ba864a5f240d1f2e80fedfed",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 47528,
+      "output": 2832,
+      "reasoning": 10054,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 92066
+}

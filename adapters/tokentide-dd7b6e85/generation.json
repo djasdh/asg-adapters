@@ -1,0 +1,18 @@
+{
+  "adapterId": "tokentide-dd7b6e85",
+  "revision": "708cb75a6958ee7b203c5e1b9b9fe4f0e4da077a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 54177,
+      "output": 4456,
+      "reasoning": 19590,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 126907
+}

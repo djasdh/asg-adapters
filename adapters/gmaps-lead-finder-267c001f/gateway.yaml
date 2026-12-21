@@ -1,0 +1,104 @@
+search:
+  sources:
+    gmaps_lead_finder_267c001f_create_job:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_create_job
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 30000
+    gmaps_lead_finder_267c001f_get_job:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_get_job
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 30000
+    gmaps_lead_finder_267c001f_get_results:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_get_results
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 60000
+    gmaps_lead_finder_267c001f_create_reviews_job:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_create_reviews_job
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 30000
+    gmaps_lead_finder_267c001f_get_reviews_job:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_get_reviews_job
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 30000
+    gmaps_lead_finder_267c001f_get_reviews_results:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_get_reviews_results
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 60000
+    gmaps_lead_finder_267c001f_create_photos_job:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_create_photos_job
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 30000
+    gmaps_lead_finder_267c001f_get_photos_job:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_get_photos_job
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 30000
+    gmaps_lead_finder_267c001f_get_photos_results:
+      type: mcp
+      adapter_only: true
+      tool: gmaps_get_photos_results
+      transport:
+        type: http
+        url: "https://gmapsleadfinder.com/mcp"
+        headers:
+          Authorization: "env:GMAPS_LEAD_FINDER_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  gmaps-lead-finder-267c001f:
+    mcp_sources:
+      - gmaps_lead_finder_267c001f_create_job
+      - gmaps_lead_finder_267c001f_get_job
+      - gmaps_lead_finder_267c001f_get_results
+      - gmaps_lead_finder_267c001f_create_reviews_job
+      - gmaps_lead_finder_267c001f_get_reviews_job
+      - gmaps_lead_finder_267c001f_get_reviews_results
+      - gmaps_lead_finder_267c001f_create_photos_job
+      - gmaps_lead_finder_267c001f_get_photos_job
+      - gmaps_lead_finder_267c001f_get_photos_results

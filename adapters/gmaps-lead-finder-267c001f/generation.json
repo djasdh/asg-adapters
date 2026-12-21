@@ -1,0 +1,18 @@
+{
+  "adapterId": "gmaps-lead-finder-267c001f",
+  "revision": "6febfd806fd43839ff13893b764ee194b0ad5d71",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 50467,
+      "output": 9012,
+      "reasoning": 28838,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 162220
+}

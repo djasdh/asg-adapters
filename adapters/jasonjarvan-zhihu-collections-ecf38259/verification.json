@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "jasonjarvan-zhihu-collections-ecf38259"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:jasonjarvan_zhihu_collection_info"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:jasonjarvan_zhihu_search_collections"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "jasonjarvan-zhihu-collections-ecf38259"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "jasonjarvan-zhihu-collections-ecf38259@collection=343826248",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:jasonjarvan-zhihu-collections-ecf38259"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:jasonjarvan-zhihu-collections-ecf38259",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "jasonjarvan-zhihu-collections-ecf38259",
+  "version": "0.1.0",
+  "packageSha256": "191a039d62ba6c7f3bc24df67fd156db17c7e8666d229f4e56d1755344c6730d",
+  "reason": "检查失败",
+  "elapsedMs": 954
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "agent-loadout-7d0edf92",
+  "revision": "9d773c2d26fe5d625bf58524e9fb2fd75c0d91aa",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3627,
+      "output": 1963,
+      "reasoning": 9248,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 58099
+}

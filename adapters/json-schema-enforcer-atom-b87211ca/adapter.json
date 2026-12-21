@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "json-schema-enforcer-atom-b87211ca",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ATOMS_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "a4039830251c3f01b6a19560e144158451d351a198f2c87273ef2908f34dc9de",
+    "index.mjs": "4a67fee1900df7635cac1b71f9e4a5380e97414c0eab659480c653f05402b40b",
+    "gateway.yaml": "137acff31b991e60873e989c7e9a3434c12673cd4cdaa05ee3433c1e899b73d8"
+  }
+}

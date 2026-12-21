@@ -1,0 +1,18 @@
+{
+  "adapterId": "autorag-dazzi-cec3dcf3",
+  "revision": "b3c5c3c6d2b4f0261d765342a7587cc0f296b848",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 55162,
+      "output": 3451,
+      "reasoning": 7187,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 54235
+}
