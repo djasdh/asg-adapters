@@ -1,4 +1,4 @@
-# 已生成 455 个适配器
+# 已生成 462 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -32,6 +32,7 @@
 - [apparelhub-6cadabad](../adapters/apparelhub-6cadabad/) · commerce · untested · channel、product、store
 - [apple-app-store-podcast-reviews-cd0ef849](../adapters/apple-app-store-podcast-reviews-cd0ef849/) · commerce · untested · store、podcast、review
 - [apps66-file-media-inspector-3676568e](../adapters/apps66-file-media-inspector-3676568e/) · multimedia · failed · file、audio、game、subtitle
+- [appstorepulse-x402-178955e9](../adapters/appstorepulse-x402-178955e9/) · commerce · failed · product、review、search-result
 - [arcade-fun-ce8e5eba](../adapters/arcade-fun-ce8e5eba/) · entertainment · untested · element
 - [arxiv-blazickjp](../adapters/arxiv-blazickjp/) · research · untested · paper
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
@@ -68,6 +69,7 @@
 - [china-law-50ca84c0](../adapters/china-law-50ca84c0/) · chinese · untested · law、citation
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [china-policysignal-227a79d4](../adapters/china-policysignal-227a79d4/) · chinese · failed · article、document
+- [china-tax-knowledge-base-284154bc](../adapters/china-tax-knowledge-base-284154bc/) · chinese · untested · document、law、price
 - [china-workday-calendar-3fc06275](../adapters/china-workday-calendar-3fc06275/) · chinese · passed · package、vulnerability
 - [china-xianyu-goofish-ali-auction-pro-a05c57ea](../adapters/china-xianyu-goofish-ali-auction-pro-a05c57ea/) · chinese · untested · escrow、guide、inspection
 - [chinacarapi-chinese-used-cars-75b31bd0](../adapters/chinacarapi-chinese-used-cars-75b31bd0/) · chinese · untested · listing
@@ -93,6 +95,7 @@
 - [com-repuso-monitoring-18516c7f](../adapters/com-repuso-monitoring-18516c7f/) · web · untested · api、review
 - [com-stackscan-d1616921](../adapters/com-stackscan-d1616921/) · public · untested · company、techstack
 - [cometchat-docs-85d5c119](../adapters/cometchat-docs-85d5c119/) · productivity · partial · document
+- [company-jobs-8-ats-incl-workday-e0753778](../adapters/company-jobs-8-ats-incl-workday-e0753778/) · finance · untested · company
 - [comunicate-eu-a33c57f2](../adapters/comunicate-eu-a33c57f2/) · news · failed · news、price、release
 - [conduit-law-injury-settlement-calcul-a05ca786](../adapters/conduit-law-injury-settlement-calcul-a05ca786/) · public · untested · law、filing
 - [context7-upstash](../adapters/context7-upstash/) · developer · partial · documentation
@@ -106,6 +109,7 @@
 - [cryptofeed402-92997296](../adapters/cryptofeed402-92997296/) · news · failed · news、feed
 - [cryptomarkets-exchange-listings-and-a18c064a](../adapters/cryptomarkets-exchange-listings-and-a18c064a/) · finance · failed · crypto
 - [cryptonews-is-1bfb42b4](../adapters/cryptonews-is-1bfb42b4/) · news · untested · news、crypto
+- [currencykit-0886f27f](../adapters/currencykit-0886f27f/) · developer · untested · exchange-rate
 - [czb-news-21e95d18](../adapters/czb-news-21e95d18/) · news · untested · briefs、topics、alerts、article
 - [dacrel-droit-fran-ais-ue-date-et-v-r-210433a6](../adapters/dacrel-droit-fran-ais-ue-date-et-v-r-210433a6/) · research · untested · citation、law
 - [dailymeteo-45d5dee6](../adapters/dailymeteo-45d5dee6/) · geo · failed · climate、location、weather
@@ -117,6 +121,7 @@
 - [docforge-ai-agent-suite-apify-0acb1589](../adapters/docforge-ai-agent-suite-apify-0acb1589/) · public · untested · filing、rss-feed、table
 - [dockhold-c5361e22](../adapters/dockhold-c5361e22/) · web · untested · collection、project、deployment、log
 - [docloom-8b3afab9](../adapters/docloom-8b3afab9/) · developer · failed · pdf、table
+- [docudetect-3e147800](../adapters/docudetect-3e147800/) · geo · untested · document、template
 - [dos-legal-core-vietnamese-law-75110adf](../adapters/dos-legal-core-vietnamese-law-75110adf/) · public · untested · law、citation
 - [drawever-4ac9abce](../adapters/drawever-4ac9abce/) · multimedia · partial · voice、account
 - [dronebundle-36979948](../adapters/dronebundle-36979948/) · social · untested · project、flight、chat
@@ -209,6 +214,7 @@
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · untested · law、article、citation
 - [juegos-de-oferta-precios-de-juegos-64761f96](../adapters/juegos-de-oferta-precios-de-juegos-64761f96/) · commerce · failed · game、price、store
+- [jurimetriaes-jues-22d34f51](../adapters/jurimetriaes-jues-22d34f51/) · research · untested · citation、law、profile
 - [jurixia-de98a3b9](../adapters/jurixia-de98a3b9/) · research · untested · law、citation
 - [jzoooooon-trendradar-d2744833](../adapters/jzoooooon-trendradar-d2744833/) · chinese · untested · news、headlines
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
@@ -395,6 +401,7 @@
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [topic-news-pr-distribution-8c02b882](../adapters/topic-news-pr-distribution-8c02b882/) · news · failed · news、pull-request
 - [transcriptmagic-92325f96](../adapters/transcriptmagic-92325f96/) · social · untested · transcript
+- [transloadit-media-processing-70dcdcaf](../adapters/transloadit-media-processing-70dcdcaf/) · multimedia · partial · doc、robot、robot_catalog、template_catalog、profile
 - [trendstec-reply-5579e9a0](../adapters/trendstec-reply-5579e9a0/) · social · untested · agency
 - [trustydata-ca7ea771](../adapters/trustydata-ca7ea771/) · geo · failed · address、company
 - [truvana-tech-card-processing-and-pos-b4be506c](../adapters/truvana-tech-card-processing-and-pos-b4be506c/) · data · untested · law

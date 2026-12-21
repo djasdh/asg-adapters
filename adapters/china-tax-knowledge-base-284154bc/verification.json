@@ -1,0 +1,94 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "china-tax-knowledge-base-284154bc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CHINA_TAX_MCP_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:china_tax_search_evidence",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:china_tax_get_source",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:china_tax_get_clause",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:china_tax_get_account_status",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "china-tax-knowledge-base-284154bc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "china-tax-knowledge-base-284154bc@document=5237365",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "china-tax-knowledge-base-284154bc@law=5237365/第二十三条",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "china-tax-knowledge-base-284154bc@price=account",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:china-tax-knowledge-base-284154bc"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:china-tax-knowledge-base-284154bc",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "china-tax-knowledge-base-284154bc",
+  "version": "0.1.0",
+  "packageSha256": "f6f40fe21de49242c8c494c172b68b800deca2c43878a3a7108f410b3d398d95",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 611
+}

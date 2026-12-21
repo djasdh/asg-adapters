@@ -1,0 +1,51 @@
+{
+  "id": "jurimetriaes-jues-22d34f51",
+  "name": "JurimetriaES (JUES)",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:jurimetriaes-jues-22d34f51",
+      "name": "jurimetriaes-jues-22d34f51",
+      "description": "检索 JurimetriaES 收录的 TJES 判例卡片；默认刑事，可用 options.ramo 指定 cível。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "citation",
+      "description": "TJES 裁判文书（acórdão）引用记录；按 CNJ 案号冷启动读取，供后续引用、分析与核对。",
+      "ref_syntax": "jurimetriaes-jues-22d34f51@citation=processo=<numero_CNJ>&ramo=<criminal|civel>",
+      "examples": [
+        "jurimetriaes-jues-22d34f51@citation=processo=0000000-00.0000.8.08.0000&ramo=criminal"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "law",
+      "description": "STF/STJ 的法律、 súmula 或 tema 规范文本；通过类型、编号和可选机关唯一定位后读取。",
+      "ref_syntax": "jurimetriaes-jues-22d34f51@law=tipo=<lei|sumula|tema>&numero=<numero>&orgao=<STF|STJ>",
+      "examples": [
+        "jurimetriaes-jues-22d34f51@law=tipo=sumula&numero=231&orgao=STJ"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "profile",
+      "description": "法官裁判画像：指定法官、诉讼领域和可选案件类别代码，返回其裁判倾向及与所在法庭的比较。",
+      "ref_syntax": "jurimetriaes-jues-22d34f51@profile=nome=<nome>&ramo=<criminal|civel>&classe=<codigo>",
+      "examples": [
+        "jurimetriaes-jues-22d34f51@profile=nome=Robson%20Luiz%20Albanez&ramo=civel&classe=15"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

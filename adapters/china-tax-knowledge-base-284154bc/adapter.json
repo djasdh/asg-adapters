@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "china-tax-knowledge-base-284154bc",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CHINA_TAX_MCP_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "8f290d13002ab59b023df438cefe4fd41e80f9d723703302c248d6598020cb56",
+    "index.mjs": "4560a510cefc660d57e37a754c09b22e0d3ec9156a71d320a612a8e24ecc70e2",
+    "gateway.yaml": "0a94ce1569a35adb26d74681429be8c1bb35988d472d860b17cfd6e7b2ca5964"
+  }
+}

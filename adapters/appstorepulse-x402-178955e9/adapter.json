@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "appstorepulse-x402-178955e9",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "2051d02388ce85706471e24d9058a0e89f565e26efb4d0b9d4c957cf2dbeb6c6",
+    "index.mjs": "4d302701a8e67cce85b6685c7e78937f314c8ef581797b8dd72b4f1d7f8ed8bf",
+    "gateway.yaml": "6065d75276ed92391364416beab7fab71fed611dea3a69dbdbe4fec3087921aa"
+  }
+}

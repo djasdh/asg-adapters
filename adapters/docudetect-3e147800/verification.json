@@ -1,0 +1,70 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "docudetect-3e147800"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:DOCUDETECT_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:docudetect_read_documents",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "docudetect-3e147800"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "docudetect-3e147800@document=title:Sample%20Showing%20Instructions",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "docudetect-3e147800@template=title:Sample%20Listing%20Agreement",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:docudetect-3e147800"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:docudetect-3e147800",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "docudetect-3e147800",
+  "version": "0.1.0",
+  "packageSha256": "a4ff2d0198048f4ffb2b61634b8c5ddd33824b0988230c33e3ce7d0ade4ade82",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 725
+}

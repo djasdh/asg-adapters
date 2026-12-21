@@ -1,0 +1,49 @@
+search:
+  sources:
+    china_tax_search_evidence:
+      type: mcp
+      adapter_only: true
+      tool: search_evidence
+      transport:
+        type: http
+        url: "https://mcpapi.caixiaoyun.com.cn/mcp"
+        headers:
+          Authorization: "env:CHINA_TAX_MCP_API_KEY"
+      timeout_ms: 30000
+    china_tax_get_source:
+      type: mcp
+      adapter_only: true
+      tool: get_source
+      transport:
+        type: http
+        url: "https://mcpapi.caixiaoyun.com.cn/mcp"
+        headers:
+          Authorization: "env:CHINA_TAX_MCP_API_KEY"
+      timeout_ms: 30000
+    china_tax_get_clause:
+      type: mcp
+      adapter_only: true
+      tool: get_clause
+      transport:
+        type: http
+        url: "https://mcpapi.caixiaoyun.com.cn/mcp"
+        headers:
+          Authorization: "env:CHINA_TAX_MCP_API_KEY"
+      timeout_ms: 30000
+    china_tax_get_account_status:
+      type: mcp
+      adapter_only: true
+      tool: get_account_status
+      transport:
+        type: http
+        url: "https://mcpapi.caixiaoyun.com.cn/mcp"
+        headers:
+          Authorization: "env:CHINA_TAX_MCP_API_KEY"
+      timeout_ms: 30000
+extensions:
+  china-tax-knowledge-base-284154bc:
+    mcp_sources:
+      - china_tax_search_evidence
+      - china_tax_get_source
+      - china_tax_get_clause
+      - china_tax_get_account_status

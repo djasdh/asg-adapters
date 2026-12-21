@@ -1,0 +1,18 @@
+{
+  "adapterId": "company-jobs-8-ats-incl-workday-e0753778",
+  "revision": "74735ac3fe481f17fae5cd72a5cf231feb559e23",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6620,
+      "output": 4095,
+      "reasoning": 6505,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 61376
+}

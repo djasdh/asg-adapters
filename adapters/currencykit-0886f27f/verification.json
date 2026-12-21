@@ -1,0 +1,59 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "currencykit-0886f27f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CURRENCYKIT_RAPIDAPI_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:currencykit_latest",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:currencykit_historical",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "currencykit-0886f27f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "currencykit-0886f27f@exchange-rate=EUR:USD",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "currencykit-0886f27f",
+  "version": "0.1.0",
+  "packageSha256": "295058b627a557c7e3be3ae89cd05d62e576a928fca1eaa19d9636228bfa9ed2",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 655
+}

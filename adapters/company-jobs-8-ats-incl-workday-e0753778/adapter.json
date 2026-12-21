@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "company-jobs-8-ats-incl-workday-e0753778",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_API_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "dabba76887d06f49debf3f6557e6c1cf58d8d78a3311b553ec77405962628441",
+    "index.mjs": "f25ab398f10a0f87c583af75960867b99dbcdf544cdb8708c4b82e02c750f816",
+    "gateway.yaml": "2e1b5cd5cc7ec85a8bbdff315082a0669a58e6c154337688eee6550c5ed53dd8"
+  }
+}

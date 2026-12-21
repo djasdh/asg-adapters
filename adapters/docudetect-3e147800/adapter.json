@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "docudetect-3e147800",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "DOCUDETECT_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "2e203379a349bf391df2291a662c4e4e96c5eeb49213d793e7f21d38fb7b766b",
+    "index.mjs": "1151b6c54712917fd81b6458497811bbe6197f6ab5c65e6eaeb38d314766b6af",
+    "gateway.yaml": "d8cc8025599c4cd23ca484846e65829d0ae89683f936062d8e2dc2df36285257"
+  }
+}

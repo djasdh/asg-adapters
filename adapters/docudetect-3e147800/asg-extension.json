@@ -1,0 +1,43 @@
+{
+  "id": "docudetect-3e147800",
+  "name": "DocuDetect 文档与表单模板",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "document",
+      "description": "DocuDetect 账户中的 PDF 文档，包括草稿、已发送、已完成或已取消的签署文档。只读返回文档字段、签署状态和修订号，不修改、不发送、不签署。",
+      "ref_syntax": "docudetect-3e147800@document=id:<documentId> 或 docudetect-3e147800@document=title:<urlencoded exact title>",
+      "examples": [
+        "docudetect-3e147800@document=title:Sample%20Showing%20Instructions",
+        "docudetect-3e147800@document=title:Seller%20disclosure%20(no%20fields)"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 read_documents get 返回的文档对象，保留原始字段。"
+      }
+    },
+    {
+      "type": "template",
+      "description": "DocuDetect 模板库中的可复用 PDF 表单或母版（master form），只读返回模板及其字段定义。",
+      "ref_syntax": "docudetect-3e147800@template=id:<templateId> 或 docudetect-3e147800@template=title:<urlencoded exact title>",
+      "examples": [
+        "docudetect-3e147800@template=title:Sample%20Listing%20Agreement"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 read_documents get_template 返回的模板对象，保留原始字段。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:docudetect-3e147800",
+      "name": "DocuDetect 文档与模板",
+      "description": "读取已授权 DocuDetect 账户中的文档列表和模板列表，按标题、状态等文本筛选候选，并返回可直接冷启动读取的 ref。"
+    }
+  ]
+}

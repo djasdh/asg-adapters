@@ -1,0 +1,71 @@
+search:
+  sources:
+    transloadit_search_docs:
+      type: mcp
+      adapter_only: true
+      tool: transloadit_search_docs
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@transloadit/mcp-server@0.10.3", "stdio"]
+      timeout_ms: 30000
+    transloadit_get_doc:
+      type: mcp
+      adapter_only: true
+      tool: transloadit_get_doc
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@transloadit/mcp-server@0.10.3", "stdio"]
+      timeout_ms: 30000
+    transloadit_list_robots:
+      type: mcp
+      adapter_only: true
+      tool: transloadit_list_robots
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@transloadit/mcp-server@0.10.3", "stdio"]
+      timeout_ms: 30000
+    transloadit_get_robot_help:
+      type: mcp
+      adapter_only: true
+      tool: transloadit_get_robot_help
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@transloadit/mcp-server@0.10.3", "stdio"]
+      timeout_ms: 30000
+    transloadit_list_templates:
+      type: mcp
+      adapter_only: true
+      tool: transloadit_list_templates
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@transloadit/mcp-server@0.10.3", "stdio"]
+        env:
+          TRANSLOADIT_KEY: env:TRANSLOADIT_KEY
+          TRANSLOADIT_SECRET: env:TRANSLOADIT_SECRET
+      timeout_ms: 30000
+    transloadit_get_profile:
+      type: mcp
+      adapter_only: true
+      tool: transloadit_get_profile
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@transloadit/mcp-server@0.10.3", "stdio"]
+        env:
+          TRANSLOADIT_KEY: env:TRANSLOADIT_KEY
+          TRANSLOADIT_SECRET: env:TRANSLOADIT_SECRET
+      timeout_ms: 30000
+extensions:
+  transloadit-media-processing-70dcdcaf:
+    mcp_sources:
+      - transloadit_search_docs
+      - transloadit_get_doc
+      - transloadit_list_robots
+      - transloadit_get_robot_help
+      - transloadit_list_templates
+      - transloadit_get_profile

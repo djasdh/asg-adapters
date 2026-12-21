@@ -1,0 +1,18 @@
+{
+  "adapterId": "china-tax-knowledge-base-284154bc",
+  "revision": "ec4a378abecd252ae709bef98886bed3df8fdc3a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 89187,
+      "output": 5517,
+      "reasoning": 20590,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 120951
+}

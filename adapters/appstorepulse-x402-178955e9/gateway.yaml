@@ -1,0 +1,32 @@
+search:
+  sources:
+    appstorepulse_product:
+      type: mcp
+      adapter_only: true
+      tool: audit_appstore_product
+      transport:
+        type: http
+        url: "https://appstore.psyverse.fun/mcp"
+      timeout_ms: 30000
+    appstorepulse_reviews:
+      type: mcp
+      adapter_only: true
+      tool: mine_appstore_reviews
+      transport:
+        type: http
+        url: "https://appstore.psyverse.fun/mcp"
+      timeout_ms: 30000
+    appstorepulse_search:
+      type: mcp
+      adapter_only: true
+      tool: search_appstore_competitors
+      transport:
+        type: http
+        url: "https://appstore.psyverse.fun/mcp"
+      timeout_ms: 30000
+extensions:
+  appstorepulse-x402-178955e9:
+    mcp_sources:
+      - appstorepulse_product
+      - appstorepulse_reviews
+      - appstorepulse_search

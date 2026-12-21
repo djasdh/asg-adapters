@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "transloadit-media-processing-70dcdcaf",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "TRANSLOADIT_KEY",
+      "TRANSLOADIT_SECRET"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7f2f97ab6420890e53d709f15b2458c60a7785ac994fa14e8498b1db7d744510",
+    "index.mjs": "f1bcf86f055beaf933eab6fffc8d03dfd379f3fcebc7486e3a6d9dea6605282a",
+    "gateway.yaml": "6b833b3a4b1313eb0958c2a5a2c683aa3797c746c413d2c9c1eeae8f663cfce0"
+  }
+}

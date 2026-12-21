@@ -1,0 +1,18 @@
+{
+  "adapterId": "currencykit-0886f27f",
+  "revision": "d186ed893403e8c072d70cac220057c07a88613b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 55987,
+      "output": 3843,
+      "reasoning": 16107,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 122343
+}

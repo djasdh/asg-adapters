@@ -1,0 +1,16 @@
+search:
+  sources:
+    docudetect_read_documents:
+      type: mcp
+      adapter_only: true
+      tool: read_documents
+      transport:
+        type: http
+        url: https://docudetect.com/mcp
+        headers:
+          Authorization: "env:DOCUDETECT_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  docudetect-3e147800:
+    mcp_sources:
+      - docudetect_read_documents

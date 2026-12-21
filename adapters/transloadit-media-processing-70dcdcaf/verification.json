@@ -1,0 +1,152 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:TRANSLOADIT_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:TRANSLOADIT_SECRET",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transloadit_get_doc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transloadit_get_profile"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transloadit_get_robot_help"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transloadit_list_robots"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transloadit_list_templates"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:transloadit_search_docs"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:transloadit_list_templates",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:transloadit_get_profile",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf@doc=/docs/sdks/mcp-server"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf@robot=/image/resize"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf@robot_catalog=limit=20"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "transloadit-media-processing-70dcdcaf@template_catalog=page=1",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "transloadit-media-processing-70dcdcaf@profile=me",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:transloadit-media-processing-70dcdcaf"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:transloadit-media-processing-70dcdcaf"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf@doc=/docs/robots/image-resize/"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf@doc=/docs/robots/pricing/"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "transloadit-media-processing-70dcdcaf@doc=/docs/robots/image-generate/",
+      "code": "CANDIDATE_LIMIT"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf@robot_catalog=limit=20&cursor=20"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "transloadit-media-processing-70dcdcaf@robot_catalog=limit=20&cursor=40"
+    }
+  ],
+  "adapterId": "transloadit-media-processing-70dcdcaf",
+  "version": "0.1.0",
+  "packageSha256": "80ad48ffccb22c4f9d8880e60c275be1dd5a034d0af144e85488c542334e9d9f",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 21514
+}

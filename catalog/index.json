@@ -2097,6 +2097,84 @@
     ]
   },
   {
+    "adapterId": "appstorepulse-x402-178955e9",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "gewenbo01-debug/appstorepulse-x402",
+    "url": "https://appstore.psyverse.fun/mcp",
+    "objects": [
+      "product",
+      "review",
+      "search-result"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "AppStorePulse 应用商店情报",
+    "description": "读取 Apple App Store 应用档案、关键词搜索结果页与应用评论痛点分析。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "297781271df0620aff69f7b33185833ff2ddee86040557b87ec42967fb26d401",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "appstorepulse-x402-178955e9",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "指定国家店面的 Apple App Store 应用档案与 ASO 审计结果。",
+          "refSyntax": "appstorepulse-x402-178955e9@product=<country>:<trackId>",
+          "examples": [
+            "appstorepulse-x402-178955e9@product=us:389801252"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "appstorepulse-x402-178955e9",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "指定应用与店面的近期客户评论聚合分析，包括星级分布、低分痛点聚类、功能请求与低分样本。",
+          "refSyntax": "appstorepulse-x402-178955e9@review=<country>:<trackId>",
+          "examples": [
+            "appstorepulse-x402-178955e9@review=us:389801252"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "appstorepulse-x402-178955e9",
+        "capability": {
+          "type": "search-result",
+          "searchable": false,
+          "description": "指定关键词、店面与结果数量的 App Store 搜索结果页，包含市场摘要及带应用引用的竞品列表。",
+          "refSyntax": "appstorepulse-x402-178955e9@search-result=<country>:<limit>:<urlencoded-term>",
+          "examples": [
+            "appstorepulse-x402-178955e9@search-result=us:10:ai%20note%20taker"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:appstorepulse-x402",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "ai note taker",
+            "gb: habit tracker"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "arcade-fun-ce8e5eba",
     "platforms": [
       "github"
@@ -4222,6 +4300,85 @@
     ]
   },
   {
+    "adapterId": "china-tax-knowledge-base-284154bc",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "Oxforce/china-tax-mcp",
+    "url": "https://mcpapi.caixiaoyun.com.cn/mcp",
+    "objects": [
+      "document",
+      "law",
+      "price"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "中国财税知识库",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f6f40fe21de49242c8c494c172b68b800deca2c43878a3a7108f410b3d398d95",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CHINA_TAX_MCP_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "china-tax-knowledge-base-284154bc",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "一份财税法规、企业会计准则、官方公告或官方问答等来源文件；可用上游可识别的文档标识、精确文号或题名直接读取。",
+          "refSyntax": "china-tax-knowledge-base-284154bc@document=<identifier>",
+          "examples": [
+            "china-tax-knowledge-base-284154bc@document=5237365"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-tax-knowledge-base-284154bc",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "指定法规文件中的一条具体条款；先用文档标识解析上游内部 source_id，再按条号定位符读取条款正文与条款上下文。",
+          "refSyntax": "china-tax-knowledge-base-284154bc@law=<identifier>/<locator>",
+          "examples": [
+            "china-tax-knowledge-base-284154bc@law=5237365/第二十三条"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-tax-knowledge-base-284154bc",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "当前登录账号的套餐、到期日与每日剩余调用额度（需要凭据）；公开价目表由官网另行公布，不在上游工具内。",
+          "refSyntax": "china-tax-knowledge-base-284154bc@price=account",
+          "examples": [
+            "china-tax-knowledge-base-284154bc@price=account"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:china-tax-knowledge-base-284154bc",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "增值税法 第二十三条 小规模纳税人 月销售额 10 万元 起征点",
+            "企业会计准则第14号 收入 主要责任人 代理人"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "china-workday-calendar-3fc06275",
     "platforms": [
       "github"
@@ -5522,6 +5679,60 @@
     ]
   },
   {
+    "adapterId": "company-jobs-8-ats-incl-workday-e0753778",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "splee73/ats-hiring-signals-examples",
+    "url": "https://mcp.apify.com?tools=splee73/company-jobs-api",
+    "objects": [
+      "company"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "公司招聘职位（8 种 ATS）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "477a068e67f83019cd1ec72d1f2cdae4c13f2dfaa269b0072f6e02e354d1b49b",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_API_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "company-jobs-8-ats-incl-workday-e0753778",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "一家公司的公开招聘页及其当前开放职位。",
+          "refSyntax": "company-jobs-8-ats-incl-workday-e0753778@company=<公司域、招聘页地址、ATS slug，或百分号编码的 Workday 配置>",
+          "examples": [
+            "company-jobs-8-ats-incl-workday-e0753778@company=stripe.com",
+            "company-jobs-8-ats-incl-workday-e0753778@company=figma.com",
+            "company-jobs-8-ats-incl-workday-e0753778@company=domain%3Dsalesforce.com%26provider%3Dworkday%26token%3Dsalesforce.wd12.External_Career_Site"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:company-jobs-8-ats-incl-workday-e0753778",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "stripe.com",
+            "figma.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "comunicate-eu-a33c57f2",
     "platforms": [],
     "domain": "news",
@@ -6213,6 +6424,48 @@
           "refSyntax": "cryptonews-is-1bfb42b4@crypto=market",
           "examples": [
             "cryptonews-is-1bfb42b4@crypto=market"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "currencykit-0886f27f",
+    "platforms": [
+      "rapidapi",
+      "github",
+      "line",
+      "maxmind"
+    ],
+    "domain": "developer",
+    "repo": "OlsOls4/webkit-api",
+    "url": "https://currencykit-ecb-exchange-rates-currency-converter.p.rapidapi.com/mcp",
+    "objects": [
+      "exchange-rate"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "CurrencyKit ECB 汇率",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "295058b627a557c7e3be3ae89cd05d62e576a928fca1eaa19d9636228bfa9ed2",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CURRENCYKIT_RAPIDAPI_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "currencykit-0886f27f",
+        "capability": {
+          "type": "exchange-rate",
+          "searchable": false,
+          "description": "ECB 欧元参考汇率中的一个货币对汇率。省略日期时读取最新参考汇率；指定日期时读取该日期或之前最近一个 ECB 工作日的参考汇率。",
+          "refSyntax": "currencykit-0886f27f@exchange-rate=<BASE>:<QUOTE>[:<YYYY-MM-DD>]",
+          "examples": [
+            "currencykit-0886f27f@exchange-rate=EUR:USD",
+            "currencykit-0886f27f@exchange-rate=EUR:USD:2024-01-02"
           ]
         }
       }
@@ -6932,6 +7185,71 @@
           "refSyntax": "docloom-8b3afab9@table=<PDF URL>",
           "examples": [
             "docloom-8b3afab9@table=https://arxiv.org/pdf/1706.03762"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "docudetect-3e147800",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "mediasave/docudetect-ai",
+    "url": "https://docudetect.com/mcp",
+    "objects": [
+      "document",
+      "template"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "DocuDetect 文档与表单模板",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a4ff2d0198048f4ffb2b61634b8c5ddd33824b0988230c33e3ce7d0ade4ade82",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "DOCUDETECT_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "docudetect-3e147800",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "DocuDetect 账户中的 PDF 文档，包括草稿、已发送、已完成或已取消的签署文档。只读返回文档字段、签署状态和修订号，不修改、不发送、不签署。",
+          "refSyntax": "docudetect-3e147800@document=id:<documentId> 或 docudetect-3e147800@document=title:<urlencoded exact title>",
+          "examples": [
+            "docudetect-3e147800@document=title:Sample%20Showing%20Instructions",
+            "docudetect-3e147800@document=title:Seller%20disclosure%20(no%20fields)"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "docudetect-3e147800",
+        "capability": {
+          "type": "template",
+          "searchable": false,
+          "description": "DocuDetect 模板库中的可复用 PDF 表单或母版（master form），只读返回模板及其字段定义。",
+          "refSyntax": "docudetect-3e147800@template=id:<templateId> 或 docudetect-3e147800@template=title:<urlencoded exact title>",
+          "examples": [
+            "docudetect-3e147800@template=title:Sample%20Listing%20Agreement"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:docudetect-3e147800",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Sample Listing Agreement",
+            "Showing Instructions",
+            "draft"
           ]
         }
       }
@@ -12604,6 +12922,82 @@
           "examples": [
             "Hades",
             "Elden Ring"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "jurimetriaes-jues-22d34f51",
+    "platforms": [],
+    "domain": "research",
+    "repo": "jurimetriaes/jurimetriaes-mcp",
+    "url": "https://jurimetriaes.com/mcp",
+    "objects": [
+      "citation",
+      "law",
+      "profile"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "JurimetriaES (JUES)",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "609dd07b64ee29ca07401d95f2d904c286474ff305076cefc800cc0651bbafda",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "JUES_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "jurimetriaes-jues-22d34f51",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "TJES 裁判文书（acórdão）引用记录；按 CNJ 案号冷启动读取，供后续引用、分析与核对。",
+          "refSyntax": "jurimetriaes-jues-22d34f51@citation=processo=<numero_CNJ>&ramo=<criminal|civel>",
+          "examples": [
+            "jurimetriaes-jues-22d34f51@citation=processo=0000000-00.0000.8.08.0000&ramo=criminal"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "jurimetriaes-jues-22d34f51",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "STF/STJ 的法律、 súmula 或 tema 规范文本；通过类型、编号和可选机关唯一定位后读取。",
+          "refSyntax": "jurimetriaes-jues-22d34f51@law=tipo=<lei|sumula|tema>&numero=<numero>&orgao=<STF|STJ>",
+          "examples": [
+            "jurimetriaes-jues-22d34f51@law=tipo=sumula&numero=231&orgao=STJ"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "jurimetriaes-jues-22d34f51",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "法官裁判画像：指定法官、诉讼领域和可选案件类别代码，返回其裁判倾向及与所在法庭的比较。",
+          "refSyntax": "jurimetriaes-jues-22d34f51@profile=nome=<nome>&ramo=<criminal|civel>&classe=<codigo>",
+          "examples": [
+            "jurimetriaes-jues-22d34f51@profile=nome=Robson%20Luiz%20Albanez&ramo=civel&classe=15"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:jurimetriaes-jues-22d34f51",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "HC por excesso de prazo na prisão preventiva"
           ]
         }
       }
@@ -24109,6 +24503,117 @@
           "refSyntax": "transcriptmagic-92325f96@transcript=<encodeURIComponent(公开页面链接)>",
           "examples": [
             "transcriptmagic-92325f96@transcript=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "transloadit-media-processing-70dcdcaf",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "transloadit/node-sdk",
+    "url": "https://api2.transloadit.com/mcp",
+    "objects": [
+      "doc",
+      "robot",
+      "robot_catalog",
+      "template_catalog",
+      "profile"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Transloadit 媒体处理只读能力",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "80ad48ffccb22c4f9d8880e60c275be1dd5a034d0af144e85488c542334e9d9f",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "TRANSLOADIT_KEY",
+        "TRANSLOADIT_SECRET"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "transloadit-media-processing-70dcdcaf",
+        "capability": {
+          "type": "doc",
+          "searchable": false,
+          "description": "Transloadit 公开文档页面，可按 Unicode 字符偏移分页读取 Markdown 内容。",
+          "refSyntax": "transloadit-media-processing-70dcdcaf@doc=/docs/<path>?start=<offset>&max=<chars>",
+          "examples": [
+            "transloadit-media-processing-70dcdcaf@doc=/docs/sdks/mcp-server"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "transloadit-media-processing-70dcdcaf",
+        "capability": {
+          "type": "robot",
+          "searchable": false,
+          "description": "Transloadit Robot 的参数说明，包括摘要、必填参数、可选参数和示例。",
+          "refSyntax": "transloadit-media-processing-70dcdcaf@robot=/<category>/<name>",
+          "examples": [
+            "transloadit-media-processing-70dcdcaf@robot=/image/resize"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "transloadit-media-processing-70dcdcaf",
+        "capability": {
+          "type": "robot_catalog",
+          "searchable": false,
+          "description": "一页 Transloadit Robot 目录，行内条目是指向 robot 对象的引用记录，可通过 links.next 继续翻页。",
+          "refSyntax": "transloadit-media-processing-70dcdcaf@robot_catalog=limit=<n>&category=<category>&search=<text>&cursor=<cursor>",
+          "examples": [
+            "transloadit-media-processing-70dcdcaf@robot_catalog=limit=20"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "transloadit-media-processing-70dcdcaf",
+        "capability": {
+          "type": "template_catalog",
+          "searchable": false,
+          "description": "一页 Transloadit Template 目录。上游没有按 ID 读取单个 Template 的只读工具，因此模板行内嵌在本对象中。",
+          "refSyntax": "transloadit-media-processing-70dcdcaf@template_catalog=page=<n>&page_size=<n>&sort=<field>&order=<asc|desc>&keywords=<term>&include_builtin=<mode>&include_content=<true|false>",
+          "examples": [
+            "transloadit-media-processing-70dcdcaf@template_catalog=page=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "transloadit-media-processing-70dcdcaf",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "当前 Transloadit 凭据对应的 Workspace 资料。",
+          "refSyntax": "transloadit-media-processing-70dcdcaf@profile=me",
+          "examples": [
+            "transloadit-media-processing-70dcdcaf@profile=me"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:transloadit-media-processing-70dcdcaf",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "image resize robot",
+            "video encoding",
+            "document convert"
           ]
         }
       }
