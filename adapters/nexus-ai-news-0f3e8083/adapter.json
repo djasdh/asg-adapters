@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "nexus-ai-news-0f3e8083",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "37134154db57141204e1f0fff6f74fd3b0ae1df12a906330d990f752e5f76f95",
+    "index.mjs": "e57b947d69c0278375f9890abdc6a963401a540d04c9d323f77805954593c816",
+    "gateway.yaml": "6efcb1771fd93233b26b80440a73c89893be076053e8db3f72072ce997a95f7c"
+  }
+}

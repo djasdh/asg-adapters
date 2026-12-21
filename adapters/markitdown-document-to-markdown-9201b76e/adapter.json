@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "markitdown-document-to-markdown-9201b76e",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "e0615eaf29bfc9f5fa3aac13a6a203eec91f1e11da81bca504278a8205ffa2b2",
+    "index.mjs": "2a8016e59960d324f2e43d6c49abfea81aacd6f2249a0a8965bf2aa4842635d6",
+    "gateway.yaml": "c35afc9fb4e1435ae7214e1d1f5715f689603ec97b74b7def38c134278548d2f"
+  }
+}

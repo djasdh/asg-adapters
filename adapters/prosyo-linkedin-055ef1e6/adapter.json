@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "prosyo-linkedin-055ef1e6",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "2161203d9bf8fb8e33e307ecb87a8b2012e6d68b078af94f6becd0077f3e2875",
+    "index.mjs": "7711feddb30e98c6f27211bb4141c48f318cd694e9dd3b52465fb7a3ea930bb3",
+    "gateway.yaml": "884bae7efe10ec86002edcf664ececacb4356430df503641e786598ab98f56c4"
+  }
+}

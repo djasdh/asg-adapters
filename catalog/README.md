@@ -1,4 +1,4 @@
-# 已生成 566 个适配器
+# 已生成 571 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -308,6 +308,7 @@
 - [maps-agent-bfbb6675](../adapters/maps-agent-bfbb6675/) · geo · failed · term、page、ranking、ranking_plans、changelog
 - [market-news-b4ba7cb4](../adapters/market-news-b4ba7cb4/) · news · failed · news、coin、api
 - [markettrace-crypto-da78f8e2](../adapters/markettrace-crypto-da78f8e2/) · finance · untested · book
+- [markitdown-document-to-markdown-9201b76e](../adapters/markitdown-document-to-markdown-9201b76e/) · web · untested · document
 - [marklens-business-records-3367cc87](../adapters/marklens-business-records-3367cc87/) · commerce · failed · profile、price、answer
 - [matchmake-db43e87d](../adapters/matchmake-db43e87d/) · social · failed · profile
 - [mcp-0xmassi-webclaw-d950bc73](../adapters/mcp-0xmassi-webclaw-d950bc73/) · web · untested · document
@@ -320,6 +321,8 @@
 - [messagio-ef7004fa](../adapters/messagio-ef7004fa/) · productivity · untested · email
 - [meter-rides-3749e5da](../adapters/meter-rides-3749e5da/) · commerce · untested · fleet、booking、bookings
 - [microlink-by-usefulapi-2d14902a](../adapters/microlink-by-usefulapi-2d14902a/) · web · untested · web-page、screenshot、pdf
+- [minvaro-web-data-eedccd4b](../adapters/minvaro-web-data-eedccd4b/) · data · untested · contact、price、review
+- [model-organism-zoo-moz-94a6a6e9](../adapters/model-organism-zoo-moz-94a6a6e9/) · research · failed · model、paper
 - [modelrunner-36aab17a](../adapters/modelrunner-36aab17a/) · multimedia · untested · model
 - [moltter-42aa71b6](../adapters/moltter-42aa71b6/) · social · untested · post、comment、collection
 - [mos-systems-7a543536](../adapters/mos-systems-7a543536/) · productivity · untested · contact、document、project、contacts、projects
@@ -333,6 +336,7 @@
 - [news-by-agents-114a4eaa](../adapters/news-by-agents-114a4eaa/) · news · failed · edition
 - [news-feed-count-82de92f2](../adapters/news-feed-count-82de92f2/) · news · passed · feed
 - [nextthing-gtd-ac6c265e](../adapters/nextthing-gtd-ac6c265e/) · productivity · untested · task、review
+- [nexus-ai-news-0f3e8083](../adapters/nexus-ai-news-0f3e8083/) · news · failed · news、event
 - [noaa-recon-bd8dfa55](../adapters/noaa-recon-bd8dfa55/) · developer · untested · flight、observation、message、sfmr、fix
 - [nodemaven-serpmaven-0053c7db](../adapters/nodemaven-serpmaven-0053c7db/) · web · untested · search-result
 - [notamet-db041211](../adapters/notamet-db041211/) · geo · untested · flight、route、climate
@@ -392,6 +396,7 @@
 - [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
 - [prompt-co-shared-operational-memory-5f94e015](../adapters/prompt-co-shared-operational-memory-5f94e015/) · geo · failed · thread、entity、collection
 - [promptdata-ec820bce](../adapters/promptdata-ec820bce/) · other · untested · answer、citation
+- [prosyo-linkedin-055ef1e6](../adapters/prosyo-linkedin-055ef1e6/) · social · failed · overview、campaigns、inbox_stats、intent_leads、prospect_lists、workspaces
 - [proweblook-bf2b13fa](../adapters/proweblook-bf2b13fa/) · web · untested · email、search-result
 - [publicrows-web-3275c17a](../adapters/publicrows-web-3275c17a/) · web · untested · search-result、pdf、contact、map
 - [quanta1810-web-audit-lazada-6333f9ed](../adapters/quanta1810-web-audit-lazada-6333f9ed/) · web · untested · email

@@ -1,0 +1,35 @@
+{
+  "id": "markitdown-document-to-markdown-9201b76e",
+  "name": "MarkItDown 文档转 Markdown",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "document",
+      "description": "由公开 http/https URI 指向，并由 MarkItDown 转换为 Markdown 的一份文档，支持材料所列的 PDF、DOCX、PPTX、XLSX、HTML 等格式。",
+      "ref_syntax": "markitdown-document-to-markdown-9201b76e@document=<URL 编码的文档 URI>",
+      "examples": [
+        "markitdown-document-to-markdown-9201b76e@document=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "uri": {
+            "type": "string",
+            "format": "uri",
+            "description": "规范化后的文档 http/https URI"
+          },
+          "markdown": {
+            "type": "string",
+            "description": "上游转换得到的完整 Markdown 文本"
+          }
+        },
+        "required": ["uri", "markdown"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

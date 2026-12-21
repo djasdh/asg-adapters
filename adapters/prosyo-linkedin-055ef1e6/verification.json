@@ -1,0 +1,101 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "prosyo-linkedin-055ef1e6"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:prosyo_linkedin_get_inbox_stats"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:prosyo_linkedin_get_overview"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:prosyo_linkedin_list_campaigns"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:prosyo_linkedin_list_intent_leads"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:prosyo_linkedin_list_lists"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:prosyo_linkedin_list_workspaces"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "prosyo-linkedin-055ef1e6"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prosyo-linkedin-055ef1e6@overview=current",
+      "code": "OBJECT_READ_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prosyo-linkedin-055ef1e6@campaigns=all",
+      "code": "OBJECT_READ_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prosyo-linkedin-055ef1e6@inbox_stats=current",
+      "code": "OBJECT_READ_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prosyo-linkedin-055ef1e6@intent_leads=all",
+      "code": "OBJECT_READ_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prosyo-linkedin-055ef1e6@prospect_lists=all",
+      "code": "OBJECT_READ_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "prosyo-linkedin-055ef1e6@workspaces=all",
+      "code": "OBJECT_READ_FAILED"
+    }
+  ],
+  "adapterId": "prosyo-linkedin-055ef1e6",
+  "version": "0.1.0",
+  "packageSha256": "4dfd08ec6d7ef4050f23e5d80aa043a029c8ebb20b0b5da889337f70e9d1a3cf",
+  "reason": "检查失败",
+  "elapsedMs": 605
+}

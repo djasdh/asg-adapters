@@ -1,0 +1,83 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "minvaro-web-data-eedccd4b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:minvaro_contact_enrichment",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:minvaro_shopify_price_monitor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:minvaro_app_store_review_insights",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:minvaro_dataset_items",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "minvaro-web-data-eedccd4b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "minvaro-web-data-eedccd4b@contact=apify.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "minvaro-web-data-eedccd4b@price=store=allbirds.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "minvaro-web-data-eedccd4b@review=app=1232780281",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "minvaro-web-data-eedccd4b",
+  "version": "0.1.0",
+  "packageSha256": "eb4f6c5c9316c83f4ba3eedaae5ca8aa8142952f9a9ad5cefb8bac0bd1d373e5",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 768
+}

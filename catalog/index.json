@@ -18985,6 +18985,45 @@
     ]
   },
   {
+    "adapterId": "markitdown-document-to-markdown-9201b76e",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "quickdraw84/markitdown-mcp",
+    "url": "https://mcp.apify.com?tools=quickdraw/markitdown-mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "MarkItDown 文档转 Markdown",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "2ff7b78c140a26ba11b03f3b73cc16bdf1e5c35f24ffa09194c7466e0de8e57b",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "markitdown-document-to-markdown-9201b76e",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "由公开 http/https URI 指向，并由 MarkItDown 转换为 Markdown 的一份文档，支持材料所列的 PDF、DOCX、PPTX、XLSX、HTML 等格式。",
+          "refSyntax": "markitdown-document-to-markdown-9201b76e@document=<URL 编码的文档 URI>",
+          "examples": [
+            "markitdown-document-to-markdown-9201b76e@document=https%3A%2F%2Fexample.com%2F"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "marklens-business-records-3367cc87",
     "platforms": [],
     "domain": "commerce",
@@ -19637,6 +19676,141 @@
           "refSyntax": "microlink-by-usefulapi-2d14902a@pdf=<URL 编码的 http/https 地址>",
           "examples": [
             "microlink-by-usefulapi-2d14902a@pdf=https%3A%2F%2Fexample.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "minvaro-web-data-eedccd4b",
+    "platforms": [
+      "apify",
+      "shopify",
+      "github"
+    ],
+    "domain": "data",
+    "repo": "minvaro-hq/minvaro-examples",
+    "url": "https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment",
+    "objects": [
+      "contact",
+      "price",
+      "review"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Minvaro 公开网页数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "eb4f6c5c9316c83f4ba3eedaae5ca8aa8142952f9a9ad5cefb8bac0bd1d373e5",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "minvaro-web-data-eedccd4b",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "按公司域名读取公开联系信息与网站技术栈；一次调用返回指定域名的联系人记录。",
+          "refSyntax": "minvaro-web-data-eedccd4b@contact=<domain>",
+          "examples": [
+            "minvaro-web-data-eedccd4b@contact=apify.com",
+            "minvaro-web-data-eedccd4b@contact=basecamp.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "minvaro-web-data-eedccd4b",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "按 Shopify 店铺域名读取一页商品变体价格快照，价格行内嵌在 data.prices 中。",
+          "refSyntax": "minvaro-web-data-eedccd4b@price=store=<domain>",
+          "examples": [
+            "minvaro-web-data-eedccd4b@price=store=allbirds.com",
+            "minvaro-web-data-eedccd4b@price=store=kyliecosmetics.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "minvaro-web-data-eedccd4b",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "按 App Store 应用标识读取该应用的评论摘录与洞察报告；评论行内嵌在 data.reviews 中。",
+          "refSyntax": "minvaro-web-data-eedccd4b@review=app=<appIdOrUrl>",
+          "examples": [
+            "minvaro-web-data-eedccd4b@review=app=1232780281",
+            "minvaro-web-data-eedccd4b@review=app=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fnotion-notes-tasks-ai%2Fid1232780281"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "model-organism-zoo-moz-94a6a6e9",
+    "platforms": [
+      "github"
+    ],
+    "domain": "research",
+    "repo": "williamcodes/model-organism-zoo",
+    "url": "https://model-organism-zoo-api.vercel.app/mcp",
+    "objects": [
+      "model",
+      "paper"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Model Organism Zoo (MOZ)",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "24b1950e1835a1beedb476a4f047a35a0ce84a5dd1eb038c140de7b80f493f5d",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "model-organism-zoo-moz-94a6a6e9",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "MOZ 收录的一个研究模型或智能体群体条目，包含行为、设置、证据、局限、标签和资源链接。",
+          "refSyntax": "model-organism-zoo-moz-94a6a6e9@model=<organism-id>",
+          "examples": [
+            "model-organism-zoo-moz-94a6a6e9@model=claude-3-opus-alignment-faking-prompted"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "model-organism-zoo-moz-94a6a6e9",
+        "capability": {
+          "type": "paper",
+          "searchable": false,
+          "description": "某条 MOZ 生物体记录标注的主要论文；以承载它的生物体条目与其 Paper URL 共同定位。",
+          "refSyntax": "model-organism-zoo-moz-94a6a6e9@paper=<organism-id>",
+          "examples": [
+            "model-organism-zoo-moz-94a6a6e9@paper=claude-3-opus-alignment-faking-prompted"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:moz",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "alignment faking",
+            "sycophancy",
+            "animal welfare"
           ]
         }
       }
@@ -20425,6 +20599,71 @@
           "examples": [
             "call dentist",
             "prepare weekly review"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "nexus-ai-news-0f3e8083",
+    "platforms": [
+      "github"
+    ],
+    "domain": "news",
+    "repo": "99darwin/nexus",
+    "url": "https://nexus.carapace.bot/mcp",
+    "objects": [
+      "news",
+      "event"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Nexus AI News",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d17b6cda6c988c17d2f32c9347b030e39af2714c68988c05cdb8d31c8fdb0df4",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "nexus-ai-news-0f3e8083",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "Nexus AI 新闻页或指定新闻条目；上游不返回独立新闻 ID，条目以 URL 与标题生成的引用定位，列表行内嵌在 data.items 中。",
+          "refSyntax": "nexus-ai-news-0f3e8083@news=<latest|search|item>[&参数...]",
+          "examples": [
+            "nexus-ai-news-0f3e8083@news=latest&limit=5",
+            "nexus-ai-news-0f3e8083@news=search&q=agents&limit=5"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "nexus-ai-news-0f3e8083",
+        "capability": {
+          "type": "event",
+          "searchable": false,
+          "description": "按事件类型汇总的覆盖统计对象，对应上游 event_type 分类维度上的条目数。",
+          "refSyntax": "nexus-ai-news-0f3e8083@event=<event_type>",
+          "examples": [
+            "nexus-ai-news-0f3e8083@event=funding"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:nexus-ai-news-0f3e8083",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "AI funding rounds",
+            "open-weight reasoning model",
+            "robotics launch"
           ]
         }
       }
@@ -24119,6 +24358,115 @@
           "refSyntax": "promptdata-ec820bce@citation=<answer_id>~<position>",
           "examples": [
             "promptdata-ec820bce@citation=ans_01JABCDEF~0"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "prosyo-linkedin-055ef1e6",
+    "platforms": [
+      "linkedin",
+      "github"
+    ],
+    "domain": "social",
+    "repo": "prosyo-ai/linkedin-mcp",
+    "url": "https://app.prosyo.com/ai",
+    "objects": [
+      "overview",
+      "campaigns",
+      "inbox_stats",
+      "intent_leads",
+      "prospect_lists",
+      "workspaces"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Prosyo LinkedIn 外联工作台",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "4dfd08ec6d7ef4050f23e5d80aa043a029c8ebb20b0b5da889337f70e9d1a3cf",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "prosyo-linkedin-055ef1e6",
+        "capability": {
+          "type": "overview",
+          "searchable": false,
+          "description": "当前 Prosyo 工作区概览：运行中的活动、回复、未读会话、额度与账号健康状况。",
+          "refSyntax": "prosyo-linkedin-055ef1e6@overview=<view>",
+          "examples": [
+            "prosyo-linkedin-055ef1e6@overview=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "prosyo-linkedin-055ef1e6",
+        "capability": {
+          "type": "campaigns",
+          "searchable": false,
+          "description": "当前凭据可访问的 LinkedIn 与邮件外联活动列表及其表现。",
+          "refSyntax": "prosyo-linkedin-055ef1e6@campaigns=<view>",
+          "examples": [
+            "prosyo-linkedin-055ef1e6@campaigns=all"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "prosyo-linkedin-055ef1e6",
+        "capability": {
+          "type": "inbox_stats",
+          "searchable": false,
+          "description": "收件箱回复统计：按活动查看回复率，以及按标签分组的待回复数量。",
+          "refSyntax": "prosyo-linkedin-055ef1e6@inbox_stats=<view>",
+          "examples": [
+            "prosyo-linkedin-055ef1e6@inbox_stats=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "prosyo-linkedin-055ef1e6",
+        "capability": {
+          "type": "intent_leads",
+          "searchable": false,
+          "description": "正在显示购买信号的意向线索列表，包含意向分、匹配分与购买时机说明。",
+          "refSyntax": "prosyo-linkedin-055ef1e6@intent_leads=<view>",
+          "examples": [
+            "prosyo-linkedin-055ef1e6@intent_leads=all"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "prosyo-linkedin-055ef1e6",
+        "capability": {
+          "type": "prospect_lists",
+          "searchable": false,
+          "description": "当前工作区中的潜在客户名单列表。",
+          "refSyntax": "prosyo-linkedin-055ef1e6@prospect_lists=<view>",
+          "examples": [
+            "prosyo-linkedin-055ef1e6@prospect_lists=all"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "prosyo-linkedin-055ef1e6",
+        "capability": {
+          "type": "workspaces",
+          "searchable": false,
+          "description": "当前账号可进入的客户工作区列表，适用于代运营或多客户场景。",
+          "refSyntax": "prosyo-linkedin-055ef1e6@workspaces=<view>",
+          "examples": [
+            "prosyo-linkedin-055ef1e6@workspaces=all"
           ]
         }
       }

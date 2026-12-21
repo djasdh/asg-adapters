@@ -1,0 +1,65 @@
+search:
+  sources:
+    prosyo_linkedin_get_overview:
+      type: mcp
+      adapter_only: true
+      tool: get_overview
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-remote", "https://app.prosyo.com/ai"]
+      timeout_ms: 120000
+    prosyo_linkedin_list_campaigns:
+      type: mcp
+      adapter_only: true
+      tool: list_campaigns
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-remote", "https://app.prosyo.com/ai"]
+      timeout_ms: 120000
+    prosyo_linkedin_get_inbox_stats:
+      type: mcp
+      adapter_only: true
+      tool: get_inbox_stats
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-remote", "https://app.prosyo.com/ai"]
+      timeout_ms: 120000
+    prosyo_linkedin_list_intent_leads:
+      type: mcp
+      adapter_only: true
+      tool: list_intent_leads
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-remote", "https://app.prosyo.com/ai"]
+      timeout_ms: 120000
+    prosyo_linkedin_list_lists:
+      type: mcp
+      adapter_only: true
+      tool: list_lists
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-remote", "https://app.prosyo.com/ai"]
+      timeout_ms: 120000
+    prosyo_linkedin_list_workspaces:
+      type: mcp
+      adapter_only: true
+      tool: list_workspaces
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-remote", "https://app.prosyo.com/ai"]
+      timeout_ms: 120000
+extensions:
+  prosyo-linkedin-055ef1e6:
+    mcp_sources:
+      - prosyo_linkedin_get_overview
+      - prosyo_linkedin_list_campaigns
+      - prosyo_linkedin_get_inbox_stats
+      - prosyo_linkedin_list_intent_leads
+      - prosyo_linkedin_list_lists
+      - prosyo_linkedin_list_workspaces

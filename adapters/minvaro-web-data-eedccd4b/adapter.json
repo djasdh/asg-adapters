@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "minvaro-web-data-eedccd4b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "40477be029ae8a6b9695263da5b8bffa7ed390563713926f4060c62afcf52b51",
+    "index.mjs": "6b4b5fcc4366e3bbd2c71c40b50e9620d92a8407e01d9cc88f711a3af2bde312",
+    "gateway.yaml": "4ca77a1d8516ae264bdbd918a66fcf0f5f2cf8c0e06e9149a009f5ec0cb80cf1"
+  }
+}

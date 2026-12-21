@@ -1,0 +1,77 @@
+{
+  "id": "prosyo-linkedin-055ef1e6",
+  "name": "Prosyo LinkedIn 外联工作台",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "overview",
+      "description": "当前 Prosyo 工作区概览：运行中的活动、回复、未读会话、额度与账号健康状况。",
+      "ref_syntax": "prosyo-linkedin-055ef1e6@overview=<view>",
+      "examples": ["prosyo-linkedin-055ef1e6@overview=current"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true,
+        "description": "上游 get_overview 返回的工作区概览数据，字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "campaigns",
+      "description": "当前凭据可访问的 LinkedIn 与邮件外联活动列表及其表现。",
+      "ref_syntax": "prosyo-linkedin-055ef1e6@campaigns=<view>",
+      "examples": ["prosyo-linkedin-055ef1e6@campaigns=all"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true,
+        "description": "上游 list_campaigns 返回的活动数据，字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "inbox_stats",
+      "description": "收件箱回复统计：按活动查看回复率，以及按标签分组的待回复数量。",
+      "ref_syntax": "prosyo-linkedin-055ef1e6@inbox_stats=<view>",
+      "examples": ["prosyo-linkedin-055ef1e6@inbox_stats=current"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true,
+        "description": "上游 get_inbox_stats 返回的回复率与待回复分组数据，字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "intent_leads",
+      "description": "正在显示购买信号的意向线索列表，包含意向分、匹配分与购买时机说明。",
+      "ref_syntax": "prosyo-linkedin-055ef1e6@intent_leads=<view>",
+      "examples": ["prosyo-linkedin-055ef1e6@intent_leads=all"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true,
+        "description": "上游 list_intent_leads 返回的意向线索数据，字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "prospect_lists",
+      "description": "当前工作区中的潜在客户名单列表。",
+      "ref_syntax": "prosyo-linkedin-055ef1e6@prospect_lists=<view>",
+      "examples": ["prosyo-linkedin-055ef1e6@prospect_lists=all"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true,
+        "description": "上游 list_lists 返回的名单数据，字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "workspaces",
+      "description": "当前账号可进入的客户工作区列表，适用于代运营或多客户场景。",
+      "ref_syntax": "prosyo-linkedin-055ef1e6@workspaces=<view>",
+      "examples": ["prosyo-linkedin-055ef1e6@workspaces=all"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true,
+        "description": "上游 list_workspaces 返回的工作区数据，字段以上游实际响应为准。"
+      }
+    }
+  ]
+}

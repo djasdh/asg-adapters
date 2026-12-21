@@ -1,0 +1,21 @@
+search:
+  sources:
+    moz_search_organisms:
+      type: mcp
+      adapter_only: true
+      tool: search_organisms
+      transport:
+        type: http
+        url: https://model-organism-zoo-api.vercel.app/mcp
+      timeout_ms: 30000
+    moz_get_organism:
+      type: mcp
+      adapter_only: true
+      tool: get_organism
+      transport:
+        type: http
+        url: https://model-organism-zoo-api.vercel.app/mcp
+      timeout_ms: 30000
+extensions:
+  model-organism-zoo-moz-94a6a6e9:
+    mcp_sources: [moz_search_organisms, moz_get_organism]

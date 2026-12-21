@@ -1,0 +1,70 @@
+{
+  "id": "nexus-ai-news-0f3e8083",
+  "name": "Nexus AI News",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:nexus-ai-news-0f3e8083",
+      "name": "Nexus AI 新闻",
+      "description": "搜索去重、分类后的 AI 行业新闻，返回可冷启动读取的新闻候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "news",
+      "description": "Nexus AI 新闻页或指定新闻条目；上游不返回独立新闻 ID，条目以 URL 与标题生成的引用定位，列表行内嵌在 data.items 中。",
+      "ref_syntax": "nexus-ai-news-0f3e8083@news=<latest|search|item>[&参数...]",
+      "examples": [
+        "nexus-ai-news-0f3e8083@news=latest&limit=5",
+        "nexus-ai-news-0f3e8083@news=search&q=agents&limit=5"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["items"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["title", "url", "ref"],
+              "properties": {
+                "ref": { "type": "string" },
+                "title": { "type": "string" },
+                "url": { "type": "string" },
+                "source": { "type": "string" },
+                "published_at": { "type": "string" },
+                "excerpt": { "type": ["string", "null"] },
+                "vertical": { "type": ["string", "null"] },
+                "event_type": { "type": ["string", "null"] },
+                "significance": { "type": ["number", "null"] }
+              }
+            }
+          },
+          "next_cursor": { "type": ["string", "null"] },
+          "query": { "type": "string" }
+        }
+      }
+    },
+    {
+      "type": "event",
+      "description": "按事件类型汇总的覆盖统计对象，对应上游 event_type 分类维度上的条目数。",
+      "ref_syntax": "nexus-ai-news-0f3e8083@event=<event_type>",
+      "examples": [
+        "nexus-ai-news-0f3e8083@event=funding"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["event_type", "count"],
+        "properties": {
+          "event_type": { "type": "string" },
+          "count": { "type": "number" },
+          "total": { "type": ["number", "null"] }
+        }
+      }
+    }
+  ]
+}

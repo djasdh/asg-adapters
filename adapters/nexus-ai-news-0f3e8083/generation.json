@@ -1,0 +1,18 @@
+{
+  "adapterId": "nexus-ai-news-0f3e8083",
+  "revision": "0a59cfc30887f94924f0426b8cef8ca6a7ff9d1a",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 51682,
+      "output": 6086,
+      "reasoning": 29254,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 203504
+}

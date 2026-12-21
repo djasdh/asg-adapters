@@ -1,0 +1,49 @@
+search:
+  sources:
+    minvaro_contact_enrichment:
+      type: mcp
+      adapter_only: true
+      tool: minvaro--website-contact-enrichment
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 300000
+    minvaro_shopify_price_monitor:
+      type: mcp
+      adapter_only: true
+      tool: minvaro--shopify-price-monitor
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 300000
+    minvaro_app_store_review_insights:
+      type: mcp
+      adapter_only: true
+      tool: minvaro--app-store-review-insights
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=minvaro/ats-jobs-radar,minvaro/company-hiring-signals,minvaro/brand-name-domain-finder,minvaro/app-store-review-insights,minvaro/google-play-review-insights,minvaro/shopify-price-monitor,minvaro/website-contact-enrichment"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 300000
+    minvaro_dataset_items:
+      type: mcp
+      adapter_only: true
+      tool: get-dataset-items
+      transport:
+        type: http
+        url: "https://mcp.apify.com/"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+extensions:
+  minvaro-web-data-eedccd4b:
+    mcp_sources:
+      - minvaro_contact_enrichment
+      - minvaro_shopify_price_monitor
+      - minvaro_app_store_review_insights
+      - minvaro_dataset_items

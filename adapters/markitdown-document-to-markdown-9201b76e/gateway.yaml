@@ -1,0 +1,16 @@
+search:
+  sources:
+    markitdown_convert_to_markdown:
+      type: mcp
+      adapter_only: true
+      tool: convert_to_markdown
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=quickdraw/markitdown-mcp"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 180000
+extensions:
+  markitdown-document-to-markdown-9201b76e:
+    mcp_sources:
+      - markitdown_convert_to_markdown
