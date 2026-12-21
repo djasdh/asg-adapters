@@ -1,0 +1,60 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@country=thailand"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@country_list=all"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@pricing=all"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@weather=thailand",
+      "code": "OBJECT_AUTH_REQUIRED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@company=OpenAI",
+      "code": "OBJECT_AUTH_REQUIRED"
+    }
+  ],
+  "adapterId": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 5847
+}

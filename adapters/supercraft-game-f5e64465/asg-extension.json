@@ -1,0 +1,49 @@
+{
+  "id": "supercraft-game-f5e64465",
+  "name": "Supercraft 游戏服务器",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:supercraft-game-f5e64465",
+      "name": "Supercraft 游戏",
+      "description": "按名称搜索 Supercraft 托管列表中的 Palworld、Project Zomboid 等游戏"
+    }
+  ],
+  "objects": [
+    {
+      "type": "game",
+      "description": "Supercraft 托管列表中可独立寻址的游戏条目，数据来自免登录的 list_games",
+      "ref_syntax": "supercraft-game-f5e64465@game=<游戏标识>",
+      "examples": [
+        "supercraft-game-f5e64465@game=palworld",
+        "supercraft-game-f5e64465@game=project-zomboid"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "归一化后的稳定游戏标识"
+          },
+          "name": {
+            "type": "string",
+            "description": "游戏名称"
+          },
+          "description": {
+            "type": "string",
+            "description": "游戏简介，上游提供时返回"
+          },
+          "source": {
+            "type": "object",
+            "description": "list_games 返回的原始游戏条目"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "sig-ai-ocean-407c8143",
+  "revision": "431e4ff26270940e2e137188e81f9f52fe00e6ef",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4801,
+      "output": 2908,
+      "reasoning": 6830,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 110272
+}

@@ -1478,6 +1478,17 @@
     "status": "passed"
   },
   {
+    "adapterId": "invos-03ea40c1",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "mdata-group/invoice-mcp",
+    "url": "https://mdata-mcp.invos.com.tw/invoice/mcp",
+    "objects": [
+      "period"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -6208,6 +6219,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "xrplme-paid-data-apis-for-ai-agents-f1fd81eb",
+    "platforms": [
+      "github"
+    ],
+    "domain": "data",
+    "repo": "DaimyoVegan/xrplme-mcp-server",
+    "url": "https://api.xrplme.online/mcp",
+    "objects": [
+      "country",
+      "country_list",
+      "pricing",
+      "weather",
+      "company"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -6480,6 +6508,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "sig-ai-ocean-407c8143",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "sigaihealth/marinemodels",
+    "url": "https://ocean.sig.ai/api/mcp",
+    "objects": [
+      "dataset",
+      "model"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -6549,6 +6591,17 @@
       "contract"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "supercraft-game-f5e64465",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "numlu/mcp-server",
+    "url": "https://claws.supercraft.host/mcp",
+    "objects": [
+      "game"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "wwai-bio-microscope-5eb07791",

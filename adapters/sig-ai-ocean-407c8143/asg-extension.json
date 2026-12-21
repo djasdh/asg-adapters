@@ -1,0 +1,38 @@
+{
+  "id": "sig-ai-ocean-407c8143",
+  "name": "SIG.AI Ocean",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "dataset",
+      "description": "SIG.AI Ocean 数据源目录中的海洋数据集记录，包含许可、访问方式和链接检查信息。",
+      "ref_syntax": "sig-ai-ocean-407c8143@dataset=<id>",
+      "examples": ["sig-ai-ocean-407c8143@dataset=IFCB"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "model",
+      "description": "SIG.AI Ocean 模型目录中的海洋模型记录，包含输入、许可、评估协议和访问状态。",
+      "ref_syntax": "sig-ai-ocean-407c8143@model=<id>",
+      "examples": ["sig-ai-ocean-407c8143@model=GLONET"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:sig-ai-ocean-407c8143",
+      "name": "SIG.AI Ocean",
+      "description": "搜索 SIG.AI Ocean 的海洋数据集与模型目录记录。"
+    }
+  ]
+}

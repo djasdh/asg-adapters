@@ -1,4 +1,4 @@
-# 已生成 456 个适配器
+# 已生成 460 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -103,6 +103,7 @@
 - [sinoev-china-ev-vin-battery-soh-707bfe10](../adapters/sinoev-china-ev-vin-battery-soh-707bfe10/) · chinese · failed · plans、vin_check
 - [multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49](../adapters/multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49/) · chinese · failed · ziwei_chart、daliuren_chart
 - [cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7](../adapters/cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7/) · chinese · passed · iching_hexagram、almanac、bazi_benchmark
+- [invos-03ea40c1](../adapters/invos-03ea40c1/) · chinese · untested · period
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -429,6 +430,7 @@
 - [all-ai-llc-documents-pdfs-codes-and-ad660c54](../adapters/all-ai-llc-documents-pdfs-codes-and-ad660c54/) · data · failed · api、catalog
 - [colddata-5f9bd5af](../adapters/colddata-5f9bd5af/) · data · partial · dataset、collection
 - [suprsend-a9d85c48](../adapters/suprsend-a9d85c48/) · data · untested · user、workflow、notification
+- [xrplme-paid-data-apis-for-ai-agents-f1fd81eb](../adapters/xrplme-paid-data-apis-for-ai-agents-f1fd81eb/) · data · partial · country、country_list、pricing、weather、company
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · failed · law、article、citation
@@ -448,11 +450,13 @@
 - [berthtime-cfe1e58e](../adapters/berthtime-cfe1e58e/) · environment · untested · shipment、shipments
 - [pondlog-inaturalist-eba24cb5](../adapters/pondlog-inaturalist-eba24cb5/) · environment · partial · observation、species、place、observation_list
 - [scorelook-us-real-leather-makeup-0c6b3ed9](../adapters/scorelook-us-real-leather-makeup-0c6b3ed9/) · environment · failed · climate、price
+- [sig-ai-ocean-407c8143](../adapters/sig-ai-ocean-407c8143/) · environment · partial · dataset、model
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection
 - [movie-scene-map-18e33504](../adapters/movie-scene-map-18e33504/) · entertainment · failed · production、location
 - [korea-filings-radar-verified-event-d-d9dbdccc](../adapters/korea-filings-radar-verified-event-d-d9dbdccc/) · entertainment · untested · filing、event、contract
+- [supercraft-game-f5e64465](../adapters/supercraft-game-f5e64465/) · entertainment · passed · game
 - [wwai-bio-microscope-5eb07791](../adapters/wwai-bio-microscope-5eb07791/) · other · failed · slide、observation、slides
 - [expiryregister-a777c4ec](../adapters/expiryregister-a777c4ec/) · other · failed · account、items
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · failed · flight
