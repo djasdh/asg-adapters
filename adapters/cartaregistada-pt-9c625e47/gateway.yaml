@@ -1,0 +1,38 @@
+search:
+  sources:
+    cartaregistada_pt_remetentes:
+      type: mcp
+      adapter_only: true
+      tool: remetentes
+      transport:
+        type: http
+        url: https://conta.cartaregistada.pt/mcp
+        headers:
+          Authorization: env:CARTAREGISTADA_AUTHORIZATION
+      timeout_ms: 30000
+    cartaregistada_pt_cartas:
+      type: mcp
+      adapter_only: true
+      tool: cartas
+      transport:
+        type: http
+        url: https://conta.cartaregistada.pt/mcp
+        headers:
+          Authorization: env:CARTAREGISTADA_AUTHORIZATION
+      timeout_ms: 30000
+    cartaregistada_pt_lotes:
+      type: mcp
+      adapter_only: true
+      tool: lotes
+      transport:
+        type: http
+        url: https://conta.cartaregistada.pt/mcp
+        headers:
+          Authorization: env:CARTAREGISTADA_AUTHORIZATION
+      timeout_ms: 30000
+extensions:
+  cartaregistada-pt-9c625e47:
+    mcp_sources:
+      - cartaregistada_pt_remetentes
+      - cartaregistada_pt_cartas
+      - cartaregistada_pt_lotes

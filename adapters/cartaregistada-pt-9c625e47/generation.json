@@ -1,0 +1,18 @@
+{
+  "adapterId": "cartaregistada-pt-9c625e47",
+  "revision": "7a7cb9e148cbe514ed9b43e47bda3704ca3073ed",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3248,
+      "output": 2202,
+      "reasoning": 6306,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 57574
+}

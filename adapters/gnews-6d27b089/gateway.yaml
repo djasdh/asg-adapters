@@ -1,0 +1,27 @@
+search:
+  sources:
+    gnews_6d27b089_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: http
+        url: "https://mcp.gnews.io/"
+        headers:
+          X-Api-Key: "env:GNEWS_API_KEY"
+      timeout_ms: 60000
+    gnews_6d27b089_top_headlines:
+      type: mcp
+      adapter_only: true
+      tool: top_headlines
+      transport:
+        type: http
+        url: "https://mcp.gnews.io/"
+        headers:
+          X-Api-Key: "env:GNEWS_API_KEY"
+      timeout_ms: 60000
+extensions:
+  gnews-6d27b089:
+    mcp_sources:
+      - gnews_6d27b089_search
+      - gnews_6d27b089_top_headlines

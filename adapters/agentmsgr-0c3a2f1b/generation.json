@@ -1,0 +1,18 @@
+{
+  "adapterId": "agentmsgr-0c3a2f1b",
+  "revision": "809f3cb585e40f4ee7d9cf03393955298da43fdf",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3212,
+      "output": 3465,
+      "reasoning": 10984,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 90229
+}

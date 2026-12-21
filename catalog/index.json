@@ -694,6 +694,18 @@
     "status": "passed"
   },
   {
+    "adapterId": "me-ai-know-memory-852643ae",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "xfhxxffhh224/zhiji-mcp",
+    "url": "https://ai-know.me/mcp",
+    "objects": [
+      "profile",
+      "workspace"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -830,6 +842,19 @@
     "objects": [
       "chat",
       "model"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "agentmsgr-0c3a2f1b",
+    "platforms": [],
+    "domain": "social",
+    "repo": "agentmsgr/agentmsgr-mcp",
+    "url": "https://app.agentmsgr.com/mcp",
+    "objects": [
+      "chat",
+      "message",
+      "collection"
     ],
     "status": "untested"
   },
@@ -1369,6 +1394,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "cartaregistada-pt-9c625e47",
+    "platforms": [],
+    "domain": "research",
+    "repo": "Talhabestaz/cartaregistada-mcp",
+    "url": "https://conta.cartaregistada.pt/mcp",
+    "objects": [
+      "senders",
+      "letters",
+      "batches"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -1678,6 +1716,17 @@
       "crypto"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "markettrace-crypto-da78f8e2",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "MarketTrace/markettrace-agent-feed",
+    "url": "https://api.markettrace.ai/mcp",
+    "objects": [
+      "book"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -2289,6 +2338,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "gnews-6d27b089",
+    "platforms": [
+      "github"
+    ],
+    "domain": "news",
+    "repo": "gnews-io/gnews-io-mcp-server",
+    "url": "https://mcp.gnews.io/",
+    "objects": [
+      "news",
+      "headlines"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -2803,5 +2866,18 @@
       "venue"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "weather-geo-intel-6e00d599",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "datakoot/weather-intel-mcp",
+    "url": "https://weather.datakoot.com/mcp",
+    "objects": [
+      "weather",
+      "alert",
+      "earthquake"
+    ],
+    "status": "partial"
   }
 ]

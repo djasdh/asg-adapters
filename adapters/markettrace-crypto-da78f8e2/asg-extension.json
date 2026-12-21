@@ -1,0 +1,42 @@
+{
+  "id": "markettrace-crypto-da78f8e2",
+  "name": "MarketTrace Crypto 工具手册",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "book",
+      "description": "MarketTrace 上游工具的参数与返回字段说明。通过 help 工具按上游工具名读取；不包含行情数据。",
+      "ref_syntax": "markettrace-crypto-da78f8e2@book=<tool>",
+      "examples": [
+        "markettrace-crypto-da78f8e2@book=get_market_state",
+        "markettrace-crypto-da78f8e2@book=get_open_interest",
+        "markettrace-crypto-da78f8e2@book=list_alerts"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "tool": {
+            "type": "string",
+            "description": "上游工具名"
+          },
+          "manual": {
+            "type": "string",
+            "description": "该工具的完整手册文本"
+          }
+        },
+        "required": ["tool", "manual"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:markettrace-crypto-da78f8e2",
+      "name": "MarketTrace 工具手册检索",
+      "description": "按工具名或功能关键词检索 MarketTrace 上游工具手册；返回可读取的手册对象，不返回行情数据。"
+    }
+  ]
+}

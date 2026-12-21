@@ -1,0 +1,49 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "weather-geo-intel-6e00d599"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "weather-geo-intel-6e00d599"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "weather-geo-intel-6e00d599@weather=36.37,-94.21"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "weather-geo-intel-6e00d599@alert=TX",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "weather-geo-intel-6e00d599@earthquake=recent"
+    }
+  ],
+  "adapterId": "weather-geo-intel-6e00d599",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 2329
+}

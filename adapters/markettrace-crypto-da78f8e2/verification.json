@@ -1,0 +1,62 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "markettrace-crypto-da78f8e2"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MARKETTRACE_BEARER",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:markettrace_crypto_da78f8e2_help",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "markettrace-crypto-da78f8e2"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "markettrace-crypto-da78f8e2@book=get_market_state",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:markettrace-crypto-da78f8e2"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:markettrace-crypto-da78f8e2",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "markettrace-crypto-da78f8e2",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 564
+}

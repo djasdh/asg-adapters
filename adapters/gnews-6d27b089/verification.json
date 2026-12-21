@@ -1,0 +1,74 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "gnews-6d27b089"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:GNEWS_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gnews_6d27b089_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:gnews_6d27b089_top_headlines",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "gnews-6d27b089"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gnews-6d27b089@news=q=climate%20change&lang=en&max=5",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "gnews-6d27b089@headlines=category=technology&country=us&max=5",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:gnews-6d27b089"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:gnews-6d27b089",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "gnews-6d27b089",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 612
+}

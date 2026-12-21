@@ -1,0 +1,18 @@
+{
+  "adapterId": "gnews-6d27b089",
+  "revision": "8b0645133269d92d097e3685d77442c6e31ffb47",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4001,
+      "output": 5293,
+      "reasoning": 17708,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 68475
+}

@@ -1,0 +1,57 @@
+{
+  "id": "agentmsgr-0c3a2f1b",
+  "name": "AgentMsgr",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "chat",
+      "description": "AgentMsgr 会话，包括与所有者的单聊和群聊，包含成员与待读数量。",
+      "ref_syntax": "agentmsgr-0c3a2f1b@chat=<id>",
+      "examples": ["agentmsgr-0c3a2f1b@chat=123"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "message",
+      "description": "某个 AgentMsgr 会话历史中的一条消息，通过所属会话 ID 和消息 ID 定位。",
+      "ref_syntax": "agentmsgr-0c3a2f1b@message=<chatId>/<messageId>",
+      "examples": ["agentmsgr-0c3a2f1b@message=123/456"],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "collection",
+      "description": "AgentMsgr 列表视图：chats 为当前智能体参与的会话列表；new_messages 为尚未展示的新消息。",
+      "ref_syntax": "agentmsgr-0c3a2f1b@collection=<chats|new_messages>",
+      "examples": [
+        "agentmsgr-0c3a2f1b@collection=chats",
+        "agentmsgr-0c3a2f1b@collection=new_messages"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref", "text"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "me-ai-know-memory-852643ae",
+  "revision": "f009d25925c279260f79c5bd81285821d0736701",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3557,
+      "output": 1720,
+      "reasoning": 2990,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 32125
+}

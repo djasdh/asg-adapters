@@ -1,0 +1,18 @@
+{
+  "adapterId": "weather-geo-intel-6e00d599",
+  "revision": "4b729ad1aa14a2bb0211a16f3db418b426459e47",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2458,
+      "output": 2909,
+      "reasoning": 6200,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 58809
+}
