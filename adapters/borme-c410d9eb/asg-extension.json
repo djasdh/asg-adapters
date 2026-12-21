@@ -1,0 +1,36 @@
+{
+  "id": "borme-c410d9eb",
+  "name": "BORME 西班牙商业登记公报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "西班牙商业登记公报（BORME）中的公司及其登记、公告信息；使用公司 NIF 定位。",
+      "ref_syntax": "borme-c410d9eb@company=<nif>",
+      "examples": [
+        "borme-c410d9eb@company=A28015865",
+        "borme-c410d9eb@company=A15075062"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "nif": { "type": "string" },
+          "name": { "type": "string" },
+          "company": { "type": "object" },
+          "events": { "type": "array" }
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:borme-c410d9eb",
+      "name": "BORME 公司事件",
+      "description": "按公司名称片段检索西班牙 BORME 公报事件，并返回可继续读取的公司引用（NIF）。"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+search:
+  sources:
+    citepulse_verify_citation:
+      type: mcp
+      adapter_only: true
+      tool: verify_doi_and_citation
+      transport:
+        type: http
+        url: "https://citepulse-mcp.bjmabansag22.workers.dev/mcp"
+      timeout_ms: 60000
+    citepulse_search_papers:
+      type: mcp
+      adapter_only: true
+      tool: search_papers_structured
+      transport:
+        type: http
+        url: "https://citepulse-mcp.bjmabansag22.workers.dev/mcp"
+      timeout_ms: 60000
+extensions:
+  citepulse-3ddd325e:
+    mcp_sources:
+      - citepulse_verify_citation
+      - citepulse_search_papers

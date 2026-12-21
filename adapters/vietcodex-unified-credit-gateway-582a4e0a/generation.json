@@ -1,0 +1,18 @@
+{
+  "adapterId": "vietcodex-unified-credit-gateway-582a4e0a",
+  "revision": "19b70b116814ceefd54d09c3c2bf6419263fbd1e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3043,
+      "output": 3670,
+      "reasoning": 13814,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 210750
+}

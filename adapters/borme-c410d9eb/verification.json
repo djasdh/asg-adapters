@@ -1,0 +1,50 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "borme-c410d9eb"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "borme-c410d9eb"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "borme-c410d9eb@company=A28015865",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:borme-c410d9eb"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "gateway.search:borme-c410d9eb",
+      "code": "NO_CANDIDATES"
+    }
+  ],
+  "adapterId": "borme-c410d9eb",
+  "reason": "检查失败",
+  "elapsedMs": 3386
+}

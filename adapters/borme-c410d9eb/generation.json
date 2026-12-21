@@ -1,0 +1,18 @@
+{
+  "adapterId": "borme-c410d9eb",
+  "revision": "bcdb6997be34a3ba4118600fa555336fe715e017",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7386,
+      "output": 2769,
+      "reasoning": 11975,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 179749
+}

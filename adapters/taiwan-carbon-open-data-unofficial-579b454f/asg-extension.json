@@ -1,0 +1,68 @@
+{
+  "id": "taiwan-carbon-open-data-unofficial-579b454f",
+  "name": "台灣碳排係數與碳排計算（非官方）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:taiwan-carbon-open-data-unofficial-579b454f",
+      "name": "台灣碳排係數搜尋",
+      "description": "以關鍵字搜尋台灣政府公開的排放係數，回傳可定址的係數物件。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "carbon",
+      "description": "單一排放係數（電力、自來水、燃料燃燒、冷媒等含氟氣體與產品碳足跡），以係數 ID 定址。",
+      "ref_syntax": "taiwan-carbon-open-data-unofficial-579b454f@carbon=<factor_id>",
+      "examples": [
+        "taiwan-carbon-open-data-unofficial-579b454f@carbon=tw-electricity-2025-industry-inventory"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "name_en": {"type": "string"},
+          "category": {"type": "string"},
+          "factor_type": {"type": "string"},
+          "value": {"type": ["string", "null"]},
+          "components": {"type": "array"},
+          "reference_year": {"type": "integer"}
+        },
+        "required": ["id"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "emission",
+      "description": "依指定活動量、單位與係數計算出的排放量結果；參數編在地址中，重算結果可重現。",
+      "ref_syntax": "taiwan-carbon-open-data-unofficial-579b454f@emission?factor_id=<factor_id>&quantity=<number>&quantity_unit=<unit>&year=<year>",
+      "examples": [
+        "taiwan-carbon-open-data-unofficial-579b454f@emission?factor_id=tw-electricity-2025-industry-inventory&quantity=12000&quantity_unit=kWh&year=2025"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "emissions_kg": {"type": ["string", "number"]}
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "inventory",
+      "description": "依活動清單整理的盤查清冊計算結果；清冊年度與項目以 URL 編碼的 JSON 陣列放在地址中。",
+      "ref_syntax": "taiwan-carbon-open-data-unofficial-579b454f@inventory?inventory_year=<year>&items=<url-encoded JSON array>",
+      "examples": [
+        "taiwan-carbon-open-data-unofficial-579b454f@inventory?inventory_year=2025&items=%5B%7B%22factor_id%22%3A%22tw-electricity-2025-industry-inventory%22%2C%22quantity%22%3A12000%2C%22quantity_unit%22%3A%22kWh%22%2C%22year%22%3A2025%7D%5D"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

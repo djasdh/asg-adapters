@@ -1,0 +1,54 @@
+search:
+  sources:
+    officeevals_list_jobs:
+      type: mcp
+      adapter_only: true
+      tool: list_jobs
+      transport: {type: http, url: "https://officeevals.com/mcp"}
+      timeout_ms: 30000
+    officeevals_get_leaderboard:
+      type: mcp
+      adapter_only: true
+      tool: get_leaderboard
+      transport: {type: http, url: "https://officeevals.com/mcp"}
+      timeout_ms: 30000
+    officeevals_search_test_sets:
+      type: mcp
+      adapter_only: true
+      tool: search_test_sets
+      transport: {type: http, url: "https://officeevals.com/mcp"}
+      timeout_ms: 30000
+    officeevals_get_test_set:
+      type: mcp
+      adapter_only: true
+      tool: get_test_set
+      transport: {type: http, url: "https://officeevals.com/mcp"}
+      timeout_ms: 30000
+    officeevals_search_models:
+      type: mcp
+      adapter_only: true
+      tool: search_models
+      transport: {type: http, url: "https://officeevals.com/mcp"}
+      timeout_ms: 30000
+    officeevals_get_result:
+      type: mcp
+      adapter_only: true
+      tool: get_result
+      transport: {type: http, url: "https://officeevals.com/mcp"}
+      timeout_ms: 30000
+    officeevals_read_test_file:
+      type: mcp
+      adapter_only: true
+      tool: read_test_file
+      transport: {type: http, url: "https://officeevals.com/mcp"}
+      timeout_ms: 30000
+extensions:
+  officeevals-c12403b5:
+    mcp_sources:
+      - officeevals_list_jobs
+      - officeevals_get_leaderboard
+      - officeevals_search_test_sets
+      - officeevals_get_test_set
+      - officeevals_search_models
+      - officeevals_get_result
+      - officeevals_read_test_file

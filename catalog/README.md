@@ -1,4 +1,4 @@
-# 已生成 394 个适配器
+# 已生成 402 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -51,6 +51,7 @@
 - [emetzor-eu-compliance-domain-checks-5cb135ed](../adapters/emetzor-eu-compliance-domain-checks-5cb135ed/) · web · untested · email、feed、screenshot
 - [aureum-technology-website-7d631bc4](../adapters/aureum-technology-website-7d631bc4/) · web · failed · company、contact、price
 - [meirra-27afcc7e](../adapters/meirra-27afcc7e/) · web · untested · account、job、jobs
+- [suprsonic-5db8a478](../adapters/suprsonic-5db8a478/) · web · failed · company、email、page
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -88,6 +89,7 @@
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · failed · trend
 - [zhouchunyuan-cn-dailyhot-8be06290](../adapters/zhouchunyuan-cn-dailyhot-8be06290/) · chinese · untested · trend、news
 - [codes-onv-onv-8cc5a489](../adapters/codes-onv-onv-8cc5a489/) · chinese · untested · transaction
+- [china-xianyu-goofish-ali-auction-pro-a05c57ea](../adapters/china-xianyu-goofish-ali-auction-pro-a05c57ea/) · chinese · failed · escrow、guide、inspection
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -157,6 +159,7 @@
 - [io-github-aetherwave-studio-aetherwa-83ac3925](../adapters/io-github-aetherwave-studio-aetherwa-83ac3925/) · multimedia · failed · catalog、account
 - [synthcue-programmable-audio-ad14c3b7](../adapters/synthcue-programmable-audio-ad14c3b7/) · multimedia · untested · voice_catalog、credit_balance
 - [transcriptfetch-7c6fd964](../adapters/transcriptfetch-7c6fd964/) · multimedia · failed · transcript、channel
+- [vietcodex-unified-credit-gateway-582a4e0a](../adapters/vietcodex-unified-credit-gateway-582a4e0a/) · multimedia · failed · api、audio、video、pdf
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -193,6 +196,7 @@
 - [shapers-f553c757](../adapters/shapers-f553c757/) · research · untested · profile
 - [chiostro-legal-ai-7ad9a066](../adapters/chiostro-legal-ai-7ad9a066/) · research · untested · answer、citation
 - [research-pubmed-arxiv-clinicaltrials-ad9ccf13](../adapters/research-pubmed-arxiv-clinicaltrials-ad9ccf13/) · research · failed · citation、paper
+- [citepulse-3ddd325e](../adapters/citepulse-3ddd325e/) · research · failed · citation、paper
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -237,6 +241,7 @@
 - [onchain-watch-774f4abf](../adapters/onchain-watch-774f4abf/) · finance · untested · price、crypto
 - [sec-form-d-crypto-etf-intelligence-73430655](../adapters/sec-form-d-crypto-etf-intelligence-73430655/) · finance · partial · formd_preview、formd_preview_filing、formd_filing、company、crypto_delta_sample、crypto_etf_latest
 - [eurocompute-index-a23295cd](../adapters/eurocompute-index-a23295cd/) · finance · failed · api、carbon、model、stock
+- [borme-c410d9eb](../adapters/borme-c410d9eb/) · finance · failed · company
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -385,6 +390,7 @@
 - [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide
 - [cometchat-docs-85d5c119](../adapters/cometchat-docs-85d5c119/) · productivity · partial · document
 - [debitura-cross-border-debt-collectio-d0371f2d](../adapters/debitura-cross-border-debt-collectio-d0371f2d/) · productivity · passed · coverage
+- [officeevals-c12403b5](../adapters/officeevals-c12403b5/) · productivity · passed · jobs
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [prices-property-cars-movies-events-a-da10ed15](../adapters/prices-property-cars-movies-events-a-da10ed15/) · data · failed · movie、event、price、book、trend
 - [plainreference-8b9f5fbe](../adapters/plainreference-8b9f5fbe/) · data · partial · article、dataset、document
@@ -394,3 +400,5 @@
 - [scrapely-x-data-e8e07086](../adapters/scrapely-x-data-e8e07086/) · data · untested · profile
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation
+- [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · failed · law、article、citation
+- [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory

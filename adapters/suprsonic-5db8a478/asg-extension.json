@@ -1,0 +1,57 @@
+{
+  "id": "suprsonic-5db8a478",
+  "name": "Suprsonic",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "按域名查询的公司资料",
+      "ref_syntax": "suprsonic-5db8a478@company=<domain>",
+      "examples": ["suprsonic-5db8a478@company=stripe.com"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "domain": { "type": "string" }
+        },
+        "required": ["domain"]
+      }
+    },
+    {
+      "type": "email",
+      "description": "按邮箱地址查询的邮箱验证记录",
+      "ref_syntax": "suprsonic-5db8a478@email=<address>",
+      "examples": ["suprsonic-5db8a478@email=contact@stripe.com"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "email": { "type": "string" }
+        },
+        "required": ["email"]
+      }
+    },
+    {
+      "type": "page",
+      "description": "按 URL 抓取的网页内容，地址中的 URL 使用无填充 base64url 编码",
+      "ref_syntax": "suprsonic-5db8a478@page=<base64url(url)>",
+      "examples": ["suprsonic-5db8a478@page=aHR0cHM6Ly9leGFtcGxlLmNvbS8"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string" }
+        },
+        "required": ["url"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:suprsonic-5db8a478",
+      "name": "suprsonic",
+      "description": "使用 Suprsonic 的 search 工具检索网页，并把结果中的 HTTP(S) 地址转换为可冷启动解析的 page 引用"
+    }
+  ]
+}

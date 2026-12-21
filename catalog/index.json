@@ -776,6 +776,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "suprsonic-5db8a478",
+    "platforms": [
+      "github"
+    ],
+    "domain": "web",
+    "repo": "O-mega-Enterprise/suprsonic-mcp",
+    "url": "https://suprsonic.ai/v1/mcp",
+    "objects": [
+      "company",
+      "email",
+      "page"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1272,6 +1287,21 @@
       "transaction"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "china-xianyu-goofish-ali-auction-pro-a05c57ea",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "luoxiafeng-1990/sinobridge-mcp",
+    "url": "https://trade.highgogo.uk/api/mcp",
+    "objects": [
+      "escrow",
+      "guide",
+      "inspection"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -2250,6 +2280,22 @@
     "status": "failed"
   },
   {
+    "adapterId": "vietcodex-unified-credit-gateway-582a4e0a",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "vietcodexcom/vietcodex-api-mcp",
+    "url": "https://api.vietcodex.com/mcp",
+    "objects": [
+      "api",
+      "audio",
+      "video",
+      "pdf"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -2762,6 +2808,20 @@
     "domain": "research",
     "repo": "imbertjules/research-papers-mcp-server",
     "url": "https://capable-coach--research-papers-mcp-server.apify.actor/mcp",
+    "objects": [
+      "citation",
+      "paper"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "citepulse-3ddd325e",
+    "platforms": [
+      "github"
+    ],
+    "domain": "research",
+    "repo": "M1Vj/citepulse-mcp",
+    "url": "https://citepulse-mcp.bjmabansag22.workers.dev/mcp",
     "objects": [
       "citation",
       "paper"
@@ -3394,6 +3454,17 @@
       "carbon",
       "model",
       "stock"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "borme-c410d9eb",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "bormeapi/borme-mcp",
+    "url": "https://mcp.bormeapi.com/mcp",
+    "objects": [
+      "company"
     ],
     "status": "failed"
   },
@@ -5579,6 +5650,17 @@
     "status": "passed"
   },
   {
+    "adapterId": "officeevals-c12403b5",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "kevintheo-ai/officeevals-mcp",
+    "url": "https://officeevals.com/mcp",
+    "objects": [
+      "jobs"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -5724,5 +5806,35 @@
       "regulation"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "japanese-law-diet-records-e-gov-c85e82bc",
+    "platforms": [
+      "github"
+    ],
+    "domain": "public",
+    "repo": "yabooung/jp-law-mcp",
+    "url": "https://jp-law-mcp.vercel.app/mcp",
+    "objects": [
+      "law",
+      "article",
+      "citation"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "taux-io/carbon-mcp",
+    "url": "https://carbon.taux.io/mcp",
+    "objects": [
+      "carbon",
+      "emission",
+      "inventory"
+    ],
+    "status": "partial"
   }
 ]

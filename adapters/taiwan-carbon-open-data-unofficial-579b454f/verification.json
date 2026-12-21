@@ -1,0 +1,59 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "taiwan-carbon-open-data-unofficial-579b454f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "taiwan-carbon-open-data-unofficial-579b454f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "taiwan-carbon-open-data-unofficial-579b454f@carbon=tw-electricity-2025-industry-inventory"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "taiwan-carbon-open-data-unofficial-579b454f@emission?factor_id=tw-electricity-2025-industry-inventory&quantity=12000&quantity_unit=kWh&year=2025"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "taiwan-carbon-open-data-unofficial-579b454f@inventory?inventory_year=2025&items=%5B%7B%22factor_id%22%3A%22tw-electricity-2025-industry-inventory%22%2C%22quantity%22%3A12000%2C%22quantity_unit%22%3A%22kWh%22%2C%22year%22%3A2025%7D%5D"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:taiwan-carbon-open-data-unofficial-579b454f",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "taiwan-carbon-open-data-unofficial-579b454f@carbon=tw-electricity-2025-industry-inventory"
+    }
+  ],
+  "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 3070
+}

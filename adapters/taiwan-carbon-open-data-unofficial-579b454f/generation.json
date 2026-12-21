@@ -1,0 +1,18 @@
+{
+  "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
+  "revision": "3474e5d34fb2068c13dd4766b9056d9bfd37ba69",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 10876,
+      "output": 4128,
+      "reasoning": 19987,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 135607
+}
