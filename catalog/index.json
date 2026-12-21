@@ -791,6 +791,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "microlink-by-usefulapi-2d14902a",
+    "platforms": [],
+    "domain": "web",
+    "repo": "m190/usefulapi-mcp",
+    "url": "https://microlink.usefulapi.io/mcp",
+    "objects": [
+      "web-page",
+      "screenshot",
+      "pdf"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1317,6 +1330,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "kanxueshan-b4cfcdb4",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "geoxing/kanxueshan-mcp",
+    "url": "https://www.yilong.art/mcp",
+    "objects": [
+      "peak"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1697,6 +1723,23 @@
     "objects": [
       "collection",
       "theme"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "weir-x-twitter-data-2b8d679a",
+    "platforms": [
+      "twitter",
+      "threads"
+    ],
+    "domain": "social",
+    "repo": "tarun-khatri/weir-mcp",
+    "url": "https://api.weirapp.io/mcp",
+    "objects": [
+      "post",
+      "profile",
+      "thread",
+      "api"
     ],
     "status": "untested"
   },
@@ -2305,6 +2348,21 @@
       "audio",
       "video",
       "pdf"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "stock-image-0ac51117",
+    "platforms": [
+      "pexels",
+      "unsplash",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "Hasilt/images-mcp",
+    "objects": [
+      "stock",
+      "image"
     ],
     "status": "failed"
   },
@@ -3476,6 +3534,20 @@
     "domain": "finance",
     "repo": "bormeapi/borme-mcp",
     "url": "https://mcp.bormeapi.com/mcp",
+    "objects": [
+      "company"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "sprawd-firm-polish-company-data-f6347629",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "MacGitarra/sprawdz-firme-mcp",
+    "url": "https://macgitarra--mcp-sprawdz-firme.apify.actor/mcp",
     "objects": [
       "company"
     ],
@@ -5861,6 +5933,19 @@
     "status": "partial"
   },
   {
+    "adapterId": "corpus-us-law-search-down-to-the-cit-b7ab47f7",
+    "platforms": [
+      "github"
+    ],
+    "domain": "public",
+    "repo": "teakesdev/corpus-agent-kit",
+    "url": "https://corpuslaw.us/api/mcp",
+    "objects": [
+      "law"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -5884,6 +5969,22 @@
     "objects": [
       "climate",
       "place"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "star-wars-swapi-build-13f2ac56",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "eldermoraes/swapi.build",
+    "url": "https://swapi.build/mcp",
+    "objects": [
+      "film",
+      "person",
+      "planet",
+      "species",
+      "starship",
+      "vehicle"
     ],
     "status": "failed"
   }

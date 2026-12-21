@@ -1,4 +1,4 @@
-# 已生成 406 个适配器
+# 已生成 413 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -52,6 +52,7 @@
 - [aureum-technology-website-7d631bc4](../adapters/aureum-technology-website-7d631bc4/) · web · failed · company、contact、price
 - [meirra-27afcc7e](../adapters/meirra-27afcc7e/) · web · untested · account、job、jobs
 - [suprsonic-5db8a478](../adapters/suprsonic-5db8a478/) · web · failed · company、email、page
+- [microlink-by-usefulapi-2d14902a](../adapters/microlink-by-usefulapi-2d14902a/) · web · failed · web-page、screenshot、pdf
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -91,6 +92,7 @@
 - [codes-onv-onv-8cc5a489](../adapters/codes-onv-onv-8cc5a489/) · chinese · untested · transaction
 - [china-xianyu-goofish-ali-auction-pro-a05c57ea](../adapters/china-xianyu-goofish-ali-auction-pro-a05c57ea/) · chinese · failed · escrow、guide、inspection
 - [verify-china-supplier-supplier-check-05a2c2e9](../adapters/verify-china-supplier-supplier-check-05a2c2e9/) · chinese · failed · company
+- [kanxueshan-b4cfcdb4](../adapters/kanxueshan-b4cfcdb4/) · chinese · failed · peak
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -119,6 +121,7 @@
 - [clipswarm-clipswarm-ai-b3c21772](../adapters/clipswarm-clipswarm-ai-b3c21772/) · social · untested · jobs
 - [openany-dd813204](../adapters/openany-dd813204/) · social · failed · api、model、overview
 - [renderdeck-7467365d](../adapters/renderdeck-7467365d/) · social · untested · collection、theme
+- [weir-x-twitter-data-2b8d679a](../adapters/weir-x-twitter-data-2b8d679a/) · social · untested · post、profile、thread、api
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -161,6 +164,7 @@
 - [synthcue-programmable-audio-ad14c3b7](../adapters/synthcue-programmable-audio-ad14c3b7/) · multimedia · untested · voice_catalog、credit_balance
 - [transcriptfetch-7c6fd964](../adapters/transcriptfetch-7c6fd964/) · multimedia · failed · transcript、channel
 - [vietcodex-unified-credit-gateway-582a4e0a](../adapters/vietcodex-unified-credit-gateway-582a4e0a/) · multimedia · failed · api、audio、video、pdf
+- [stock-image-0ac51117](../adapters/stock-image-0ac51117/) · multimedia · failed · stock、image
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -243,6 +247,7 @@
 - [sec-form-d-crypto-etf-intelligence-73430655](../adapters/sec-form-d-crypto-etf-intelligence-73430655/) · finance · partial · formd_preview、formd_preview_filing、formd_filing、company、crypto_delta_sample、crypto_etf_latest
 - [eurocompute-index-a23295cd](../adapters/eurocompute-index-a23295cd/) · finance · failed · api、carbon、model、stock
 - [borme-c410d9eb](../adapters/borme-c410d9eb/) · finance · failed · company
+- [sprawd-firm-polish-company-data-f6347629](../adapters/sprawd-firm-polish-company-data-f6347629/) · finance · failed · company
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -404,5 +409,7 @@
 - [regai-legal-taiwan-c6b686ed](../adapters/regai-legal-taiwan-c6b686ed/) · public · failed · law、decision、regulation
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · failed · law、article、citation
 - [every-law-firm-agent-72ac49f4](../adapters/every-law-firm-agent-72ac49f4/) · public · partial · task
+- [corpus-us-law-search-down-to-the-cit-b7ab47f7](../adapters/corpus-us-law-search-down-to-the-cit-b7ab47f7/) · public · failed · law
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
+- [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle

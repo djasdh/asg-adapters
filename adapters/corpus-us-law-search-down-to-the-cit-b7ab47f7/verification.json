@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "corpus-us-law-search-down-to-the-cit-b7ab47f7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "corpus-us-law-search-down-to-the-cit-b7ab47f7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "corpus-us-law-search-down-to-the-cit-b7ab47f7@law=42%20U.S.C.%20%C2%A7%201983",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:corpus_law_us",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "corpus-us-law-search-down-to-the-cit-b7ab47f7",
+  "reason": "检查失败",
+  "elapsedMs": 5628
+}

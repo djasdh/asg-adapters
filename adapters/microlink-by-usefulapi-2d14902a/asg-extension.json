@@ -1,0 +1,47 @@
+{
+  "id": "microlink-by-usefulapi-2d14902a",
+  "name": "Microlink 网页读取（usefulapi）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "web-page",
+      "description": "通过 Microlink 读取的公开网页元数据对象，以网页 URL 寻址",
+      "ref_syntax": "microlink-by-usefulapi-2d14902a@web-page=<URL 编码的 http/https 地址>",
+      "examples": [
+        "microlink-by-usefulapi-2d14902a@web-page=https%3A%2F%2Fexample.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "microlink_metadata 返回的页面元数据，字段以上游实际响应为准"
+      }
+    },
+    {
+      "type": "screenshot",
+      "description": "Microlink 为指定网页生成的截图结果，以网页 URL 寻址",
+      "ref_syntax": "microlink-by-usefulapi-2d14902a@screenshot=<URL 编码的 http/https 地址>",
+      "examples": [
+        "microlink-by-usefulapi-2d14902a@screenshot=https%3A%2F%2Fexample.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "microlink_screenshot 返回的截图信息，字段以上游实际响应为准"
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "Microlink 为指定网页生成的 PDF 结果，以网页 URL 寻址",
+      "ref_syntax": "microlink-by-usefulapi-2d14902a@pdf=<URL 编码的 http/https 地址>",
+      "examples": [
+        "microlink-by-usefulapi-2d14902a@pdf=https%3A%2F%2Fexample.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "microlink_pdf 返回的 PDF 信息，字段以上游实际响应为准"
+      }
+    }
+  ]
+}

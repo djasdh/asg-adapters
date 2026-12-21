@@ -1,0 +1,24 @@
+{
+  "id": "sprawd-firm-polish-company-data-f6347629",
+  "name": "Sprawdź firmę — 波兰公司数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "按 NIP（波兰税号）读取的公司档案，涵盖 KRS/REGON、法律形式、地址、清算或破产状态、VAT 状态、白名单银行账户、PKD、股本、管理层及风险标记；具体字段以上游实际返回为准。",
+      "ref_syntax": "sprawd-firm-polish-company-data-f6347629@company=<10位NIP>",
+      "examples": [
+        "sprawd-firm-polish-company-data-f6347629@company=7740001454"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 sprawdz_firme 返回的公司档案 JSON；字段结构以上游为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

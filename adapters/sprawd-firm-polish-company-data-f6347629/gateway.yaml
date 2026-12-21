@@ -1,0 +1,15 @@
+search:
+  sources:
+    sprawdz_firm_company_profile:
+      type: mcp
+      adapter_only: true
+      tool: sprawdz_firme
+      transport:
+        type: http
+        url: "https://macgitarra--mcp-sprawdz-firme.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 30000
+extensions:
+  sprawdz-firm-polish-company-data-f6347629:
+    mcp_sources: [sprawdz_firm_company_profile]

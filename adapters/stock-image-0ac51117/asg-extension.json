@@ -1,0 +1,58 @@
+{
+  "id": "stock-image-0ac51117",
+  "name": "图库图片",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "stock",
+      "description": "指定图库提供商（或 provider=all 聚合全部已配置提供商）对关键词的图库检索结果页。data.result 保留上游原始返回；不臆造单张图片 ID 或分页链接。",
+      "ref_syntax": "stock-image-0ac51117@stock=provider=<provider>&query=<关键词>[&orientation=<方向>][&per_page=<数量>][&page=<页码>]",
+      "examples": [
+        "stock-image-0ac51117@stock=provider=burst&query=mountains&per_page=5&page=1",
+        "stock-image-0ac51117@stock=provider=pexels&query=coffee&orientation=landscape&per_page=10&page=1",
+        "stock-image-0ac51117@stock=provider=all&query=mountains&per_page=5"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "provider": { "type": "string", "description": "提供商，或 all" },
+          "query": { "type": "string" },
+          "orientation": { "type": "string" },
+          "per_page": { "type": "integer" },
+          "page": { "type": "integer" },
+          "result": { "description": "上游工具返回内容，结构化响应直接保留，纯文本响应包装为 text" }
+        },
+        "required": ["provider", "query", "per_page", "page", "result"]
+      }
+    },
+    {
+      "type": "image",
+      "description": "指定提供商针对关键词返回的最佳匹配图片（调用 get_best_image）。这是按查询定位的单图结果，不是任意图片 ID。data.result 保留上游原始返回。",
+      "ref_syntax": "stock-image-0ac51117@image=provider=<provider>&query=<关键词>",
+      "examples": [
+        "stock-image-0ac51117@image=provider=burst&query=mountains",
+        "stock-image-0ac51117@image=provider=pexels&query=coffee"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "provider": { "type": "string" },
+          "query": { "type": "string" },
+          "result": { "description": "上游 get_best_image 返回内容，结构化响应直接保留，纯文本响应包装为 text" }
+        },
+        "required": ["provider", "query", "result"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:stock_image_0ac51117",
+      "name": "stock_image_0ac51117",
+      "description": "用关键词调用 search_all_images 聚合检索已配置的图库提供商，返回一个可再次读取的 stock 结果页引用；由于上游单图响应 Schema 未提供，不伪造逐图 ID。"
+    }
+  ]
+}

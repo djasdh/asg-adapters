@@ -1,0 +1,18 @@
+{
+  "adapterId": "corpus-us-law-search-down-to-the-cit-b7ab47f7",
+  "revision": "2d00dce38999d1a0ef03f05b78289e0346228d7d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4981,
+      "output": 3062,
+      "reasoning": 14415,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 136710
+}

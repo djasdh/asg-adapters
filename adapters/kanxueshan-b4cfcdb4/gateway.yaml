@@ -1,0 +1,23 @@
+search:
+  sources:
+    kanxueshan_search_peak:
+      type: mcp
+      adapter_only: true
+      tool: search_peak
+      transport:
+        type: http
+        url: https://www.yilong.art/mcp
+      timeout_ms: 30000
+    kanxueshan_forecast_peak:
+      type: mcp
+      adapter_only: true
+      tool: forecast_peak
+      transport:
+        type: http
+        url: https://www.yilong.art/mcp
+      timeout_ms: 30000
+extensions:
+  kanxueshan-b4cfcdb4:
+    mcp_sources:
+      - kanxueshan_search_peak
+      - kanxueshan_forecast_peak

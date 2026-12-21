@@ -1,0 +1,42 @@
+{
+  "id": "kanxueshan-b4cfcdb4",
+  "name": "看雪山 · 日照金山预报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:kanxueshan-b4cfcdb4",
+      "name": "看雪山山峰搜索",
+      "description": "按中文或英文关键词搜索中国雪山及其观景点，返回可直接查询日照金山预报的山峰引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "peak",
+      "description": "中国雪山山峰及其日照金山预报，数据来自上游 forecast_peak。",
+      "ref_syntax": "kanxueshan-b4cfcdb4@peak=<山峰名，特殊字符需 URL 编码>",
+      "examples": [
+        "kanxueshan-b4cfcdb4@peak=贡嘎山",
+        "kanxueshan-b4cfcdb4@peak=卡瓦格博"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "peak": {
+            "type": "string",
+            "description": "查询的山峰名。"
+          },
+          "forecast": {
+            "type": "string",
+            "description": "上游 forecast_peak 返回的预报文本，包含可见度评分、日照金山时段和天气因子。"
+          }
+        },
+        "required": ["peak", "forecast"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}
