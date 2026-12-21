@@ -1,0 +1,25 @@
+{
+  "id": "cryptonews-is-1bfb42b4",
+  "name": "cryptonews.is 加密新闻与市场",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "cryptonews.is 最新已完成日期的加密新闻日报，包含摘要、收盘情绪与头条故事。",
+      "ref_syntax": "cryptonews-is-1bfb42b4@news=daily",
+      "examples": ["cryptonews-is-1bfb42b4@news=daily"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "crypto",
+      "description": "当前加密市场快照：行情报价、头部币种、总市值及当前新闻中出现的币种。",
+      "ref_syntax": "cryptonews-is-1bfb42b4@crypto=market",
+      "examples": ["cryptonews-is-1bfb42b4@crypto=market"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

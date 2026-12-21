@@ -1,0 +1,72 @@
+{
+  "id": "webcrawl-anything-d166c75c",
+  "name": "Webcrawl Anything",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:webcrawl-anything-d166c75c",
+      "name": "webcrawl",
+      "description": "通过 Webcrawl Anything 的 web_search 搜索公开网页，返回可直接读取的 page 引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "map",
+      "description": "某个站点或 URL 的站内地址发现结果集合；每个条目都是可通过 page 引用直接读取的网页。",
+      "ref_syntax": "webcrawl-anything-d166c75c@map=<encodeURIComponent(URL)>",
+      "examples": [
+        "webcrawl-anything-d166c75c@map=https%3A%2F%2Fexample.com"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "执行地图发现的规范化入口 URL。"
+          },
+          "items": {
+            "type": "array",
+            "description": "发现到的网页引用记录。",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref"]
+            }
+          },
+          "total": {"type": "integer"}
+        },
+        "required": ["url", "items"]
+      }
+    },
+    {
+      "type": "page",
+      "description": "通过 web_read 读取的单个公开网页，包含上游返回的 Markdown 正文或结构化读取结果。",
+      "ref_syntax": "webcrawl-anything-d166c75c@page=<encodeURIComponent(URL)>",
+      "examples": [
+        "webcrawl-anything-d166c75c@page=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "被读取网页的规范化 URL。"
+          },
+          "title": {"type": "string"},
+          "markdown": {"type": "string"},
+          "content": {"type": "string"}
+        },
+        "required": ["url"]
+      }
+    }
+  ]
+}

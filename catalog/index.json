@@ -692,6 +692,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "webcrawl-anything-d166c75c",
+    "platforms": [
+      "github"
+    ],
+    "domain": "web",
+    "repo": "brainfish-ai/webcrawl",
+    "url": "https://webcrawl.app/mcp",
+    "objects": [
+      "map",
+      "page"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1034,6 +1048,18 @@
     "url": "https://contivo-actuary.supersubject.ai/mcp",
     "objects": [
       "file"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "pandawed-chinese-flashcards-hsk-9de0c37f",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "ElenaPapruga/pandawed-mcp-server-manifest",
+    "url": "https://mcp.pandawed.ru/mcp",
+    "objects": [
+      "article",
+      "collection"
     ],
     "status": "failed"
   },
@@ -1836,6 +1862,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "pixverse-v7-beatapi-681a30b6",
+    "platforms": [
+      "github",
+      "douyin",
+      "neon"
+    ],
+    "domain": "multimedia",
+    "repo": "BeatAPI/pixverse-v7-mcp",
+    "url": "https://beatapi.io/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -2266,6 +2307,21 @@
       "citation"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "wikivectors-424f7faf",
+    "platforms": [
+      "wikipedia"
+    ],
+    "domain": "research",
+    "repo": "wikivectors/wikivectors-js",
+    "url": "https://wikivectors.com/mcp/connect",
+    "objects": [
+      "answer",
+      "table",
+      "page"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -3294,6 +3350,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "inferindex-7da44f95",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "InferIndex/inferindex-docs",
+    "url": "https://mcp.inferindex.dev/mcp",
+    "objects": [
+      "model",
+      "price"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -3775,6 +3845,18 @@
       "pull-request"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "cryptonews-is-1bfb42b4",
+    "platforms": [],
+    "domain": "news",
+    "repo": "cryptonews-is/mcp",
+    "url": "https://mcp.cryptonews.is/mcp",
+    "objects": [
+      "news",
+      "crypto"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "taobao-tmall-c054536d",
@@ -4715,6 +4797,20 @@
     "objects": [
       "location",
       "account"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "nextthing-gtd-ac6c265e",
+    "platforms": [
+      "things"
+    ],
+    "domain": "productivity",
+    "repo": "dmit4mit/nextthing-ai-plugins",
+    "url": "https://mcp.nextthinggtd.com",
+    "objects": [
+      "task",
+      "review"
     ],
     "status": "untested"
   }

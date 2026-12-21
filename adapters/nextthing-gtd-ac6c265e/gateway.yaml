@@ -1,0 +1,38 @@
+search:
+  sources:
+    nextthing_gtd_task_get:
+      type: mcp
+      adapter_only: true
+      tool: get_task
+      transport:
+        type: http
+        url: "https://mcp.nextthinggtd.com"
+        headers:
+          Authorization: "env:NEXTTHING_AUTHORIZATION"
+      timeout_ms: 30000
+    nextthing_gtd_task_search:
+      type: mcp
+      adapter_only: true
+      tool: search_tasks
+      transport:
+        type: http
+        url: "https://mcp.nextthinggtd.com"
+        headers:
+          Authorization: "env:NEXTTHING_AUTHORIZATION"
+      timeout_ms: 30000
+    nextthing_gtd_weekly_review:
+      type: mcp
+      adapter_only: true
+      tool: weekly_review_snapshot
+      transport:
+        type: http
+        url: "https://mcp.nextthinggtd.com"
+        headers:
+          Authorization: "env:NEXTTHING_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  nextthing-gtd-ac6c265e:
+    mcp_sources:
+      - nextthing_gtd_task_get
+      - nextthing_gtd_task_search
+      - nextthing_gtd_weekly_review

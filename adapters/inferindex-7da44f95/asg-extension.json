@@ -1,0 +1,83 @@
+{
+  "id": "inferindex-7da44f95",
+  "name": "InferIndex 模型比价",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "model",
+      "description": "InferIndex 收录的模型及其当前报价概览，包含最低价报价和供应商报价列表。",
+      "ref_syntax": "inferindex-7da44f95@model=<编码后的模型ID>",
+      "examples": [
+        "inferindex-7da44f95@model=deepseek%2Fdeepseek-v3.2"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "description": "模型 ID，例如 deepseek/deepseek-v3.2" },
+          "name": { "type": "string", "description": "模型展示名称" },
+          "cheapest": {
+            "type": ["object", "null"],
+            "description": "当前最低价报价，字段随上游返回"
+          },
+          "offers": {
+            "type": "array",
+            "description": "供应商报价列表",
+            "items": { "type": "object" }
+          },
+          "hidden_tiers": {
+            "type": "object",
+            "description": "默认被隐藏的非标准服务层级数量"
+          },
+          "other_matches": {
+            "type": "array",
+            "description": "上游返回的其他可能匹配"
+          }
+        },
+        "required": ["id", "name", "offers"]
+      }
+    },
+    {
+      "type": "price",
+      "description": "指定模型下某个供应商在某个来源的当前报价，由模型、供应商和 via 共同定位。",
+      "ref_syntax": "inferindex-7da44f95@price=<模型ID>|<供应商>|<via>（三段均做 URL 编码）",
+      "examples": [
+        "inferindex-7da44f95@price=deepseek%2Fdeepseek-v3.2|GMICloud|openrouter"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" }
+            },
+            "required": ["id"]
+          },
+          "provider": { "type": "string", "description": "供应商名称" },
+          "via": { "type": "string", "description": "报价来源：direct 或聚合器标识" },
+          "via_name": { "type": "string" },
+          "currency": { "type": "string" },
+          "input_per_1M": { "type": ["number", "null"] },
+          "output_per_1M": { "type": ["number", "null"] },
+          "cache_read_per_1M": { "type": ["number", "null"] },
+          "blended_per_1M": { "type": ["number", "null"] },
+          "offer_url": { "type": ["string", "null"] },
+          "promo": { "type": "boolean" }
+        },
+        "required": ["model", "provider", "via"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:inferindex-7da44f95",
+      "name": "inferindex-7da44f95",
+      "description": "按模型 ID 查询 InferIndex 当前最便宜的 LLM API 报价，返回各供应商报价引用。"
+    }
+  ]
+}

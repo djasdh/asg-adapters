@@ -1,0 +1,18 @@
+{
+  "adapterId": "webcrawl-anything-d166c75c",
+  "revision": "9232292734a0075aec9876f462c85c80c90281f7",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6100,
+      "output": 4417,
+      "reasoning": 12188,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 189189
+}

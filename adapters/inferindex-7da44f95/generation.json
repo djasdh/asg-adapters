@@ -1,0 +1,18 @@
+{
+  "adapterId": "inferindex-7da44f95",
+  "revision": "f1da1f619a807a5b7f022ece291f7f44c7715252",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3309,
+      "output": 3625,
+      "reasoning": 9093,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 152123
+}

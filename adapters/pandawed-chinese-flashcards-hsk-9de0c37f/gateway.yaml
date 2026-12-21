@@ -1,0 +1,32 @@
+search:
+  sources:
+    pandawed_get_article:
+      type: mcp
+      adapter_only: true
+      tool: get_article
+      transport:
+        type: http
+        url: "https://mcp.pandawed.ru/mcp"
+      timeout_ms: 30000
+    pandawed_list_articles:
+      type: mcp
+      adapter_only: true
+      tool: list_articles
+      transport:
+        type: http
+        url: "https://mcp.pandawed.ru/mcp"
+      timeout_ms: 30000
+    pandawed_search_articles:
+      type: mcp
+      adapter_only: true
+      tool: search_articles
+      transport:
+        type: http
+        url: "https://mcp.pandawed.ru/mcp"
+      timeout_ms: 30000
+extensions:
+  pandawed_chinese_flashcards_hsk_9de0c37f:
+    mcp_sources:
+      - pandawed_get_article
+      - pandawed_list_articles
+      - pandawed_search_articles

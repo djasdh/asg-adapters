@@ -1,0 +1,18 @@
+{
+  "adapterId": "pixverse-v7-beatapi-681a30b6",
+  "revision": "32ffc09a9cbb0bdf003a183ea720fdb8952dc576",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6928,
+      "output": 1558,
+      "reasoning": 2508,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 28354
+}

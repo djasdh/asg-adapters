@@ -1,0 +1,14 @@
+search:
+  sources:
+    inferindex_7da44f95_cheapest:
+      type: mcp
+      adapter_only: true
+      tool: get_cheapest
+      transport:
+        type: http
+        url: https://mcp.inferindex.dev/mcp
+      timeout_ms: 30000
+
+extensions:
+  inferindex-7da44f95:
+    mcp_sources: [inferindex_7da44f95_cheapest]

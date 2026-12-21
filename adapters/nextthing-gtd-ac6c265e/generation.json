@@ -1,0 +1,18 @@
+{
+  "adapterId": "nextthing-gtd-ac6c265e",
+  "revision": "2f8f3f962a90b0d312bddabfdff65480348e03a5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2907,
+      "output": 3328,
+      "reasoning": 5176,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 108886
+}

@@ -1,0 +1,29 @@
+{
+  "id": "pixverse-v7-beatapi-681a30b6",
+  "name": "PixVerse V7 模型规格",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "model",
+      "description": "PixVerse V7 在 BeatAPI 上的模型规格、计费规则与实时价格信息。",
+      "ref_syntax": "pixverse-v7-beatapi-681a30b6@model=<模型ID>",
+      "examples": [
+        "pixverse-v7-beatapi-681a30b6@model=pixverse-v7"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 pixverse_v7_pricing_and_specs 返回的模型规格与价格信息。",
+        "properties": {
+          "model": {
+            "type": "string",
+            "description": "模型 ID，已知值为 pixverse-v7。"
+          }
+        }
+      }
+    }
+  ]
+}

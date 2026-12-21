@@ -1,0 +1,80 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "nextthing-gtd-ac6c265e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:NEXTTHING_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nextthing_gtd_task_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nextthing_gtd_task_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nextthing_gtd_weekly_review",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "nextthing-gtd-ac6c265e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "nextthing-gtd-ac6c265e@task=3f2c1a9e-7b64-4d2f-9e1a-2c5b8d0f6a11",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "nextthing-gtd-ac6c265e@review=current",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:nextthing-gtd-ac6c265e"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:nextthing-gtd-ac6c265e",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "nextthing-gtd-ac6c265e",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 631
+}

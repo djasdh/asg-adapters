@@ -1,0 +1,45 @@
+{
+  "id": "pandawed-chinese-flashcards-hsk-9de0c37f",
+  "name": "Pandawed 中文文章",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "article",
+      "description": "Pandawed 博客中关于中文学习与 HSK 的文章。可用文章 slug 或 query:<关键词> 定位，后者会先搜索再读取首篇匹配文章。",
+      "ref_syntax": "pandawed@article=<slug> 或 pandawed@article=query:<关键词>",
+      "examples": [
+        "pandawed@article=query:%D1%82%D0%BE%D0%BD%D1%8B"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "collection",
+      "description": "Pandawed 博客文章列表。",
+      "ref_syntax": "pandawed@articles=all",
+      "examples": [
+        "pandawed@articles=all"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:pandawed-chinese-flashcards-hsk-9de0c37f",
+      "name": "Pandawed 文章搜索",
+      "description": "搜索 Pandawed 博客中关于中文学习、HSK 和语法的文章。"
+    }
+  ]
+}

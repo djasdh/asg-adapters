@@ -1,0 +1,64 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "webcrawl-anything-d166c75c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:webcrawl_anything_d166c75c_map"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:webcrawl_anything_d166c75c_read"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:webcrawl_anything_d166c75c_search"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "webcrawl-anything-d166c75c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "webcrawl-anything-d166c75c@map=https%3A%2F%2Fexample.com"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "webcrawl-anything-d166c75c@page=https%3A%2F%2Fexample.com%2F"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:webcrawl-anything-d166c75c",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "webcrawl-anything-d166c75c",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 10480
+}
