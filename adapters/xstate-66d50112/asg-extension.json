@@ -1,0 +1,66 @@
+{
+  "id": "xstate-66d50112",
+  "name": "xstate 业务邮箱、日历、联系人",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:xstate",
+      "name": "xstate",
+      "description": "按语义同时搜索 xstate 邮件、文件和联系人，返回可继续读取的候选引用"
+    }
+  ],
+  "objects": [
+    {
+      "type": "email",
+      "description": "一封邮件所在的整个会话，包含会话内各邮件正文和附件信息",
+      "ref_syntax": "xstate-66d50112@email=<mailboxId>/<threadId>",
+      "examples": [
+        "xstate-66d50112@email=mb_example/thread_example"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 email_get_thread 返回的会话数据"
+      }
+    },
+    {
+      "type": "event",
+      "description": "日历事件，或重复事件的一个实例",
+      "ref_syntax": "xstate-66d50112@event=<mailboxId>/<eventId>",
+      "examples": [
+        "xstate-66d50112@event=mb_example/evt_example"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 calendar_get_event 返回的事件数据"
+      }
+    },
+    {
+      "type": "contact",
+      "description": "联系人、潜在客户或匿名访客的人员档案",
+      "ref_syntax": "xstate-66d50112@contact=<personId>",
+      "examples": [
+        "xstate-66d50112@contact=person_example"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 audience_get_person 返回的人员档案"
+      }
+    },
+    {
+      "type": "file",
+      "description": "Storage 中的一个文件或文件夹的元数据",
+      "ref_syntax": "xstate-66d50112@file=<itemId>",
+      "examples": [
+        "xstate-66d50112@file=item_example"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 storage_get_item 返回的文件或文件夹数据"
+      }
+    }
+  ]
+}

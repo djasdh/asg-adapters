@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "xstate-66d50112",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "XSTATE_API_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "b17c24613ad579bc2d699bd4263bf4f7afe0cec26ea3cfd7a858741c6607d2b3",
+    "index.mjs": "f0a120b5b0f3f23743ad104ad69559a5433ef3ba3a874f9f4d2c3708925de538",
+    "gateway.yaml": "044bcf546f480f85d492862b929820af5ed31398ee9626e757b81b4664c3935c"
+  }
+}

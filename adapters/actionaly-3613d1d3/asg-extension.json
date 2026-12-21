@@ -1,0 +1,71 @@
+{
+  "id": "actionaly-3613d1d3",
+  "name": "Actionaly 学校沟通",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "contact",
+      "description": "登录用户可见的 Actionaly 联系人一页集合。",
+      "ref_syntax": "actionaly-3613d1d3@contact=page[&cursor=<游标>]",
+      "examples": ["actionaly-3613d1d3@contact=page"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {"type": "array", "items": {"type": "object"}},
+          "count": {"type": "number"},
+          "next_cursor": {"type": "string"}
+        },
+        "required": ["items", "count"]
+      }
+    },
+    {
+      "type": "form",
+      "description": "登录用户及其被代表学生的待处理学校活动/表单一页集合。",
+      "ref_syntax": "actionaly-3613d1d3@form=pending[&cursor=<游标>]",
+      "examples": ["actionaly-3613d1d3@form=pending"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {"type": "array", "items": {"type": "object"}},
+          "count": {"type": "number"},
+          "next_cursor": {"type": "string"}
+        },
+        "required": ["items", "count"]
+      }
+    },
+    {
+      "type": "notification",
+      "description": "登录用户的 Actionaly 通知一页集合，读取不会确认或删除通知。",
+      "ref_syntax": "actionaly-3613d1d3@notification=page[&cursor=<游标>]",
+      "examples": ["actionaly-3613d1d3@notification=page"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {"type": "array", "items": {"type": "object"}},
+          "count": {"type": "number"},
+          "next_cursor": {"type": "string"}
+        },
+        "required": ["items", "count"]
+      }
+    },
+    {
+      "type": "review",
+      "description": "登录用户及其被代表学生的已完成活动历史一页集合，用于回顾已完成事项。",
+      "ref_syntax": "actionaly-3613d1d3@review=history[&cursor=<游标>]",
+      "examples": ["actionaly-3613d1d3@review=history"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {"type": "array", "items": {"type": "object"}},
+          "count": {"type": "number"},
+          "next_cursor": {"type": "string"}
+        },
+        "required": ["items", "count"]
+      }
+    }
+  ]
+}

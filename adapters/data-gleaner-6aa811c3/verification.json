@@ -1,0 +1,88 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "data-gleaner-6aa811c3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:data_gleaner_company_enrichment",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:data_gleaner_company_domain",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:data_gleaner_website_contacts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "data-gleaner-6aa811c3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "data-gleaner-6aa811c3@company=apify.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "data-gleaner-6aa811c3@contact=apify.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "data-gleaner-6aa811c3@email=apify.com/support%40apify.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:data-gleaner-6aa811c3"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:data-gleaner-6aa811c3",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "data-gleaner-6aa811c3",
+  "version": "0.1.0",
+  "packageSha256": "523e254b7eb44fe0e98dff20b3acee5cb6d2e7bc74598fe22c8aa604708c8b76",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 705
+}

@@ -1,8 +1,9 @@
-# 已生成 683 个适配器
+# 已生成 687 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
 - [achriom-56d9d70a](../adapters/achriom-56d9d70a/) · entertainment · untested · anime、book、comic、game、movie、podcast
+- [actionaly-3613d1d3](../adapters/actionaly-3613d1d3/) · other · untested · contact、form、notification、review
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
 - [adbanana-ai-fashion-photoshoots-virt-448cb86b](../adapters/adbanana-ai-fashion-photoshoots-virt-448cb86b/) · commerce · untested · product、image、video
 - [ads-e-commerce-seo-app-store-and-tra-cef64e1c](../adapters/ads-e-commerce-seo-app-store-and-tra-cef64e1c/) · commerce · untested · store、transcript、flight、pdf
@@ -167,6 +168,7 @@
 - [czb-news-21e95d18](../adapters/czb-news-21e95d18/) · news · untested · briefs、topics、alerts、article
 - [dacrel-droit-fran-ais-ue-date-et-v-r-210433a6](../adapters/dacrel-droit-fran-ais-ue-date-et-v-r-210433a6/) · research · untested · citation、law
 - [dailymeteo-45d5dee6](../adapters/dailymeteo-45d5dee6/) · geo · failed · climate、location、weather
+- [data-gleaner-6aa811c3](../adapters/data-gleaner-6aa811c3/) · data · untested · company、contact、email
 - [databook-nyc-35af2e6b](../adapters/databook-nyc-35af2e6b/) · data · untested · contract、law、project
 - [dearkarl-2a5ca4ad](../adapters/dearkarl-2a5ca4ad/) · geo · untested · address、collection、file
 - [debitura-cross-border-debt-collectio-d0371f2d](../adapters/debitura-cross-border-debt-collectio-d0371f2d/) · productivity · untested · coverage
@@ -470,6 +472,7 @@
 - [postly-9b2c853e](../adapters/postly-9b2c853e/) · social · untested · group、post、user
 - [pressbox-news-wire-154557c1](../adapters/pressbox-news-wire-154557c1/) · news · failed · news、release
 - [primitive-paper-ddd2197f](../adapters/primitive-paper-ddd2197f/) · research · failed · paper、document、form、slide
+- [printfriendly-7ed4c0c3](../adapters/printfriendly-7ed4c0c3/) · other · untested · page
 - [printful-a238cd3b](../adapters/printful-a238cd3b/) · commerce · untested · product、order、store
 - [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
 - [prompt-co-shared-operational-memory-5f94e015](../adapters/prompt-co-shared-operational-memory-5f94e015/) · geo · failed · thread、entity、collection
@@ -668,6 +671,7 @@
 - [xerj-org-xerj-b9ba40a0](../adapters/xerj-org-xerj-b9ba40a0/) · developer · failed · document
 - [xiaohongshu-xpzouying](../adapters/xiaohongshu-xpzouying/) · chinese · failed · post、comment
 - [xrplme-paid-data-apis-for-ai-agents-f1fd81eb](../adapters/xrplme-paid-data-apis-for-ai-agents-f1fd81eb/) · data · untested · country、country_list、pricing、weather、company
+- [xstate-66d50112](../adapters/xstate-66d50112/) · productivity · untested · email、event、contact、file
 - [yangsik-law-9d5553df](../adapters/yangsik-law-9d5553df/) · public · untested · document
 - [yibeigen-blogdistiller-53192239](../adapters/yibeigen-blogdistiller-53192239/) · chinese · untested · article、model
 - [youtube-data-ba2c8882](../adapters/youtube-data-ba2c8882/) · data · untested · video、transcript、comment、channel

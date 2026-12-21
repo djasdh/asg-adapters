@@ -1,0 +1,18 @@
+{
+  "adapterId": "printfriendly-7ed4c0c3",
+  "revision": "41e9406b4d44501d2b868b2bafc216c881dc2307",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 9785,
+      "output": 2098,
+      "reasoning": 10739,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 81800
+}

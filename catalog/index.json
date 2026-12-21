@@ -237,6 +237,84 @@
     ]
   },
   {
+    "adapterId": "actionaly-3613d1d3",
+    "platforms": [],
+    "domain": "other",
+    "repo": "Actionaly/agent-plugins",
+    "url": "https://mcp.actionaly.com/v1",
+    "objects": [
+      "contact",
+      "form",
+      "notification",
+      "review"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Actionaly 学校沟通",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d213006f77627b0538fa6b31e933c8351264fa4209b323781789dd7265a95c17",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "ACTIONALY_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "actionaly-3613d1d3",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "登录用户可见的 Actionaly 联系人一页集合。",
+          "refSyntax": "actionaly-3613d1d3@contact=page[&cursor=<游标>]",
+          "examples": [
+            "actionaly-3613d1d3@contact=page"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "actionaly-3613d1d3",
+        "capability": {
+          "type": "form",
+          "searchable": false,
+          "description": "登录用户及其被代表学生的待处理学校活动/表单一页集合。",
+          "refSyntax": "actionaly-3613d1d3@form=pending[&cursor=<游标>]",
+          "examples": [
+            "actionaly-3613d1d3@form=pending"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "actionaly-3613d1d3",
+        "capability": {
+          "type": "notification",
+          "searchable": false,
+          "description": "登录用户的 Actionaly 通知一页集合，读取不会确认或删除通知。",
+          "refSyntax": "actionaly-3613d1d3@notification=page[&cursor=<游标>]",
+          "examples": [
+            "actionaly-3613d1d3@notification=page"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "actionaly-3613d1d3",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "登录用户及其被代表学生的已完成活动历史一页集合，用于回顾已完成事项。",
+          "refSyntax": "actionaly-3613d1d3@review=history[&cursor=<游标>]",
+          "examples": [
+            "actionaly-3613d1d3@review=history"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ad-library-google-ads-transparency-l-930e5509",
     "platforms": [
       "apify",
@@ -10262,6 +10340,86 @@
           "examples": [
             "dailymeteo@weather=44.8125,20.4612",
             "dailymeteo@weather=38.7223,-9.1393"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "data-gleaner-6aa811c3",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "data",
+    "repo": "datagleaner/data-gleaner-mcp",
+    "url": "https://mcp.apify.com/?tools=datagleaner/website-contact-details-scraper,datagleaner/team-page-contacts,datagleaner/google-maps-leads,datagleaner/google-play-scraper,datagleaner/company-enrichment-by-domain,datagleaner/company-domain-finder",
+    "objects": [
+      "company",
+      "contact",
+      "email"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Data Gleaner 公司线索",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "523e254b7eb44fe0e98dff20b3acee5cb6d2e7bc74598fe22c8aa604708c8b76",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "data-gleaner-6aa811c3",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "按官网域名读取的公司资料，包含名称、简介、社交账号、邮箱、电话、地址、成立日期等上游返回字段。",
+          "refSyntax": "data-gleaner-6aa811c3@company=<domain>",
+          "examples": [
+            "data-gleaner-6aa811c3@company=apify.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "data-gleaner-6aa811c3",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "某公司官网上的联系方式汇总，包含公开邮箱、电话、社交资料、联系表单和来源页等上游返回字段。",
+          "refSyntax": "data-gleaner-6aa811c3@contact=<domain>",
+          "examples": [
+            "data-gleaner-6aa811c3@contact=apify.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "data-gleaner-6aa811c3",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "某公司官网上可核对的单个公开邮箱，附带所属域名和上游原始记录。",
+          "refSyntax": "data-gleaner-6aa811c3@email=<domain>/<url-encoded-email>",
+          "examples": [
+            "data-gleaner-6aa811c3@email=apify.com/support%40apify.com"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:data-gleaner-6aa811c3",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Apify",
+            "OpenAI"
           ]
         }
       }
@@ -29605,6 +29763,42 @@
     ]
   },
   {
+    "adapterId": "printfriendly-7ed4c0c3",
+    "platforms": [],
+    "domain": "other",
+    "repo": "printfriendly/printfriendly-mcp",
+    "url": "https://mcp.printfriendly.com",
+    "objects": [
+      "page"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "PrintFriendly 网页阅读",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b08715f7a48459560182679e8f3d37814f5e2c51611288eb54fab7e42a054074",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "PRINTFRIENDLY_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "printfriendly-7ed4c0c3",
+        "capability": {
+          "type": "page",
+          "searchable": false,
+          "description": "通过 PrintFriendly 读取的公开网页正文，包含干净 Markdown 及上游返回的标题、作者、日期、字数等元数据。",
+          "refSyntax": "printfriendly-7ed4c0c3@page=<URL 编码的 http(s) 网页地址>",
+          "examples": [
+            "printfriendly-7ed4c0c3@page=https%3A%2F%2Fexample.com"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "printful-a238cd3b",
     "platforms": [],
     "domain": "commerce",
@@ -42762,6 +42956,100 @@
           "examples": [
             "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@company=OpenAI",
             "xrplme-paid-data-apis-for-ai-agents-f1fd81eb@company=Toyota"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "xstate-66d50112",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "xstate-app/mcp-server",
+    "url": "https://mcp.xstate.com/mcp",
+    "objects": [
+      "email",
+      "event",
+      "contact",
+      "file"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "xstate 业务邮箱、日历、联系人",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "6e5ce27c919ae3eab839f07291eebdd5fa619c03a7fe2d5d77e78d1851eb4f8c",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "XSTATE_API_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "xstate-66d50112",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "一封邮件所在的整个会话，包含会话内各邮件正文和附件信息",
+          "refSyntax": "xstate-66d50112@email=<mailboxId>/<threadId>",
+          "examples": [
+            "xstate-66d50112@email=mb_example/thread_example"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "xstate-66d50112",
+        "capability": {
+          "type": "event",
+          "searchable": false,
+          "description": "日历事件，或重复事件的一个实例",
+          "refSyntax": "xstate-66d50112@event=<mailboxId>/<eventId>",
+          "examples": [
+            "xstate-66d50112@event=mb_example/evt_example"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "xstate-66d50112",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "联系人、潜在客户或匿名访客的人员档案",
+          "refSyntax": "xstate-66d50112@contact=<personId>",
+          "examples": [
+            "xstate-66d50112@contact=person_example"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "xstate-66d50112",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "Storage 中的一个文件或文件夹的元数据",
+          "refSyntax": "xstate-66d50112@file=<itemId>",
+          "examples": [
+            "xstate-66d50112@file=item_example"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:xstate",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "上个月的发票",
+            "续约合同的 PDF",
+            "客户关于退款政策的邮件"
           ]
         }
       }

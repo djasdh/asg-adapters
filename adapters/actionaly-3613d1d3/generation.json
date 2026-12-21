@@ -1,0 +1,18 @@
+{
+  "adapterId": "actionaly-3613d1d3",
+  "revision": "6367a7dd085c8f8b2d43e3c028a45dd97921d010",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 16974,
+      "output": 3518,
+      "reasoning": 11427,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 91174
+}

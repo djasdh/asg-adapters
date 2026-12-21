@@ -1,0 +1,153 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "xstate-66d50112"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:XSTATE_API_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:xstate_audience_get_person"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:xstate_audience_suggest_contacts"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:xstate_calendar_get_event"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:xstate_email_get_thread"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:xstate_email_search"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:xstate_storage_get_item"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:xstate_storage_search"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:xstate_email_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:xstate_storage_search",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:xstate_audience_suggest_contacts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:xstate_email_get_thread",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:xstate_audience_get_person",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:xstate_calendar_get_event",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:xstate_storage_get_item",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "xstate-66d50112"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "xstate-66d50112@email=mb_example/thread_example",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "xstate-66d50112@event=mb_example/evt_example",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "xstate-66d50112@contact=person_example",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "xstate-66d50112@file=item_example",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:xstate"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:xstate",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "xstate-66d50112",
+  "version": "0.1.0",
+  "packageSha256": "6e5ce27c919ae3eab839f07291eebdd5fa619c03a7fe2d5d77e78d1851eb4f8c",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 626
+}

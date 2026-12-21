@@ -1,0 +1,89 @@
+search:
+  sources:
+    xstate_email_search:
+      type: mcp
+      adapter_only: true
+      tool: email_search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@xstate-app/mcp@0.1.0"]
+        env:
+          XSTATE_API_TOKEN: "env:XSTATE_API_TOKEN"
+      timeout_ms: 60000
+    xstate_storage_search:
+      type: mcp
+      adapter_only: true
+      tool: storage_search
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@xstate-app/mcp@0.1.0"]
+        env:
+          XSTATE_API_TOKEN: "env:XSTATE_API_TOKEN"
+      timeout_ms: 60000
+    xstate_audience_suggest_contacts:
+      type: mcp
+      adapter_only: true
+      tool: audience_suggest_contacts
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@xstate-app/mcp@0.1.0"]
+        env:
+          XSTATE_API_TOKEN: "env:XSTATE_API_TOKEN"
+      timeout_ms: 60000
+    xstate_email_get_thread:
+      type: mcp
+      adapter_only: true
+      tool: email_get_thread
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@xstate-app/mcp@0.1.0"]
+        env:
+          XSTATE_API_TOKEN: "env:XSTATE_API_TOKEN"
+      timeout_ms: 60000
+    xstate_audience_get_person:
+      type: mcp
+      adapter_only: true
+      tool: audience_get_person
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@xstate-app/mcp@0.1.0"]
+        env:
+          XSTATE_API_TOKEN: "env:XSTATE_API_TOKEN"
+      timeout_ms: 60000
+    xstate_calendar_get_event:
+      type: mcp
+      adapter_only: true
+      tool: calendar_get_event
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@xstate-app/mcp@0.1.0"]
+        env:
+          XSTATE_API_TOKEN: "env:XSTATE_API_TOKEN"
+      timeout_ms: 60000
+    xstate_storage_get_item:
+      type: mcp
+      adapter_only: true
+      tool: storage_get_item
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@xstate-app/mcp@0.1.0"]
+        env:
+          XSTATE_API_TOKEN: "env:XSTATE_API_TOKEN"
+      timeout_ms: 60000
+extensions:
+  xstate-66d50112:
+    mcp_sources:
+      - xstate_email_search
+      - xstate_storage_search
+      - xstate_audience_suggest_contacts
+      - xstate_email_get_thread
+      - xstate_audience_get_person
+      - xstate_calendar_get_event
+      - xstate_storage_get_item
