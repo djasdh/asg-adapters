@@ -1,0 +1,55 @@
+search:
+  sources:
+    iran_quake_latest:
+      type: mcp
+      adapter_only: true
+      tool: eq_latest
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "iran-quake-mcp==0.2.3", "iran-quake-mcp"]
+      timeout_ms: 30000
+    iran_quake_search:
+      type: mcp
+      adapter_only: true
+      tool: eq_search
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "iran-quake-mcp==0.2.3", "iran-quake-mcp"]
+      timeout_ms: 30000
+    iran_quake_significant:
+      type: mcp
+      adapter_only: true
+      tool: eq_significant
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "iran-quake-mcp==0.2.3", "iran-quake-mcp"]
+      timeout_ms: 30000
+    iran_quake_detail:
+      type: mcp
+      adapter_only: true
+      tool: eq_detail
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "iran-quake-mcp==0.2.3", "iran-quake-mcp"]
+      timeout_ms: 30000
+    iran_quake_stats:
+      type: mcp
+      adapter_only: true
+      tool: eq_stats
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "iran-quake-mcp==0.2.3", "iran-quake-mcp"]
+      timeout_ms: 30000
+extensions:
+  iran-earthquakes-599016b0:
+    mcp_sources:
+      - iran_quake_latest
+      - iran_quake_search
+      - iran_quake_significant
+      - iran_quake_detail
+      - iran_quake_stats

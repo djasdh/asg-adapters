@@ -1,0 +1,23 @@
+{
+  "id": "miramo-b7a2ea72",
+  "name": "Miramo 法国租房法规查询",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "law",
+      "description": "法国住房租赁法规计算结果，包括参考租金与租金上限、租金管制范围。数据以法国的具体地址、市镇或 INSEE 代码为查询入口。",
+      "ref_syntax": "miramo-b7a2ea72@law=<rent_cap|rent_control>?<查询参数>",
+      "examples": [
+        "miramo-b7a2ea72@law=rent_cap?address=1%20rue%20de%20Rivoli%2C%2075001%20Paris&surface=50",
+        "miramo-b7a2ea72@law=rent_control?address=1%20rue%20de%20Rivoli%2C%2075001%20Paris"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

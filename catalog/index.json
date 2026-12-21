@@ -6669,6 +6669,24 @@
     "status": "failed"
   },
   {
+    "adapterId": "youtube-data-ba2c8882",
+    "platforms": [
+      "youtube",
+      "apify",
+      "github"
+    ],
+    "domain": "data",
+    "repo": "musama000/talcoe-mcp-servers",
+    "url": "https://mcp.apify.com/?tools=talcoe/youtube-transcripts,talcoe/youtube-comments,talcoe/youtube-channel-videos,talcoe/youtube-search-videos,talcoe/youtube-video-details",
+    "objects": [
+      "video",
+      "transcript",
+      "comment",
+      "channel"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "flowleap-patent-ai-d77a4652",
     "platforms": [
       "epo",
@@ -6982,6 +7000,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "miramo-b7a2ea72",
+    "platforms": [],
+    "domain": "public",
+    "repo": "miramolabs/mcp",
+    "url": "https://mcp.miramo.fr/mcp",
+    "objects": [
+      "law"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -7226,6 +7255,33 @@
     "status": "failed"
   },
   {
+    "adapterId": "off-nadir-delta-2e7a58e0",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "Off-Nadir-Lab/offnadir-delta-mcp",
+    "url": "https://offnadir-delta.com/api/v1/mcp",
+    "objects": [
+      "satellite"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "iran-earthquakes-599016b0",
+    "platforms": [
+      "github",
+      "emsc",
+      "usgs"
+    ],
+    "domain": "environment",
+    "repo": "sepehr071/iran-quake-mcp",
+    "objects": [
+      "earthquake",
+      "earthquakes",
+      "stats"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -7377,6 +7433,17 @@
       "user"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "cozu-free-3d-models-2f717dde",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "y0av/cozu",
+    "url": "https://cozu.xyz/mcp",
+    "objects": [
+      "model"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "wwai-bio-microscope-5eb07791",

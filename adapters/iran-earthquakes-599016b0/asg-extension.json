@@ -1,0 +1,70 @@
+{
+  "id": "iran-earthquakes-599016b0",
+  "name": "伊朗地震",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "earthquake",
+      "description": "单次地震事件详情，来自 USGS、EMSC 或 IRSC；地址中的 id 使用上游事件 ID，也支持 latest 取当前最新一条。",
+      "ref_syntax": "iran-earthquakes-599016b0@earthquake=<source>:<id|latest>",
+      "examples": [
+        "iran-earthquakes-599016b0@earthquake=usgs:latest"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "earthquakes",
+      "description": "地震事件集合：指定来源的最新地震，或最近若干天内指定来源的最强地震。",
+      "ref_syntax": "iran-earthquakes-599016b0@earthquakes=<latest|significant>:<source>[:<n>]",
+      "examples": [
+        "iran-earthquakes-599016b0@earthquakes=latest:usgs",
+        "iran-earthquakes-599016b0@earthquakes=significant:usgs:30"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "stats",
+      "description": "指定天数窗口内的地震活动统计，包含震级分档、主要地点和最强烈事件等上游统计结果。",
+      "ref_syntax": "iran-earthquakes-599016b0@stats=<source>:<days>",
+      "examples": [
+        "iran-earthquakes-599016b0@stats=usgs:30"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:iran-earthquakes-599016b0",
+      "name": "伊朗地震",
+      "description": "按地点文本搜索 USGS 记录的伊朗及周边地震，返回可直接读取的地震引用。"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "youtube-data-ba2c8882"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_API_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:youtube_data_transcripts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:youtube_data_comments",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:youtube_data_channel_videos",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:youtube_data_search_videos",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:youtube_data_video_details",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "youtube-data-ba2c8882"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "youtube-data-ba2c8882@video=jNQXAC9IVRw",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "youtube-data-ba2c8882@transcript=jNQXAC9IVRw",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "youtube-data-ba2c8882@comment=jNQXAC9IVRw",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "youtube-data-ba2c8882@channel=@Fireship",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:youtube-data-ba2c8882"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:youtube-data-ba2c8882",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "youtube-data-ba2c8882",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 652
+}
