@@ -638,6 +638,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "formsfort-e2d86531",
+    "platforms": [],
+    "domain": "web",
+    "repo": "mejiasd3v/formsfort-skills",
+    "url": "https://www.formsfort.com/mcp",
+    "objects": [
+      "form"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -973,6 +984,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "ai-supersubject-contivo-actuary-11b0f432",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "shaozhengkun123/insurance-actuary-mcp",
+    "url": "https://contivo-actuary.supersubject.ai/mcp",
+    "objects": [
+      "file"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1261,6 +1283,20 @@
       "collection"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "discortics-discord-fc8e1300",
+    "platforms": [
+      "discord"
+    ],
+    "domain": "social",
+    "repo": "Discortics/discortics-mcp",
+    "url": "https://api.discortics.com/mcp",
+    "objects": [
+      "server",
+      "server_list"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -3037,6 +3073,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "frenchie-fbd36036",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "Lab94/frenchie-skill",
+    "url": "https://mcp.getfrenchie.dev",
+    "objects": [
+      "file",
+      "image",
+      "transcript"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -3876,6 +3927,21 @@
       "price_index"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "ecomdrive-afede7a8",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "tanjid/ecomdrive-ai-plugins",
+    "url": "https://app.ecomdrivebd.com/api/v2/mcp",
+    "objects": [
+      "store",
+      "order",
+      "inventory"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "us-address-27b9bdbc",

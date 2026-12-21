@@ -1,0 +1,38 @@
+search:
+  sources:
+    frenchie_fbd36036_extract:
+      type: mcp
+      adapter_only: true
+      tool: extract_to_markdown
+      transport:
+        type: http
+        url: "https://mcp.getfrenchie.dev"
+        headers:
+          Authorization: "env:FRENCHIE_API_KEY"
+      timeout_ms: 120000
+    frenchie_fbd36036_ocr:
+      type: mcp
+      adapter_only: true
+      tool: ocr_to_markdown
+      transport:
+        type: http
+        url: "https://mcp.getfrenchie.dev"
+        headers:
+          Authorization: "env:FRENCHIE_API_KEY"
+      timeout_ms: 120000
+    frenchie_fbd36036_transcribe:
+      type: mcp
+      adapter_only: true
+      tool: transcribe_to_markdown
+      transport:
+        type: http
+        url: "https://mcp.getfrenchie.dev"
+        headers:
+          Authorization: "env:FRENCHIE_API_KEY"
+      timeout_ms: 180000
+extensions:
+  frenchie-fbd36036:
+    mcp_sources:
+      - frenchie_fbd36036_extract
+      - frenchie_fbd36036_ocr
+      - frenchie_fbd36036_transcribe

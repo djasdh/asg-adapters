@@ -1,0 +1,13 @@
+search:
+  sources:
+    formsfort_get_form_status:
+      type: mcp
+      adapter_only: true
+      tool: get_form_status
+      transport:
+        type: http
+        url: https://www.formsfort.com/mcp
+      timeout_ms: 30000
+extensions:
+  formsfort-e2d86531:
+    mcp_sources: [formsfort_get_form_status]

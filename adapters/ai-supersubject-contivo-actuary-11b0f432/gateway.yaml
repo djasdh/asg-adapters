@@ -1,0 +1,23 @@
+search:
+  sources:
+    contivo_actuary_search_rules:
+      type: mcp
+      adapter_only: true
+      tool: search_rules
+      transport:
+        type: http
+        url: "https://contivo-actuary.supersubject.ai/mcp"
+      timeout_ms: 30000
+    contivo_actuary_get_rule:
+      type: mcp
+      adapter_only: true
+      tool: get_rule
+      transport:
+        type: http
+        url: "https://contivo-actuary.supersubject.ai/mcp"
+      timeout_ms: 30000
+extensions:
+  ai-supersubject-contivo-actuary-11b0f432:
+    mcp_sources:
+      - contivo_actuary_search_rules
+      - contivo_actuary_get_rule

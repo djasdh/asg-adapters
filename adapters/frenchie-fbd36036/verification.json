@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "frenchie-fbd36036"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:FRENCHIE_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:frenchie_fbd36036_extract",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:frenchie_fbd36036_ocr",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:frenchie_fbd36036_transcribe",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "frenchie-fbd36036"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "frenchie-fbd36036@file=https%3A%2F%2Fexample.com%2Freport.pdf",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "frenchie-fbd36036@image=https%3A%2F%2Fexample.com%2Fscan.png",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "frenchie-fbd36036@transcript=https%3A%2F%2Fexample.com%2Finterview.mp3",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "frenchie-fbd36036",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 641
+}

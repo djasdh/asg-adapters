@@ -1,0 +1,18 @@
+{
+  "adapterId": "discortics-discord-fc8e1300",
+  "revision": "9bd9986aa9ca52b230297d8ef5dd125e78a8ecb7",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3254,
+      "output": 2085,
+      "reasoning": 6029,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 61046
+}

@@ -1,0 +1,75 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ecomdrive-afede7a8"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:ECOMDRIVE_MCP_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ecomdrive_get_workspace_context",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ecomdrive_query_orders",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ecomdrive_query_products",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ecomdrive-afede7a8"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ecomdrive-afede7a8@store=1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ecomdrive-afede7a8@order=ORD-1001",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ecomdrive-afede7a8@inventory=SKU-1001",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "ecomdrive-afede7a8",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 619
+}

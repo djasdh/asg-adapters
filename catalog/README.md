@@ -1,4 +1,4 @@
-# 已生成 292 个适配器
+# 已生成 297 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -41,6 +41,7 @@
 - [syncdate-7effff22](../adapters/syncdate-7effff22/) · web · failed · event
 - [prizmad-27433b52](../adapters/prizmad-27433b52/) · web · failed · avatar、video
 - [browserless-62a960c3](../adapters/browserless-62a960c3/) · web · untested · pdf、screenshot、workflow
+- [formsfort-e2d86531](../adapters/formsfort-e2d86531/) · web · failed · form
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -66,6 +67,7 @@
 - [chinamedvisit-china-tier-3a-hospital-a3ec27d6](../adapters/chinamedvisit-china-tier-3a-hospital-a3ec27d6/) · chinese · failed · price
 - [chinese-ad-copy-compliance-checker-1bb8a59d](../adapters/chinese-ad-copy-compliance-checker-1bb8a59d/) · chinese · failed · law
 - [openbox-china-futures-options-a-shar-50d330ed](../adapters/openbox-china-futures-options-a-shar-50d330ed/) · chinese · untested · price
+- [ai-supersubject-contivo-actuary-11b0f432](../adapters/ai-supersubject-contivo-actuary-11b0f432/) · chinese · failed · file
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -87,6 +89,7 @@
 - [dronebundle-36979948](../adapters/dronebundle-36979948/) · social · untested · project、flight、chat
 - [rabt-c79e2c50](../adapters/rabt-c79e2c50/) · social · untested · 
 - [moltter-42aa71b6](../adapters/moltter-42aa71b6/) · social · untested · post、comment、collection
+- [discortics-discord-fc8e1300](../adapters/discortics-discord-fc8e1300/) · social · failed · server、server_list
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -202,6 +205,7 @@
 - [innerfetch-91825907](../adapters/innerfetch-91825907/) · developer · failed · company、email、profile
 - [apinoa-90839992](../adapters/apinoa-90839992/) · developer · failed · product、post、search-result、answer
 - [amit-automations-for-apify-cac4863b](../adapters/amit-automations-for-apify-cac4863b/) · developer · untested · contact、dataset、subtitle
+- [frenchie-fbd36036](../adapters/frenchie-fbd36036/) · developer · untested · file、image、transcript
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -262,6 +266,7 @@
 - [llm-prices-8ccc2604](../adapters/llm-prices-8ccc2604/) · commerce · passed · model
 - [farsirouter-5a4d251f](../adapters/farsirouter-5a4d251f/) · commerce · failed · model
 - [vpn-scouting-vpn-prices-renewals-14-99c0ac87](../adapters/vpn-scouting-vpn-prices-renewals-14-99c0ac87/) · commerce · failed · provider、collection、price_index
+- [ecomdrive-afede7a8](../adapters/ecomdrive-afede7a8/) · commerce · untested · store、order、inventory
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
