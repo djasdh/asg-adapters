@@ -1,0 +1,54 @@
+{
+  "id": "pagepeeker-62eba1cf",
+  "name": "PagePeeker 网站截图",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "screenshot",
+      "description": "按目标网页 URL 获取的 PagePeeker 渲染截图。地址中的网页 URL 需进行 URL 编码；解析时会调用上游 take_screenshot，返回上游给出的标题、描述、最终地址、状态、排队信息以及图片内容或图片 URL。",
+      "ref_syntax": "pagepeeker-62eba1cf@screenshot=<encodeURIComponent(网页 URL)>",
+      "examples": [
+        "pagepeeker-62eba1cf@screenshot=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "截图调用结果，保留上游返回的元数据和图片内容。",
+        "properties": {
+          "requestedUrl": {
+            "type": "string",
+            "description": "本次解析请求的网页 URL。"
+          },
+          "images": {
+            "type": "array",
+            "description": "上游返回的图片内容块，可能包含 mimeType、url 或 dataUri。",
+            "items": {
+              "type": "object"
+            }
+          },
+          "text": {
+            "type": "string",
+            "description": "上游附带的文本内容。"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "usage",
+      "description": "当前 PagePeeker 账户的账单周期、已用渲染次数和限额。需要有效 API 密钥；对应上游只读工具 get_usage。",
+      "ref_syntax": "pagepeeker-62eba1cf@usage=current",
+      "examples": [
+        "pagepeeker-62eba1cf@usage=current"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "当前账户的用量信息，字段以上游实际返回为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

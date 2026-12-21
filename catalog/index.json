@@ -722,6 +722,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "pagepeeker-62eba1cf",
+    "platforms": [],
+    "domain": "web",
+    "repo": "PagePeeker/mcp",
+    "url": "https://api.pagepeeker.com/mcp",
+    "objects": [
+      "screenshot",
+      "usage"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -2408,6 +2420,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "io-github-amano-tooko-paper-fetch-dc2ad632",
+    "platforms": [
+      "github",
+      "arxiv",
+      "openalex",
+      "springer"
+    ],
+    "domain": "research",
+    "repo": "Amano-Tooko/paper-fetch-mcp",
+    "objects": [
+      "paper"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -2967,6 +2994,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "fodda-earnings-intelligence-3e59b43d",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "piers-fawkes/fodda-mcp",
+    "url": "https://mcp.fodda.ai/earnings-intelligence",
+    "objects": [
+      "earnings",
+      "company",
+      "trend"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3491,6 +3531,22 @@
     "url": "https://gotaplan.app/mcp",
     "objects": [
       "trip"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "shipmail-031a1732",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "shipmail-to/shipmail-mcp",
+    "url": "https://shipmail.to/api/mcp",
+    "objects": [
+      "account",
+      "email",
+      "newsletter",
+      "webhook"
     ],
     "status": "untested"
   },
@@ -5023,6 +5079,20 @@
     "url": "https://drive.lumman.co/mcp",
     "objects": [
       "file"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "wafflebase-a9e69f1c",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "wafflebase/wafflebase",
+    "url": "https://api.wafflebase.io/mcp",
+    "objects": [
+      "document",
+      "note",
+      "sheet",
+      "slide"
     ],
     "status": "untested"
   }

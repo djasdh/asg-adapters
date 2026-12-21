@@ -1,0 +1,27 @@
+search:
+  sources:
+    paper_fetch_mcp_search:
+      type: mcp
+      adapter_only: true
+      tool: paper_search
+      transport:
+        type: stdio
+        command: uvx
+        args: ["paper-fetch-mcp@0.1.3"]
+        env:
+          UNPAYWALL_EMAIL: "env:UNPAYWALL_EMAIL"
+      timeout_ms: 60000
+    paper_fetch_mcp_fetch:
+      type: mcp
+      adapter_only: true
+      tool: paper_fetch
+      transport:
+        type: stdio
+        command: uvx
+        args: ["paper-fetch-mcp@0.1.3"]
+        env:
+          UNPAYWALL_EMAIL: "env:UNPAYWALL_EMAIL"
+      timeout_ms: 120000
+extensions:
+  io-github-amano-tooko-paper-fetch-dc2ad632:
+    mcp_sources: [paper_fetch_mcp_search, paper_fetch_mcp_fetch]

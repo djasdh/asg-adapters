@@ -1,0 +1,63 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "pagepeeker-62eba1cf"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:PAGEPEEKER_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pagepeeker_take_screenshot",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:pagepeeker_get_usage",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "pagepeeker-62eba1cf"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pagepeeker-62eba1cf@screenshot=https%3A%2F%2Fexample.com%2F",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "pagepeeker-62eba1cf@usage=current",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "pagepeeker-62eba1cf",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 565
+}

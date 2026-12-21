@@ -1,4 +1,4 @@
-# 已生成 345 个适配器
+# 已生成 350 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -47,6 +47,7 @@
 - [eventbrite-scraper-805c11f3](../adapters/eventbrite-scraper-805c11f3/) · web · failed · event、venue、price、ticket
 - [webcrawl-anything-d166c75c](../adapters/webcrawl-anything-d166c75c/) · web · partial · map、page
 - [scrapebeaver-86e46b03](../adapters/scrapebeaver-86e46b03/) · web · untested · news、image、video
+- [pagepeeker-62eba1cf](../adapters/pagepeeker-62eba1cf/) · web · untested · screenshot、usage
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -167,6 +168,7 @@
 - [bisibility-4d1241b2](../adapters/bisibility-4d1241b2/) · research · untested · project、project-list
 - [inciteful-academic-literature-search-da4626e7](../adapters/inciteful-academic-literature-search-da4626e7/) · research · failed · paper、citation
 - [wikivectors-424f7faf](../adapters/wikivectors-424f7faf/) · research · untested · answer、table、page
+- [io-github-amano-tooko-paper-fetch-dc2ad632](../adapters/io-github-amano-tooko-paper-fetch-dc2ad632/) · research · failed · paper
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -206,6 +208,7 @@
 - [crowdwisdom-trading-f2962d63](../adapters/crowdwisdom-trading-f2962d63/) · finance · failed · sentiment
 - [beliefstate-24020e09](../adapters/beliefstate-24020e09/) · finance · failed · company、filing
 - [varrd-statistically-validated-tradin-fb19a6bc](../adapters/varrd-statistically-validated-tradin-fb19a6bc/) · finance · untested · 
+- [fodda-earnings-intelligence-3e59b43d](../adapters/fodda-earnings-intelligence-3e59b43d/) · finance · untested · earnings、company、trend
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -236,6 +239,7 @@
 - [terminal-tax-8c0645a2](../adapters/terminal-tax-8c0645a2/) · developer · untested · 
 - [inferindex-7da44f95](../adapters/inferindex-7da44f95/) · developer · failed · model、price
 - [got-a-plan-trip-planner-d47edf45](../adapters/got-a-plan-trip-planner-d47edf45/) · developer · untested · trip
+- [shipmail-031a1732](../adapters/shipmail-031a1732/) · developer · untested · account、email、newsletter、webhook
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -345,3 +349,4 @@
 - [ziptax-sales-tax-25736835](../adapters/ziptax-sales-tax-25736835/) · geo · untested · location、account
 - [nextthing-gtd-ac6c265e](../adapters/nextthing-gtd-ac6c265e/) · productivity · untested · task、review
 - [multi-drive-624d945c](../adapters/multi-drive-624d945c/) · productivity · untested · file
+- [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide

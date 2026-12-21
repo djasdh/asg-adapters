@@ -1,0 +1,27 @@
+search:
+  sources:
+    pagepeeker_take_screenshot:
+      type: mcp
+      adapter_only: true
+      tool: take_screenshot
+      transport:
+        type: http
+        url: "https://api.pagepeeker.com/mcp"
+        headers:
+          Authorization: "env:PAGEPEEKER_AUTHORIZATION"
+      timeout_ms: 70000
+    pagepeeker_get_usage:
+      type: mcp
+      adapter_only: true
+      tool: get_usage
+      transport:
+        type: http
+        url: "https://api.pagepeeker.com/mcp"
+        headers:
+          Authorization: "env:PAGEPEEKER_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  "pagepeeker-62eba1cf":
+    mcp_sources:
+      - pagepeeker_take_screenshot
+      - pagepeeker_get_usage

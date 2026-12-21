@@ -1,0 +1,18 @@
+{
+  "adapterId": "shipmail-031a1732",
+  "revision": "8862bde6b187012a8578613a6cb77b3b1460f352",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6971,
+      "output": 2515,
+      "reasoning": 8975,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 87548
+}

@@ -1,0 +1,69 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "wafflebase-a9e69f1c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:WAFFLEBASE_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:wafflebase_get_document",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "wafflebase-a9e69f1c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wafflebase-a9e69f1c@document=bed3dbe8-bdce-46ef-a76e-65fd67178cde",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wafflebase-a9e69f1c@note=11111111-1111-4111-8111-111111111111",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wafflebase-a9e69f1c@sheet=22222222-2222-4222-8222-222222222222",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "wafflebase-a9e69f1c@slide=33333333-3333-4333-8333-333333333333",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "wafflebase-a9e69f1c",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 772
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "pagepeeker-62eba1cf",
+  "revision": "a8c7826d27947b3217731cfb91c61a7004f970d4",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3303,
+      "output": 2454,
+      "reasoning": 10337,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 95174
+}

@@ -1,0 +1,107 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "shipmail-031a1732"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SHIPMAIL_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:shipmail_get_newsletter"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:shipmail_get_thread"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:shipmail_get_webhook"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:shipmail_status"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:shipmail_status",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:shipmail_get_thread",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:shipmail_get_newsletter",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:shipmail_get_webhook",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "shipmail-031a1732"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "shipmail-031a1732@account=status",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "shipmail-031a1732@email=org_id/thread_id",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "shipmail-031a1732@newsletter=org_id/newsletter_id",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "shipmail-031a1732@webhook=org_id/webhook_id",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "shipmail-031a1732",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 720
+}

@@ -1,0 +1,54 @@
+search:
+  sources:
+    shipmail_status:
+      type: mcp
+      adapter_only: true
+      tool: shipmail_status
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "shipmail-mcp@0.9.19"]
+        env:
+          SHIPMAIL_API_KEY: "env:SHIPMAIL_API_KEY"
+      timeout_ms: 30000
+    shipmail_get_thread:
+      type: mcp
+      adapter_only: true
+      tool: get_thread
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "shipmail-mcp@0.9.19"]
+        env:
+          SHIPMAIL_API_KEY: "env:SHIPMAIL_API_KEY"
+      timeout_ms: 30000
+    shipmail_get_newsletter:
+      type: mcp
+      adapter_only: true
+      tool: get_newsletter
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "shipmail-mcp@0.9.19"]
+        env:
+          SHIPMAIL_API_KEY: "env:SHIPMAIL_API_KEY"
+      timeout_ms: 30000
+    shipmail_get_webhook:
+      type: mcp
+      adapter_only: true
+      tool: get_webhook
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "shipmail-mcp@0.9.19"]
+        env:
+          SHIPMAIL_API_KEY: "env:SHIPMAIL_API_KEY"
+      timeout_ms: 30000
+
+extensions:
+  shipmail-031a1732:
+    mcp_sources:
+      - shipmail_status
+      - shipmail_get_thread
+      - shipmail_get_newsletter
+      - shipmail_get_webhook
