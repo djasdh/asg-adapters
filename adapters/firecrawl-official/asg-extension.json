@@ -1,0 +1,49 @@
+{
+  "id": "firecrawl-official",
+  "name": "Firecrawl 官方 MCP 适配器",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "web-page",
+      "description": "按 URL 读取的网页内容，包含 Markdown 正文与上游元数据",
+      "ref_syntax": "firecrawl-official@web-page=<url>",
+      "examples": [
+        "firecrawl-official@web-page=https://example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "最终读取的 http(s) URL"
+          },
+          "title": {
+            "type": "string",
+            "description": "页面标题（上游提供时）"
+          },
+          "markdown": {
+            "type": "string",
+            "description": "页面正文 Markdown"
+          },
+          "metadata": {
+            "type": "object",
+            "description": "上游返回的页面元数据",
+            "additionalProperties": true
+          }
+        },
+        "required": ["url", "markdown"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:firecrawl-official",
+      "name": "firecrawl-official",
+      "description": "通过 Firecrawl 搜索公开网页，返回可直接读取的网页候选"
+    }
+  ]
+}

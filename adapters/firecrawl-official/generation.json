@@ -1,0 +1,18 @@
+{
+  "adapterId": "firecrawl-official",
+  "revision": "ea0bad168a7f42a89092c698315457594ab30beb",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 48795,
+      "output": 3743,
+      "reasoning": 14255,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 103947
+}

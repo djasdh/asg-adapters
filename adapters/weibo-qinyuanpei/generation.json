@@ -1,0 +1,18 @@
+{
+  "adapterId": "weibo-qinyuanpei",
+  "revision": "a98f61159004442d342e02099db5c57e4cd24755",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 27595,
+      "output": 6746,
+      "reasoning": 22728,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 134974
+}

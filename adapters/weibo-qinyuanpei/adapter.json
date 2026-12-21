@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "weibo-qinyuanpei",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "048cfbc6824a05b8090dcb49e59e742edef6956f75adbed706fca797fab27b8b",
+    "index.mjs": "cb97c0783bb886244ef08a6d55f073ff675fae01678abf17bd7d6dcac288cdd8",
+    "gateway.yaml": "ac057d758a139b48ffae9ef4111286741da4058dc26a1253c7ada96bc9fab816"
+  }
+}

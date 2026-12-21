@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "firecrawl-official",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "FIRECRAWL_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "476f42db1a15f6b5400d1446bada2843f7a5f1bc7f674a9e49f0b883ef281eeb",
+    "index.mjs": "4a6061149cb51dfce3ab01eefd598b913c76a41e15a77df5ffba8328940c63fb",
+    "gateway.yaml": "2176436a176a58e5ea4da857eab9f207bb7a58d4d46061e7bdc355fec8d7c3c2"
+  }
+}

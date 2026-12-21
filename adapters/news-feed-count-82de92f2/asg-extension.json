@@ -1,0 +1,35 @@
+{
+  "id": "news-feed-count-82de92f2",
+  "name": "News Feed Count",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "feed",
+      "description": "公开 RSS/Atom 订阅源的条目计数结果。上游只返回数量类信息，不保留标题。",
+      "ref_syntax": "news-feed-count-82de92f2@feed=<URL 编码的 http(s) 订阅源地址>",
+      "examples": [
+        "news-feed-count-82de92f2@feed=https%3A%2F%2Fhnrss.org%2Ffrontpage"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "订阅源计数对象，保留上游返回的计数字段，并附带被查询的订阅源地址 url。",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "实际查询的公开订阅源地址"
+          },
+          "count": {
+            "type": "number",
+            "description": "订阅源条目数量（上游返回该字段时存在）"
+          }
+        },
+        "required": ["url"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

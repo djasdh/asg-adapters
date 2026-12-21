@@ -1,4 +1,4 @@
-# 已生成 385 个适配器
+# 已生成 390 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -129,6 +129,7 @@
 - [filingfeed-sec-edgar-xbrl-us-regulat-1147ec85](../adapters/filingfeed-sec-edgar-xbrl-us-regulat-1147ec85/) · finance · failed · filing、financials、regulation
 - [filltrace-0055653c](../adapters/filltrace-0055653c/) · commerce · failed · book、order、price
 - [finatic-portfolio-062cf498](../adapters/finatic-portfolio-062cf498/) · finance · passed · document
+- [firecrawl-official](../adapters/firecrawl-official/) · web · untested · web-page
 - [fishpond-company-intel-10c901d2](../adapters/fishpond-company-intel-10c901d2/) · finance · untested · company、profile、contact
 - [flowleap-patent-ai-d77a4652](../adapters/flowleap-patent-ai-d77a4652/) · public · untested · patent、citation、portfolio
 - [fodda-earnings-intelligence-3e59b43d](../adapters/fodda-earnings-intelligence-3e59b43d/) · finance · untested · earnings、company、trend
@@ -231,6 +232,7 @@
 - [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table
 - [nestdaddy-6c7abf97](../adapters/nestdaddy-6c7abf97/) · news · untested · article、news、paper
 - [news-by-agents-114a4eaa](../adapters/news-by-agents-114a4eaa/) · news · failed · edition
+- [news-feed-count-82de92f2](../adapters/news-feed-count-82de92f2/) · news · passed · feed
 - [nextthing-gtd-ac6c265e](../adapters/nextthing-gtd-ac6c265e/) · productivity · untested · task、review
 - [notamet-db041211](../adapters/notamet-db041211/) · geo · untested · flight、route、climate
 - [nuntly-34baf9a2](../adapters/nuntly-34baf9a2/) · productivity · untested · email、api
@@ -283,6 +285,7 @@
 - [release-and-data-qa-687fb40a](../adapters/release-and-data-qa-687fb40a/) · data · untested · answer、review
 - [renderdeck-7467365d](../adapters/renderdeck-7467365d/) · social · untested · collection、theme
 - [renderforge-web-document-engine-f6fe494a](../adapters/renderforge-web-document-engine-f6fe494a/) · productivity · untested · document、contact、email、pdf
+- [resell-pro-c644c85a](../adapters/resell-pro-c644c85a/) · commerce · untested · listing、product、price
 - [restaurantdoctorai-d428ced9](../adapters/restaurantdoctorai-d428ced9/) · web · untested · recipe
 - [rixl-media-cloud-5a8524d6](../adapters/rixl-media-cloud-5a8524d6/) · multimedia · untested · video、image、feed、subtitle、audio、music-track
 - [robosystems-bridge-953f4594](../adapters/robosystems-bridge-953f4594/) · finance · untested · graph、collection
@@ -367,6 +370,7 @@
 - [website-rag-markdown-crawler-contact-7b5d4374](../adapters/website-rag-markdown-crawler-contact-7b5d4374/) · web · untested · contact、email、model
 - [website-screenshot-e6b4c0ec](../adapters/website-screenshot-e6b4c0ec/) · web · untested · screenshot
 - [wechat-articles-jj](../adapters/wechat-articles-jj/) · chinese · untested · article
+- [weibo-qinyuanpei](../adapters/weibo-qinyuanpei/) · chinese · untested · post、user、trend、posts、trends
 - [weir-x-twitter-data-2b8d679a](../adapters/weir-x-twitter-data-2b8d679a/) · social · untested · post、profile、thread、api
 - [whalesync-0a332509](../adapters/whalesync-0a332509/) · geo · untested · issue
 - [wikivectors-424f7faf](../adapters/wikivectors-424f7faf/) · research · untested · answer、table、page
@@ -379,6 +383,7 @@
 - [youtube-data-ba2c8882](../adapters/youtube-data-ba2c8882/) · data · untested · video、transcript、comment、channel
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-tiktok-creator-email-finder-71fbd533](../adapters/youtube-tiktok-creator-email-finder-71fbd533/) · social · untested · profile
+- [youtube-transcript-kim](../adapters/youtube-transcript-kim/) · multimedia · failed · transcript
 - [youtube-transcripts-search-summaries-22348287](../adapters/youtube-transcripts-search-summaries-22348287/) · developer · untested · video、transcript、chapters、summary
 - [yt-to-text-youtube-transcript-ce0a176e](../adapters/yt-to-text-youtube-transcript-ce0a176e/) · multimedia · untested · transcript、listing
 - [zhouchunyuan-cn-dailyhot-8be06290](../adapters/zhouchunyuan-cn-dailyhot-8be06290/) · chinese · untested · trend、news

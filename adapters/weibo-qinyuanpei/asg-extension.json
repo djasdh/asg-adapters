@@ -1,0 +1,136 @@
+{
+  "id": "weibo-qinyuanpei",
+  "name": "微博（qinyuanpei MCP）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:weibo-qinyuanpei",
+      "name": "微博搜索",
+      "description": "按关键词搜索微博正文与用户，返回可寻址的微博或用户候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "post",
+      "description": "一条微博。地址中的 uid 用于从该用户的近期微博中定位；带 q 参数的地址来自内容搜索，可通过重新搜索定位。",
+      "ref_syntax": "weibo-qinyuanpei@post=<uid>:<id>[?q=<搜索词>]",
+      "examples": ["weibo-qinyuanpei@post=1749127163:5173507416919189"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "integer"},
+          "text": {"type": "string"},
+          "source": {"type": "string"},
+          "created_at": {"type": "string"},
+          "user": {"type": "object"},
+          "comments_count": {"type": "integer"},
+          "attitudes_count": {"type": "integer"},
+          "reposts_count": {"type": "integer"},
+          "raw_text": {"type": "string"},
+          "region_name": {"type": "string"},
+          "pics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "thumbnail": {"type": "string"},
+                "large": {"type": "string"}
+              }
+            }
+          },
+          "videos": {"type": "object"}
+        },
+        "required": ["id", "text"]
+      }
+    },
+    {
+      "type": "user",
+      "description": "一个微博用户的公开资料。",
+      "ref_syntax": "weibo-qinyuanpei@user=<uid>",
+      "examples": ["weibo-qinyuanpei@user=1749127163"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "integer"},
+          "screen_name": {"type": "string"},
+          "profile_image_url": {"type": "string"},
+          "profile_url": {"type": "string"},
+          "description": {"type": "string"},
+          "follow_count": {"type": "integer"},
+          "followers_count": {"type": "string"},
+          "avatar_hd": {"type": "string"},
+          "verified": {"type": "boolean"},
+          "verified_reason": {"type": "string"},
+          "gender": {"type": "string"}
+        },
+        "required": ["id", "screen_name"]
+      }
+    },
+    {
+      "type": "trend",
+      "description": "当前微博热搜榜中的一个条目。id 是本次榜单中的从零开始排名，不是稳定的微博话题 ID，因此该地址随榜单变化而失效。",
+      "ref_syntax": "weibo-qinyuanpei@trend=<rank>",
+      "examples": ["weibo-qinyuanpei@trend=0"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "integer"},
+          "trending": {"type": "integer"},
+          "description": {"type": "string"},
+          "url": {"type": "string"}
+        },
+        "required": ["id", "description"]
+      }
+    },
+    {
+      "type": "posts",
+      "description": "一个用户近期微博的一页引用集合，行内只放微博引用和摘要，不内嵌全文。",
+      "ref_syntax": "weibo-qinyuanpei@posts=<uid>[?limit=<1-100>]",
+      "examples": ["weibo-qinyuanpei@posts=1749127163"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    },
+    {
+      "type": "trends",
+      "description": "当前微博热搜榜的一页引用集合，每一行指向一个 trend 对象。",
+      "ref_syntax": "weibo-qinyuanpei@trends=hot[?limit=<1-100>]",
+      "examples": ["weibo-qinyuanpei@trends=hot"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              },
+              "required": ["ref"]
+            }
+          }
+        },
+        "required": ["items"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "resell-pro-c644c85a",
+  "revision": "93e631387f697e2640bf5c4dcd015c66c682c274",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 14736,
+      "output": 6435,
+      "reasoning": 19395,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 107497
+}

@@ -7566,6 +7566,57 @@
     ]
   },
   {
+    "adapterId": "firecrawl-official",
+    "platforms": [
+      "firecrawl"
+    ],
+    "domain": "web",
+    "repo": "firecrawl/firecrawl-mcp-server",
+    "url": "https://mcp.firecrawl.dev/v2/mcp",
+    "objects": [
+      "web-page"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Firecrawl 官方 MCP 适配器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "34d69d766cc6ea1c10f31a2497a360cce9c1e4a6f45c7a052c134893b33d8370",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "FIRECRAWL_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "firecrawl-official",
+        "capability": {
+          "type": "web-page",
+          "searchable": false,
+          "description": "按 URL 读取的网页内容，包含 Markdown 正文与上游元数据",
+          "refSyntax": "firecrawl-official@web-page=<url>",
+          "examples": [
+            "firecrawl-official@web-page=https://example.com"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:firecrawl-official",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Firecrawl MCP server keyless mode",
+            "Firecrawl v2 scrape API documentation"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "fishpond-company-intel-10c901d2",
     "platforms": [
       "apify",
@@ -13504,6 +13555,87 @@
     ]
   },
   {
+    "adapterId": "news-feed-count-82de92f2",
+    "platforms": [
+      "rss",
+      "github",
+      "docker",
+      "pypi",
+      "npm",
+      "ansible",
+      "crates",
+      "slack",
+      "youtube",
+      "supabase",
+      "linear",
+      "jira",
+      "hackernews",
+      "line",
+      "telegram",
+      "stackoverflow",
+      "digitalocean",
+      "discord",
+      "snowflake",
+      "mongodb",
+      "instagram",
+      "postgresql",
+      "firebase",
+      "google",
+      "doi",
+      "helm",
+      "sqlite",
+      "redis",
+      "square",
+      "amazon",
+      "packagist",
+      "maven",
+      "nyse",
+      "kubernetes",
+      "wikipedia",
+      "sentry",
+      "notion",
+      "sec-edgar",
+      "box",
+      "wikidata",
+      "arxiv",
+      "ft",
+      "asana",
+      "terraform",
+      "pubmed",
+      "target"
+    ],
+    "domain": "news",
+    "repo": "sadri-dridi/named-mcp-utilities",
+    "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/news-feed-count/mcp",
+    "objects": [
+      "feed"
+    ],
+    "status": "passed",
+    "version": "0.1.0",
+    "name": "News Feed Count",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a54900d85cb98798a6c4bd953b668a334267c0a7ddf6a8b95753e8c5be85a271",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "news-feed-count-82de92f2",
+        "capability": {
+          "type": "feed",
+          "searchable": false,
+          "description": "公开 RSS/Atom 订阅源的条目计数结果。上游只返回数量类信息，不保留标题。",
+          "refSyntax": "news-feed-count-82de92f2@feed=<URL 编码的 http(s) 订阅源地址>",
+          "examples": [
+            "news-feed-count-82de92f2@feed=https%3A%2F%2Fhnrss.org%2Ffrontpage"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "nextthing-gtd-ac6c265e",
     "platforms": [
       "things"
@@ -16553,6 +16685,86 @@
           "refSyntax": "renderforge-web-document-engine-f6fe494a@pdf=<urlencoded_http_url>",
           "examples": [
             "renderforge-web-document-engine-f6fe494a@pdf=https%3A%2F%2Fexample.com%2F"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "resell-pro-c644c85a",
+    "platforms": [
+      "vinted",
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "flipradar/resell-pro-claude-plugin",
+    "url": "https://resellpro.com/mcp",
+    "objects": [
+      "listing",
+      "product",
+      "price"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Resell Pro",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c577f19bc26d639476cf72129839b9ff6b0e23dcaf1416397f54e8301bea6eaf",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "RESELLPRO_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "resell-pro-c644c85a",
+        "capability": {
+          "type": "listing",
+          "searchable": false,
+          "description": "Vinted 商品条目（含已观察成交或活跃挂单的详情），通过数字 item_id 读取。",
+          "refSyntax": "resell-pro-c644c85a@listing=<item_id>",
+          "examples": [
+            "resell-pro-c644c85a@listing=1234567890"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "resell-pro-c644c85a",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "按关键词、品牌、分类、成色、尺码、颜色、材质等条件定义的 Vinted 细分市场聚合，包含观察成交量、成交价、售出速度和活跃供给等指标。",
+          "refSyntax": "resell-pro-c644c85a@product?keywords=<关键词>&brand=<品牌>&country=<国家代码>&period_days=<7|14|30|90>",
+          "examples": [
+            "resell-pro-c644c85a@product?keywords=carhartt&country=fr&period_days=30"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "resell-pro-c644c85a",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "指定 Vinted 品牌在指定国家和周期内的成交价格结构，包含价格区间、热销分类、关键词、颜色和尺码等价格驱动因素。",
+          "refSyntax": "resell-pro-c644c85a@price?brand=<品牌名>&country=<国家代码>&period_days=<7-90>",
+          "examples": [
+            "resell-pro-c644c85a@price?brand=carhartt&country=fr&period_days=30"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:resell-pro-c644c85a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Nike hoodie",
+            "Carhartt jacket"
           ]
         }
       }
@@ -21696,6 +21908,113 @@
     ]
   },
   {
+    "adapterId": "weibo-qinyuanpei",
+    "platforms": [
+      "weibo"
+    ],
+    "domain": "chinese",
+    "repo": "qinyuanpei/mcp-server-weibo",
+    "objects": [
+      "post",
+      "user",
+      "trend",
+      "posts",
+      "trends"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "微博（qinyuanpei MCP）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "088ce66ca4173530691adc745be0a1c43044cfbd9603fc6ab8027fe6c4269d1e",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "weibo-qinyuanpei",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "一条微博。地址中的 uid 用于从该用户的近期微博中定位；带 q 参数的地址来自内容搜索，可通过重新搜索定位。",
+          "refSyntax": "weibo-qinyuanpei@post=<uid>:<id>[?q=<搜索词>]",
+          "examples": [
+            "weibo-qinyuanpei@post=1749127163:5173507416919189"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "weibo-qinyuanpei",
+        "capability": {
+          "type": "user",
+          "searchable": false,
+          "description": "一个微博用户的公开资料。",
+          "refSyntax": "weibo-qinyuanpei@user=<uid>",
+          "examples": [
+            "weibo-qinyuanpei@user=1749127163"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "weibo-qinyuanpei",
+        "capability": {
+          "type": "trend",
+          "searchable": false,
+          "description": "当前微博热搜榜中的一个条目。id 是本次榜单中的从零开始排名，不是稳定的微博话题 ID，因此该地址随榜单变化而失效。",
+          "refSyntax": "weibo-qinyuanpei@trend=<rank>",
+          "examples": [
+            "weibo-qinyuanpei@trend=0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "weibo-qinyuanpei",
+        "capability": {
+          "type": "posts",
+          "searchable": false,
+          "description": "一个用户近期微博的一页引用集合，行内只放微博引用和摘要，不内嵌全文。",
+          "refSyntax": "weibo-qinyuanpei@posts=<uid>[?limit=<1-100>]",
+          "examples": [
+            "weibo-qinyuanpei@posts=1749127163"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "weibo-qinyuanpei",
+        "capability": {
+          "type": "trends",
+          "searchable": false,
+          "description": "当前微博热搜榜的一页引用集合，每一行指向一个 trend 对象。",
+          "refSyntax": "weibo-qinyuanpei@trends=hot[?limit=<1-100>]",
+          "examples": [
+            "weibo-qinyuanpei@trends=hot"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:weibo-qinyuanpei",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "雷军",
+            "人工智能",
+            "春晚"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "weir-x-twitter-data-2b8d679a",
     "platforms": [
       "twitter",
@@ -22522,6 +22841,45 @@
           "description": "通用网页搜索",
           "examples": [
             "vegan meal prep"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "youtube-transcript-kim",
+    "platforms": [
+      "youtube"
+    ],
+    "domain": "multimedia",
+    "repo": "kimtaeyoon83/mcp-server-youtube-transcript",
+    "objects": [
+      "transcript"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "YouTube 字幕读取",
+    "description": "按 YouTube 视频 ID 读取指定语言的字幕文本与视频元信息；不提供视频搜索。",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b57c4174054acd6a5897ca8cfc027016ffb861586587cc928644a5ad6992f76a",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "youtube-transcript-kim",
+        "capability": {
+          "type": "transcript",
+          "searchable": false,
+          "description": "一个 YouTube 视频在请求语言下的字幕文本，以及上游返回的标题、作者、订阅数、观看数和发布日期元信息。",
+          "refSyntax": "youtube-transcript-kim@transcript=<videoId>[?lang=<code>&timestamps=<1|0>&strip_ads=<1|0>]",
+          "examples": [
+            "youtube-transcript-kim@transcript=dQw4w9WgXcQ",
+            "youtube-transcript-kim@transcript=dQw4w9WgXcQ?lang=en&timestamps=1&strip_ads=0"
           ]
         }
       }

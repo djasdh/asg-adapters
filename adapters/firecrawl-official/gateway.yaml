@@ -1,0 +1,27 @@
+search:
+  sources:
+    firecrawl_official_scrape:
+      type: mcp
+      adapter_only: true
+      tool: firecrawl_scrape
+      transport:
+        type: http
+        url: https://mcp.firecrawl.dev/v2/mcp
+        headers:
+          Authorization: "env:FIRECRAWL_API_KEY"
+      timeout_ms: 120000
+    firecrawl_official_search:
+      type: mcp
+      adapter_only: true
+      tool: firecrawl_search
+      transport:
+        type: http
+        url: https://mcp.firecrawl.dev/v2/mcp
+        headers:
+          Authorization: "env:FIRECRAWL_API_KEY"
+      timeout_ms: 60000
+extensions:
+  firecrawl-official:
+    mcp_sources:
+      - firecrawl_official_scrape
+      - firecrawl_official_search

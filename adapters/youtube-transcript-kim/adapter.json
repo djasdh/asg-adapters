@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "youtube-transcript-kim",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "6867a0b597dd14aa56a54afaeb28398342955f5dd85b8a2ae99c16bbf1fb9b51",
+    "index.mjs": "6d528e3cca6ad30926c1282a09db7aa6b2111c6ed620db42980c59d06eea9cec",
+    "gateway.yaml": "1c61a20c6dbd9e352bcb8a1b550e88b7f0648d8f38f88ce6e261ae5ba379fbbb"
+  }
+}

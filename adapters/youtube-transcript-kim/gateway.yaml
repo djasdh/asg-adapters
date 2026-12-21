@@ -1,0 +1,17 @@
+search:
+  sources:
+    youtube_transcript_kim_get_transcript:
+      type: mcp
+      adapter_only: true
+      tool: get_transcript
+      transport:
+        type: stdio
+        command: npx
+        args:
+          - "-y"
+          - "@kimtaeyoon83/mcp-server-youtube-transcript@0.1.2"
+      timeout_ms: 150000
+extensions:
+  youtube-transcript-kim:
+    mcp_sources:
+      - youtube_transcript_kim_get_transcript
