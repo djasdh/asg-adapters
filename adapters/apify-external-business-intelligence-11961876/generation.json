@@ -1,0 +1,18 @@
+{
+  "adapterId": "apify-external-business-intelligence-11961876",
+  "revision": "70ae56848698c24e98f497301637ce8ba62f073b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 56049,
+      "output": 5646,
+      "reasoning": 15114,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 148719
+}

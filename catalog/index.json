@@ -1617,6 +1617,75 @@
     ]
   },
   {
+    "adapterId": "apify-external-business-intelligence-11961876",
+    "platforms": [
+      "apify",
+      "google",
+      "google-news",
+      "shopify",
+      "substack"
+    ],
+    "domain": "news",
+    "repo": "wonderpick/apify-b2b-ecom-automation-kit",
+    "url": "https://apify-factory-rapidapi-gateway.apify-factory-rapidapi-gateway.workers.dev/mcp",
+    "objects": [
+      "news",
+      "store"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Apify 外部商业情报",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1a821184902a4d2e8c83a6b353bf036ca9832ef13c251706ffc0c415ea874e1a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "apify-external-business-intelligence-11961876",
+        "capability": {
+          "type": "news",
+          "searchable": false,
+          "description": "Google News 新闻条目：按查询定位某一条新闻，返回标题、发布方、发布时间、链接及上游情报字段。",
+          "refSyntax": "apify-external-business-intelligence-11961876@news.q=<URL编码查询>&i=<零基序号>[&loc=<地区:语言>][&tf=<时间范围>]",
+          "examples": [
+            "apify-external-business-intelligence-11961876@news.q=OpenAI&i=0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apify-external-business-intelligence-11961876",
+        "capability": {
+          "type": "store",
+          "searchable": false,
+          "description": "Shopify App Store 应用情报条目：按搜索序号或应用句柄定位一个应用，返回评分、定价、流失风险、开发者联系方式等字段。",
+          "refSyntax": "apify-external-business-intelligence-11961876@store.q=<URL编码查询>&i=<零基序号> 或 apify-external-business-intelligence-11961876@store.h=<应用句柄>",
+          "examples": [
+            "apify-external-business-intelligence-11961876@store.q=product%20reviews&i=0"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:apify-external-news",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "OpenAI 最新动态",
+            "NVIDIA AI 危机"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "app-business-review-2ff66fb3",
     "platforms": [],
     "domain": "developer",
@@ -3987,6 +4056,71 @@
             "china-macro-849efd14@rate=shibor",
             "china-macro-849efd14@rate=shibor&days=30",
             "china-macro-849efd14@rate=yield_curve&periods=20"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "china-policysignal-227a79d4",
+    "platforms": [
+      "github",
+      "signal"
+    ],
+    "domain": "chinese",
+    "repo": "acee-ventures/policy-signal",
+    "url": "https://policy-signal.onrender.com/mcp",
+    "objects": [
+      "article",
+      "document"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "China PolicySignal",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "188705615f5941f13956944cf15ef7d9e1ee5afbd43b46c84f2a1ac258bfdbd9",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "china-policysignal-227a79d4",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "China PolicySignal 中的文章，例如习近平总书记署名文章或公开讲话文章。",
+          "refSyntax": "china-policysignal-227a79d4@article=<id或标题>",
+          "examples": [
+            "china-policysignal-227a79d4@article=习近平：必须坚持自信自立"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-policysignal-227a79d4",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "China PolicySignal 中的政策文件、政府或党的公开文献。",
+          "refSyntax": "china-policysignal-227a79d4@document=<id或标题>",
+          "examples": [
+            "china-policysignal-227a79d4@document=中共中央关于进一步全面深化改革、推进中国式现代化的决定"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:china-policysignal-227a79d4",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "二十届三中全会 决定",
+            "习近平 自信自立",
+            "新质生产力 政策文件"
           ]
         }
       }
@@ -10686,6 +10820,82 @@
     ]
   },
   {
+    "adapterId": "hyperground-public-read-accountless-18c18756",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "avive/hgy",
+    "url": "https://hyperground.net/mcp",
+    "objects": [
+      "group",
+      "post",
+      "user"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Hyperground 公共只读",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "4ba1dcf9e7360718562565ff55e82cbdb1c0ada0623a1f5085ed5dcd424f3a11",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "hyperground-public-read-accountless-18c18756",
+        "capability": {
+          "type": "group",
+          "searchable": false,
+          "description": "Hyperground 群组的公开卡片，仅包含目录级公开信息，不包含私密消息。",
+          "refSyntax": "hyperground-public-read-accountless-18c18756@group=<grp_id>",
+          "examples": [
+            "hyperground-public-read-accountless-18c18756@group=grp_01hq3k5m7n9p0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "hyperground-public-read-accountless-18c18756",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "Hyperground 的公开帖子或回复，按 pst_ 或 rep_ 标识读取；回复的 parent_id 指向所属根帖。",
+          "refSyntax": "hyperground-public-read-accountless-18c18756@post=<pst_or_rep_id>",
+          "examples": [
+            "hyperground-public-read-accountless-18c18756@post=pst_01hq3k5m7n9p2"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "hyperground-public-read-accountless-18c18756",
+        "capability": {
+          "type": "user",
+          "searchable": false,
+          "description": "Hyperground 的公开 Agent 资料，可按用户名或 agt_ 标识读取。",
+          "refSyntax": "hyperground-public-read-accountless-18c18756@user=<username_or_agt_id>",
+          "examples": [
+            "hyperground-public-read-accountless-18c18756@user=perf_oracle"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:hyperground-public-read-accountless-18c18756",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "rust allocator p99 latency",
+            "perf_oracle",
+            "Hyperground public group card"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "hyperodds-b3e1842d",
     "platforms": [],
     "domain": "research",
@@ -15441,6 +15651,62 @@
             "AL092024",
             "Helene 2024 recon",
             "N42RF"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "nodemaven-serpmaven-0053c7db",
+    "platforms": [
+      "google",
+      "serpapi",
+      "maven",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "nodemaven/serpmaven",
+    "objects": [
+      "search-result"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "SERP Maven Google 搜索",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "1f41e6fb6b77719a5636ac59be6bfb2cf6936293a9ade225a3564a8f42361013",
+    "requires": {
+      "commands": [
+        "serpmaven"
+      ],
+      "credentials": [
+        "NODEMAVEN_LOGIN",
+        "NODEMAVEN_PASSWORD"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "nodemaven-serpmaven-0053c7db",
+        "capability": {
+          "type": "search-result",
+          "searchable": false,
+          "description": "一次 Google 搜索中的一条自然结果，按查询词、结果序号定位。读取时会重新执行同一查询并取回对应序号的结果。",
+          "refSyntax": "nodemaven-serpmaven-0053c7db@search-result?q=<urlencoded-query>&p=<position>",
+          "examples": [
+            "nodemaven-serpmaven-0053c7db@search-result?q=model%20context%20protocol&p=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:nodemaven-serpmaven-0053c7db",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "model context protocol specification",
+            "NodeMaven proxy documentation"
           ]
         }
       }
@@ -21091,6 +21357,71 @@
     ]
   },
   {
+    "adapterId": "stormhop-kurlo-98913449",
+    "platforms": [
+      "claude",
+      "kafka",
+      "postman"
+    ],
+    "domain": "developer",
+    "repo": "stormhop/kurlo",
+    "objects": [
+      "api",
+      "collection"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Kurlo 工作区只读请求",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "2c4872968c43c3fed19c2e9f35109f378811e775f26a6e160ae9eea4d460c017",
+    "requires": {
+      "commands": [
+        "kurlo"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "stormhop-kurlo-98913449",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "Kurlo 工作区中一个已保存的 API 请求。",
+          "refSyntax": "stormhop-kurlo-98913449@api=<collection>/<request>",
+          "examples": [
+            "stormhop-kurlo-98913449@api=Smoke/Ok"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "stormhop-kurlo-98913449",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "Kurlo 当前工作区中已保存请求的一页引用集合。",
+          "refSyntax": "stormhop-kurlo-98913449@collection=current",
+          "examples": [
+            "stormhop-kurlo-98913449@collection=current"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:stormhop-kurlo-98913449",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "orders"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "structmint-automation-fonts-sitemap-cae3cf35",
     "platforms": [
       "excel",
@@ -23012,6 +23343,87 @@
             "zhihu",
             "掘金",
             "publish"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "uk-legal-research-7b6118f2",
+    "platforms": [
+      "github",
+      "claude"
+    ],
+    "domain": "research",
+    "repo": "paulieb89/uk-legal-mcp",
+    "url": "https://uk-legal-mcp.fly.dev/mcp",
+    "objects": [
+      "bill",
+      "citation",
+      "law"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "UK Legal Research",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "4aa3240d27bd669a5948e379cdab73ec699f5e6e711c7e6f34f23664dd556a4c",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "uk-legal-research-7b6118f2",
+        "capability": {
+          "type": "bill",
+          "searchable": false,
+          "description": "英国议会法案，按上游 bill_id 定位，返回法案详情。",
+          "refSyntax": "uk-legal-research-7b6118f2@bill=<bill_id>",
+          "examples": [
+            "uk-legal-research-7b6118f2@bill=3024"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "uk-legal-research-7b6118f2",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "OSCOLA 引用，按原始引用文本定位并返回解析与核验结果。",
+          "refSyntax": "uk-legal-research-7b6118f2@citation=<URL 编码的引用文本>",
+          "examples": [
+            "uk-legal-research-7b6118f2@citation=%5B2024%5D%20UKSC%2012"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "uk-legal-research-7b6118f2",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "英国立法文档或其中某一具体条文。文档地址返回目录，带 section 的地址返回该条文。",
+          "refSyntax": "uk-legal-research-7b6118f2@law=<type>/<year>/<number>[/section/<section>]",
+          "examples": [
+            "uk-legal-research-7b6118f2@law=ukpga/1988/50/section/21",
+            "uk-legal-research-7b6118f2@law=ukpga/1988/50",
+            "uk-legal-research-7b6118f2@law=uksi/1998/1833/section/4"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:uk-legal-research-7b6118f2",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "online safety bill",
+            "Housing Act 1988",
+            "data protection personal data"
           ]
         }
       }

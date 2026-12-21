@@ -1,0 +1,70 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "stormhop-kurlo-98913449"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:kurlo_get_request",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:kurlo_list_requests",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "stormhop-kurlo-98913449"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "stormhop-kurlo-98913449@api=Smoke/Ok",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "stormhop-kurlo-98913449@collection=current",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:stormhop-kurlo-98913449"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:stormhop-kurlo-98913449",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "stormhop-kurlo-98913449",
+  "version": "0.1.0",
+  "packageSha256": "2c4872968c43c3fed19c2e9f35109f378811e775f26a6e160ae9eea4d460c017",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 783
+}

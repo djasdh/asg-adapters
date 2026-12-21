@@ -1,4 +1,4 @@
-# 已生成 433 个适配器
+# 已生成 439 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
@@ -25,6 +25,7 @@
 - [amit-automations-for-apify-cac4863b](../adapters/amit-automations-for-apify-cac4863b/) · developer · untested · contact、dataset、subtitle
 - [antiwave-personal-voice-writing-stud-b511a786](../adapters/antiwave-personal-voice-writing-stud-b511a786/) · chinese · untested · account、recent
 - [apick-b2b-356eb698](../adapters/apick-b2b-356eb698/) · web · untested · package、email
+- [apify-external-business-intelligence-11961876](../adapters/apify-external-business-intelligence-11961876/) · news · untested · news、store
 - [app-business-review-2ff66fb3](../adapters/app-business-review-2ff66fb3/) · developer · untested · review、inventory、user
 - [app-release-regression-churn-radar-i-a5a45e53](../adapters/app-release-regression-churn-radar-i-a5a45e53/) · web · untested · store、release、review
 - [app-sallim-contract-compass-a9345c4e](../adapters/app-sallim-contract-compass-a9345c4e/) · public · untested · contract、law
@@ -65,6 +66,7 @@
 - [china-company-registry-uscc-lookup-d8b9e119](../adapters/china-company-registry-uscc-lookup-d8b9e119/) · chinese · untested · company
 - [china-law-50ca84c0](../adapters/china-law-50ca84c0/) · chinese · untested · law、citation
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
+- [china-policysignal-227a79d4](../adapters/china-policysignal-227a79d4/) · chinese · failed · article、document
 - [china-workday-calendar-3fc06275](../adapters/china-workday-calendar-3fc06275/) · chinese · passed · package、vulnerability
 - [china-xianyu-goofish-ali-auction-pro-a05c57ea](../adapters/china-xianyu-goofish-ali-auction-pro-a05c57ea/) · chinese · untested · escrow、guide、inspection
 - [chinacarapi-chinese-used-cars-75b31bd0](../adapters/chinacarapi-chinese-used-cars-75b31bd0/) · chinese · untested · listing
@@ -181,6 +183,7 @@
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · untested · trend
 - [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
+- [hyperground-public-read-accountless-18c18756](../adapters/hyperground-public-read-accountless-18c18756/) · commerce · failed · group、post、user
 - [hyperodds-b3e1842d](../adapters/hyperodds-b3e1842d/) · research · passed · stock
 - [igdataapi-public-instagram-data-f97c1f3c](../adapters/igdataapi-public-instagram-data-f97c1f3c/) · data · untested · profile、post、short-video、comment
 - [impressum-check-5-ddg-bf78e3b4](../adapters/impressum-check-5-ddg-bf78e3b4/) · web · failed · check、pflichtangaben、pflichtfeld
@@ -259,6 +262,7 @@
 - [news-feed-count-82de92f2](../adapters/news-feed-count-82de92f2/) · news · passed · feed
 - [nextthing-gtd-ac6c265e](../adapters/nextthing-gtd-ac6c265e/) · productivity · untested · task、review
 - [noaa-recon-bd8dfa55](../adapters/noaa-recon-bd8dfa55/) · developer · untested · flight、observation、message、sfmr、fix
+- [nodemaven-serpmaven-0053c7db](../adapters/nodemaven-serpmaven-0053c7db/) · web · untested · search-result
 - [notamet-db041211](../adapters/notamet-db041211/) · geo · untested · flight、route、climate
 - [nuntly-34baf9a2](../adapters/nuntly-34baf9a2/) · productivity · untested · email、api
 - [objectsgrid-2136f00a](../adapters/objectsgrid-2136f00a/) · commerce · untested · order、product、store
@@ -351,6 +355,7 @@
 - [sparkflights-6656d058](../adapters/sparkflights-6656d058/) · geo · failed · route
 - [stock-scanner-wbsu](../adapters/stock-scanner-wbsu/) · finance · failed · price
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
+- [stormhop-kurlo-98913449](../adapters/stormhop-kurlo-98913449/) · developer · untested · api、collection
 - [structmint-automation-fonts-sitemap-cae3cf35](../adapters/structmint-automation-fonts-sitemap-cae3cf35/) · multimedia · untested · workflow
 - [substack-newsletter-archive-posts-rs-6ec8084f](../adapters/substack-newsletter-archive-posts-rs-6ec8084f/) · web · untested · newsletter、post、metric、rss-feed
 - [superbay-5d308aab](../adapters/superbay-5d308aab/) · other · untested · answer、chat、group
@@ -383,6 +388,7 @@
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
 - [twitch-streams-channels-vod-chat-dfbc6c74](../adapters/twitch-streams-channels-vod-chat-dfbc6c74/) · social · untested · game-streams、vod-chat
 - [ugooto-ugaeo-4d127475](../adapters/ugooto-ugaeo-4d127475/) · chinese · failed · platform、collection
+- [uk-legal-research-7b6118f2](../adapters/uk-legal-research-7b6118f2/) · research · partial · bill、citation、law
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [user-stories-bot-9f7e13af](../adapters/user-stories-bot-9f7e13af/) · multimedia · untested · run、video、stories、collection
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation

@@ -1,0 +1,18 @@
+{
+  "adapterId": "nodemaven-serpmaven-0053c7db",
+  "revision": "2121d5051729ddd967c37e7f31a5074910572a9f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 48146,
+      "output": 3641,
+      "reasoning": 8966,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 78572
+}

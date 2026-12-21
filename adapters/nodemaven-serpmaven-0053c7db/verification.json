@@ -1,0 +1,70 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "nodemaven-serpmaven-0053c7db"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:NODEMAVEN_LOGIN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:NODEMAVEN_PASSWORD",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nodemaven_serpmaven_google_search",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "nodemaven-serpmaven-0053c7db"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "nodemaven-serpmaven-0053c7db@search-result?q=model%20context%20protocol&p=1",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:nodemaven-serpmaven-0053c7db"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:nodemaven-serpmaven-0053c7db",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "nodemaven-serpmaven-0053c7db",
+  "version": "0.1.0",
+  "packageSha256": "1f41e6fb6b77719a5636ac59be6bfb2cf6936293a9ade225a3564a8f42361013",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 711
+}

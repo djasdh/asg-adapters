@@ -1,0 +1,27 @@
+search:
+  sources:
+    apify_ext_news:
+      type: mcp
+      adapter_only: true
+      tool: monitor_google_news_rag_triggers
+      transport:
+        type: http
+        url: "https://apify-factory-rapidapi-gateway.apify-factory-rapidapi-gateway.workers.dev/mcp"
+        headers:
+          X-Apify-Token: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+    apify_ext_shopify_apps:
+      type: mcp
+      adapter_only: true
+      tool: audit_shopify_app_churn_leads
+      transport:
+        type: http
+        url: "https://apify-factory-rapidapi-gateway.apify-factory-rapidapi-gateway.workers.dev/mcp"
+        headers:
+          X-Apify-Token: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+extensions:
+  apify-external-business-intelligence-11961876:
+    mcp_sources:
+      - apify_ext_news
+      - apify_ext_shopify_apps

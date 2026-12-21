@@ -1,0 +1,17 @@
+search:
+  sources:
+    nodemaven_serpmaven_google_search:
+      type: mcp
+      adapter_only: true
+      tool: google_search
+      transport:
+        type: stdio
+        command: serpmaven
+        args: ["mcp", "--nodemaven", "--country", "us"]
+        env:
+          NODEMAVEN_LOGIN: "env:NODEMAVEN_LOGIN"
+          NODEMAVEN_PASSWORD: "env:NODEMAVEN_PASSWORD"
+      timeout_ms: 600000
+extensions:
+  nodemaven-serpmaven-0053c7db:
+    mcp_sources: [nodemaven_serpmaven_google_search]

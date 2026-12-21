@@ -1,0 +1,59 @@
+{
+  "id": "nodemaven-serpmaven-0053c7db",
+  "name": "SERP Maven Google 搜索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:nodemaven-serpmaven-0053c7db",
+      "name": "SERP Maven Google 搜索",
+      "description": "通过 SERP Maven 的 google_search 工具检索 Google 网页结果，返回可寻址的搜索候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "search-result",
+      "description": "一次 Google 搜索中的一条自然结果，按查询词、结果序号定位。读取时会重新执行同一查询并取回对应序号的结果。",
+      "ref_syntax": "nodemaven-serpmaven-0053c7db@search-result?q=<urlencoded-query>&p=<position>",
+      "examples": [
+        "nodemaven-serpmaven-0053c7db@search-result?q=model%20context%20protocol&p=1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "产生该结果的查询词。"
+          },
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 30,
+            "description": "结果在本次搜索中的跨页连续序号，从 1 开始。"
+          },
+          "title": {
+            "type": "string",
+            "description": "结果标题，上游未返回时省略。"
+          },
+          "link": {
+            "type": "string",
+            "description": "结果链接，上游未解析或未返回时省略。"
+          },
+          "snippet": {
+            "type": "string",
+            "description": "结果摘要，上游未返回时省略。"
+          },
+          "site": {
+            "type": "string",
+            "description": "上游显示的结果站点，链接未解析时可能出现。"
+          }
+        },
+        "required": ["query", "position"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

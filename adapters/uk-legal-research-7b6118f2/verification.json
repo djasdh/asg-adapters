@@ -1,0 +1,76 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "uk-legal-research-7b6118f2"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "uk-legal-research-7b6118f2"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "uk-legal-research-7b6118f2@bill=3024"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "uk-legal-research-7b6118f2@citation=%5B2024%5D%20UKSC%2012"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "uk-legal-research-7b6118f2@law=ukpga/1988/50/section/21"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:uk-legal-research-7b6118f2"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:uk-legal-research-7b6118f2"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "uk-legal-research-7b6118f2@bill=2843"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "uk-legal-research-7b6118f2@bill=973"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "uk-legal-research-7b6118f2@bill=991",
+      "code": "CANDIDATE_LIMIT"
+    }
+  ],
+  "adapterId": "uk-legal-research-7b6118f2",
+  "version": "0.1.0",
+  "packageSha256": "4aa3240d27bd669a5948e379cdab73ec699f5e6e711c7e6f34f23664dd556a4c",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 11010
+}

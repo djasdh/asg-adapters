@@ -1,0 +1,18 @@
+{
+  "adapterId": "china-policysignal-227a79d4",
+  "revision": "1.0.0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2064,
+      "output": 4688,
+      "reasoning": 11013,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 100986
+}

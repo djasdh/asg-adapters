@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "nodemaven-serpmaven-0053c7db",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "serpmaven"
+    ],
+    "credentials": [
+      "NODEMAVEN_LOGIN",
+      "NODEMAVEN_PASSWORD"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "fcd278856bb66d26f7755ccb58cd3fb74e3665b6c1c3eb058cfd57d940a03b7b",
+    "index.mjs": "a11be0253bd39cd4e5ec128cd864f160c0a4d1e64afe16efc5030052a7e44371",
+    "gateway.yaml": "2674f3406309395e0283b0ca3065fdb54639929b25e55b4ba9cb961ddec67ecf"
+  }
+}

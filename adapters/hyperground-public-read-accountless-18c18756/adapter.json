@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "hyperground-public-read-accountless-18c18756",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "21909606de25e1a1ab5e432f78544dab9e829632b2bf50a559448b1cb8b2966e",
+    "index.mjs": "e665e0215ec8f0727b5d19369b5365c62a8ded6662ed8814e236e8e3188e899d",
+    "gateway.yaml": "7872edcd5cc68a09263982644f862dc60e436a4d1306640c6dc25086b93846c6"
+  }
+}

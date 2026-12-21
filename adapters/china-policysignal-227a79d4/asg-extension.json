@@ -1,0 +1,50 @@
+{
+  "id": "china-policysignal-227a79d4",
+  "name": "China PolicySignal",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:china-policysignal-227a79d4",
+      "name": "china-policysignal-227a79d4",
+      "description": "检索 China PolicySignal 中的中国政策文献与习近平总书记文章、讲话等公开内容，返回可继续读取的候选引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "article",
+      "description": "China PolicySignal 中的文章，例如习近平总书记署名文章或公开讲话文章。",
+      "ref_syntax": "china-policysignal-227a79d4@article=<id或标题>",
+      "examples": [
+        "china-policysignal-227a79d4@article=习近平：必须坚持自信自立"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "content": { "type": "string" }
+        }
+      }
+    },
+    {
+      "type": "document",
+      "description": "China PolicySignal 中的政策文件、政府或党的公开文献。",
+      "ref_syntax": "china-policysignal-227a79d4@document=<id或标题>",
+      "examples": [
+        "china-policysignal-227a79d4@document=中共中央关于进一步全面深化改革、推进中国式现代化的决定"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "content": { "type": "string" }
+        }
+      }
+    }
+  ]
+}

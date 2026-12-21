@@ -1,0 +1,41 @@
+search:
+  sources:
+    china_policysignal_search_articles:
+      type: mcp
+      adapter_only: true
+      tool: search_articles
+      transport:
+        type: http
+        url: "https://policy-signal.onrender.com/mcp"
+      timeout_ms: 30000
+    china_policysignal_get_article:
+      type: mcp
+      adapter_only: true
+      tool: get_article
+      transport:
+        type: http
+        url: "https://policy-signal.onrender.com/mcp"
+      timeout_ms: 30000
+    china_policysignal_search_documents:
+      type: mcp
+      adapter_only: true
+      tool: search_documents
+      transport:
+        type: http
+        url: "https://policy-signal.onrender.com/mcp"
+      timeout_ms: 30000
+    china_policysignal_get_document:
+      type: mcp
+      adapter_only: true
+      tool: get_document
+      transport:
+        type: http
+        url: "https://policy-signal.onrender.com/mcp"
+      timeout_ms: 30000
+extensions:
+  china-policysignal-227a79d4:
+    mcp_sources:
+      - china_policysignal_search_articles
+      - china_policysignal_get_article
+      - china_policysignal_search_documents
+      - china_policysignal_get_document

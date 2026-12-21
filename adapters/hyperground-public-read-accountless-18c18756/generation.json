@@ -1,0 +1,18 @@
+{
+  "adapterId": "hyperground-public-read-accountless-18c18756",
+  "revision": "112dc6b257a9d47dcc06561abe43fccc9e7317e4",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 60272,
+      "output": 5961,
+      "reasoning": 14357,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 133451
+}

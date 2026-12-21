@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "apify-external-business-intelligence-11961876",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "c41a7fd205a2f85aa846dbbce2457ecdf86d312778930d426cc9630f561f95f4",
+    "index.mjs": "85ac6ddd8911ae606255274e7ecae648819fd5e2d80ab80c6808a06039ef582f",
+    "gateway.yaml": "a381f110bcf2624ab890ea024a156059eaef29a27eed84fdce9b152008c0283f"
+  }
+}

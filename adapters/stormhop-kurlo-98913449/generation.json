@@ -1,0 +1,18 @@
+{
+  "adapterId": "stormhop-kurlo-98913449",
+  "revision": "bfd50bb93538d2366d7b3a45d031a7f1605d3080",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 57580,
+      "output": 4930,
+      "reasoning": 29431,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 200095
+}

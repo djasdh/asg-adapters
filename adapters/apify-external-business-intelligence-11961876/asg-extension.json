@@ -1,0 +1,77 @@
+{
+  "id": "apify-external-business-intelligence-11961876",
+  "name": "Apify 外部商业情报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "Google News 新闻条目：按查询定位某一条新闻，返回标题、发布方、发布时间、链接及上游情报字段。",
+      "ref_syntax": "apify-external-business-intelligence-11961876@news.q=<URL编码查询>&i=<零基序号>[&loc=<地区:语言>][&tf=<时间范围>]",
+      "examples": [
+        "apify-external-business-intelligence-11961876@news.q=OpenAI&i=0"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "title": { "type": "string", "description": "新闻标题。" },
+          "publisherName": { "type": "string", "description": "发布方名称。" },
+          "publisherUrl": { "type": "string", "description": "解码后的发布方文章链接。" },
+          "publishedAt": { "type": "string", "description": "发布时间。" },
+          "eventTriggers": { "type": "array", "items": { "type": "string" }, "description": "上游识别的事件触发器。" },
+          "sentiment": { "type": "string", "description": "上游情绪判断。" },
+          "urgencyScore": { "type": "number", "description": "上游紧急度分值。" },
+          "crisisAlert": { "type": "boolean", "description": "是否触发危机告警。" },
+          "query": { "type": "string", "description": "定位该条目时使用的查询。" },
+          "resultIndex": { "type": "integer", "minimum": 0, "description": "该查询返回列表中的零基序号。" }
+        },
+        "required": ["title", "query", "resultIndex"]
+      }
+    },
+    {
+      "type": "store",
+      "description": "Shopify App Store 应用情报条目：按搜索序号或应用句柄定位一个应用，返回评分、定价、流失风险、开发者联系方式等字段。",
+      "ref_syntax": "apify-external-business-intelligence-11961876@store.q=<URL编码查询>&i=<零基序号> 或 apify-external-business-intelligence-11961876@store.h=<应用句柄>",
+      "examples": [
+        "apify-external-business-intelligence-11961876@store.q=product%20reviews&i=0"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "appName": { "type": "string", "description": "应用名称。" },
+          "appHandle": { "type": "string", "description": "上游返回的应用句柄（如存在）。" },
+          "appUrl": { "type": "string", "description": "应用商店链接（如存在）。" },
+          "isBuiltForShopify": { "type": "boolean", "description": "是否为 Built for Shopify 应用。" },
+          "overallRating": { "type": "number", "description": "总体评分。" },
+          "recentReviewsAvg": { "type": "number", "description": "近期评论平均分。" },
+          "silentChurnDivergence": { "type": "number", "description": "静默流失背离度。" },
+          "totalReviews": { "type": "integer", "description": "评论总数。" },
+          "pricingModel": { "type": "string", "description": "定价模式。" },
+          "minPaidPriceUsd": { "type": "number", "description": "最低付费价格（美元）。" },
+          "churnRiskScore": { "type": "number", "description": "流失风险分。" },
+          "microPeAcquisitionScore": { "type": "number", "description": "微型私募收购评分。" },
+          "topPainBucket": { "type": "string", "description": "主要痛点分类。" },
+          "developerName": { "type": "string", "description": "开发者名称。" },
+          "developerSupportEmail": { "type": "string", "description": "开发者支持邮箱。" },
+          "developerWebsiteUrl": { "type": "string", "description": "开发者网站。" },
+          "query": { "type": "string", "description": "按查询定位时使用的搜索词。" },
+          "resultIndex": { "type": "integer", "minimum": 0, "description": "按查询定位时的零基序号。" },
+          "sourceHandle": { "type": "string", "description": "按句柄定位时使用的应用句柄。" }
+        },
+        "required": ["appName"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:apify-external-news",
+      "name": "apify-external-news",
+      "description": "通过 Apify Google News 情报工具搜索新闻，返回可直接读取的新闻对象候选。"
+    }
+  ]
+}

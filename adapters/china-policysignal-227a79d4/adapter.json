@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "china-policysignal-227a79d4",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "cb7ae24bf4d1178811bba269efbe403b29c2d4653116480f51222ad1d025bf04",
+    "index.mjs": "92ddf0e20ef743b0c323ec93d0d99be4ce91d50e3742d334fd6c73d490cb18bb",
+    "gateway.yaml": "9da70fb0c453a8ceb2240d2024893b677c5867217625f9ae2eee57e9ab693961"
+  }
+}

@@ -1,0 +1,59 @@
+search:
+  sources:
+    uklegal_bills_search:
+      type: mcp
+      adapter_only: true
+      tool: bills_search_bills
+      transport:
+        type: http
+        url: "https://uk-legal-mcp.fly.dev/mcp"
+      timeout_ms: 30000
+    uklegal_bills_get:
+      type: mcp
+      adapter_only: true
+      tool: bills_get_bill
+      transport:
+        type: http
+        url: "https://uk-legal-mcp.fly.dev/mcp"
+      timeout_ms: 30000
+    uklegal_citations_resolve:
+      type: mcp
+      adapter_only: true
+      tool: citations_resolve
+      transport:
+        type: http
+        url: "https://uk-legal-mcp.fly.dev/mcp"
+      timeout_ms: 30000
+    uklegal_legislation_search:
+      type: mcp
+      adapter_only: true
+      tool: legislation_search
+      transport:
+        type: http
+        url: "https://uk-legal-mcp.fly.dev/mcp"
+      timeout_ms: 30000
+    uklegal_legislation_toc:
+      type: mcp
+      adapter_only: true
+      tool: legislation_get_toc
+      transport:
+        type: http
+        url: "https://uk-legal-mcp.fly.dev/mcp"
+      timeout_ms: 30000
+    uklegal_legislation_section:
+      type: mcp
+      adapter_only: true
+      tool: legislation_get_section
+      transport:
+        type: http
+        url: "https://uk-legal-mcp.fly.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  uk-legal-research-7b6118f2:
+    mcp_sources:
+      - uklegal_bills_search
+      - uklegal_bills_get
+      - uklegal_citations_resolve
+      - uklegal_legislation_search
+      - uklegal_legislation_toc
+      - uklegal_legislation_section
