@@ -1,0 +1,18 @@
+{
+  "adapterId": "toolkitfun-document-to-markdown-b967d648",
+  "revision": "e16bdbdddb9e943188a8db838315ab798016ba1f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 10805,
+      "output": 3585,
+      "reasoning": 17035,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 125311
+}

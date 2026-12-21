@@ -1,4 +1,4 @@
-# 已生成 665 个适配器
+# 已生成 674 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -16,6 +16,7 @@
 - [agentrooms-4e295351](../adapters/agentrooms-4e295351/) · productivity · untested · account、inbox、room、note、file
 - [ai-4b388b4f](../adapters/ai-4b388b4f/) · chinese · failed · answer、law
 - [ai-business-research-tenders-policie-55d978c8](../adapters/ai-business-research-tenders-policie-55d978c8/) · research · untested · tender、policy、datasheet、job、podcast
+- [ai-leaders-community-docs-b8906d9b](../adapters/ai-leaders-community-docs-b8906d9b/) · social · failed · document
 - [ai-prices-b4885cad](../adapters/ai-prices-b4885cad/) · commerce · partial · model
 - [ai-pricing-guru-3151bb54](../adapters/ai-pricing-guru-3151bb54/) · commerce · passed · model、price、catalog
 - [ai-reels-5b301b0b](../adapters/ai-reels-5b301b0b/) · multimedia · failed · short-video、image、video
@@ -36,6 +37,7 @@
 - [anythink-all-in-one-backend-data-aut-b339302b](../adapters/anythink-all-in-one-backend-data-aut-b339302b/) · data · untested · workflow、workflows、file、files、api
 - [apex-8-chain-evm-reads-logs-audits-cfb60328](../adapters/apex-8-chain-evm-reads-logs-audits-cfb60328/) · entertainment · untested · contract、crypto
 - [apick-b2b-356eb698](../adapters/apick-b2b-356eb698/) · web · untested · package、email
+- [apify-content-for-rag-b9ff1c45](../adapters/apify-content-for-rag-b9ff1c45/) · web · untested · rss-feed、post、podcast、transcript、pdf
 - [apify-external-business-intelligence-11961876](../adapters/apify-external-business-intelligence-11961876/) · news · untested · news、store
 - [apiguru-amazon-data-d20111cd](../adapters/apiguru-amazon-data-d20111cd/) · data · failed · product、review、stock
 - [app-business-review-2ff66fb3](../adapters/app-business-review-2ff66fb3/) · developer · untested · review、inventory、user
@@ -226,6 +228,7 @@
 - [gallery-magazine-f0286a50](../adapters/gallery-magazine-f0286a50/) · news · failed · article、issue、articles、issues
 - [game-industry-library-28ec2836](../adapters/game-industry-library-28ec2836/) · entertainment · untested · article、filing、game
 - [gate-news-4d994295](../adapters/gate-news-4d994295/) · news · failed · news、event
+- [gattyagent-hk-sfc-crypto-hkex-filing-c972a030](../adapters/gattyagent-hk-sfc-crypto-hkex-filing-c972a030/) · social · untested · crypto、filing、pdf
 - [geekflare-75496b4d](../adapters/geekflare-75496b4d/) · web · untested · page
 - [geml-a-plain-text-document-format-bu-22dba016](../adapters/geml-a-plain-text-document-format-bu-22dba016/) · geo · failed · document、file
 - [gemmein-06faecde](../adapters/gemmein-06faecde/) · productivity · untested · document
@@ -243,6 +246,7 @@
 - [golviva-59739af2](../adapters/golviva-59739af2/) · news · untested · table、news
 - [good-earth-da53da55](../adapters/good-earth-da53da55/) · environment · untested · service
 - [good-nature-vibe-catalog-dec066b6](../adapters/good-nature-vibe-catalog-dec066b6/) · research · failed · product、knowledge、profile、contact
+- [goodwatch-e972fd20](../adapters/goodwatch-e972fd20/) · entertainment · untested · movie、tv-show
 - [google-business-profile-local-seo-ch-de8e35ca](../adapters/google-business-profile-local-seo-ch-de8e35ca/) · web · untested · profile、post、review
 - [google-maps-openscraper-3ff00d85](../adapters/google-maps-openscraper-3ff00d85/) · geo · untested · balance、runs、schedules
 - [google-maps-to-b2b-agency-pitch-work-8bf21d6e](../adapters/google-maps-to-b2b-agency-pitch-work-8bf21d6e/) · geo · failed · lead
@@ -267,6 +271,7 @@
 - [hi-new-3f45452f](../adapters/hi-new-3f45452f/) · geo · untested · address、group、message、notification
 - [honeyb-35d5a913](../adapters/honeyb-35d5a913/) · data · untested · model、api
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · untested · trend
+- [howtoromania-524b02e8](../adapters/howtoromania-524b02e8/) · data · untested · company、law
 - [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
 - [hugging-face-blog-announcements-buy-4f686d21](../adapters/hugging-face-blog-announcements-buy-4f686d21/) · data · failed · feed
 - [hyperground-public-read-accountless-18c18756](../adapters/hyperground-public-read-accountless-18c18756/) · commerce · failed · group、post、user
@@ -290,6 +295,7 @@
 - [io-github-sebastianbo-financial-data-7494431b](../adapters/io-github-sebastianbo-financial-data-7494431b/) · finance · untested · stock、earnings、filing
 - [io-github-uxjulie-climate-sustainabi-3d42131d](../adapters/io-github-uxjulie-climate-sustainabi-3d42131d/) · environment · untested · climate、carbon
 - [io-github-yl124915300-dot-civic-poli-99fd0746](../adapters/io-github-yl124915300-dot-civic-poli-99fd0746/) · public · untested · alert、form
+- [iranian-legal-corpus-f29e3724](../adapters/iranian-legal-corpus-f29e3724/) · productivity · untested · article
 - [ireland-e264db23](../adapters/ireland-e264db23/) · geo · partial · law、map、weather
 - [jackal-alpha-data-05b8e601](../adapters/jackal-alpha-data-05b8e601/) · data · untested · email、pdf、post
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
@@ -382,6 +388,7 @@
 - [modelrunner-36aab17a](../adapters/modelrunner-36aab17a/) · multimedia · untested · model
 - [moltter-42aa71b6](../adapters/moltter-42aa71b6/) · social · untested · post、comment、collection
 - [mos-systems-7a543536](../adapters/mos-systems-7a543536/) · productivity · untested · contact、document、project、contacts、projects
+- [mothership-fe47c8b8](../adapters/mothership-fe47c8b8/) · other · untested · shipment
 - [multi-drive-624d945c](../adapters/multi-drive-624d945c/) · productivity · untested · file
 - [multibase-knowledge-base-d02fd7a2](../adapters/multibase-knowledge-base-d02fd7a2/) · other · untested · article、release、api
 - [multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49](../adapters/multifate-bazi-ziwei-zi-wei-dou-shu-55f55f49/) · chinese · untested · ziwei_chart、daliuren_chart
@@ -576,6 +583,7 @@
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [tokentide-dd7b6e85](../adapters/tokentide-dd7b6e85/) · commerce · failed · model、price、table
 - [tomesphere-937f5740](../adapters/tomesphere-937f5740/) · research · failed · paper
+- [toolkitfun-document-to-markdown-b967d648](../adapters/toolkitfun-document-to-markdown-b967d648/) · productivity · untested · document
 - [top-qtrade-services-d4100eeb](../adapters/top-qtrade-services-d4100eeb/) · finance · passed · api、crypto、schema
 - [topic-news-pr-distribution-8c02b882](../adapters/topic-news-pr-distribution-8c02b882/) · news · failed · news、pull-request
 - [transcriptmagic-92325f96](../adapters/transcriptmagic-92325f96/) · social · untested · transcript
@@ -627,6 +635,7 @@
 - [weather-geo-intel-6e00d599](../adapters/weather-geo-intel-6e00d599/) · geo · partial · weather、alert、earthquake
 - [weatherradar-ca-canada-weather-water-2a88ad37](../adapters/weatherradar-ca-canada-weather-water-2a88ad37/) · geo · failed · weather、alert、bill、log
 - [web-data-f2b130b4](../adapters/web-data-f2b130b4/) · data · untested · company、price、rss-feed
+- [web-is-wild-d295ee24](../adapters/web-is-wild-d295ee24/) · entertainment · partial · game、project
 - [web-search-eval-d43c3e7e](../adapters/web-search-eval-d43c3e7e/) · web · untested · scorecard、overall_report、methodology
 - [web3text-feed-x402-web-to-markdown-r-350a760d](../adapters/web3text-feed-x402-web-to-markdown-r-350a760d/) · finance · failed · page、rss-feed、crypto、repository
 - [webshot-404073bb](../adapters/webshot-404073bb/) · web · untested · screenshot、pdf

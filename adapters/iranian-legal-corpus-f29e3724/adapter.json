@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "iranian-legal-corpus-f29e3724",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CHISTARA_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "457a5d92d79903a85ec2227ba11b2b5525e73c21736277025130297bf8e94424",
+    "index.mjs": "f657731c08256ab509edb05321463f76a0efbbfdaa8e7de630fbe7ee32e07b14",
+    "gateway.yaml": "dcdc551eb4eec0dd5a91dfe79fe34aac530d81a1146f2e51cc2c2072632db3fd"
+  }
+}

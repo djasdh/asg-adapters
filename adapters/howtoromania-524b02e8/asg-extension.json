@@ -1,0 +1,41 @@
+{
+  "id": "howtoromania-524b02e8",
+  "name": "HowToRomania 罗马尼亚公共数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:howtoromania-524b02e8",
+      "name": "HowToRomania 法规检索",
+      "description": "按罗马尼亚语法规名称或引文检索现行法规，返回可继续读取的法规候选。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "company",
+      "description": "罗马尼亚公司登记信息（ANAF），按 CUI 读取。",
+      "ref_syntax": "howtoromania-524b02e8@company=<cui>",
+      "examples": [
+        "howtoromania-524b02e8@company=14399840"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "law",
+      "description": "罗马尼亚现行法规的合并文本，按法规 ID 读取。",
+      "ref_syntax": "howtoromania-524b02e8@law=<act_id>",
+      "examples": [
+        "howtoromania-524b02e8@law=798",
+        "howtoromania-524b02e8@law=171282"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

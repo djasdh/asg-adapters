@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "mothership-fe47c8b8"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MOTHERSHIP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:mothership_shipment_get",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "mothership-fe47c8b8"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "mothership-fe47c8b8@shipment=MS123456",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "mothership-fe47c8b8",
+  "version": "0.1.0",
+  "packageSha256": "fd989ecee9cc27f4375c815242737e6341f2a688c10363660d7f8ffeba24cc3e",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 944
+}

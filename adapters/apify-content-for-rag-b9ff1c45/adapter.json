@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "apify-content-for-rag-b9ff1c45",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "APIFY_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "9e30f366b197ad8e96f24061e8f7f53e1615b79bb01dca1af1c2d69ab633b035",
+    "index.mjs": "3854f330b209c0ec41ac05ae54d1af124272d680e6e70a15a037e95cc83e3049",
+    "gateway.yaml": "33506238ccd800b22662f1e15c94d1082f85ec856cb23575b470c17d14962367"
+  }
+}

@@ -1,0 +1,41 @@
+search:
+  sources:
+    gattyagent_sfc_crypto:
+      type: mcp
+      adapter_only: true
+      tool: gatty_sfc_crypto_compliance
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@gattycheng/gatty-agent-mcp@1.3.0"]
+        env:
+          EVM_PRIVATE_KEY: "env:EVM_PRIVATE_KEY"
+      timeout_ms: 60000
+    gattyagent_hkex_filings:
+      type: mcp
+      adapter_only: true
+      tool: gatty_hkex_filings
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@gattycheng/gatty-agent-mcp@1.3.0"]
+        env:
+          EVM_PRIVATE_KEY: "env:EVM_PRIVATE_KEY"
+      timeout_ms: 60000
+    gattyagent_ocr_pdf:
+      type: mcp
+      adapter_only: true
+      tool: gatty_ocr_pdf
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@gattycheng/gatty-agent-mcp@1.3.0"]
+        env:
+          EVM_PRIVATE_KEY: "env:EVM_PRIVATE_KEY"
+      timeout_ms: 120000
+extensions:
+  gattyagent-hk-sfc-crypto-hkex-filing-c972a030:
+    mcp_sources:
+      - gattyagent_sfc_crypto
+      - gattyagent_hkex_filings
+      - gattyagent_ocr_pdf

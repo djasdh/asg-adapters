@@ -1146,6 +1146,54 @@
     ]
   },
   {
+    "adapterId": "ai-leaders-community-docs-b8906d9b",
+    "platforms": [],
+    "domain": "social",
+    "repo": "LeonMelamud/ai-leaders-community-agents",
+    "url": "https://aileaders.community/api/mcp/docs",
+    "objects": [
+      "document"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "AI Leaders 社区开发者文档",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "97087d7a845ea36743d43f78154a74b274b23fe24295603ce32a342142538d8e",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "ai-leaders-community-docs-b8906d9b",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "AI Leaders Community 的一篇开发者文档，涵盖 REST API、MCP 与 Agent 指南。",
+          "refSyntax": "ai-leaders-community-docs-b8906d9b@document=<id>",
+          "examples": [
+            "ai-leaders-community-docs-b8906d9b@document=developers"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:ai-leaders-community-docs-b8906d9b",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "MCP server setup",
+            "REST API events",
+            "agent guides"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ai-prices-b4885cad",
     "platforms": [
       "github"
@@ -2384,6 +2432,114 @@
           "examples": [
             "삼성전자",
             "서울 소프트웨어"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "apify-content-for-rag-b9ff1c45",
+    "platforms": [
+      "apify",
+      "github",
+      "rss"
+    ],
+    "domain": "web",
+    "repo": "AHMEDFOUAAD/apify-mcp-data-presets",
+    "url": "https://mcp.apify.com/?tools=ahmed.fouaad82/rss-feed-reader,ahmed.fouaad82/podcast-published-transcripts,ahmed.fouaad82/public-pdf-text",
+    "objects": [
+      "rss-feed",
+      "post",
+      "podcast",
+      "transcript",
+      "pdf"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Apify 内容检索（RSS、播客文字稿、公开 PDF）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d2966e5bec091190e760a6027952a05fe9bfeb5ab56f5b93cb3a853bccd29015",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "APIFY_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "apify-content-for-rag-b9ff1c45",
+        "capability": {
+          "type": "rss-feed",
+          "searchable": false,
+          "description": "读取一个 RSS/Atom 订阅源的当前条目，返回 post 引用集合。",
+          "refSyntax": "apify-content-for-rag-b9ff1c45@rss-feed=<URL编码的RSS或Atom地址>",
+          "examples": [
+            "apify-content-for-rag-b9ff1c45@rss-feed=https%3A%2F%2Fhnrss.org%2Ffrontpage"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apify-content-for-rag-b9ff1c45",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "RSS/Atom 订阅源中的单个条目。引用中同时包含订阅源地址与条目标识（条目 URL/guid，或 #序号）。",
+          "refSyntax": "apify-content-for-rag-b9ff1c45@post=<URL编码的订阅源地址>|<URL编码的条目标识或#序号>",
+          "examples": [
+            "apify-content-for-rag-b9ff1c45@post=https%3A%2F%2Fhnrss.org%2Ffrontpage|%230"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apify-content-for-rag-b9ff1c45",
+        "capability": {
+          "type": "podcast",
+          "searchable": false,
+          "description": "读取一个播客 RSS 订阅源中已发布的文字稿条目，返回 transcript 引用集合。",
+          "refSyntax": "apify-content-for-rag-b9ff1c45@podcast=<URL编码的播客RSS地址>",
+          "examples": [
+            "apify-content-for-rag-b9ff1c45@podcast=https%3A%2F%2Fchangelog.com%2Fpodcast%2Ffeed"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apify-content-for-rag-b9ff1c45",
+        "capability": {
+          "type": "transcript",
+          "searchable": false,
+          "description": "播客 RSS 订阅源中单集已发布的文字稿。引用中同时包含订阅源地址与集标识（URL/guid/title，或 #序号）。",
+          "refSyntax": "apify-content-for-rag-b9ff1c45@transcript=<URL编码的播客RSS地址>|<URL编码的集标识或#序号>",
+          "examples": [
+            "apify-content-for-rag-b9ff1c45@transcript=https%3A%2F%2Fchangelog.com%2Fpodcast%2Ffeed|%230"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "apify-content-for-rag-b9ff1c45",
+        "capability": {
+          "type": "pdf",
+          "searchable": false,
+          "description": "读取一个公开 PDF 地址的逐页文本。",
+          "refSyntax": "apify-content-for-rag-b9ff1c45@pdf=<URL编码的公开PDF地址>",
+          "examples": [
+            "apify-content-for-rag-b9ff1c45@pdf=https%3A%2F%2Fwww.w3.org%2FWAI%2FER%2Ftests%2Fxhtml%2Ftestfiles%2Fresources%2Fpdf%2Fdummy.pdf"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:apify-content-for-rag-b9ff1c45",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "https://hnrss.org/frontpage AI"
           ]
         }
       }
@@ -14052,6 +14208,90 @@
     ]
   },
   {
+    "adapterId": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030",
+    "platforms": [
+      "wechat",
+      "github"
+    ],
+    "domain": "social",
+    "repo": "gatty582196695/gatty-agent",
+    "url": "https://api.gattycheng.cloud/mcp",
+    "objects": [
+      "crypto",
+      "filing",
+      "pdf"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "GattyAgent 香港 SFC 虚拟资产与港交所披露",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "91b4810e82ac8350df3f14774d2badad34a186bd6ffbe572da88b349e8b91f70",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "EVM_PRIVATE_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030",
+        "capability": {
+          "type": "crypto",
+          "searchable": false,
+          "description": "香港证监会（SFC）虚拟资产交易平台（VATP）登记中的一条记录，覆盖持牌、申请中、结束营业、已撤回申请及可疑平台警示。地址中的 category 对应登记列表，key 为平台名、公司名或可唯一命中的查询词。",
+          "refSyntax": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@crypto=<licensed|applicants|closing_down|removed|suspicious>/<urlencoded-key>",
+          "examples": [
+            "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@crypto=licensed/OSL"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030",
+        "capability": {
+          "type": "filing",
+          "searchable": false,
+          "description": "香港交易所披露易（HKEXnews）某只上市证券在指定时间窗口内的公告报告。公告行内嵌于 data.filings，每条包含标题、时间与 pdf_url；公告 PDF 的 OCR 结果通过 pdf 对象单独读取。",
+          "refSyntax": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@filing=<stock-code-or-name>[?days=1-365][&limit=1-50][&keyword=<urlencoded>][&lang=en|zh]",
+          "examples": [
+            "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@filing=0700",
+            "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@filing=0700?days=30&limit=5&lang=zh"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030",
+        "capability": {
+          "type": "pdf",
+          "searchable": false,
+          "description": "对公网可访问的 PDF 执行文本提取或扫描件 Vision OCR 后得到的 Markdown 文档。地址中的 URL 必须做 URL 编码；pages 控制最多处理页数，vision=1 强制走 Vision OCR。",
+          "refSyntax": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@pdf=<urlencoded-http(s)-pdf-url>[?pages=1-15][&vision=0|1]",
+          "examples": [
+            "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@pdf=https%3A%2F%2Fwww1.hkexnews.hk%2Flistedco%2Flistconews%2Fsehk%2F2026%2F1118%2F2026111800448.pdf"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:gattyagent-hk-sfc-crypto-hkex-filing-c972a030",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "OSL",
+            "HashKey",
+            "0700"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "geekflare-75496b4d",
     "platforms": [],
     "domain": "web",
@@ -15110,6 +15350,69 @@
             "thee",
             "vitamins",
             "skin care"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "goodwatch-e972fd20",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "alp82/goodwatch-monorepo",
+    "url": "https://goodwatch.app/mcp",
+    "objects": [
+      "movie",
+      "tv-show"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "GoodWatch 影视",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "4278ff9756dcaf98ac89d5af8c1a8bb7146603325ff9ecafbb2405094e88357a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "GOODWATCH_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "goodwatch-e972fd20",
+        "capability": {
+          "type": "movie",
+          "searchable": false,
+          "description": "GoodWatch 电影对象：按 TMDB 电影 ID 读取的影片资料，保留上游 get_title 返回的原始对象。",
+          "refSyntax": "goodwatch-e972fd20@movie=<tmdbId>",
+          "examples": [
+            "goodwatch-e972fd20@movie=550"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "goodwatch-e972fd20",
+        "capability": {
+          "type": "tv-show",
+          "searchable": false,
+          "description": "GoodWatch 剧集对象：按 TMDB 剧集 ID 读取的剧集资料，保留上游 get_title 返回的原始对象。",
+          "refSyntax": "goodwatch-e972fd20@tv-show=<tmdbId>",
+          "examples": [
+            "goodwatch-e972fd20@tv-show=1396"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:goodwatch-e972fd20",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Breaking Bad",
+            "Fight Club"
           ]
         }
       }
@@ -16724,6 +17027,71 @@
     ]
   },
   {
+    "adapterId": "howtoromania-524b02e8",
+    "platforms": [],
+    "domain": "data",
+    "repo": "howtoromania/howtoromania-mcp",
+    "url": "https://api.howtoromania.io/mcp",
+    "objects": [
+      "company",
+      "law"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "HowToRomania 罗马尼亚公共数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c2af5cddff74595f4409e632ee59bc67f83a6277499eb41988059236c581dc6a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "HTR_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "howtoromania-524b02e8",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "罗马尼亚公司登记信息（ANAF），按 CUI 读取。",
+          "refSyntax": "howtoromania-524b02e8@company=<cui>",
+          "examples": [
+            "howtoromania-524b02e8@company=14399840"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "howtoromania-524b02e8",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "罗马尼亚现行法规的合并文本，按法规 ID 读取。",
+          "refSyntax": "howtoromania-524b02e8@law=<act_id>",
+          "examples": [
+            "howtoromania-524b02e8@law=798",
+            "howtoromania-524b02e8@law=171282"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:howtoromania-524b02e8",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Legea 31/1990",
+            "Codul fiscal",
+            "OUG 195/2002"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "hsk-chinese-vocabulary-09195bc8",
     "platforms": [
       "github"
@@ -18211,6 +18579,56 @@
             "io-github-yl124915300-dot-civic-poli-99fd0746@form=UK-PC1",
             "io-github-yl124915300-dot-civic-poli-99fd0746@form=JP-1-10",
             "io-github-yl124915300-dot-civic-poli-99fd0746@form=AU-CCS"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "iranian-legal-corpus-f29e3724",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "Chistara/chistara-mcp",
+    "url": "https://hoghogh.ai/mcp",
+    "objects": [
+      "article"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "چیستارا — پیکره حقوقی ایران",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "90de5d637be2551aacc624759330eca11d4268daa7a353c00d699206fa60cf62",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CHISTARA_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "iranian-legal-corpus-f29e3724",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "یک ماده یا یادداشت حقوقی از پیکره چیستارا",
+          "refSyntax": "iranian-legal-corpus-f29e3724@article=<article_id>",
+          "examples": [
+            "iranian-legal-corpus-f29e3724@article=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:iranian-legal-corpus-f29e3724",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "ماده ۱ قانون مدنی",
+            "قانون کار",
+            "نظریه مشورتی"
           ]
         }
       }
@@ -23989,6 +24407,42 @@
           "examples": [
             "mos-systems-7a543536@projects",
             "mos-systems-7a543536@projects?status=in_progress"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "mothership-fe47c8b8",
+    "platforms": [],
+    "domain": "other",
+    "repo": "mothership/agent-plugins",
+    "url": "https://mcp.mothership.com",
+    "objects": [
+      "shipment"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Mothership 货运单",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "fd989ecee9cc27f4375c815242737e6341f2a688c10363660d7f8ffeba24cc3e",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "MOTHERSHIP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "mothership-fe47c8b8",
+        "capability": {
+          "type": "shipment",
+          "searchable": false,
+          "description": "Mothership 账户内的一票货运单，包含状态、承运商、提货与交付时间窗、货物、单证、开票金额和最新轨迹。",
+          "refSyntax": "mothership-fe47c8b8@shipment=<identifier>",
+          "examples": [
+            "mothership-fe47c8b8@shipment=MS123456"
           ]
         }
       }
@@ -36769,6 +37223,44 @@
     ]
   },
   {
+    "adapterId": "toolkitfun-document-to-markdown-b967d648",
+    "platforms": [
+      "github"
+    ],
+    "domain": "productivity",
+    "repo": "x2v-co/toolkit.fun",
+    "url": "https://toolkit.fun/mcp/doc",
+    "objects": [
+      "document"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "ToolkitFun 文档转 Markdown",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "cd867e7c565746899f14ebc399658994fddf2f1378050a3beb79033f9e6b545f",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "TOOLKITFUN_API_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "toolkitfun-document-to-markdown-b967d648",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "将公开 http(s) URL 指向的网页或文档通过 ToolkitFun 转换为 Markdown 后的文档结果。",
+          "refSyntax": "toolkitfun-document-to-markdown-b967d648@document=url=<encodeURIComponent(公开URL)>[&quality=standard|high]",
+          "examples": [
+            "toolkitfun-document-to-markdown-b967d648@document=url=https%3A%2F%2Faiplans.dev%2Fen%2Fguides%2Fmcp-agent-api-cost-guide"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "top-qtrade-services-d4100eeb",
     "platforms": [],
     "domain": "finance",
@@ -40095,6 +40587,67 @@
           "refSyntax": "web-data-f2b130b4@rss-feed=<RSS或Atom源URL>",
           "examples": [
             "web-data-f2b130b4@rss-feed=https://hnrss.org/frontpage"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "web-is-wild-d295ee24",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "w1ckedxt/web-is-wild-mcp",
+    "url": "https://webiswild.com/mcp",
+    "objects": [
+      "game",
+      "project"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Web Is Wild",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "62778205f2c61b63986772035ec0ef855ae4223a94f23eb34c51341fbf056be0",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "web-is-wild-d295ee24",
+        "capability": {
+          "type": "game",
+          "searchable": false,
+          "description": "Web Is Wild 目录中的已发布作品（游戏、3D 世界、影片、交互演示或创作工具）的公开预览，通过 fetch 按作品 id 读取。",
+          "refSyntax": "web-is-wild-d295ee24@game=<id>",
+          "examples": [
+            "web-is-wild-d295ee24@game=lune"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "web-is-wild-d295ee24",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "指定作品的 Web Is Wild+ 构建笔记（build_notes），包含制作步骤、来源与署名；需要登录 Web Is Wild+。",
+          "refSyntax": "web-is-wild-d295ee24@project=<id>",
+          "examples": [
+            "web-is-wild-d295ee24@project=lune"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:web-is-wild-d295ee24",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "cozy 3D bar with warm wood and a working jukebox",
+            "racing game where I can race a ghost of my previous lap"
           ]
         }
       }

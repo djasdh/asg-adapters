@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "goodwatch-e972fd20",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GOODWATCH_MCP_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "d1e19caf1871c76b248f72d28d3febb70a3798a180b7d66094a0d3f90fc40cd4",
+    "index.mjs": "230536b60c8f6d13e2ac3057894bb76aaeeffd452223a76c93c0f1c6b7d0acd9",
+    "gateway.yaml": "8be43f7098e6037c1a6e97b3742c733336ca13107217d184d77a68aa9db8cd1e"
+  }
+}

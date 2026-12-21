@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "mothership-fe47c8b8",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MOTHERSHIP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "e5ac2950a721aa2defe6e3c0021453d09ba4b7ecad2f707d77b73f3235ef56db",
+    "index.mjs": "191c7b79b1bafc85b715fd645a64a86531cb2cc1d157d3098a9f47a66778048f",
+    "gateway.yaml": "7dbaf3c8706c3f5e855997b5e5b6f25db654b6ccaf1f06197d620e13c2bb29cd"
+  }
+}

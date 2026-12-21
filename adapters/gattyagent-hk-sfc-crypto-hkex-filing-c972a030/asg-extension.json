@@ -1,0 +1,218 @@
+{
+  "id": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030",
+  "name": "GattyAgent 香港 SFC 虚拟资产与港交所披露",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "crypto",
+      "description": "香港证监会（SFC）虚拟资产交易平台（VATP）登记中的一条记录，覆盖持牌、申请中、结束营业、已撤回申请及可疑平台警示。地址中的 category 对应登记列表，key 为平台名、公司名或可唯一命中的查询词。",
+      "ref_syntax": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@crypto=<licensed|applicants|closing_down|removed|suspicious>/<urlencoded-key>",
+      "examples": [
+        "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@crypto=licensed/OSL"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "licensed",
+              "applicants",
+              "closing_down",
+              "removed",
+              "suspicious"
+            ]
+          },
+          "status": {
+            "type": "string"
+          },
+          "ce_reference": {
+            "type": "string"
+          },
+          "platform_name": {
+            "type": "string"
+          },
+          "operator_en": {
+            "type": "string"
+          },
+          "operator_zh": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "licence_date": {
+            "type": "string"
+          },
+          "application_date": {
+            "type": "string"
+          },
+          "removal_date": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "addresses": {
+            "type": "string"
+          },
+          "close_down_deadline": {
+            "type": "string"
+          },
+          "added_date": {
+            "type": "string"
+          },
+          "alert_url": {
+            "type": "string"
+          },
+          "jurisdiction": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "category",
+          "status"
+        ]
+      }
+    },
+    {
+      "type": "filing",
+      "description": "香港交易所披露易（HKEXnews）某只上市证券在指定时间窗口内的公告报告。公告行内嵌于 data.filings，每条包含标题、时间与 pdf_url；公告 PDF 的 OCR 结果通过 pdf 对象单独读取。",
+      "ref_syntax": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@filing=<stock-code-or-name>[?days=1-365][&limit=1-50][&keyword=<urlencoded>][&lang=en|zh]",
+      "examples": [
+        "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@filing=0700",
+        "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@filing=0700?days=30&limit=5&lang=zh"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "stock_code": {
+            "type": "string"
+          },
+          "ticker_hk": {
+            "type": "string"
+          },
+          "stock_name": {
+            "type": "string"
+          },
+          "hkex_stock_id": {
+            "type": "integer"
+          },
+          "lang": {
+            "type": "string"
+          },
+          "window_days": {
+            "type": "integer"
+          },
+          "keyword": {
+            "type": "string"
+          },
+          "total_matched": {
+            "type": "integer"
+          },
+          "count": {
+            "type": "integer"
+          },
+          "filings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "published_at": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "file_type": {
+                  "type": "string"
+                },
+                "file_size": {
+                  "type": "string"
+                },
+                "pdf_url": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "title",
+                "pdf_url"
+              ]
+            }
+          }
+        },
+        "required": [
+          "stock_code",
+          "stock_name",
+          "filings"
+        ]
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "对公网可访问的 PDF 执行文本提取或扫描件 Vision OCR 后得到的 Markdown 文档。地址中的 URL 必须做 URL 编码；pages 控制最多处理页数，vision=1 强制走 Vision OCR。",
+      "ref_syntax": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@pdf=<urlencoded-http(s)-pdf-url>[?pages=1-15][&vision=0|1]",
+      "examples": [
+        "gattyagent-hk-sfc-crypto-hkex-filing-c972a030@pdf=https%3A%2F%2Fwww1.hkexnews.hk%2Flistedco%2Flistconews%2Fsehk%2F2026%2F1118%2F2026111800448.pdf"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "primary_source_url": {
+            "type": "string"
+          },
+          "filename": {
+            "type": "string"
+          },
+          "page_count": {
+            "type": "integer"
+          },
+          "pages_processed": {
+            "type": "integer"
+          },
+          "extraction_method": {
+            "type": "string"
+          },
+          "markdown": {
+            "type": "string"
+          },
+          "char_count": {
+            "type": "integer"
+          },
+          "fetched_at_utc": {
+            "type": "string"
+          },
+          "content_sha256": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "markdown",
+          "char_count"
+        ]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:gattyagent-hk-sfc-crypto-hkex-filing-c972a030",
+      "name": "GattyAgent 香港 SFC 与 HKEX 公告检索",
+      "description": "先查询香港 SFC VATP 登记（持牌、申请、结束营业、撤回、可疑警示）；若无匹配，再按股票代码或英文公司名查询 HKEXnews 指定证券的近期公告报告。"
+    }
+  ]
+}

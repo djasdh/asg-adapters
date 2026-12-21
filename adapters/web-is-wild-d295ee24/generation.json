@@ -1,0 +1,18 @@
+{
+  "adapterId": "web-is-wild-d295ee24",
+  "revision": "0a4d9fcee31f57e13d0a2ec284722432b4fe7493",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 10489,
+      "output": 3993,
+      "reasoning": 8517,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 69732
+}

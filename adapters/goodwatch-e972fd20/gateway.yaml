@@ -1,0 +1,27 @@
+search:
+  sources:
+    goodwatch_search_titles:
+      type: mcp
+      adapter_only: true
+      tool: search_titles
+      transport:
+        type: http
+        url: "https://goodwatch.app/mcp"
+        headers:
+          Authorization: "env:GOODWATCH_MCP_TOKEN"
+      timeout_ms: 30000
+    goodwatch_get_title:
+      type: mcp
+      adapter_only: true
+      tool: get_title
+      transport:
+        type: http
+        url: "https://goodwatch.app/mcp"
+        headers:
+          Authorization: "env:GOODWATCH_MCP_TOKEN"
+      timeout_ms: 30000
+extensions:
+  goodwatch-e972fd20:
+    mcp_sources:
+      - goodwatch_search_titles
+      - goodwatch_get_title

@@ -1,0 +1,22 @@
+{
+  "id": "mothership-fe47c8b8",
+  "name": "Mothership 货运单",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "shipment",
+      "description": "Mothership 账户内的一票货运单，包含状态、承运商、提货与交付时间窗、货物、单证、开票金额和最新轨迹。",
+      "ref_syntax": "mothership-fe47c8b8@shipment=<identifier>",
+      "examples": [
+        "mothership-fe47c8b8@shipment=MS123456"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "goodwatch-e972fd20",
+  "name": "GoodWatch 影视",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "movie",
+      "description": "GoodWatch 电影对象：按 TMDB 电影 ID 读取的影片资料，保留上游 get_title 返回的原始对象。",
+      "ref_syntax": "goodwatch-e972fd20@movie=<tmdbId>",
+      "examples": ["goodwatch-e972fd20@movie=550"],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的电影数据对象；本适配器不改写字段名。",
+        "properties": {
+          "id": { "type": ["integer", "string"] },
+          "tmdbId": { "type": ["integer", "string"] },
+          "title": { "type": "string" },
+          "original_title": { "type": "string" },
+          "overview": { "type": "string" },
+          "release_date": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "tv-show",
+      "description": "GoodWatch 剧集对象：按 TMDB 剧集 ID 读取的剧集资料，保留上游 get_title 返回的原始对象。",
+      "ref_syntax": "goodwatch-e972fd20@tv-show=<tmdbId>",
+      "examples": ["goodwatch-e972fd20@tv-show=1396"],
+      "schema": {
+        "type": "object",
+        "description": "上游返回的剧集数据对象；本适配器不改写字段名。",
+        "properties": {
+          "id": { "type": ["integer", "string"] },
+          "tmdbId": { "type": ["integer", "string"] },
+          "name": { "type": "string" },
+          "title": { "type": "string" },
+          "original_name": { "type": "string" },
+          "overview": { "type": "string" },
+          "first_air_date": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:goodwatch-e972fd20",
+      "name": "GoodWatch 影视",
+      "description": "通过 GoodWatch MCP 搜索电影与剧集，返回带 goodwatch-e972fd20 对象引用的候选。"
+    }
+  ]
+}

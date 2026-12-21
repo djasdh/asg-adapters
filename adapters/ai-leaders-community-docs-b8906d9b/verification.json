@@ -1,0 +1,52 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ai-leaders-community-docs-b8906d9b"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ai-leaders-community-docs-b8906d9b"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "ai-leaders-community-docs-b8906d9b@document=developers",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:ai-leaders-community-docs-b8906d9b"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:ai-leaders-community-docs-b8906d9b",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "ai-leaders-community-docs-b8906d9b",
+  "version": "0.1.0",
+  "packageSha256": "97087d7a845ea36743d43f78154a74b274b23fe24295603ce32a342142538d8e",
+  "reason": "检查失败",
+  "elapsedMs": 744
+}

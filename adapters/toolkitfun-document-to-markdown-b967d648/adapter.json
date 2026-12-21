@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "toolkitfun-document-to-markdown-b967d648",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "TOOLKITFUN_API_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7db70d2f198bb0cf738bd365af4f5790d835a6a2ee47eb5e47dbf79a24414acc",
+    "index.mjs": "3c400bb56479f7dc684367b739ff9ae1d4a291509118294803f77013ea217b6e",
+    "gateway.yaml": "77eafff745d45f56a05eb813b3d748657c30ee797a3ef1f1670c472b5b9ee8d9"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "web-is-wild-d295ee24"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "web-is-wild-d295ee24"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "web-is-wild-d295ee24@game=lune"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "web-is-wild-d295ee24@project=lune",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:web-is-wild-d295ee24"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:web-is-wild-d295ee24"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "web-is-wild-d295ee24@game=cheers-bar"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "failed",
+      "ref": "web-is-wild-d295ee24@project=lune",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "failed",
+      "ref": "web-is-wild-d295ee24@project=cheers-bar",
+      "code": "OBJECT_RESOLVE_FAILED"
+    }
+  ],
+  "adapterId": "web-is-wild-d295ee24",
+  "version": "0.1.0",
+  "packageSha256": "62778205f2c61b63986772035ec0ef855ae4223a94f23eb34c51341fbf056be0",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 4772
+}

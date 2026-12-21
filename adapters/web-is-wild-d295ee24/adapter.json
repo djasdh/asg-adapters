@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "web-is-wild-d295ee24",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "a9585fdca053f9e12eb9a72b01c09adfb46c730585b46c29933b43112f47dce1",
+    "index.mjs": "05385d4d6bc0e2ff3dc09673e96b7df6618216401c429f29dfd45fb554f34e85",
+    "gateway.yaml": "ddc7ff0a7ad0300b2750a174372f0a65e8cee7506ac56399dba971eb24aaed2c"
+  }
+}

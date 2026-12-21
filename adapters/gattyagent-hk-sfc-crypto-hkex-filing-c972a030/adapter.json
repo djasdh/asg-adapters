@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "gattyagent-hk-sfc-crypto-hkex-filing-c972a030",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": [
+      "EVM_PRIVATE_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "87d7bafd715433fb3f4bdabb93cae165173382dc13d528369ea7ad0a34061baa",
+    "index.mjs": "ee18364c7849c910a832b68a0baa98e52f3a715f25f573c5f6a0294ede871d29",
+    "gateway.yaml": "5b9fad518d640191faf349c7d15f6be79482ef0914ef85a6f65841f22a11f60f"
+  }
+}

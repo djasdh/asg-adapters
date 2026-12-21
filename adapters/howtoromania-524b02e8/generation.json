@@ -1,0 +1,18 @@
+{
+  "adapterId": "howtoromania-524b02e8",
+  "revision": "771aa417ebad6abc2cfe9934eafb55390a143c34",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 9117,
+      "output": 3970,
+      "reasoning": 4795,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 43808
+}

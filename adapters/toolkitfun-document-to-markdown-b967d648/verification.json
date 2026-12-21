@@ -1,0 +1,59 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "toolkitfun-document-to-markdown-b967d648"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:TOOLKITFUN_API_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:toolkitfun_document_to_markdown",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:toolkitfun_document_to_markdown_status",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "toolkitfun-document-to-markdown-b967d648"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "toolkitfun-document-to-markdown-b967d648@document=url=https%3A%2F%2Faiplans.dev%2Fen%2Fguides%2Fmcp-agent-api-cost-guide",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "toolkitfun-document-to-markdown-b967d648",
+  "version": "0.1.0",
+  "packageSha256": "cd867e7c565746899f14ebc399658994fddf2f1378050a3beb79033f9e6b545f",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 501
+}
