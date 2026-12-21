@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "entityreach-corporate-group-intellig-7d50e376"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "entityreach-corporate-group-intellig-7d50e376"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "entityreach-corporate-group-intellig-7d50e376@product=entityreach"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "entityreach-corporate-group-intellig-7d50e376@group=alphabet-sample"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "entityreach-corporate-group-intellig-7d50e376@resources=public"
+    }
+  ],
+  "adapterId": "entityreach-corporate-group-intellig-7d50e376",
+  "elapsedMs": 1704
+}

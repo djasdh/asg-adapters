@@ -1,0 +1,50 @@
+{
+  "id": "truvek-a597faf2",
+  "name": "Truvek 合规",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "email",
+      "description": "一封待发送邮件经 Truvek check_message 检查后的合规结果（verdict、findings 等）。",
+      "ref_syntax": "truvek-a597faf2@email=subject=<URL编码主题>&body=<URL编码正文>[&consent=express|inferred|none|unknown][&sender_identified=true|false][&jurisdiction=au|us|ca|eu|all]",
+      "examples": [
+        "truvek-a597faf2@email=subject=Summer%20sale&body=Save%2020%25%20this%20weekend."
+      ],
+      "schema": {
+        "type": "object",
+        "description": "check_message 上游响应；verdict 为 pass、review 或 block，findings 为按法规标注的发现列表。",
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "enum": ["pass", "review", "block"]
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "law",
+      "description": "Truvek 规则库中的一条垃圾邮件或隐私法规规则，使用 rule ID 寻址。",
+      "ref_syntax": "truvek-a597faf2@law=<rule_id>",
+      "examples": [
+        "truvek-a597faf2@law=unsubscribe_missing"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "由 list_rules 返回并匹配指定 rule ID 的单条规则，具体字段以上游响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

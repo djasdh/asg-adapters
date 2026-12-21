@@ -1,0 +1,18 @@
+{
+  "adapterId": "bootpay-3f36f376",
+  "revision": "1c5095185cd3523bbdb497af9ac0ce3c6ec1d484",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4633,
+      "output": 1052,
+      "reasoning": 1369,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 18802
+}

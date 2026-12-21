@@ -1,0 +1,32 @@
+search:
+  sources:
+    kwb_day_ahead_prices:
+      type: mcp
+      adapter_only: true
+      tool: get_day_ahead_prices
+      transport:
+        type: http
+        url: "https://www.kilowattebanane.it/api/mcp"
+      timeout_ms: 30000
+    kwb_best_offers:
+      type: mcp
+      adapter_only: true
+      tool: find_best_electricity_offers
+      transport:
+        type: http
+        url: "https://www.kilowattebanane.it/api/mcp"
+      timeout_ms: 30000
+    kwb_offer_alerts:
+      type: mcp
+      adapter_only: true
+      tool: list_offer_alerts
+      transport:
+        type: http
+        url: "https://www.kilowattebanane.it/api/mcp"
+      timeout_ms: 30000
+extensions:
+  kilowatt-e-banane-7cf798a1:
+    mcp_sources:
+      - kwb_day_ahead_prices
+      - kwb_best_offers
+      - kwb_offer_alerts

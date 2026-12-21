@@ -1,0 +1,44 @@
+{
+  "id": "kilowatt-e-banane-7cf798a1",
+  "name": "Kilowatt e Banane",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "price",
+      "description": "意大利日前批发电价：按日期读取一个交易日的电价数据，使用上游默认分区口径；不是零售账单价格。",
+      "ref_syntax": "kilowatt-e-banane-7cf798a1@price=<YYYY-MM-DD>",
+      "examples": [
+        "kilowatt-e-banane-7cf798a1@price=2025-01-15"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "bill",
+      "description": "按意大利邮政编码 CAP 测算的家庭用电报价与年度账单估算，返回上游排名的报价及费用拆分；估算不是购买建议。",
+      "ref_syntax": "kilowatt-e-banane-7cf798a1@bill=<CAP>",
+      "examples": [
+        "kilowatt-e-banane-7cf798a1@bill=20121"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "alert",
+      "description": "某个提醒令牌下的优惠提醒列表。令牌是上游订阅流程签发的凭据，必须由用户自行提供；适配器不会创建、续期或删除提醒。",
+      "ref_syntax": "kilowatt-e-banane-7cf798a1@alert=<token>",
+      "examples": [
+        "kilowatt-e-banane-7cf798a1@alert=REPLACE_WITH_ALERT_TOKEN"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+search:
+  sources:
+    jev_ask:
+      type: mcp
+      adapter_only: true
+      tool: ask_jev
+      transport:
+        type: http
+        url: "https://politiciansbyjev.vercel.app/api/mcp"
+      timeout_ms: 60000
+    jev_list:
+      type: mcp
+      adapter_only: true
+      tool: list_politicians
+      transport:
+        type: http
+        url: "https://politiciansbyjev.vercel.app/api/mcp"
+      timeout_ms: 30000
+extensions:
+  politicians-by-jev-c7946387:
+    mcp_sources: [jev_ask, jev_list]

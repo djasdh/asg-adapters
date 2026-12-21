@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "bootpay-3f36f376"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "bootpay-3f36f376"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "bootpay-3f36f376@document=getting-started",
+      "code": "OBJECT_RESOLVE_FAILED"
+    }
+  ],
+  "adapterId": "bootpay-3f36f376",
+  "reason": "检查失败",
+  "elapsedMs": 1418
+}

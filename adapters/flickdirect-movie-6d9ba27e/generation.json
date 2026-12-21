@@ -1,0 +1,18 @@
+{
+  "adapterId": "flickdirect-movie-6d9ba27e",
+  "revision": "2056ec632061598e15f076585588da7ee51b3848",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3089,
+      "output": 4552,
+      "reasoning": 24211,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 329168
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "entityreach-corporate-group-intellig-7d50e376",
+  "revision": "0e78cd7bb52950d0d839b9be8e437bbeabee6ea0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2765,
+      "output": 2066,
+      "reasoning": 3204,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 39028
+}

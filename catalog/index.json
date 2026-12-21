@@ -528,6 +528,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "truvek-a597faf2",
+    "platforms": [],
+    "domain": "web",
+    "repo": "Truckling/truvek-comply",
+    "url": "https://truvek.io/mcp",
+    "objects": [
+      "email",
+      "law"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -961,6 +973,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "bootpay-3f36f376",
+    "platforms": [
+      "kakaotalk"
+    ],
+    "domain": "social",
+    "repo": "bootpay/bootpay-mcp",
+    "url": "https://mcp.bootpay.ai/mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -1304,6 +1329,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "flickdirect-movie-6d9ba27e",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "nrose101/flickdirect-movie-mcp-server",
+    "url": "https://connect.flickdirect.com/mcp",
+    "objects": [
+      "movie"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1628,6 +1664,19 @@
       "contact"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "entityreach-corporate-group-intellig-7d50e376",
+    "platforms": [],
+    "domain": "research",
+    "repo": "sens663/entityreach-mcp",
+    "url": "https://entityreach.com/api/public-mcp",
+    "objects": [
+      "product",
+      "group",
+      "resources"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -2351,6 +2400,21 @@
     "status": "passed"
   },
   {
+    "adapterId": "politicians-by-jev-c7946387",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "n8peace/politiciansbyjev",
+    "url": "https://politiciansbyjev.vercel.app/api/mcp",
+    "objects": [
+      "politician",
+      "model",
+      "collection"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -2970,6 +3034,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "kilowatt-e-banane-7cf798a1",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "Poldin/kilowattebanane",
+    "url": "https://www.kilowattebanane.it/api/mcp",
+    "objects": [
+      "price",
+      "bill",
+      "alert"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -3329,6 +3406,20 @@
     "url": "https://mcp.easygroupflights.com/mcp",
     "objects": [
       "flight"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "weatherradar-ca-canada-weather-water-2a88ad37",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "browoz/weatherradar-mcp",
+    "url": "https://weatherradar.ca/mcp",
+    "objects": [
+      "weather",
+      "alert",
+      "bill",
+      "log"
     ],
     "status": "failed"
   }

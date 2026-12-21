@@ -1,0 +1,13 @@
+search:
+  sources:
+    bootpay_3f36f376_get_doc:
+      type: mcp
+      adapter_only: true
+      tool: get_doc
+      transport:
+        type: http
+        url: "https://mcp.bootpay.ai/mcp"
+      timeout_ms: 30000
+extensions:
+  bootpay-3f36f376:
+    mcp_sources: [bootpay_3f36f376_get_doc]

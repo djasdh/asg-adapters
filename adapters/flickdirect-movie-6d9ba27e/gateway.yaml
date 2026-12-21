@@ -1,0 +1,23 @@
+search:
+  sources:
+    flickdirect_search_content:
+      type: mcp
+      adapter_only: true
+      tool: search_flickdirect_content
+      transport:
+        type: http
+        url: "https://connect.flickdirect.com/mcp"
+      timeout_ms: 30000
+    flickdirect_movie_details:
+      type: mcp
+      adapter_only: true
+      tool: get_flickdirect_movie_details
+      transport:
+        type: http
+        url: "https://connect.flickdirect.com/mcp"
+      timeout_ms: 30000
+extensions:
+  flickdirect-movie-6d9ba27e:
+    mcp_sources:
+      - flickdirect_search_content
+      - flickdirect_movie_details
