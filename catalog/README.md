@@ -1,4 +1,4 @@
-# 已生成 687 个适配器
+# 已生成 689 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -172,6 +172,7 @@
 - [databook-nyc-35af2e6b](../adapters/databook-nyc-35af2e6b/) · data · untested · contract、law、project
 - [dearkarl-2a5ca4ad](../adapters/dearkarl-2a5ca4ad/) · geo · untested · address、collection、file
 - [debitura-cross-border-debt-collectio-d0371f2d](../adapters/debitura-cross-border-debt-collectio-d0371f2d/) · productivity · untested · coverage
+- [delegance-business-insurance-48dfd0c4](../adapters/delegance-business-insurance-48dfd0c4/) · other · failed · price、appetite、capability、policy-book
 - [depesh-86d1217d](../adapters/depesh-86d1217d/) · other · untested · inbox、message、contact、file
 - [desktop-steward-ea9a1d11](../adapters/desktop-steward-ea9a1d11/) · developer · failed · file、pdf、folder、file_search
 - [dev-snaplab-snaplab-d37d5aed](../adapters/dev-snaplab-snaplab-d37d5aed/) · web · untested · screenshot、pdf、image、usage
@@ -537,6 +538,7 @@
 - [shooster-holdings-9ee380f3](../adapters/shooster-holdings-9ee380f3/) · research · failed · portfolio
 - [shopsbuilder-ai-store-builder-16bc03e6](../adapters/shopsbuilder-ai-store-builder-16bc03e6/) · commerce · failed · store、product、order、inventory
 - [shotlingo-4d562fb0](../adapters/shotlingo-4d562fb0/) · web · failed · screenshot、store
+- [shout-about-us-e10be32b](../adapters/shout-about-us-e10be32b/) · other · untested · api、review、comment
 - [shufa-9002c31e](../adapters/shufa-9002c31e/) · chinese · untested · word、character、dictionary、topic、exam
 - [sig-ai-ocean-407c8143](../adapters/sig-ai-ocean-407c8143/) · environment · untested · dataset、model
 - [signal-brief-43f6651e](../adapters/signal-brief-43f6651e/) · finance · failed · news、stock、price

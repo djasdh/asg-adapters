@@ -1,0 +1,91 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "delegance-business-insurance-48dfd0c4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:DELEGANCE_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:delegance_check_appetite"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:delegance_check_capability"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:delegance_indicative_quote"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:delegance_list_policies"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:delegance_list_policies",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "delegance-business-insurance-48dfd0c4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "delegance-business-insurance-48dfd0c4@price?coverages=general_liability&state=TX&description=commercial%20bakery",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "delegance-business-insurance-48dfd0c4@appetite?coverages=general_liability&state=TX&description=commercial%20bakery",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "delegance-business-insurance-48dfd0c4@capability?state=NY&coverage=gl",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "delegance-business-insurance-48dfd0c4@policy-book?status=active",
+      "code": "OBJECT_RESOLVE_FAILED"
+    }
+  ],
+  "adapterId": "delegance-business-insurance-48dfd0c4",
+  "version": "0.1.0",
+  "packageSha256": "41541c2067f6f5ab87e29df48077429a4fd95728159bb3971ce8b152629fe8ac",
+  "reason": "检查失败",
+  "elapsedMs": 773
+}

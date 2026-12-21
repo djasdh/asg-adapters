@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "shout-about-us-e10be32b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "SHOUT_ABOUT_US_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ff6eb80decae2aec2d4e4fdad3931a913c947c4b34cb84a9af711780248d1530",
+    "index.mjs": "32a47c4cf10e8bfe4d726f821911847c82d5b59cadea673a81f1599591803f17",
+    "gateway.yaml": "f0d883205d83ffa717330c43876bbf53422942e3242651b554239652b0ce5fa1"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "delegance-business-insurance-48dfd0c4",
+  "name": "Delegance 商业保险",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "price",
+      "description": "按险种、州和业务描述读取商业保险的公开指示性价格区间与承保食欲摘要，不需要 API Key，不构成报价或承保承诺。",
+      "ref_syntax": "delegance-business-insurance-48dfd0c4@price?coverages=<险种>[&coverages=<险种>...]&state=<两字母州代码>[&description=<业务描述>][&naics_code=<六位NAICS>][&annual_revenue=<美元年收入>]",
+      "examples": [
+        "delegance-business-insurance-48dfd0c4@price?coverages=general_liability&state=TX&description=commercial%20bakery"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 indicative_quote 返回的公开指示性价格对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "appetite",
+      "description": "按险种、州和业务描述读取公开的承运人承保意愿，不需要 API Key，不提交报价。",
+      "ref_syntax": "delegance-business-insurance-48dfd0c4@appetite?coverages=<险种>[&coverages=<险种>...]&state=<两字母州代码>[&description=<业务描述>][&naics_code=<六位NAICS>][&annual_revenue=<美元年收入>]",
+      "examples": [
+        "delegance-business-insurance-48dfd0c4@appetite?coverages=general_liability&state=TX&description=commercial%20bakery"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 check_appetite 返回的各险种承运人承保意愿对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "capability",
+      "description": "按州、险种及可选的风险特征，读取 Delegance 能否在线即时报价、转持牌经纪人或暂不支持，不需要 API Key。",
+      "ref_syntax": "delegance-business-insurance-48dfd0c4@capability?state=<两字母州代码>&coverage=<险种简称>[&naics=<六位NAICS>][&size=small|mid][&employees=<人数>][&revenue=<美元年收入>]",
+      "examples": [
+        "delegance-business-insurance-48dfd0c4@capability?state=NY&coverage=gl"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 check_capability 返回的 placement 能力对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "policy-book",
+      "description": "读取当前 API Key 所属账户下按状态筛选的保单集合，需要配置 DELEGANCE_API_KEY。",
+      "ref_syntax": "delegance-business-insurance-48dfd0c4@policy-book?status=active|expired|all",
+      "examples": [
+        "delegance-business-insurance-48dfd0c4@policy-book?status=active"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "包含 status、count、policies 数组的账户保单集合对象。",
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": ["active", "expired", "all"]
+          },
+          "count": {
+            "type": "number"
+          },
+          "policies": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        },
+        "required": ["status", "count", "policies"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

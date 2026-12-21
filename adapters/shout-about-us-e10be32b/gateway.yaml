@@ -1,0 +1,27 @@
+search:
+  sources:
+    shout_about_us_connection:
+      type: mcp
+      adapter_only: true
+      tool: get_connection_info
+      transport:
+        type: http
+        url: https://mcp.shoutaboutus.com/mcp
+        headers:
+          Authorization: "env:SHOUT_ABOUT_US_AUTHORIZATION"
+      timeout_ms: 30000
+    shout_about_us_review:
+      type: mcp
+      adapter_only: true
+      tool: get_review
+      transport:
+        type: http
+        url: https://mcp.shoutaboutus.com/mcp
+        headers:
+          Authorization: "env:SHOUT_ABOUT_US_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  shout-about-us-e10be32b:
+    mcp_sources:
+      - shout_about_us_connection
+      - shout_about_us_review

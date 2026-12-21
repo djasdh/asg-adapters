@@ -10587,6 +10587,88 @@
     ]
   },
   {
+    "adapterId": "delegance-business-insurance-48dfd0c4",
+    "platforms": [
+      "github"
+    ],
+    "domain": "other",
+    "repo": "Delegance-Brokerage/cli",
+    "url": "https://portal.delegancebrokerage.com/api/mcp",
+    "objects": [
+      "price",
+      "appetite",
+      "capability",
+      "policy-book"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Delegance 商业保险",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "41541c2067f6f5ab87e29df48077429a4fd95728159bb3971ce8b152629fe8ac",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": [
+        "DELEGANCE_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "delegance-business-insurance-48dfd0c4",
+        "capability": {
+          "type": "price",
+          "searchable": false,
+          "description": "按险种、州和业务描述读取商业保险的公开指示性价格区间与承保食欲摘要，不需要 API Key，不构成报价或承保承诺。",
+          "refSyntax": "delegance-business-insurance-48dfd0c4@price?coverages=<险种>[&coverages=<险种>...]&state=<两字母州代码>[&description=<业务描述>][&naics_code=<六位NAICS>][&annual_revenue=<美元年收入>]",
+          "examples": [
+            "delegance-business-insurance-48dfd0c4@price?coverages=general_liability&state=TX&description=commercial%20bakery"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "delegance-business-insurance-48dfd0c4",
+        "capability": {
+          "type": "appetite",
+          "searchable": false,
+          "description": "按险种、州和业务描述读取公开的承运人承保意愿，不需要 API Key，不提交报价。",
+          "refSyntax": "delegance-business-insurance-48dfd0c4@appetite?coverages=<险种>[&coverages=<险种>...]&state=<两字母州代码>[&description=<业务描述>][&naics_code=<六位NAICS>][&annual_revenue=<美元年收入>]",
+          "examples": [
+            "delegance-business-insurance-48dfd0c4@appetite?coverages=general_liability&state=TX&description=commercial%20bakery"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "delegance-business-insurance-48dfd0c4",
+        "capability": {
+          "type": "capability",
+          "searchable": false,
+          "description": "按州、险种及可选的风险特征，读取 Delegance 能否在线即时报价、转持牌经纪人或暂不支持，不需要 API Key。",
+          "refSyntax": "delegance-business-insurance-48dfd0c4@capability?state=<两字母州代码>&coverage=<险种简称>[&naics=<六位NAICS>][&size=small|mid][&employees=<人数>][&revenue=<美元年收入>]",
+          "examples": [
+            "delegance-business-insurance-48dfd0c4@capability?state=NY&coverage=gl"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "delegance-business-insurance-48dfd0c4",
+        "capability": {
+          "type": "policy-book",
+          "searchable": false,
+          "description": "读取当前 API Key 所属账户下按状态筛选的保单集合，需要配置 DELEGANCE_API_KEY。",
+          "refSyntax": "delegance-business-insurance-48dfd0c4@policy-book?status=active|expired|all",
+          "examples": [
+            "delegance-business-insurance-48dfd0c4@policy-book?status=active"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "depesh-86d1217d",
     "platforms": [],
     "domain": "other",
@@ -34107,6 +34189,70 @@
             "habit tracker",
             "Breaker",
             "com.example"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "shout-about-us-e10be32b",
+    "platforms": [],
+    "domain": "other",
+    "repo": "shoutaboutus-org/shout-about-us-mcp",
+    "url": "https://mcp.shoutaboutus.com/mcp",
+    "objects": [
+      "api",
+      "review",
+      "comment"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Shout About Us 评价与回复",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9742f8e2c6e5febca8b2aa8514a2d7b6cf1a980becaf4f80990c1785e9415430",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SHOUT_ABOUT_US_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "shout-about-us-e10be32b",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "Shout About Us API 当前连接信息，包括公司、用户、角色和运行环境",
+          "refSyntax": "shout-about-us-e10be32b@api=connection",
+          "examples": [
+            "shout-about-us-e10be32b@api=connection"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shout-about-us-e10be32b",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "指定 review_id 的一条用户评价",
+          "refSyntax": "shout-about-us-e10be32b@review=<review_id>",
+          "examples": [
+            "shout-about-us-e10be32b@review=REPLACE_WITH_REVIEW_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shout-about-us-e10be32b",
+        "capability": {
+          "type": "comment",
+          "searchable": false,
+          "description": "某条评价下已发布的回复，需同时给出所属评价的 review_id 和回复的 response_id",
+          "refSyntax": "shout-about-us-e10be32b@comment=<review_id>/<response_id>",
+          "examples": [
+            "shout-about-us-e10be32b@comment=REPLACE_WITH_REVIEW_ID/REPLACE_WITH_RESPONSE_ID"
           ]
         }
       }

@@ -1,0 +1,18 @@
+{
+  "adapterId": "shout-about-us-e10be32b",
+  "revision": "4d552f40275e03f89423944173f146da00ac96af",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7507,
+      "output": 4071,
+      "reasoning": 9150,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 100880
+}
