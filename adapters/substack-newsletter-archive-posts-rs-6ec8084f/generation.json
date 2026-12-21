@@ -1,0 +1,18 @@
+{
+  "adapterId": "substack-newsletter-archive-posts-rs-6ec8084f",
+  "revision": "67632b28042101de34187b15cbc9261fdd8bcf9e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3923,
+      "output": 5470,
+      "reasoning": 13443,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 110488
+}

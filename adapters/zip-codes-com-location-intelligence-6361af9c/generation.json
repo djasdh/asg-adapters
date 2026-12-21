@@ -1,0 +1,18 @@
+{
+  "adapterId": "zip-codes-com-location-intelligence-6361af9c",
+  "revision": "4fc2f998c3efe4493c301d0835c598bdf62d70cc",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3073,
+      "output": 2146,
+      "reasoning": 6442,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 103783
+}

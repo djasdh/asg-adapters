@@ -1,0 +1,18 @@
+{
+  "adapterId": "structmint-automation-fonts-sitemap-cae3cf35",
+  "revision": "be7a1f0c3a4018e2beb76c1d6186dd580e02cbc6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4419,
+      "output": 1730,
+      "reasoning": 5026,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 83160
+}

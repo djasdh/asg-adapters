@@ -1,0 +1,27 @@
+search:
+  sources:
+    zip_codes_location_intelligence_zip_lookup:
+      type: mcp
+      adapter_only: true
+      tool: zip_lookup
+      transport:
+        type: http
+        url: "https://mcp.zip-codes.com/mcp"
+        headers:
+          X-Api-Key: "env:ZIP_CODES_API_KEY"
+      timeout_ms: 30000
+    zip_codes_location_intelligence_validate_address:
+      type: mcp
+      adapter_only: true
+      tool: validate_address
+      transport:
+        type: http
+        url: "https://mcp.zip-codes.com/mcp"
+        headers:
+          X-Api-Key: "env:ZIP_CODES_API_KEY"
+      timeout_ms: 30000
+extensions:
+  zip-codes-com-location-intelligence-6361af9c:
+    mcp_sources:
+      - zip_codes_location_intelligence_zip_lookup
+      - zip_codes_location_intelligence_validate_address

@@ -1,0 +1,18 @@
+{
+  "adapterId": "liuwangcun-chinese-compliance-determ-8660f945",
+  "revision": "d04501493eb2530ed17d1a10776ed631cb262ec3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3336,
+      "output": 1738,
+      "reasoning": 3080,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 30050
+}

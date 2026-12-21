@@ -1,0 +1,83 @@
+{
+  "id": "feedwe-twitter-943cdd8f",
+  "name": "FeedWe 全网内容监控",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:feedwe-twitter-943cdd8f",
+      "name": "FeedWe 全网内容搜索",
+      "description": "在已监控的微信公众号、小红书、抖音、微博、Twitter/X、视频号内容中按关键词搜索。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "channel",
+      "description": "FeedWe 中已监控的创作者或账号。",
+      "ref_syntax": "feedwe-twitter-943cdd8f@channel=<URL 编码的监控源 ID>",
+      "examples": [
+        "feedwe-twitter-943cdd8f@channel=src_1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 list_sources 返回的单个监控源记录，保留原始字段。",
+        "properties": {
+          "sourceId": { "type": "string", "description": "监控源 ID，上游也可能使用 source_id、id 等字段名。" },
+          "sourceName": { "type": "string", "description": "账号或创作者名称。" },
+          "name": { "type": "string", "description": "账号名称，部分响应使用该字段。" },
+          "platform": { "type": "string", "description": "来源平台。" },
+          "group": { "type": "string", "description": "所属自定义分组。" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "video",
+      "description": "微信公众号文章，可按文章 ID 读取单篇全文。",
+      "ref_syntax": "feedwe-twitter-943cdd8f@video=<URL 编码的微信文章 ID>",
+      "examples": [
+        "feedwe-twitter-943cdd8f@video=art_1"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_wechat_article_detail 返回的单篇文章内容，保留原始字段。",
+        "properties": {
+          "id": { "type": "string", "description": "文章 ID，上游也可能使用 articleId、contentId 等字段名。" },
+          "title": { "type": "string", "description": "文章标题。" },
+          "content": { "type": "string", "description": "文章正文纯文本。" },
+          "html": { "type": "string", "description": "文章正文 HTML，仅在请求该格式时出现。" },
+          "url": { "type": "string", "description": "文章链接。" },
+          "publishedAt": { "type": "string", "description": "发布时间。" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "feed",
+      "description": "最新多平台内容流的一页，条目内嵌在 data.items 中，可按平台、分组、监控源、关键词和时间过滤。",
+      "ref_syntax": "feedwe-twitter-943cdd8f@feed=latest[?platform=...&group=...&sourceId=...&sourceName=...&q=...&since=...&hours=...&cursor=...]",
+      "examples": [
+        "feedwe-twitter-943cdd8f@feed=latest",
+        "feedwe-twitter-943cdd8f@feed=latest?platform=wechat&hours=24"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "最新内容流页面，保留上游分页字段并在 data.items 中提供内联条目。",
+        "properties": {
+          "items": {
+            "type": "array",
+            "description": "当前页的内容条目。",
+            "items": { "type": "object" }
+          },
+          "nextCursor": { "type": "string", "description": "下一页游标，上游也可能使用 next_cursor。" },
+          "total": { "type": "number", "description": "结果总数，若上游提供。" },
+          "hasMore": { "type": "boolean", "description": "是否还有更多结果，若上游提供。" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

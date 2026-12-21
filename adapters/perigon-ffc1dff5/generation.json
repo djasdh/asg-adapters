@@ -1,0 +1,18 @@
+{
+  "adapterId": "perigon-ffc1dff5",
+  "revision": "893c8679036eeba033be951b2e87f3f66f53aaed",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5148,
+      "output": 4758,
+      "reasoning": 20919,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 176753
+}

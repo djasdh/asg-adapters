@@ -1,0 +1,15 @@
+search:
+  sources:
+    structmint_read_run:
+      type: mcp
+      adapter_only: true
+      tool: structmint_read_run
+      transport:
+        type: http
+        url: "https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+extensions:
+  structmint-automation-fonts-sitemap-cae3cf35:
+    mcp_sources: [structmint_read_run]

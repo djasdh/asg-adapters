@@ -1,0 +1,18 @@
+{
+  "adapterId": "feedwe-twitter-943cdd8f",
+  "revision": "d2c54de54c73335825a3be6bd0c3272a8f95a85d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5526,
+      "output": 5924,
+      "reasoning": 18981,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 280523
+}

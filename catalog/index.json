@@ -435,6 +435,25 @@
     "status": "untested"
   },
   {
+    "adapterId": "substack-newsletter-archive-posts-rs-6ec8084f",
+    "platforms": [
+      "substack",
+      "rss",
+      "apify",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "Mr-Wolf-Dev/substack-intel-mcp-server",
+    "url": "https://mr-wolf-1--substack-intel-mcp-server.apify.actor/mcp",
+    "objects": [
+      "newsletter",
+      "post",
+      "metric",
+      "rss-feed"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -559,6 +578,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "liuwangcun-chinese-compliance-determ-8660f945",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "mingyi-blog/liuwangcun-mcp",
+    "url": "https://api.liuwangcun.com/mcp",
+    "objects": [
+      "api"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -651,6 +681,25 @@
     "url": "https://mcp.apify.com?tools=flash_scraper/creator-leads-scraper",
     "objects": [
       "profile"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "feedwe-twitter-943cdd8f",
+    "platforms": [
+      "douyin",
+      "twitter",
+      "weibo",
+      "xiaohongshu",
+      "wechat"
+    ],
+    "domain": "social",
+    "repo": "Saul-Zhang/feedwe-ai",
+    "url": "https://feedwe.top/api/mcp",
+    "objects": [
+      "channel",
+      "video",
+      "feed"
     ],
     "status": "untested"
   },
@@ -886,6 +935,20 @@
       "task"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "structmint-automation-fonts-sitemap-cae3cf35",
+    "platforms": [
+      "excel",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "stqnbapxao-source/structmint-b2b-automation-kit",
+    "url": "https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp",
+    "objects": [
+      "workflow"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -1337,6 +1400,21 @@
     "url": "https://mcp.apify.com?tools=albamediagroup/alba-sec-edgar-radar",
     "objects": [],
     "status": "untested"
+  },
+  {
+    "adapterId": "gyanu-mayank-s-portfolio-ccb7c621",
+    "platforms": [
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "gyanu2507/portfolio-gyanu",
+    "url": "https://portfolio-gyanu.vercel.app/api/mcp",
+    "objects": [
+      "portfolio",
+      "project",
+      "pull-request"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
@@ -1859,6 +1937,22 @@
     "status": "partial"
   },
   {
+    "adapterId": "perigon-ffc1dff5",
+    "platforms": [
+      "newsapi",
+      "github"
+    ],
+    "domain": "news",
+    "repo": "goperigon/perigon-mcp-server",
+    "url": "https://mcp.perigon.io/v1/mcp",
+    "objects": [
+      "collection",
+      "article",
+      "company"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -2035,6 +2129,24 @@
     "objects": [
       "product",
       "price"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "apple-app-store-podcast-reviews-cd0ef849",
+    "platforms": [
+      "github",
+      "amazon",
+      "google",
+      "youtube"
+    ],
+    "domain": "commerce",
+    "repo": "popzigo-droid/apify-mcp-servers-pack",
+    "url": "https://emavema--apple-appstore-podcast-reviews-mcp.apify.actor/mcp",
+    "objects": [
+      "store",
+      "podcast",
+      "review"
     ],
     "status": "untested"
   },
@@ -2240,5 +2352,17 @@
       "image"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "zip-codes-com-location-intelligence-6361af9c",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "ZIP-Codes-API/zip-codes-mcp",
+    "url": "https://mcp.zip-codes.com/mcp",
+    "objects": [
+      "location",
+      "address"
+    ],
+    "status": "untested"
   }
 ]

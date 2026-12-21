@@ -1,0 +1,33 @@
+{
+  "id": "zip-codes-com-location-intelligence-6361af9c",
+  "name": "Zip-Codes.com 位置情报",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "location",
+      "description": "美国 5 位邮政编码对应的地点情报记录，来自 Zip-Codes.com 的 zip_lookup 工具。",
+      "ref_syntax": "zip-codes-com-location-intelligence-6361af9c@location=<5位ZIP>",
+      "examples": [
+        "zip-codes-com-location-intelligence-6361af9c@location=90210"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "address",
+      "description": "经 USPS 校验和标准化的美国街道地址，来自 Zip-Codes.com 的 validate_address 工具。",
+      "ref_syntax": "zip-codes-com-location-intelligence-6361af9c@address=<街道地址>",
+      "examples": [
+        "zip-codes-com-location-intelligence-6361af9c@address=1600 Pennsylvania Ave NW, Washington, DC 20500"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

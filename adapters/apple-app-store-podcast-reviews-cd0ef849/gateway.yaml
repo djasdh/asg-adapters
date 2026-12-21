@@ -1,0 +1,49 @@
+search:
+  sources:
+    app_details:
+      type: mcp
+      adapter_only: true
+      tool: get_app_details
+      transport:
+        type: http
+        url: "https://emavema--apple-appstore-podcast-reviews-mcp.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+    app_reviews:
+      type: mcp
+      adapter_only: true
+      tool: get_app_reviews
+      transport:
+        type: http
+        url: "https://emavema--apple-appstore-podcast-reviews-mcp.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+    podcast_details:
+      type: mcp
+      adapter_only: true
+      tool: get_podcast_details
+      transport:
+        type: http
+        url: "https://emavema--apple-appstore-podcast-reviews-mcp.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+    podcast_reviews:
+      type: mcp
+      adapter_only: true
+      tool: get_podcast_reviews
+      transport:
+        type: http
+        url: "https://emavema--apple-appstore-podcast-reviews-mcp.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 60000
+extensions:
+  apple-app-store-podcast-reviews-cd0ef849:
+    mcp_sources:
+      - app_details
+      - app_reviews
+      - podcast_details
+      - podcast_reviews

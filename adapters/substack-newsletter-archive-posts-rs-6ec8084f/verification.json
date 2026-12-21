@@ -1,0 +1,81 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "substack-newsletter-archive-posts-rs-6ec8084f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:substack_intel_6ec8084f_fetch_posts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:substack_intel_6ec8084f_search_archive",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:substack_intel_6ec8084f_publication_stats",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "substack-newsletter-archive-posts-rs-6ec8084f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "substack-newsletter-archive-posts-rs-6ec8084f@newsletter=newsletter.pragmaticengineer.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "substack-newsletter-archive-posts-rs-6ec8084f@post=newsletter.pragmaticengineer.com/226374821",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "substack-newsletter-archive-posts-rs-6ec8084f@metric=newsletter.pragmaticengineer.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "substack-newsletter-archive-posts-rs-6ec8084f@rss-feed=newsletter.pragmaticengineer.com",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "substack-newsletter-archive-posts-rs-6ec8084f",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 635
+}

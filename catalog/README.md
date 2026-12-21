@@ -1,4 +1,4 @@
-# 已生成 144 个适配器
+# 已生成 152 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -27,6 +27,7 @@
 - [syro-dbb44bbe](../adapters/syro-dbb44bbe/) · web · untested · product、review、workspace
 - [google-patents-prior-art-claims-0eab23f5](../adapters/google-patents-prior-art-claims-0eab23f5/) · web · untested · patent
 - [app-release-regression-churn-radar-i-a5a45e53](../adapters/app-release-regression-churn-radar-i-a5a45e53/) · web · untested · store、release、review
+- [substack-newsletter-archive-posts-rs-6ec8084f](../adapters/substack-newsletter-archive-posts-rs-6ec8084f/) · web · untested · newsletter、post、metric、rss-feed
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -36,6 +37,7 @@
 - [seller-agent-chinese-book-review-cat-637498bb](../adapters/seller-agent-chinese-book-review-cat-637498bb/) · chinese · partial · review、article
 - [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
 - [wanjige-ai-15b75a83](../adapters/wanjige-ai-15b75a83/) · chinese · untested · weather、tax
+- [liuwangcun-chinese-compliance-determ-8660f945](../adapters/liuwangcun-chinese-compliance-determ-8660f945/) · chinese · failed · api
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -43,6 +45,7 @@
 - [matchmake-db43e87d](../adapters/matchmake-db43e87d/) · social · failed · profile
 - [qusou-telegram-search-intelligence-8d2f764a](../adapters/qusou-telegram-search-intelligence-8d2f764a/) · social · failed · channel、trend
 - [youtube-tiktok-creator-email-finder-71fbd533](../adapters/youtube-tiktok-creator-email-finder-71fbd533/) · social · untested · profile
+- [feedwe-twitter-943cdd8f](../adapters/feedwe-twitter-943cdd8f/) · social · untested · channel、video、feed
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -58,6 +61,7 @@
 - [echoteka-audio-mastering-for-ai-song-aae4a0e4](../adapters/echoteka-audio-mastering-for-ai-song-aae4a0e4/) · multimedia · failed · service、limits、presets
 - [muart-0eda4612](../adapters/muart-0eda4612/) · multimedia · failed · model
 - [ai-picture-editor-261f8bf0](../adapters/ai-picture-editor-261f8bf0/) · multimedia · failed · task
+- [structmint-automation-fonts-sitemap-cae3cf35](../adapters/structmint-automation-fonts-sitemap-cae3cf35/) · multimedia · untested · workflow
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -88,6 +92,7 @@
 - [vsnews-7cfb214e](../adapters/vsnews-7cfb214e/) · finance · partial · news、collection
 - [com-bykaranteli-44cf0671](../adapters/com-bykaranteli-44cf0671/) · finance · untested · crypto
 - [sec-edgar-filings-xbrl-financials-8-13566317](../adapters/sec-edgar-filings-xbrl-financials-8-13566317/) · finance · untested · 
+- [gyanu-mayank-s-portfolio-ccb7c621](../adapters/gyanu-mayank-s-portfolio-ccb7c621/) · finance · failed · portfolio、project、pull-request
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -117,6 +122,7 @@
 - [global-news-with-sentiment-gdelt-04725777](../adapters/global-news-with-sentiment-gdelt-04725777/) · news · failed · news
 - [nestdaddy-6c7abf97](../adapters/nestdaddy-6c7abf97/) · news · untested · article、news、paper
 - [adios-croatian-news-2f4d3bd4](../adapters/adios-croatian-news-2f4d3bd4/) · news · partial · news、article、place
+- [perigon-ffc1dff5](../adapters/perigon-ffc1dff5/) · news · failed · collection、article、company
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -130,6 +136,7 @@
 - [with-postage-usps-letters-and-certif-6a223ea8](../adapters/with-postage-usps-letters-and-certif-6a223ea8/) · commerce · passed · price、collection
 - [ai-pricing-guru-3151bb54](../adapters/ai-pricing-guru-3151bb54/) · commerce · passed · model、price、catalog
 - [canopy-fe274e8b](../adapters/canopy-fe274e8b/) · commerce · untested · product、price
+- [apple-app-store-podcast-reviews-cd0ef849](../adapters/apple-app-store-podcast-reviews-cd0ef849/) · commerce · untested · store、podcast、review
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -144,3 +151,4 @@
 - [parseapi-74e9673e](../adapters/parseapi-74e9673e/) · geo · untested · email、place、weather
 - [oceanir-1235e8c5](../adapters/oceanir-1235e8c5/) · geo · untested · 
 - [mapexporter-google-maps-b9a0225c](../adapters/mapexporter-google-maps-b9a0225c/) · geo · failed · map、place、review、image
+- [zip-codes-com-location-intelligence-6361af9c](../adapters/zip-codes-com-location-intelligence-6361af9c/) · geo · untested · location、address
