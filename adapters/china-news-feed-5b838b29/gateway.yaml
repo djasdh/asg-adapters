@@ -1,0 +1,38 @@
+search:
+  sources:
+    china_news_feed_5b838b29_get_china_news:
+      type: mcp
+      adapter_only: true
+      tool: get_china_news
+      transport:
+        type: http
+        url: "https://china-news-feed-mcp.joyd-ai-2026.workers.dev/mcp?src=ownly-network"
+        headers:
+          x-apify-token: "env:APIFY_TOKEN"
+      timeout_ms: 330000
+    china_news_feed_5b838b29_get_hot_lists:
+      type: mcp
+      adapter_only: true
+      tool: get_hot_lists
+      transport:
+        type: http
+        url: "https://china-news-feed-mcp.joyd-ai-2026.workers.dev/mcp?src=ownly-network"
+        headers:
+          x-apify-token: "env:APIFY_TOKEN"
+      timeout_ms: 330000
+    china_news_feed_5b838b29_get_deletions:
+      type: mcp
+      adapter_only: true
+      tool: get_deletions
+      transport:
+        type: http
+        url: "https://china-news-feed-mcp.joyd-ai-2026.workers.dev/mcp?src=ownly-network"
+        headers:
+          x-apify-token: "env:APIFY_TOKEN"
+      timeout_ms: 330000
+extensions:
+  china-news-feed-5b838b29:
+    mcp_sources:
+      - china_news_feed_5b838b29_get_china_news
+      - china_news_feed_5b838b29_get_hot_lists
+      - china_news_feed_5b838b29_get_deletions

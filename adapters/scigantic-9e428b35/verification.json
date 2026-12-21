@@ -1,0 +1,64 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "scigantic-9e428b35"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "scigantic-9e428b35"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "scigantic-9e428b35@dataset=e3d9a7c0-1f2b-4a6d-9c8e-2b7f4a1c6e05"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "scigantic-9e428b35@schema=e3d9a7c0-1f2b-4a6d-9c8e-2b7f4a1c6e05"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:scigantic-9e428b35"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "gateway.search:scigantic-9e428b35",
+      "code": "NO_CANDIDATES"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "scigantic-9e428b35@schema=e3d9a7c0-1f2b-4a6d-9c8e-2b7f4a1c6e05"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "scigantic-9e428b35@dataset=e3d9a7c0-1f2b-4a6d-9c8e-2b7f4a1c6e05"
+    }
+  ],
+  "adapterId": "scigantic-9e428b35",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 4350
+}

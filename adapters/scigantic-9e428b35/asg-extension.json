@@ -1,0 +1,73 @@
+{
+  "id": "scigantic-9e428b35",
+  "name": "Scigantic 科学数据目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "dataset",
+      "description": "Scigantic 公开科学数据档案的元数据条目。",
+      "ref_syntax": "scigantic-9e428b35@dataset=<档案 UUID>",
+      "examples": [
+        "scigantic-9e428b35@dataset=e3d9a7c0-1f2b-4a6d-9c8e-2b7f4a1c6e05",
+        "scigantic-9e428b35@dataset=97a98fc5-e6f9-555c-a22f-f2b548775f14"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "数据集档案对象。",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "档案 UUID。"
+          },
+          "metadata": {
+            "type": ["object", "array", "string"],
+            "description": "get_archive 返回的完整档案元数据；结构化响应为对象或数组，纯文本响应为字符串。"
+          }
+        },
+        "required": ["id", "metadata"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "schema",
+      "description": "某个 Scigantic 数据档案的 Schema Card，描述文件、列、行和读取方式。",
+      "ref_syntax": "scigantic-9e428b35@schema=<档案 UUID>",
+      "examples": [
+        "scigantic-9e428b35@schema=e3d9a7c0-1f2b-4a6d-9c8e-2b7f4a1c6e05",
+        "scigantic-9e428b35@schema=97a98fc5-e6f9-555c-a22f-f2b548775f14"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "数据集 Schema Card 对象。",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "档案 UUID。"
+          },
+          "format": {
+            "type": "string",
+            "enum": ["structured", "text"],
+            "description": "Schema Card 的响应形态。"
+          },
+          "card": {
+            "type": ["object", "array", "string"],
+            "description": "get_schema_card 返回的 Schema Card；结构化响应为对象或数组，纯文本响应为字符串。"
+          }
+        },
+        "required": ["id", "format", "card"],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:scigantic-9e428b35",
+      "name": "Scigantic 科学数据搜索",
+      "description": "按自然语言查询 Scigantic 公开科学数据档案，返回可解析的 dataset 引用。"
+    }
+  ]
+}

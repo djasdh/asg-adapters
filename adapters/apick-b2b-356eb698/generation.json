@@ -1,0 +1,18 @@
+{
+  "adapterId": "apick-b2b-356eb698",
+  "revision": "0f0fe65a9febe875c1f82cc29bf40347963a39b3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2605,
+      "output": 2959,
+      "reasoning": 10408,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 113515
+}

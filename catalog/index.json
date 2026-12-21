@@ -516,6 +516,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "apick-b2b-356eb698",
+    "platforms": [],
+    "domain": "web",
+    "repo": "lead788/apick-mcp-servers",
+    "url": "https://apick.app/mcp/biz-package-lead",
+    "objects": [
+      "package",
+      "email"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -702,6 +714,23 @@
     "objects": [
       "profile",
       "workspace"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "china-news-feed-5b838b29",
+    "platforms": [
+      "github",
+      "baidu",
+      "weibo",
+      "zhihu"
+    ],
+    "domain": "chinese",
+    "repo": "Ownly-Network/china-news-feed-mcp",
+    "url": "https://china-news-feed-mcp.joyd-ai-2026.workers.dev/mcp?src=ownly-network",
+    "objects": [
+      "news",
+      "feed"
     ],
     "status": "failed"
   },
@@ -1159,6 +1188,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "yt-to-text-youtube-transcript-ce0a176e",
+    "platforms": [
+      "youtube",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "Nuco1231231321/yttotext-mcp",
+    "url": "https://yttotext.com/api/mcp",
+    "objects": [
+      "transcript",
+      "listing"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1455,6 +1499,18 @@
       "news"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "scigantic-9e428b35",
+    "platforms": [],
+    "domain": "research",
+    "repo": "Scigantic/scigantic-mcp",
+    "url": "https://api.scigantic.com/mcp",
+    "objects": [
+      "dataset",
+      "schema"
+    ],
+    "status": "partial"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -2134,6 +2190,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "al-jazeera-360-64a003d8",
+    "platforms": [
+      "aljazeera",
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "ahmedaminsa/aljazeera360-mcp-server",
+    "url": "https://aljazeera360-mcp.ahmed-26d.workers.dev/mcp",
+    "objects": [
+      "chat",
+      "podcast"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -2441,6 +2512,19 @@
       "headlines"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "hamir-e755d09c",
+    "platforms": [
+      "rss"
+    ],
+    "domain": "news",
+    "repo": "hamir-app/mcp",
+    "url": "https://hamir.app/mcp",
+    "objects": [
+      "article"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "taobao-tmall-c054536d",
@@ -3013,5 +3097,16 @@
       "trend"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "whalesync-0a332509",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "whalesync/whalesync-mcp",
+    "url": "https://api.whalesync.com/mcp",
+    "objects": [
+      "issue"
+    ],
+    "status": "untested"
   }
 ]

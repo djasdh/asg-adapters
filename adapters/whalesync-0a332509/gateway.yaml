@@ -1,0 +1,16 @@
+search:
+  sources:
+    whalesync_issue:
+      type: mcp
+      adapter_only: true
+      tool: sync_get_issue
+      transport:
+        type: http
+        url: "https://api.whalesync.com/mcp"
+        headers:
+          Authorization: "env:WHALESYNC_MCP_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  whalesync-0a332509:
+    mcp_sources:
+      - whalesync_issue

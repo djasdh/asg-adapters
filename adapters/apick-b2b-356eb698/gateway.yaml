@@ -1,0 +1,15 @@
+search:
+  sources:
+    apick_b2b_356eb698_biz_package_lead:
+      type: mcp
+      adapter_only: true
+      tool: biz_package_lead
+      transport:
+        type: http
+        url: "https://apick.app/mcp/biz-package-lead"
+        headers:
+          Authorization: "env:APICK_API_KEY"
+      timeout_ms: 30000
+extensions:
+  apick-b2b-356eb698:
+    mcp_sources: [apick_b2b_356eb698_biz_package_lead]

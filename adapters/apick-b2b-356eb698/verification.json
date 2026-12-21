@@ -1,0 +1,68 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "apick-b2b-356eb698"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APICK_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:apick_b2b_356eb698_biz_package_lead",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "apick-b2b-356eb698"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apick-b2b-356eb698@package=1234567890",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "apick-b2b-356eb698@email=sales@example.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:apick-b2b-356eb698"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:apick-b2b-356eb698",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "apick-b2b-356eb698",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 533
+}

@@ -1,0 +1,27 @@
+search:
+  sources:
+    yttotext_get_transcript:
+      type: mcp
+      adapter_only: true
+      tool: get_transcript
+      transport:
+        type: http
+        url: "https://yttotext.com/api/mcp"
+        headers:
+          Authorization: "env:YTTOTEXT_AUTHORIZATION"
+      timeout_ms: 60000
+    yttotext_list_playlist_videos:
+      type: mcp
+      adapter_only: true
+      tool: list_playlist_videos
+      transport:
+        type: http
+        url: "https://yttotext.com/api/mcp"
+        headers:
+          Authorization: "env:YTTOTEXT_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  yt-to-text-youtube-transcript-ce0a176e:
+    mcp_sources:
+      - yttotext_get_transcript
+      - yttotext_list_playlist_videos

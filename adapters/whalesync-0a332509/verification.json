@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "whalesync-0a332509"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:WHALESYNC_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:whalesync_issue",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "whalesync-0a332509"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "whalesync-0a332509@issue=123",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "whalesync-0a332509",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 588
+}

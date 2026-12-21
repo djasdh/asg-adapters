@@ -1,0 +1,50 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "hamir-e755d09c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "hamir-e755d09c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "hamir-e755d09c@article=1",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:hamir-e755d09c"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:hamir-e755d09c",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "hamir-e755d09c",
+  "reason": "检查失败",
+  "elapsedMs": 966
+}
