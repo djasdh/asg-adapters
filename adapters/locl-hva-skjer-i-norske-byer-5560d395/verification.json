@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "locl-hva-skjer-i-norske-byer-5560d395"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "locl-hva-skjer-i-norske-byer-5560d395"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "locl-hva-skjer-i-norske-byer-5560d395@event?city=Oslo&when=weekend&limit=15",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "locl-hva-skjer-i-norske-byer-5560d395@place?city=Trondheim&limit=20",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "locl-hva-skjer-i-norske-byer-5560d395@venue?city=Stavanger&guests=80",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "locl-hva-skjer-i-norske-byer-5560d395",
+  "reason": "检查失败",
+  "elapsedMs": 579
+}

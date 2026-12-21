@@ -1,0 +1,94 @@
+{
+  "id": "ads-e-commerce-seo-app-store-and-tra-cef64e1c",
+  "name": "Apify 电商、应用与旅行数据采集",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "store",
+      "description": "Shopify 店铺及其公开商品列表，按店铺域名寻址。",
+      "ref_syntax": "ads-e-commerce-seo-app-store-and-tra-cef64e1c@store=shopify:<domain>",
+      "examples": [
+        "ads-e-commerce-seo-app-store-and-tra-cef64e1c@store=shopify:allbirds.com"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["platform", "domain", "storeUrl", "products"],
+        "properties": {
+          "platform": { "type": "string", "const": "shopify" },
+          "domain": { "type": "string" },
+          "storeUrl": { "type": "string", "format": "uri" },
+          "products": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      }
+    },
+    {
+      "type": "transcript",
+      "description": "YouTube 视频的公开转录文本，按 11 位视频 ID 寻址。",
+      "ref_syntax": "ads-e-commerce-seo-app-store-and-tra-cef64e1c@transcript=youtube:<videoId>",
+      "examples": [
+        "ads-e-commerce-seo-app-store-and-tra-cef64e1c@transcript=youtube:dQw4w9WgXcQ"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["videoId", "url", "transcript"],
+        "properties": {
+          "videoId": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "transcript": { "type": "string" },
+          "segments": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      }
+    },
+    {
+      "type": "flight",
+      "description": "指定出发地、目的地和出发日期的 Google Flights 航班报价结果，报价以内嵌数组返回。",
+      "ref_syntax": "ads-e-commerce-seo-app-store-and-tra-cef64e1c@flight=<origin>-<destination>-<YYYY-MM-DD>",
+      "examples": [
+        "ads-e-commerce-seo-app-store-and-tra-cef64e1c@flight=JFK-LHR-2027-03-15"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["origin", "destination", "departureDate", "offers"],
+        "properties": {
+          "origin": { "type": "string" },
+          "destination": { "type": "string" },
+          "departureDate": { "type": "string", "format": "date" },
+          "offers": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "公开 HTTP(S) PDF 文档的文本提取结果，按文档 URL 寻址。",
+      "ref_syntax": "ads-e-commerce-seo-app-store-and-tra-cef64e1c@pdf=<http(s)-pdf-url>",
+      "examples": [
+        "ads-e-commerce-seo-app-store-and-tra-cef64e1c@pdf=https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["url", "text"],
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "text": { "type": "string" },
+          "pages": {
+            "type": "array",
+            "items": { "type": "object" }
+          }
+        }
+      }
+    }
+  ]
+}

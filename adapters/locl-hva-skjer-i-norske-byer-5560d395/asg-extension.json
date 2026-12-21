@@ -1,0 +1,47 @@
+{
+  "id": "locl-hva-skjer-i-norske-byer-5560d395",
+  "name": "Locl 挪威城市活动、开放地点与场地",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "event",
+      "description": "按城市与时间查询公开活动日历。上游仅提供查询工具，未文档化单个活动的稳定 ID，因此以查询条件作为冷启动地址，data 为 whats_on 的实际结构化结果。",
+      "ref_syntax": "locl-hva-skjer-i-norske-byer-5560d395@event?city=<城市>&when=<时间范围>&category=<类别>&free_only=<1|0>&limit=<1-50>",
+      "examples": [
+        "locl-hva-skjer-i-norske-byer-5560d395@event?city=Oslo&when=weekend&limit=15"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "whats_on 返回的结构化活动查询结果；内部字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "place",
+      "description": "按城市查询当前开放的咖啡馆、餐厅、酒吧、博物馆、商店和公园。上游未文档化单个地点的稳定 ID，因此以查询条件作为冷启动地址，data 为 open_now 的实际结构化结果。",
+      "ref_syntax": "locl-hva-skjer-i-norske-byer-5560d395@place?city=<城市>&lat=<纬度>&lng=<经度>&category=<类别>&limit=<正整数>",
+      "examples": [
+        "locl-hva-skjer-i-norske-byer-5560d395@place?city=Trondheim&limit=20"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "open_now 返回的结构化地点查询结果；内部字段以上游实际响应为准。"
+      }
+    },
+    {
+      "type": "venue",
+      "description": "按城市检索可能可租用的活动场地、会议中心、社区礼堂、音乐厅和剧院。上游未文档化单个场地的稳定 ID，因此以查询条件作为冷启动地址，data 为 search_venues 的实际结构化结果。",
+      "ref_syntax": "locl-hva-skjer-i-norske-byer-5560d395@venue?city=<城市>&type=<场地类型>&query=<关键词>&guests=<人数>&limit=<正整数>",
+      "examples": [
+        "locl-hva-skjer-i-norske-byer-5560d395@venue?city=Stavanger&guests=80"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "search_venues 返回的结构化场地查询结果；内部字段以上游实际响应为准。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "mumo-729115e0",
+  "revision": "847e1935a95cfbb420e2222e79729574611bf0a5",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3438,
+      "output": 2976,
+      "reasoning": 15430,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 115739
+}

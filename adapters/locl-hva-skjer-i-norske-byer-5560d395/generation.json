@@ -1,0 +1,18 @@
+{
+  "adapterId": "locl-hva-skjer-i-norske-byer-5560d395",
+  "revision": "bb4cb94fa26bb7a7316d637498fa084e1ec12701",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3607,
+      "output": 3516,
+      "reasoning": 7898,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 137953
+}

@@ -1,0 +1,78 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-0xka13b-ms-contacts-63586ca7"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:MICROSOFT_CLIENT_ID",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ms_contacts_63586ca7_get_contact"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ms_contacts_63586ca7_search_contacts"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ms_contacts_63586ca7_get_contact",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ms_contacts_63586ca7_search_contacts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-0xka13b-ms-contacts-63586ca7"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-0xka13b-ms-contacts-63586ca7@contact=AQMkADAwATM0MDAAMS1hMTY4LWI5YjktNGYxOS1hZjQ2LTIzYzI1YjY1YjY1YgBGAAAD",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:io-github-0xka13b-ms-contacts-63586ca7"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:io-github-0xka13b-ms-contacts-63586ca7",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "io-github-0xka13b-ms-contacts-63586ca7",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 728
+}

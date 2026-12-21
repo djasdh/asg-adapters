@@ -1,0 +1,18 @@
+{
+  "adapterId": "ads-e-commerce-seo-app-store-and-tra-cef64e1c",
+  "revision": "e28f7dd1d94312438d9ba1f0c75cecf0a166fb7b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4493,
+      "output": 4224,
+      "reasoning": 13702,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 135158
+}

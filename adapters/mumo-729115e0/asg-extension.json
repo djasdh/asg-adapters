@@ -1,0 +1,31 @@
+{
+  "id": "mumo-729115e0",
+  "name": "mumo 多模型审议",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "chat",
+      "description": "mumo 会话：包含各轮次的模型回答与跨模型反应（reaction 嵌在轮次中）",
+      "ref_syntax": "mumo-729115e0@chat=<session_id>",
+      "examples": ["mumo-729115e0@chat=session_example"],
+      "schema": {
+        "type": "object",
+        "description": "get_session 返回的会话对象"
+      }
+    },
+    {
+      "type": "model",
+      "description": "mumo 可用模型：按上游模型 ID 或模型家族名定位",
+      "ref_syntax": "mumo-729115e0@model=<model_id_or_family>",
+      "examples": ["mumo-729115e0@model=claude"],
+      "schema": {
+        "type": "object",
+        "description": "list_models 返回中的单个模型记录"
+      }
+    }
+  ]
+}

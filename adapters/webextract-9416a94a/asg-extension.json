@@ -1,0 +1,113 @@
+{
+  "id": "webextract-9416a94a",
+  "name": "WebExtract 网页结构化提取",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "product",
+      "description": "从指定网页识别出的商品信息，包括名称、价格、币种、库存、评分、识别来源及价格置信提示；网页未识别到商品时返回 OBJECT_NOT_FOUND。",
+      "ref_syntax": "webextract-9416a94a@product=<encodeURIComponent(http(s) 网页地址)>",
+      "examples": [
+        "webextract-9416a94a@product=https%3A%2F%2Fbooks.toscrape.com%2Fcatalogue%2Fa-light-in-the-attic_1000%2Findex.html"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {"type": ["string", "null"]},
+          "price": {"type": ["number", "null"]},
+          "currency": {"type": ["string", "null"]},
+          "availability": {"type": ["string", "null"]},
+          "rating": {
+            "type": ["object", "null"],
+            "properties": {
+              "value": {"type": ["number", "null"]},
+              "count": {"type": ["number", "null"]}
+            },
+            "additionalProperties": true
+          },
+          "source": {"type": "string"},
+          "price_detail": {"type": ["object", "null"], "additionalProperties": true},
+          "page": {
+            "type": "object",
+            "properties": {
+              "url": {"type": "string"},
+              "title": {"type": "string"}
+            },
+            "required": ["url", "title"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["page"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "table",
+      "description": "指定网页中按出现顺序编号的表格，索引从 0 开始，包含表头、行数据及行数/列数一致性检查；索引不存在时返回 OBJECT_NOT_FOUND。",
+      "ref_syntax": "webextract-9416a94a@table=<encodeURIComponent(http(s) 网页地址)>#<从 0 开始的表格索引>",
+      "examples": [
+        "webextract-9416a94a@table=https%3A%2F%2Fbooks.toscrape.com%2Fcatalogue%2Fa-light-in-the-attic_1000%2Findex.html#0"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "headers": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "rows": {
+            "type": "array",
+            "items": {"type": "array"}
+          },
+          "checks": {
+            "type": "object",
+            "properties": {
+              "row_count": {"type": "number"},
+              "column_count": {"type": "number"},
+              "consistent_width": {"type": "boolean"}
+            },
+            "additionalProperties": true
+          },
+          "index": {"type": "integer", "minimum": 0},
+          "page": {
+            "type": "object",
+            "properties": {
+              "url": {"type": "string"},
+              "title": {"type": "string"}
+            },
+            "required": ["url", "title"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["headers", "rows", "checks", "index", "page"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "web-page",
+      "description": "一次网页提取的完整页面结果，包含最终地址、标题、清理后的 Markdown、字数、元数据与内容来源；商品和表格通过 links 关联。",
+      "ref_syntax": "webextract-9416a94a@web-page=<encodeURIComponent(http(s) 网页地址)>",
+      "examples": [
+        "webextract-9416a94a@web-page=https%3A%2F%2Fbooks.toscrape.com%2Fcatalogue%2Fa-light-in-the-attic_1000%2Findex.html"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {"type": "string"},
+          "final_url": {"type": "string"},
+          "title": {"type": ["string", "null"]},
+          "markdown": {"type": "string"},
+          "word_count": {"type": ["number", "null"]},
+          "metadata": {"type": ["object", "null"]},
+          "content_source": {"type": ["string", "null"]}
+        },
+        "required": ["url", "final_url", "title", "markdown", "word_count", "metadata", "content_source"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

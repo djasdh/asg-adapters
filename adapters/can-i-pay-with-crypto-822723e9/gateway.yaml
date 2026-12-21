@@ -1,0 +1,24 @@
+search:
+  sources:
+    can_i_pay_with_crypto_check_payment_support:
+      type: mcp
+      adapter_only: true
+      tool: check_payment_support
+      transport:
+        type: http
+        url: https://compatibility.rozo.ai/mcp
+      timeout_ms: 30000
+    can_i_pay_with_crypto_find_merchants:
+      type: mcp
+      adapter_only: true
+      tool: find_merchants
+      transport:
+        type: http
+        url: https://compatibility.rozo.ai/mcp
+      timeout_ms: 30000
+
+extensions:
+  can-i-pay-with-crypto-822723e9:
+    mcp_sources:
+      - can_i_pay_with_crypto_check_payment_support
+      - can_i_pay_with_crypto_find_merchants

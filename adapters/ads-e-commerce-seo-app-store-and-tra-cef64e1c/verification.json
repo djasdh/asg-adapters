@@ -1,0 +1,87 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "ads-e-commerce-seo-app-store-and-tra-cef64e1c"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:apify_shopify_products",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:apify_youtube_transcript",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:apify_google_flights",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:apify_pdf_text",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "ads-e-commerce-seo-app-store-and-tra-cef64e1c"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ads-e-commerce-seo-app-store-and-tra-cef64e1c@store=shopify:allbirds.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ads-e-commerce-seo-app-store-and-tra-cef64e1c@transcript=youtube:dQw4w9WgXcQ",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ads-e-commerce-seo-app-store-and-tra-cef64e1c@flight=JFK-LHR-2027-03-15",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "ads-e-commerce-seo-app-store-and-tra-cef64e1c@pdf=https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "ads-e-commerce-seo-app-store-and-tra-cef64e1c",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 625
+}

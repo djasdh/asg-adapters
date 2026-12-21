@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "china-workday-calendar-3fc06275"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "china-workday-calendar-3fc06275"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "china-workday-calendar-3fc06275@package=npm:lodash@4.17.20"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "china-workday-calendar-3fc06275@vulnerability=npm:lodash@4.17.20/CVE-2021-23337"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "china-workday-calendar-3fc06275@vulnerability=npm:lodash@4.17.20/GHSA-29mw-wpgm-hmr9"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "china-workday-calendar-3fc06275@vulnerability=npm:lodash@4.17.20/GHSA-35jh-r3h4-6jhm"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "china-workday-calendar-3fc06275@vulnerability=npm:lodash@4.17.20/GHSA-r5fr-rjxr-66jc"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "china-workday-calendar-3fc06275@vulnerability=npm:lodash@4.17.20/GHSA-xxjr-mmjv-4gpg"
+    }
+  ],
+  "adapterId": "china-workday-calendar-3fc06275",
+  "elapsedMs": 8386
+}

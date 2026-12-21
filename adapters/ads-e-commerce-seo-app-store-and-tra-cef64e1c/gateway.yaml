@@ -1,0 +1,49 @@
+search:
+  sources:
+    apify_shopify_products:
+      type: mcp
+      adapter_only: true
+      tool: lavidarossi.bv--shopify-products-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=lavidarossi.bv/shopify-products-scraper"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+    apify_youtube_transcript:
+      type: mcp
+      adapter_only: true
+      tool: lavidarossi.bv--youtube-transcript-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=lavidarossi.bv/youtube-transcript-scraper"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+    apify_google_flights:
+      type: mcp
+      adapter_only: true
+      tool: lavidarossi.bv--google-flights-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=lavidarossi.bv/google-flights-scraper"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+    apify_pdf_text:
+      type: mcp
+      adapter_only: true
+      tool: lavidarossi.bv--pdf-text-extractor
+      transport:
+        type: http
+        url: "https://mcp.apify.com?tools=lavidarossi.bv/pdf-text-extractor"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+extensions:
+  ads-e-commerce-seo-app-store-and-tra-cef64e1c:
+    mcp_sources:
+      - apify_shopify_products
+      - apify_youtube_transcript
+      - apify_google_flights
+      - apify_pdf_text

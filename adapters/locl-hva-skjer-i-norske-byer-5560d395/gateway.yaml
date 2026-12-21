@@ -1,0 +1,32 @@
+search:
+  sources:
+    locl_whats_on:
+      type: mcp
+      adapter_only: true
+      tool: whats_on
+      transport:
+        type: http
+        url: "https://locl.no/api/mcp"
+      timeout_ms: 30000
+    locl_open_now:
+      type: mcp
+      adapter_only: true
+      tool: open_now
+      transport:
+        type: http
+        url: "https://locl.no/api/mcp"
+      timeout_ms: 30000
+    locl_search_venues:
+      type: mcp
+      adapter_only: true
+      tool: search_venues
+      transport:
+        type: http
+        url: "https://locl.no/api/mcp"
+      timeout_ms: 30000
+extensions:
+  locl-hva-skjer-i-norske-byer-5560d395:
+    mcp_sources:
+      - locl_whats_on
+      - locl_open_now
+      - locl_search_venues
