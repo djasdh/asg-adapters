@@ -1,0 +1,82 @@
+{
+  "id": "ortho-earth-3ff2db9c",
+  "name": "Ortho Earth",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "facts",
+      "description": "Ortho Earth 当前公开事实：最新版本与发布日期、npm 包、许可证，以及官方 MapLibre GL JS 和 CesiumJS 示例的兼容性统计，来自上游 get_facts。",
+      "ref_syntax": "ortho-earth-3ff2db9c@facts=current",
+      "examples": [
+        "ortho-earth-3ff2db9c@facts=current"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_facts 返回的当前事实对象；具体字段随上游发布资料更新。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "setup",
+      "description": "Ortho Earth 已通过自动化测试的接入步骤和文件内容，覆盖文档给出的 vite 与 html 两种 route，来自上游 get_started。",
+      "ref_syntax": "ortho-earth-3ff2db9c@setup=<route>",
+      "examples": [
+        "ortho-earth-3ff2db9c@setup=vite",
+        "ortho-earth-3ff2db9c@setup=html"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_started 返回的步骤与文件内容，并附带本次请求的 route。",
+        "properties": {
+          "route": {
+            "type": "string",
+            "enum": ["vite", "html"],
+            "description": "已实测的接入方式。"
+          }
+        },
+        "required": ["route"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "api",
+      "description": "Ortho Earth 某个 API 符号的 TypeScript 声明及文档注释，例如 createGlobe、flyTo、GlobeOptions，来自上游 lookup_api。",
+      "ref_syntax": "ortho-earth-3ff2db9c@api=<名称>",
+      "examples": [
+        "ortho-earth-3ff2db9c@api=createGlobe",
+        "ortho-earth-3ff2db9c@api=flyTo",
+        "ortho-earth-3ff2db9c@api=GlobeOptions"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 lookup_api 返回的声明资料，并附带请求的 API 名称。",
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^[A-Za-z_$][A-Za-z0-9_$]*$",
+            "description": "查询的 TypeScript API 符号名。"
+          }
+        },
+        "required": ["name"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "apps",
+      "description": "使用 Ortho Earth 构建的应用和演示目录，来自上游 list_apps。",
+      "ref_syntax": "ortho-earth-3ff2db9c@apps=all",
+      "examples": [
+        "ortho-earth-3ff2db9c@apps=all"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 list_apps 返回的应用目录；若上游返回数组，适配器将其规范化为 items 字段。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

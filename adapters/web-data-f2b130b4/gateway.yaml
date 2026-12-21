@@ -1,0 +1,38 @@
+search:
+  sources:
+    webdata_company_jobs:
+      type: mcp
+      adapter_only: true
+      tool: search_company_jobs
+      transport:
+        type: http
+        url: "https://cardine-labs--web-tools-mcp.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 300000
+    webdata_shop_prices:
+      type: mcp
+      adapter_only: true
+      tool: check_shop_prices
+      transport:
+        type: http
+        url: "https://cardine-labs--web-tools-mcp.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 300000
+    webdata_news_feeds:
+      type: mcp
+      adapter_only: true
+      tool: read_news_feeds
+      transport:
+        type: http
+        url: "https://cardine-labs--web-tools-mcp.apify.actor/mcp"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 300000
+extensions:
+  web-data-f2b130b4:
+    mcp_sources:
+      - webdata_company_jobs
+      - webdata_shop_prices
+      - webdata_news_feeds

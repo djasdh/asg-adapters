@@ -1,0 +1,51 @@
+{
+  "id": "viventii-events-leisure-pois-tickets-1176e02f",
+  "name": "Viventii 活动、休闲、地点与票务",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:viventii-events-leisure-pois-tickets-1176e02f",
+      "name": "Viventii 活动与休闲搜索",
+      "description": "通过 Viventii 公共发现工具按自然语言查询活动与休闲地点，只返回带原生 ID 的可寻址对象。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "event",
+      "description": "公开活动，包含标题、时间、场地、城市、票务与活动详情。",
+      "ref_syntax": "viventii-events-leisure-pois-tickets-1176e02f@event=<id>",
+      "examples": [
+        "viventii-events-leisure-pois-tickets-1176e02f@event=7d3f9a2c-4b1e-4c8a-9f6d-2e5b8c1a0d47"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "place",
+      "description": "永久地点、场馆或兴趣点（POI），包含名称、地址、开放信息与坐标等详情。",
+      "ref_syntax": "viventii-events-leisure-pois-tickets-1176e02f@place=<id>",
+      "examples": [
+        "viventii-events-leisure-pois-tickets-1176e02f@place=c2a6e8f0-1b3d-4f5a-8e7c-9d0b2a4c6e81"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "ticket",
+      "description": "某个活动的票务信息与可售票档；引用中的 ID 为该活动的原生 ID。",
+      "ref_syntax": "viventii-events-leisure-pois-tickets-1176e02f@ticket=<event-id>",
+      "examples": [
+        "viventii-events-leisure-pois-tickets-1176e02f@ticket=7d3f9a2c-4b1e-4c8a-9f6d-2e5b8c1a0d47"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}
