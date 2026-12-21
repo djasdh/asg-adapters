@@ -1,0 +1,18 @@
+{
+  "adapterId": "geml-a-plain-text-document-format-bu-22dba016",
+  "revision": "33f9e685169c180fe9d63a549814ff1c9768965d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3609,
+      "output": 3137,
+      "reasoning": 6663,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 65837
+}

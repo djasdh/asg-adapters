@@ -1,0 +1,32 @@
+search:
+  sources:
+    geml_list:
+      type: mcp
+      adapter_only: true
+      tool: geml_list
+      transport:
+        type: http
+        url: "https://geml-mcp.supermarket.workers.dev/mcp"
+      timeout_ms: 30000
+    geml_get:
+      type: mcp
+      adapter_only: true
+      tool: geml_get
+      transport:
+        type: http
+        url: "https://geml-mcp.supermarket.workers.dev/mcp"
+      timeout_ms: 30000
+    geml_find:
+      type: mcp
+      adapter_only: true
+      tool: geml_find
+      transport:
+        type: http
+        url: "https://geml-mcp.supermarket.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  geml-a-plain-text-document-format-bu-22dba016:
+    mcp_sources:
+      - geml_list
+      - geml_get
+      - geml_find

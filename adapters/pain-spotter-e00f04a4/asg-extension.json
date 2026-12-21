@@ -1,0 +1,20 @@
+{
+  "id": "pain-spotter-e00f04a4",
+  "name": "Pain Spotter",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "product",
+      "description": "PainSpotter 中的商业机会（opportunity）详情，来自 get_opportunity 工具。",
+      "ref_syntax": "pain-spotter-e00f04a4@product=<opportunity-id>",
+      "examples": ["pain-spotter-e00f04a4@product=opportunity-id"],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80",
+  "name": "VPSding 实时 VPS 库存与优惠码",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "stock",
+      "description": "VPSding 实时 VPS 库存记录。stock=all 返回一次读取的全部库存；stock=<key> 按商家、套餐或记录键定位，具体 key 以搜索结果生成的引用为准。",
+      "ref_syntax": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80@stock=<key|all>",
+      "examples": [
+        "vpsding-live-vps-stock-coupons-ip-pu-77af3c80@stock=all"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "key": { "type": "string" },
+          "count": { "type": "integer" },
+          "items": {
+            "type": "array",
+            "items": { "type": "object" }
+          },
+          "raw": {
+            "type": "object",
+            "description": "无法归一化为记录时保留的上游原始响应"
+          }
+        },
+        "required": ["key", "count", "items"]
+      }
+    },
+    {
+      "type": "coupon",
+      "description": "VPSding 官方有效优惠码记录。coupon=all 返回一次读取的全部优惠码；coupon=<key> 按优惠码、记录键或商家定位，具体 key 以搜索结果生成的引用为准。",
+      "ref_syntax": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80@coupon=<key|all>",
+      "examples": [
+        "vpsding-live-vps-stock-coupons-ip-pu-77af3c80@coupon=all"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "key": { "type": "string" },
+          "count": { "type": "integer" },
+          "items": {
+            "type": "array",
+            "items": { "type": "object" }
+          },
+          "raw": {
+            "type": "object",
+            "description": "无法归一化为记录时保留的上游原始响应"
+          }
+        },
+        "required": ["key", "count", "items"]
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:vpsding-live-vps-stock-coupons-ip-pu-77af3c80",
+      "name": "vpsding",
+      "description": "同时检索 VPSding 的实时 VPS 库存与官方优惠码；查询词匹配返回数据中的商家、套餐、线路、地区、价格、优惠码等字段。"
+    }
+  ]
+}

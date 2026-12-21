@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80@stock=all",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80@coupon=all",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:vpsding-live-vps-stock-coupons-ip-pu-77af3c80",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80",
+  "reason": "检查失败",
+  "elapsedMs": 739
+}

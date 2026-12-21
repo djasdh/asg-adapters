@@ -1,4 +1,4 @@
-# 已生成 64 个适配器
+# 已生成 67 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -43,9 +43,11 @@
 - [io-github-khizarshabir1-portfolio-si-2f186f7d](../adapters/io-github-khizarshabir1-portfolio-si-2f186f7d/) · finance · failed · price、stock、portfolio
 - [sec-edgar-filings-insider-trades-13f-77bdd52e](../adapters/sec-edgar-filings-insider-trades-13f-77bdd52e/) · finance · failed · filing
 - [crypto-news-feed-86be28fc](../adapters/crypto-news-feed-86be28fc/) · finance · failed · news
+- [vpsding-live-vps-stock-coupons-ip-pu-77af3c80](../adapters/vpsding-live-vps-stock-coupons-ip-pu-77af3c80/) · finance · failed · stock、coupon
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
+- [pain-spotter-e00f04a4](../adapters/pain-spotter-e00f04a4/) · developer · untested · product
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -64,3 +66,4 @@
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
 - [timeline-trips-places-a77a7624](../adapters/timeline-trips-places-a77a7624/) · geo · failed · location、place、event
 - [penny-records-real-estate-constructi-8ce3a72f](../adapters/penny-records-real-estate-constructi-8ce3a72f/) · geo · untested · place
+- [geml-a-plain-text-document-format-bu-22dba016](../adapters/geml-a-plain-text-document-format-bu-22dba016/) · geo · failed · document、file

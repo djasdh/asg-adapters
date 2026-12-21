@@ -713,6 +713,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "0xkaka/vps-guide",
+    "url": "https://vpsding.com/mcp",
+    "objects": [
+      "stock",
+      "coupon"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -819,6 +831,23 @@
       "channel"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "pain-spotter-e00f04a4",
+    "platforms": [
+      "github",
+      "hackernews",
+      "producthunt",
+      "reddit",
+      "stackexchange"
+    ],
+    "domain": "developer",
+    "repo": "archoor/painspotter-mcp",
+    "url": "https://painspotter.ai/mcp/",
+    "objects": [
+      "product"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "legalone-8e556b93",
@@ -1104,5 +1133,19 @@
       "place"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "geml-a-plain-text-document-format-bu-22dba016",
+    "platforms": [
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "geml-spec/geml",
+    "url": "https://geml-mcp.supermarket.workers.dev/mcp",
+    "objects": [
+      "document",
+      "file"
+    ],
+    "status": "failed"
   }
 ]

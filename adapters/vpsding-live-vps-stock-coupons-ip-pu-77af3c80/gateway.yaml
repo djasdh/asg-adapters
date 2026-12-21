@@ -1,0 +1,23 @@
+search:
+  sources:
+    vpsding_search_vps_stock:
+      type: mcp
+      adapter_only: true
+      tool: search_vps_stock
+      transport:
+        type: http
+        url: "https://vpsding.com/mcp"
+      timeout_ms: 30000
+    vpsding_get_vps_coupons:
+      type: mcp
+      adapter_only: true
+      tool: get_vps_coupons
+      transport:
+        type: http
+        url: "https://vpsding.com/mcp"
+      timeout_ms: 30000
+extensions:
+  vpsding-live-vps-stock-coupons-ip-pu-77af3c80:
+    mcp_sources:
+      - vpsding_search_vps_stock
+      - vpsding_get_vps_coupons

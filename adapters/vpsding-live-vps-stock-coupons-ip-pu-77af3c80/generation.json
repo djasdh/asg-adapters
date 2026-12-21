@@ -1,0 +1,18 @@
+{
+  "adapterId": "vpsding-live-vps-stock-coupons-ip-pu-77af3c80",
+  "revision": "f9d12024aae718e0fbbc1484105fd1d28fa07128",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4900,
+      "output": 5015,
+      "reasoning": 15930,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 242487
+}
