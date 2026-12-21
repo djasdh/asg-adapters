@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "rationalbloks-e1c4ac45",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "uvx"
+    ],
+    "credentials": [
+      "RATIONALBLOKS_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "7a0e3a9c7ee0452844786b3eeb6f0e6eaf2cfedfb869439a38258b428bc77507",
+    "index.mjs": "db9001afc132b51fbd957590a55e17498b0845d75ac12a24f02f325d9d6fd783",
+    "gateway.yaml": "f9a77528d611421772630f9ed30d4981b7d868149b1804cea41a5a0c14ea7ae8"
+  }
+}

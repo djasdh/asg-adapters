@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "besidka-405483e5",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "BESIDKA_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "aa926dacc262d973b0eca8446276ad1758e6d8a29becd0afdfe2f3509bd9c612",
+    "index.mjs": "fe65e070c90db1f563065f646832e8618e3feca46d82be5b68fde40fecf9bd72",
+    "gateway.yaml": "085ac60e2f270a854fc28e4e10a7d9ae85ade6a9cc11ce1185a3e82fcaf665cc"
+  }
+}

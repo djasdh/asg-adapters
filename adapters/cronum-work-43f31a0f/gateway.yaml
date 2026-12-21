@@ -1,0 +1,71 @@
+search:
+  sources:
+    cronum_work_tasks_get_task:
+      type: mcp
+      adapter_only: true
+      tool: tasks_get_task
+      transport:
+        type: http
+        url: "https://work.cronumstudio.com/mcp"
+        headers:
+          Authorization: "env:CRONUM_WORK_AUTH"
+      timeout_ms: 30000
+    cronum_work_projects_get_project:
+      type: mcp
+      adapter_only: true
+      tool: projects_get_project
+      transport:
+        type: http
+        url: "https://work.cronumstudio.com/mcp"
+        headers:
+          Authorization: "env:CRONUM_WORK_AUTH"
+      timeout_ms: 30000
+    cronum_work_notes_get_note:
+      type: mcp
+      adapter_only: true
+      tool: notes_get_note
+      transport:
+        type: http
+        url: "https://work.cronumstudio.com/mcp"
+        headers:
+          Authorization: "env:CRONUM_WORK_AUTH"
+      timeout_ms: 30000
+    cronum_work_tasks_search_tasks:
+      type: mcp
+      adapter_only: true
+      tool: tasks_search_tasks
+      transport:
+        type: http
+        url: "https://work.cronumstudio.com/mcp"
+        headers:
+          Authorization: "env:CRONUM_WORK_AUTH"
+      timeout_ms: 30000
+    cronum_work_notes_search_notes:
+      type: mcp
+      adapter_only: true
+      tool: notes_search_notes
+      transport:
+        type: http
+        url: "https://work.cronumstudio.com/mcp"
+        headers:
+          Authorization: "env:CRONUM_WORK_AUTH"
+      timeout_ms: 30000
+    cronum_work_projects_list_projects:
+      type: mcp
+      adapter_only: true
+      tool: projects_list_projects
+      transport:
+        type: http
+        url: "https://work.cronumstudio.com/mcp"
+        headers:
+          Authorization: "env:CRONUM_WORK_AUTH"
+      timeout_ms: 30000
+extensions:
+  cronum-work-43f31a0f:
+    mcp_sources:
+      - cronum_work_tasks_get_task
+      - cronum_work_projects_get_project
+      - cronum_work_notes_get_note
+      - cronum_work_tasks_search_tasks
+      - cronum_work_notes_search_notes
+      - cronum_work_projects_list_projects

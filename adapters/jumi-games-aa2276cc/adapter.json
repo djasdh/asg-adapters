@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "jumi-games-aa2276cc",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "8af12fd3419ae045e36134d2472d261034bfaaf818c3be564242a39c599b67be",
+    "index.mjs": "6ff108ab5897891adb03cf8831fd579c69e5205db2baa8f591a94bae9dfeb923",
+    "gateway.yaml": "023641a09f9a9531c3ddded68887cd3dd5fa1cbcd6dc0894c76e29e0d7471ebe"
+  }
+}

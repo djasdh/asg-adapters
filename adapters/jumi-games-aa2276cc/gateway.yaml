@@ -1,0 +1,23 @@
+search:
+  sources:
+    jumi_list_games:
+      type: mcp
+      adapter_only: true
+      tool: list_games
+      transport:
+        type: http
+        url: "https://jumi-mcp.catjimmy.workers.dev/mcp"
+      timeout_ms: 30000
+    jumi_get_answer:
+      type: mcp
+      adapter_only: true
+      tool: get_answer
+      transport:
+        type: http
+        url: "https://jumi-mcp.catjimmy.workers.dev/mcp"
+      timeout_ms: 30000
+extensions:
+  jumi-games-aa2276cc:
+    mcp_sources:
+      - jumi_list_games
+      - jumi_get_answer

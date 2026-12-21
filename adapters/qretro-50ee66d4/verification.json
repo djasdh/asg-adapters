@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "qretro-50ee66d4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "qretro-50ee66d4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "qretro-50ee66d4@game=1",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "qretro-50ee66d4@product=1",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:qretro"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:qretro",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "qretro-50ee66d4",
+  "version": "0.1.0",
+  "packageSha256": "9544ac331fe2c9e24b04a4205dd4e0e823c1d5c281149fda03d3b6a0cea14aa1",
+  "reason": "检查失败",
+  "elapsedMs": 3516
+}

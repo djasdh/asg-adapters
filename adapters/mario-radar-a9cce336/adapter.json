@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "mario-radar-a9cce336",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "MARIO_API_KEY"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "ddbcf3e000547364bf86d6660521b203fc0dd14a58f1868ed2b8b77c80e38528",
+    "index.mjs": "fdd141e8757f289f29598704196ec40cf305d37c15e8423146abe2f2cd4e236f",
+    "gateway.yaml": "2b5c73420a882404e3fcd24e7ab46785c5102ce96c3a8934cb68bd94fcc9e459"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "jumi-games-aa2276cc",
+  "revision": "fd4af31d31319a4d4cf5d8e56a42bfab2ec4ba84",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 65770,
+      "output": 3826,
+      "reasoning": 14514,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 79518
+}

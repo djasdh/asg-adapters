@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "jumi-games-aa2276cc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "jumi-games-aa2276cc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "jumi-games-aa2276cc@game=fishing",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "jumi-games-aa2276cc@answer=fishing",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:jumi-games-aa2276cc"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:jumi-games-aa2276cc",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "jumi-games-aa2276cc",
+  "version": "0.1.0",
+  "packageSha256": "7494c338475c5713b0aad5b46cec5c6c02eb91cb4bffebb390e7dbda14f8136b",
+  "reason": "检查失败",
+  "elapsedMs": 960
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cronum-work-43f31a0f",
+  "name": "Cronum Work",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:cronum-work-43f31a0f",
+      "name": "Cronum Work",
+      "description": "搜索当前 Cronum Work 账号中的任务、项目和笔记，返回可继续读取的候选引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "task",
+      "description": "Cronum Work 中的任务，按任务 ID 直接读取。",
+      "ref_syntax": "cronum-work-43f31a0f@task=<id>",
+      "examples": ["cronum-work-43f31a0f@task=1"],
+      "schema": {
+        "type": "object",
+        "description": "上游 tasks_get_task 返回的任务对象，字段以上游响应为准。"
+      }
+    },
+    {
+      "type": "project",
+      "description": "Cronum Work 中的项目，按项目 ID 直接读取。",
+      "ref_syntax": "cronum-work-43f31a0f@project=<id>",
+      "examples": ["cronum-work-43f31a0f@project=1"],
+      "schema": {
+        "type": "object",
+        "description": "上游 projects_get_project 返回的项目对象，字段以上游响应为准。"
+      }
+    },
+    {
+      "type": "note",
+      "description": "Cronum Work 中的笔记，按笔记 ID 直接读取。",
+      "ref_syntax": "cronum-work-43f31a0f@note=<id>",
+      "examples": ["cronum-work-43f31a0f@note=1"],
+      "schema": {
+        "type": "object",
+        "description": "上游 notes_get_note 返回的笔记对象，字段以上游响应为准。"
+      }
+    }
+  ]
+}

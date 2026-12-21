@@ -1,0 +1,14 @@
+search:
+  sources:
+    chatfairy_270cfb29_estimate_whatsapp_cost:
+      type: mcp
+      adapter_only: true
+      tool: estimate_whatsapp_cost
+      transport:
+        type: stdio
+        command: npx
+        args: ['-y', 'chatfairy-mcp@1.2.0']
+      timeout_ms: 30000
+extensions:
+  chatfairy-270cfb29:
+    mcp_sources: [chatfairy_270cfb29_estimate_whatsapp_cost]

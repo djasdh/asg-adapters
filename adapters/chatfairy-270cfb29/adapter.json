@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "chatfairy-270cfb29",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "b1eaac76aaf19347e52d2f2d0eda1ac20aabd83ba9744f58ffdd1f14350908a2",
+    "index.mjs": "f5a132b63b0efa54cbcb706f4a2a97485e764104a60adaf5601c7e045cbe2678",
+    "gateway.yaml": "65d0953bd3c62f76c46d1297166d0dcd607d6d65f79439c3b29dabcc82465e06"
+  }
+}

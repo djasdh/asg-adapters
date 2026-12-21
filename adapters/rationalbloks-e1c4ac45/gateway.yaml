@@ -1,0 +1,49 @@
+search:
+  sources:
+    rb_list_projects:
+      type: mcp
+      adapter_only: true
+      tool: list_projects
+      transport:
+        type: stdio
+        command: uvx
+        args: ["rationalbloks-mcp@0.18.3"]
+        env:
+          RATIONALBLOKS_API_KEY: "env:RATIONALBLOKS_API_KEY"
+      timeout_ms: 30000
+    rb_get_project:
+      type: mcp
+      adapter_only: true
+      tool: get_project
+      transport:
+        type: stdio
+        command: uvx
+        args: ["rationalbloks-mcp@0.18.3"]
+        env:
+          RATIONALBLOKS_API_KEY: "env:RATIONALBLOKS_API_KEY"
+      timeout_ms: 30000
+    rb_get_schema:
+      type: mcp
+      adapter_only: true
+      tool: get_schema
+      transport:
+        type: stdio
+        command: uvx
+        args: ["rationalbloks-mcp@0.18.3"]
+        env:
+          RATIONALBLOKS_API_KEY: "env:RATIONALBLOKS_API_KEY"
+      timeout_ms: 30000
+    rb_get_job_status:
+      type: mcp
+      adapter_only: true
+      tool: get_job_status
+      transport:
+        type: stdio
+        command: uvx
+        args: ["rationalbloks-mcp@0.18.3"]
+        env:
+          RATIONALBLOKS_API_KEY: "env:RATIONALBLOKS_API_KEY"
+      timeout_ms: 30000
+extensions:
+  rationalbloks-e1c4ac45:
+    mcp_sources: [rb_list_projects, rb_get_project, rb_get_schema, rb_get_job_status]

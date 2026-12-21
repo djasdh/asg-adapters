@@ -4540,6 +4540,97 @@
     ]
   },
   {
+    "adapterId": "besidka-405483e5",
+    "platforms": [],
+    "domain": "other",
+    "repo": "besidka/besidka",
+    "url": "https://besidka.com/mcp",
+    "objects": [
+      "chat",
+      "project",
+      "file",
+      "model"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Besidka",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "36d1131f8b02f795ace534b5d437e119176449a2c41e0bb3c38e42d8c10dd531",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "BESIDKA_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "besidka-405483e5",
+        "capability": {
+          "type": "chat",
+          "searchable": false,
+          "description": "Besidka 中的一条会话，地址使用会话 slug。",
+          "refSyntax": "besidka-405483e5@chat=<slug>",
+          "examples": [
+            "besidka-405483e5@chat=abc123def456"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "besidka-405483e5",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "Besidka 项目。",
+          "refSyntax": "besidka-405483e5@project=<id>",
+          "examples": [
+            "besidka-405483e5@project=clx1234567890"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "besidka-405483e5",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "Besidka 账号中的文件记录。",
+          "refSyntax": "besidka-405483e5@file=<id>",
+          "examples": [
+            "besidka-405483e5@file=clx0987654321"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "besidka-405483e5",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "Besidka 可选模型，地址使用模型 ID。",
+          "refSyntax": "besidka-405483e5@model=<modelId>",
+          "examples": [
+            "besidka-405483e5@model=openai/gpt-4o"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:besidka-405483e5",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "项目计划",
+            "部署记录"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "beycom-onetool-5c782c8e",
     "platforms": [
       "claude",
@@ -6373,6 +6464,46 @@
           "refSyntax": "championsport-ug-de11361d@latest=news",
           "examples": [
             "championsport-ug-de11361d@latest=news"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "chatfairy-270cfb29",
+    "platforms": [
+      "telegram",
+      "whatsapp"
+    ],
+    "domain": "social",
+    "repo": "Kelin-Studio/chatfairy-mcp",
+    "url": "https://chatfairy.chat/api/mcp/public",
+    "objects": [
+      "whatsapp-market"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "ChatFairy WhatsApp 计费市场",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9174e2657f17b7a5549c4a4674784264d3aa4534ccc8d1e2200615fc470fb2cc",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "chatfairy-270cfb29",
+        "capability": {
+          "type": "whatsapp-market",
+          "searchable": false,
+          "description": "ChatFairy 公开免费工具覆盖的一个 WhatsApp 计费市场，包含市场名称、结算币种、当前费率生效日期、费率读取日期和来源。该对象由零消息量的费用读取得到，仅用于读取市场与费率元数据，不代表任何实际报价。",
+          "refSyntax": "chatfairy-270cfb29@whatsapp-market=<country_code>",
+          "examples": [
+            "chatfairy-270cfb29@whatsapp-market=SG",
+            "chatfairy-270cfb29@whatsapp-market=MY"
           ]
         }
       }
@@ -9338,6 +9469,84 @@
           "examples": [
             "criora-climate-risk-74b34495@place=Tokyo",
             "criora-climate-risk-74b34495@place=Paris"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "cronum-work-43f31a0f",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "cronumstudio/work",
+    "url": "https://work.cronumstudio.com/mcp",
+    "objects": [
+      "task",
+      "project",
+      "note"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Cronum Work",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "29c69744f88fe7335554e707cebfd226fcbaf2f825cc8cb8f17d5c12a04fecf0",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CRONUM_WORK_AUTH"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "cronum-work-43f31a0f",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "Cronum Work 中的任务，按任务 ID 直接读取。",
+          "refSyntax": "cronum-work-43f31a0f@task=<id>",
+          "examples": [
+            "cronum-work-43f31a0f@task=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "cronum-work-43f31a0f",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "Cronum Work 中的项目，按项目 ID 直接读取。",
+          "refSyntax": "cronum-work-43f31a0f@project=<id>",
+          "examples": [
+            "cronum-work-43f31a0f@project=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "cronum-work-43f31a0f",
+        "capability": {
+          "type": "note",
+          "searchable": false,
+          "description": "Cronum Work 中的笔记，按笔记 ID 直接读取。",
+          "refSyntax": "cronum-work-43f31a0f@note=<id>",
+          "examples": [
+            "cronum-work-43f31a0f@note=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:cronum-work-43f31a0f",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "项目 路线图",
+            "会议纪要",
+            "待办事项"
           ]
         }
       }
@@ -12790,6 +12999,68 @@
           "refSyntax": "fetter-e9f1b8cb@vulnerability=<ecosystem>/<exact-package-spec>#<vulnerability-id>",
           "examples": [
             "fetter-e9f1b8cb@vulnerability=npm/lodash@4.17.15#GHSA-p6mc-m468-83gw"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "file2markdown-3cad92c4",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "Robinhill85/file2markdown-mcp",
+    "url": "https://mcp.file2markdown.ai/mcp",
+    "objects": [
+      "document",
+      "email",
+      "pdf"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "file2markdown 公开文档转 Markdown",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "689aa469439110629d2873475bb03c075e40aff207b633f2268b959673213e32",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "file2markdown-3cad92c4",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "将公开网页或文档 URL 转换得到的 Markdown 文档。",
+          "refSyntax": "file2markdown-3cad92c4@document=url=<encodeURIComponent(公开 http(s) URL)>",
+          "examples": [
+            "file2markdown-3cad92c4@document=url=https%3A%2F%2Fexample.com%2F"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "file2markdown-3cad92c4",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "将公开的 .eml/.msg 邮件文件 URL 转换得到的 Markdown 文本。",
+          "refSyntax": "file2markdown-3cad92c4@email=url=<encodeURIComponent(公开 http(s) URL)>",
+          "examples": [
+            "file2markdown-3cad92c4@email=url=https%3A%2F%2Fraw.githubusercontent.com%2Fnodemailer%2Fmailparser%2Fmaster%2Ftest%2Ffixtures%2Femail.eml"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "file2markdown-3cad92c4",
+        "capability": {
+          "type": "pdf",
+          "searchable": false,
+          "description": "将公开 PDF 文件 URL 转换得到的 Markdown 文档。",
+          "refSyntax": "file2markdown-3cad92c4@pdf=url=<encodeURIComponent(公开 http(s) URL)>",
+          "examples": [
+            "file2markdown-3cad92c4@pdf=url=https%3A%2F%2Fwww.w3.org%2FWAI%2FER%2Ftests%2Fxhtml%2Ftestfiles%2Fresources%2Fpdf%2Fdummy.pdf"
           ]
         }
       }
@@ -19324,6 +19595,70 @@
     ]
   },
   {
+    "adapterId": "jumi-games-aa2276cc",
+    "platforms": [
+      "github"
+    ],
+    "domain": "entertainment",
+    "repo": "jumi-games/Jimmy-for-fun",
+    "url": "https://jumi-mcp.catjimmy.workers.dev/mcp",
+    "objects": [
+      "game",
+      "answer"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Jumi Games",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7494c338475c5713b0aad5b46cec5c6c02eb91cb4bffebb390e7dbda14f8136b",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "jumi-games-aa2276cc",
+        "capability": {
+          "type": "game",
+          "searchable": false,
+          "description": "Jumi Games 中的一款可玩游戏条目",
+          "refSyntax": "jumi-games-aa2276cc@game=<slug>",
+          "examples": [
+            "jumi-games-aa2276cc@game=fishing"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "jumi-games-aa2276cc",
+        "capability": {
+          "type": "answer",
+          "searchable": false,
+          "description": "某款 Jumi Games 游戏对应的答案记录",
+          "refSyntax": "jumi-games-aa2276cc@answer=<game-slug>",
+          "examples": [
+            "jumi-games-aa2276cc@answer=fishing"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:jumi-games-aa2276cc",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "fishing",
+            "can",
+            "cat game"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "jurimetriaes-jues-22d34f51",
     "platforms": [],
     "domain": "research",
@@ -22989,6 +23324,84 @@
             "map pack",
             "Google Business Profile categories",
             "review gating"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "mario-radar-a9cce336",
+    "platforms": [],
+    "domain": "other",
+    "repo": "SimplibotAI/mario-plugin",
+    "url": "https://marioradar.com/mcp",
+    "objects": [
+      "alert",
+      "package",
+      "project"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Mario Radar",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "7aa40e92ee89bfef5d787a9d04202da1ea9f8e352e803a383e9e54a8893060e4",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "MARIO_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "mario-radar-a9cce336",
+        "capability": {
+          "type": "alert",
+          "searchable": false,
+          "description": "Mario Radar 的一条安全告警工作表，按告警 ID 读取。",
+          "refSyntax": "mario-radar-a9cce336@alert=<告警ID>",
+          "examples": [
+            "mario-radar-a9cce336@alert=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "mario-radar-a9cce336",
+        "capability": {
+          "type": "package",
+          "searchable": false,
+          "description": "Mario Radar 目录中可查到的服务或软件包条目，按精确名称或 slug 定位。",
+          "refSyntax": "mario-radar-a9cce336@package=<名称或slug>",
+          "examples": [
+            "mario-radar-a9cce336@package=lodash"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "mario-radar-a9cce336",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "Mario Radar 账户中的一个项目及其告警工作表，可按项目名或项目 ID 读取，也可指定页码。",
+          "refSyntax": "mario-radar-a9cce336@project=<项目名或ID>[?page=<页码>]",
+          "examples": [
+            "mario-radar-a9cce336@project=mario"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:mario-radar",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "lodash",
+            "@angular/core",
+            "ImageMagick"
           ]
         }
       }
@@ -29868,6 +30281,67 @@
     ]
   },
   {
+    "adapterId": "qretro-50ee66d4",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "qretro/mcp-server",
+    "url": "https://mcp.qretro.com",
+    "objects": [
+      "game",
+      "product"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "QRetro",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "9544ac331fe2c9e24b04a4205dd4e0e823c1d5c281149fda03d3b6a0cea14aa1",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "qretro-50ee66d4",
+        "capability": {
+          "type": "game",
+          "searchable": false,
+          "description": "QRetro 计划扑克牌局（planning poker game），包含估分刻度、进度、当前任务和加入链接。",
+          "refSyntax": "qretro-50ee66d4@game=<game_id>",
+          "examples": [
+            "qretro-50ee66d4@game=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "qretro-50ee66d4",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "QRetro 回顾板（retrospective board）；这是 QRetro 的核心回顾记录，在本适配器中以 product 类型对外。",
+          "refSyntax": "qretro-50ee66d4@product=<board_id>",
+          "examples": [
+            "qretro-50ee66d4@product=1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:qretro",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "flaky tests",
+            "sprint retrospective blockers"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "quadfile-efd0da32",
     "platforms": [],
     "domain": "data",
@@ -30165,6 +30639,88 @@
           "examples": [
             "rate-e34b6ace@currency-conversion=USD/EUR/100",
             "rate-e34b6ace@currency-conversion=EUR/JPY/250.5"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "rationalbloks-e1c4ac45",
+    "platforms": [
+      "neo4j"
+    ],
+    "domain": "data",
+    "repo": "rationalbloks/rationalbloks-mcp",
+    "url": "https://mcp.rationalbloks.com/",
+    "objects": [
+      "api",
+      "schema",
+      "deployment"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "RationalBloks",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "63e8c84d3ba07d124c650916b42fd42f42a10b4d8f878d717f4592d8936df82b",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": [
+        "RATIONALBLOKS_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "rationalbloks-e1c4ac45",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "RationalBloks 中的一个 API 项目（关系型或图项目），以项目 ID 定位。",
+          "refSyntax": "rationalbloks-e1c4ac45@api=<project_id>",
+          "examples": [
+            "rationalbloks-e1c4ac45@api=project-id"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "rationalbloks-e1c4ac45",
+        "capability": {
+          "type": "schema",
+          "searchable": false,
+          "description": "指定 RationalBloks 项目当前保存的 JSON Schema。",
+          "refSyntax": "rationalbloks-e1c4ac45@schema=<project_id>",
+          "examples": [
+            "rationalbloks-e1c4ac45@schema=project-id"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "rationalbloks-e1c4ac45",
+        "capability": {
+          "type": "deployment",
+          "searchable": false,
+          "description": "RationalBloks 的一次部署、提升、回滚或模块操作任务记录，以任务 ID 定位。",
+          "refSyntax": "rationalbloks-e1c4ac45@deployment=<job_id>",
+          "examples": [
+            "rationalbloks-e1c4ac45@deployment=job-id"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:rationalbloks-e1c4ac45",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "task management",
+            "graph",
+            "orders"
           ]
         }
       }
@@ -32808,6 +33364,57 @@
           "refSyntax": "shawarma-capital-equity-research-754697ef@subtitle=<id>",
           "examples": [
             "shawarma-capital-equity-research-754697ef@subtitle=1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "shipchime-be33d715",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "ship-chime/shipchime-plugin",
+    "url": "https://mcp.shipchime.com/mcp",
+    "objects": [
+      "release"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "ShipChime 发布记录",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "276112a2aef9ceed100c122d8aa8ae7dbce241ca1f864cd30e804272d1c0cbb7",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SHIPCHIME_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "shipchime-be33d715",
+        "capability": {
+          "type": "release",
+          "searchable": false,
+          "description": "ShipChime 中某个项目下已发布的版本记录。单个地址读取一个发布；项目地址读取该项目的已发布版本集合。",
+          "refSyntax": "shipchime-be33d715@release=projects/<项目名>[/releases/<版本>][?state=published&cursor=<游标>]",
+          "examples": [
+            "shipchime-be33d715@release=projects/Web%20App",
+            "shipchime-be33d715@release=projects/Web%20App/releases/2.4.0"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:shipchime",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "dark mode",
+            "2.4.0",
+            "CSV export"
           ]
         }
       }

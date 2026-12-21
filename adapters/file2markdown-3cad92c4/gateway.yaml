@@ -1,0 +1,13 @@
+search:
+  sources:
+    f2m_convert_url:
+      type: mcp
+      adapter_only: true
+      tool: convert_url
+      transport:
+        type: http
+        url: "https://mcp.file2markdown.ai/mcp"
+      timeout_ms: 120000
+extensions:
+  file2markdown-3cad92c4:
+    mcp_sources: [f2m_convert_url]
