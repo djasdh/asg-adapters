@@ -1,0 +1,23 @@
+search:
+  sources:
+    common_paper_a3d2715f_get_agreement:
+      type: mcp
+      adapter_only: true
+      tool: get_agreement
+      transport:
+        type: http
+        url: "https://mcp.commonpaper.com/v1"
+      timeout_ms: 30000
+    common_paper_a3d2715f_search_agreements:
+      type: mcp
+      adapter_only: true
+      tool: search_agreements
+      transport:
+        type: http
+        url: "https://mcp.commonpaper.com/v1"
+      timeout_ms: 30000
+extensions:
+  common-paper-a3d2715f:
+    mcp_sources:
+      - common_paper_a3d2715f_get_agreement
+      - common_paper_a3d2715f_search_agreements

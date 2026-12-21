@@ -1,0 +1,27 @@
+search:
+  sources:
+    pangolinfo_collect_ed5bcc89:
+      type: mcp
+      adapter_only: true
+      tool: collect_ecommerce_data
+      transport:
+        type: http
+        url: "https://mcp.pangolinfo.com/mcp"
+        headers:
+          Authorization: "env:PANGOLINFO_AUTHORIZATION"
+      timeout_ms: 120000
+    pangolinfo_amazon_product_ed5bcc89:
+      type: mcp
+      adapter_only: true
+      tool: get_amazon_product
+      transport:
+        type: http
+        url: "https://mcp.pangolinfo.com/mcp"
+        headers:
+          Authorization: "env:PANGOLINFO_AUTHORIZATION"
+      timeout_ms: 120000
+extensions:
+  pangolinfo-e-commerce-amazon-data-ed5bcc89:
+    mcp_sources:
+      - pangolinfo_collect_ed5bcc89
+      - pangolinfo_amazon_product_ed5bcc89

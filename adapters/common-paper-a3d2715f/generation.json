@@ -1,0 +1,18 @@
+{
+  "adapterId": "common-paper-a3d2715f",
+  "revision": "d9577680a91560a40ab8a0e6a81f999ec9c84da4",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3055,
+      "output": 2930,
+      "reasoning": 13026,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 100349
+}

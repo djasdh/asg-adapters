@@ -1,0 +1,18 @@
+{
+  "adapterId": "myleadtech-hvac-4b4cfd3e",
+  "revision": "9f4370c5c2182358bfd48e54f743764158354199",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3325,
+      "output": 4301,
+      "reasoning": 13659,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 213794
+}

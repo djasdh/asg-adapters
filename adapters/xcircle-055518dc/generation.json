@@ -1,0 +1,18 @@
+{
+  "adapterId": "xcircle-055518dc",
+  "revision": "34a6790ff60c3f3a3a3f8d4919a8135c1fef426d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2787,
+      "output": 2532,
+      "reasoning": 7223,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 120988
+}

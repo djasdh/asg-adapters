@@ -1,0 +1,28 @@
+search:
+  sources:
+    myleadtech_hvac_answer_hvac_question:
+      type: mcp
+      adapter_only: true
+      tool: answer_hvac_question
+      transport:
+        type: http
+        url: "https://mcp.myleadtech.app/mcp/"
+        headers:
+          Authorization: "env:MYLEADTECH_AUTHORIZATION"
+      timeout_ms: 60000
+    myleadtech_hvac_resolve_equipment:
+      type: mcp
+      adapter_only: true
+      tool: resolve_equipment
+      transport:
+        type: http
+        url: "https://mcp.myleadtech.app/mcp/"
+        headers:
+          Authorization: "env:MYLEADTECH_AUTHORIZATION"
+      timeout_ms: 30000
+
+extensions:
+  myleadtech-hvac-4b4cfd3e:
+    mcp_sources:
+      - myleadtech_hvac_answer_hvac_question
+      - myleadtech_hvac_resolve_equipment

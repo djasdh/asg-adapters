@@ -1,0 +1,26 @@
+search:
+  sources:
+    xcircle_055518dc_lookup_x_profile:
+      type: mcp
+      adapter_only: true
+      tool: lookup_x_profile
+      transport: {type: http, url: "https://xcircle.me/mcp"}
+      timeout_ms: 30000
+    xcircle_055518dc_lookup_x_post:
+      type: mcp
+      adapter_only: true
+      tool: lookup_x_post
+      transport: {type: http, url: "https://xcircle.me/mcp"}
+      timeout_ms: 30000
+    xcircle_055518dc_export_x_thread:
+      type: mcp
+      adapter_only: true
+      tool: export_x_thread
+      transport: {type: http, url: "https://xcircle.me/mcp"}
+      timeout_ms: 30000
+extensions:
+  xcircle-055518dc:
+    mcp_sources:
+      - xcircle_055518dc_lookup_x_profile
+      - xcircle_055518dc_lookup_x_post
+      - xcircle_055518dc_export_x_thread

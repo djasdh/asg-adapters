@@ -1,0 +1,59 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "jawad-khan-portfolio-066354bc"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "jawad-khan-portfolio-066354bc"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "jawad-khan-portfolio-066354bc@portfolio=projects"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "jawad-khan-portfolio-066354bc@profile=jawad-khan"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "jawad-khan-portfolio-066354bc@project=circuitvision"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:jawad-khan-portfolio-066354bc",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "jawad-khan-portfolio-066354bc@portfolio=projects"
+    }
+  ],
+  "adapterId": "jawad-khan-portfolio-066354bc",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 1308
+}

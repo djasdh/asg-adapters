@@ -859,6 +859,22 @@
     "status": "untested"
   },
   {
+    "adapterId": "xcircle-055518dc",
+    "platforms": [
+      "threads",
+      "twitter"
+    ],
+    "domain": "social",
+    "repo": "littleben/xcircle-tools",
+    "url": "https://xcircle.me/mcp",
+    "objects": [
+      "profile",
+      "post",
+      "thread"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -1407,6 +1423,17 @@
     "status": "untested"
   },
   {
+    "adapterId": "common-paper-a3d2715f",
+    "platforms": [],
+    "domain": "research",
+    "repo": "CommonPaper/ai-plugin",
+    "url": "https://mcp.commonpaper.com/v1",
+    "objects": [
+      "contract"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "stock-technicals-earnings-be8143c2",
     "platforms": [
       "nasdaq",
@@ -1729,6 +1756,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "jawad-khan-portfolio-066354bc",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "JKc66/JKc66.github.io",
+    "url": "https://jawadk.me/api/mcp",
+    "objects": [
+      "portfolio",
+      "profile",
+      "project"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -2041,6 +2081,20 @@
       "contact"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "myleadtech-hvac-4b4cfd3e",
+    "platforms": [
+      "serverfault"
+    ],
+    "domain": "developer",
+    "repo": "MyLeadTech/myleadtech-mcp",
+    "url": "https://mcp.myleadtech.app/mcp/",
+    "objects": [
+      "answer",
+      "model"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "legalone-8e556b93",
@@ -2592,6 +2646,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "pangolinfo-e-commerce-amazon-data-ed5bcc89",
+    "platforms": [
+      "amazon",
+      "google",
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "pangolinfo/pangolinfo-mcp",
+    "url": "https://mcp.pangolinfo.com/mcp",
+    "objects": [
+      "product",
+      "review",
+      "search-result"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -2877,6 +2948,19 @@
       "weather",
       "alert",
       "earthquake"
+    ],
+    "status": "partial"
+  },
+  {
+    "adapterId": "open-paddock-ai-a2cbd34e",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "runs-on-bluebird/openpaddock-mcp",
+    "url": "https://mcp.openpaddock.ai/mcp",
+    "objects": [
+      "venue",
+      "music-track",
+      "route"
     ],
     "status": "partial"
   }

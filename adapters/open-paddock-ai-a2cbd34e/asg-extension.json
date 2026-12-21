@@ -1,0 +1,54 @@
+{
+  "id": "open-paddock-ai-a2cbd34e",
+  "name": "Open Paddock.ai 赛车场地与赛道",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "venue",
+      "description": "赛车场地档案，包含别名、地址、坐标、时区、邻近机场、联系方式、媒体地图、无线电频率及全部赛道布局。",
+      "ref_syntax": "open-paddock-ai-a2cbd34e@venue=<场地ID或slug>",
+      "examples": [
+        "open-paddock-ai-a2cbd34e@venue=road-america"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_venue 返回的场地档案对象。"
+      }
+    },
+    {
+      "type": "music-track",
+      "description": "某一场地下的单个赛道布局，按场地引用加布局ID、slug或名称定位。",
+      "ref_syntax": "open-paddock-ai-a2cbd34e@music-track=<场地ID或slug>/<布局ID、slug或名称>",
+      "examples": [
+        "open-paddock-ai-a2cbd34e@music-track=road-america/full-course"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "场地档案中对应赛道布局的原始记录。"
+      }
+    },
+    {
+      "type": "route",
+      "description": "2 至 8 个赛车场地的比较结果，启用最短访问顺序优化。",
+      "ref_syntax": "open-paddock-ai-a2cbd34e@route=<场地1>,<场地2>[,<场地3>...]",
+      "examples": [
+        "open-paddock-ai-a2cbd34e@route=road-america,laguna-seca"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 compare_venues 返回的场地对比与路线优化结果。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:open-paddock-ai-a2cbd34e",
+      "name": "Open Paddock.ai 场地搜索",
+      "description": "按名称、旧赞助商别名、州、国家、邻近机场、准入模式、类别或地理邻近度搜索赛车场地，返回可解析的场地引用。"
+    }
+  ]
+}

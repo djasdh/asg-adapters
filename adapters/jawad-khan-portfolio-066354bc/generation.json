@@ -1,0 +1,18 @@
+{
+  "adapterId": "jawad-khan-portfolio-066354bc",
+  "revision": "e0b488d7ae56216417aee9879f06a0ab3dbe0887",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4470,
+      "output": 3605,
+      "reasoning": 12607,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 99934
+}

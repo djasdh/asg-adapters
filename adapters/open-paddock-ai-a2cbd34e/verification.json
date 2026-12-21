@@ -1,0 +1,67 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "open-paddock-ai-a2cbd34e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "open-paddock-ai-a2cbd34e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "open-paddock-ai-a2cbd34e@venue=road-america",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "open-paddock-ai-a2cbd34e@music-track=road-america/full-course",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "open-paddock-ai-a2cbd34e@route=road-america,laguna-seca",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:open-paddock-ai-a2cbd34e"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:open-paddock-ai-a2cbd34e"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "failed",
+      "ref": "open-paddock-ai-a2cbd34e@venue=road-america",
+      "code": "OBJECT_RESOLVE_FAILED"
+    }
+  ],
+  "adapterId": "open-paddock-ai-a2cbd34e",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 3649
+}

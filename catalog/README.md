@@ -1,4 +1,4 @@
-# 已生成 188 个适配器
+# 已生成 194 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -57,6 +57,7 @@
 - [rblvnt-agents-8d52bb7f](../adapters/rblvnt-agents-8d52bb7f/) · social · failed · reading、market、meter
 - [mumo-729115e0](../adapters/mumo-729115e0/) · social · untested · chat、model
 - [agentmsgr-0c3a2f1b](../adapters/agentmsgr-0c3a2f1b/) · social · untested · chat、message、collection
+- [xcircle-055518dc](../adapters/xcircle-055518dc/) · social · failed · profile、post、thread
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -93,6 +94,7 @@
 - [optimistfi-2115f945](../adapters/optimistfi-2115f945/) · research · failed · news、venue、stock
 - [chatacademia-0fd92958](../adapters/chatacademia-0fd92958/) · research · failed · paper、citation
 - [cartaregistada-pt-9c625e47](../adapters/cartaregistada-pt-9c625e47/) · research · untested · senders、letters、batches
+- [common-paper-a3d2715f](../adapters/common-paper-a3d2715f/) · research · failed · contract
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -115,6 +117,7 @@
 - [rate-e34b6ace](../adapters/rate-e34b6ace/) · finance · partial · api-status、exchange-rate、latest-rates、historical-rates、currency-conversion
 - [can-i-pay-with-crypto-822723e9](../adapters/can-i-pay-with-crypto-822723e9/) · finance · failed · store、crypto
 - [markettrace-crypto-da78f8e2](../adapters/markettrace-crypto-da78f8e2/) · finance · untested · book
+- [jawad-khan-portfolio-066354bc](../adapters/jawad-khan-portfolio-066354bc/) · finance · partial · portfolio、profile、project
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -130,6 +133,7 @@
 - [helmswap-23891676](../adapters/helmswap-23891676/) · developer · partial · price、trend
 - [io-github-acedatacloud-acedatacloud-cd56542e](../adapters/io-github-acedatacloud-acedatacloud-cd56542e/) · developer · failed · api、user
 - [io-github-0xka13b-ms-contacts-63586ca7](../adapters/io-github-0xka13b-ms-contacts-63586ca7/) · developer · untested · contact
+- [myleadtech-hvac-4b4cfd3e](../adapters/myleadtech-hvac-4b4cfd3e/) · developer · failed · answer、model
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -168,6 +172,7 @@
 - [marklens-business-records-3367cc87](../adapters/marklens-business-records-3367cc87/) · commerce · failed · profile、price、answer
 - [tracepass-dpp-compliance-assistant-c457c1c5](../adapters/tracepass-dpp-compliance-assistant-c457c1c5/) · commerce · failed · law、answer
 - [ads-e-commerce-seo-app-store-and-tra-cef64e1c](../adapters/ads-e-commerce-seo-app-store-and-tra-cef64e1c/) · commerce · untested · store、transcript、flight、pdf
+- [pangolinfo-e-commerce-amazon-data-ed5bcc89](../adapters/pangolinfo-e-commerce-amazon-data-ed5bcc89/) · commerce · failed · product、review、search-result
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -188,3 +193,4 @@
 - [maps-agent-bfbb6675](../adapters/maps-agent-bfbb6675/) · geo · failed · term、page、ranking、ranking_plans、changelog
 - [locl-hva-skjer-i-norske-byer-5560d395](../adapters/locl-hva-skjer-i-norske-byer-5560d395/) · geo · failed · event、place、venue
 - [weather-geo-intel-6e00d599](../adapters/weather-geo-intel-6e00d599/) · geo · partial · weather、alert、earthquake
+- [open-paddock-ai-a2cbd34e](../adapters/open-paddock-ai-a2cbd34e/) · geo · partial · venue、music-track、route

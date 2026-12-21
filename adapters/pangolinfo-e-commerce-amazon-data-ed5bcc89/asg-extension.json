@@ -1,0 +1,54 @@
+{
+  "id": "pangolinfo-e-commerce-amazon-data-ed5bcc89",
+  "name": "Pangolinfo 亚马逊电商数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:pangolinfo-e-commerce-amazon-data-ed5bcc89",
+      "name": "pangolinfo-amazon",
+      "description": "按关键词搜索亚马逊美国站商品，返回带排名的商品结果引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "product",
+      "description": "亚马逊商品详情，由 10 位 ASIN 定位。",
+      "ref_syntax": "pangolinfo-e-commerce-amazon-data-ed5bcc89@product=amazon:<ASIN>",
+      "examples": [
+        "pangolinfo-e-commerce-amazon-data-ed5bcc89@product=amazon:B08N5WRWNW"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "review",
+      "description": "亚马逊某 ASIN 的商品评论数据集合。",
+      "ref_syntax": "pangolinfo-e-commerce-amazon-data-ed5bcc89@review=amazon:<ASIN>",
+      "examples": [
+        "pangolinfo-e-commerce-amazon-data-ed5bcc89@review=amazon:B08N5WRWNW"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "search-result",
+      "description": "亚马逊关键词搜索结果中的单条商品结果，由关键词和 1 起始的排名定位。",
+      "ref_syntax": "pangolinfo-e-commerce-amazon-data-ed5bcc89@search-result=amazon:<URL编码关键词>:<排名>",
+      "examples": [
+        "pangolinfo-e-commerce-amazon-data-ed5bcc89@search-result=amazon:wireless%20earbuds:1"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

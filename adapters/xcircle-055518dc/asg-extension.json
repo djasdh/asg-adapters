@@ -1,0 +1,38 @@
+{
+  "id": "xcircle-055518dc",
+  "name": "XCircle 公开档案、帖子与主题串",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "X（Twitter）公开账号档案，包括显示名、简介、头像、位置和公开计数。",
+      "ref_syntax": "xcircle-055518dc@profile=<handle>",
+      "examples": ["xcircle-055518dc@profile=karpathy"],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "post",
+      "description": "单条公开 X 帖子，包含作者和媒体信息；通过帖子状态链接寻址。",
+      "ref_syntax": "xcircle-055518dc@post=<status_url>",
+      "examples": ["xcircle-055518dc@post=https://x.com/jack/status/20"],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "thread",
+      "description": "同一作者相连的公开主题串，最多包含 50 条帖子；通过其中任一帖子链接寻址。",
+      "ref_syntax": "xcircle-055518dc@thread=<status_url>",
+      "examples": ["xcircle-055518dc@thread=https://x.com/jack/status/20"],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

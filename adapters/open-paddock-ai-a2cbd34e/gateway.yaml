@@ -1,0 +1,86 @@
+search:
+  sources:
+    open_paddock_ai_search_venues:
+      type: mcp
+      adapter_only: true
+      tool: search_venues
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+    open_paddock_ai_get_venue:
+      type: mcp
+      adapter_only: true
+      tool: get_venue
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+    open_paddock_ai_search_track_layouts:
+      type: mcp
+      adapter_only: true
+      tool: search_track_layouts
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+    open_paddock_ai_get_track_geometry:
+      type: mcp
+      adapter_only: true
+      tool: get_track_geometry
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+    open_paddock_ai_get_track_radio_frequencies:
+      type: mcp
+      adapter_only: true
+      tool: get_track_radio_frequencies
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+    open_paddock_ai_check_circuit_overlap:
+      type: mcp
+      adapter_only: true
+      tool: check_circuit_overlap
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+    open_paddock_ai_compare_venues:
+      type: mcp
+      adapter_only: true
+      tool: compare_venues
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+    open_paddock_ai_resolve_venue_names:
+      type: mcp
+      adapter_only: true
+      tool: resolve_venue_names
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+    open_paddock_ai_get_directory_stats:
+      type: mcp
+      adapter_only: true
+      tool: get_directory_stats
+      transport:
+        type: http
+        url: "https://mcp.openpaddock.ai/mcp"
+      timeout_ms: 30000
+extensions:
+  open-paddock-ai-a2cbd34e:
+    mcp_sources:
+      - open_paddock_ai_search_venues
+      - open_paddock_ai_get_venue
+      - open_paddock_ai_search_track_layouts
+      - open_paddock_ai_get_track_geometry
+      - open_paddock_ai_get_track_radio_frequencies
+      - open_paddock_ai_check_circuit_overlap
+      - open_paddock_ai_compare_venues
+      - open_paddock_ai_resolve_venue_names
+      - open_paddock_ai_get_directory_stats

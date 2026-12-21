@@ -1,0 +1,59 @@
+{
+  "id": "jawad-khan-portfolio-066354bc",
+  "name": "Jawad Khan 作品集",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:jawad-khan-portfolio-066354bc",
+      "name": "Jawad Khan 作品集搜索",
+      "description": "搜索 Jawad Khan 公开作品集中的个人简介、项目与案例内容"
+    }
+  ],
+  "objects": [
+    {
+      "type": "portfolio",
+      "description": "作品集中的项目集合，返回指向各项目对象的可解析引用记录",
+      "ref_syntax": "jawad-khan-portfolio-066354bc@portfolio=projects",
+      "examples": ["jawad-khan-portfolio-066354bc@portfolio=projects"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "description": "项目引用记录数组",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": { "type": "string" },
+                "text": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "profile",
+      "description": "Jawad Khan 的公开个人简介与联系信息",
+      "ref_syntax": "jawad-khan-portfolio-066354bc@profile=jawad-khan",
+      "examples": ["jawad-khan-portfolio-066354bc@profile=jawad-khan"],
+      "schema": { "type": "object" }
+    },
+    {
+      "type": "project",
+      "description": "作品集中的单个项目及其详情，以项目 slug 寻址",
+      "ref_syntax": "jawad-khan-portfolio-066354bc@project=<slug>",
+      "examples": ["jawad-khan-portfolio-066354bc@project=circuitvision"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "slug": { "type": "string" }
+        }
+      }
+    }
+  ]
+}

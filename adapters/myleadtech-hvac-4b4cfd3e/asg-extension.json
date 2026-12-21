@@ -1,0 +1,50 @@
+{
+  "id": "myleadtech-hvac-4b4cfd3e",
+  "name": "MyLeadTech HVAC",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:myleadtech-hvac-4b4cfd3e",
+      "name": "MyLeadTech HVAC 问答",
+      "description": "按 HVAC 问题读取厂商文档回答并返回一个答案引用；查询会调用 answer_hvac_question，可能产生计费单元。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "answer",
+      "description": "针对一个 HVAC 问题返回的有依据回答，包含摘要、页面级依据与安全提示。",
+      "ref_syntax": "myleadtech-hvac-4b4cfd3e@answer=<URL 编码的问题>[?brand=<品牌>&model_reference=<型号或系列>&fault_code=<故障码>&language=<语言>&audience=<technician|homeowner>&limit=<正整数>]",
+      "examples": [
+        "myleadtech-hvac-4b4cfd3e@answer=How%20often%20should%20an%20HVAC%20air%20filter%20be%20replaced%3F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string" },
+          "summary": { "type": "string" },
+          "notice": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "model",
+      "description": "HVAC 铭牌型号或系列在已发布厂商文档中的覆盖情况与候选设备。",
+      "ref_syntax": "myleadtech-hvac-4b4cfd3e@model=<URL 编码的型号或系列>[?brand=<品牌>&market=<市场>&language=<语言>]",
+      "examples": [
+        "myleadtech-hvac-4b4cfd3e@model=926TC"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "status": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}
