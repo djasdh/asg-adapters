@@ -1,0 +1,78 @@
+{
+  "id": "termalin-ssh-a01c79f2",
+  "name": "Termalin SSH 只读运维对象",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:termalin-ssh-a01c79f2",
+      "name": "Termalin 服务器",
+      "description": "按关键词筛选 Termalin 账户中已连接的服务器，返回对应监控对象 metric 的候选引用；不读取服务器指标内容，后续由 Agent 按需读取。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "metric",
+      "description": "一台 Termalin 已连接服务器的监控指标，通过 server_metrics 读取。",
+      "ref_syntax": "termalin-ssh-a01c79f2@metric=<host>[?hours=<小时数>]",
+      "examples": [
+        "termalin-ssh-a01c79f2@metric=prod",
+        "termalin-ssh-a01c79f2@metric=prod?hours=24"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "database",
+      "description": "一台服务器上的某个数据库，通过 data_tables 读取其表清单。",
+      "ref_syntax": "termalin-ssh-a01c79f2@database=<host>/<engine>/<database>",
+      "examples": [
+        "termalin-ssh-a01c79f2@database=prod/postgres/postgres"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "table",
+      "description": "SQL 数据库中的一张表的一页只读行数据，通过 data_query 执行带 LIMIT/OFFSET 的 SELECT。",
+      "ref_syntax": "termalin-ssh-a01c79f2@table=<host>/<engine>/<database>/<table>[?limit=<1-500>&offset=<非负整数>]",
+      "examples": [
+        "termalin-ssh-a01c79f2@table=prod/postgres/postgres/pg_class?limit=10&offset=0"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "file",
+      "description": "服务器上的一个文件内容，通过 sftp_read 读取。",
+      "ref_syntax": "termalin-ssh-a01c79f2@file=<host>:/<绝对路径>",
+      "examples": [
+        "termalin-ssh-a01c79f2@file=prod:/etc/os-release"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "directory",
+      "description": "服务器上的一个目录清单，通过 sftp_list 读取，data.items 为 file 或 directory 引用记录数组。",
+      "ref_syntax": "termalin-ssh-a01c79f2@directory=<host>:/<绝对路径>",
+      "examples": [
+        "termalin-ssh-a01c79f2@directory=prod:/etc/"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

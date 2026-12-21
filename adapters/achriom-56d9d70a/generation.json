@@ -1,0 +1,18 @@
+{
+  "adapterId": "achriom-56d9d70a",
+  "revision": "c6f169c9fb43e6ca6a53f360d87c2a1f0e0f51ca",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 13533,
+      "output": 5434,
+      "reasoning": 10222,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 65491
+}

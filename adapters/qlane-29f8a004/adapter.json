@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "qlane-29f8a004",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "QLANE_MCP_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "81a2cd529aa1c0f5a6760c2000983b8b23a0c46d91ba9488b60cea3473e3fdfe",
+    "index.mjs": "80fca638d2350f93622c38d8c0a8d5932205e541194138a7ca11dfc176599cac",
+    "gateway.yaml": "1222881f764ad63323b137b6221292af931015858c06a5d284c876eb3139cf3f"
+  }
+}

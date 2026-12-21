@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "achriom-56d9d70a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "ACHRIOM_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "8a11ef9ce305e424582f0af5bcc3d64c1644c897fa4b23ccab04cd9216e986eb",
+    "index.mjs": "2fdb14dd13b22b3b07943724833834982952476b48ecf878c1c4eb2978fad2d8",
+    "gateway.yaml": "5fccf156ef7606c8735d42db2392018bdaf7af6099f4a84d89b4d870ae899208"
+  }
+}

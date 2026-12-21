@@ -1,0 +1,100 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "qlane-29f8a004"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:QLANE_MCP_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:qlane_list_projects",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:qlane_get_project",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:qlane_resolve_project",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:qlane_list_test_sessions",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:qlane_list_defects",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "qlane-29f8a004"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "qlane-29f8a004@project=my-app",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "qlane-29f8a004@pull-request=acme/demo#1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "qlane-29f8a004@answer=acme/demo#1",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:qlane"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:qlane",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "qlane-29f8a004",
+  "version": "0.1.0",
+  "packageSha256": "228d35023ea99b611e6295fe42d0e8bfbd05d3ac6d1514306c8789b7a0665d17",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 710
+}

@@ -1,0 +1,102 @@
+{
+  "id": "achriom-56d9d70a",
+  "name": "Achriom 媒体库",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "anime",
+      "description": "Achriom 媒体库中的动画条目；通过标题读取详情。",
+      "ref_syntax": "achriom-56d9d70a@anime=<urlencoded-title>",
+      "examples": ["achriom-56d9d70a@anime=Cowboy%20Bebop"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "media_type": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "book",
+      "description": "Achriom 媒体库中的图书条目；通过标题读取详情。",
+      "ref_syntax": "achriom-56d9d70a@book=<urlencoded-title>",
+      "examples": ["achriom-56d9d70a@book=Dune"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "media_type": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "comic",
+      "description": "Achriom 媒体库中的漫画条目，对应上游 manga 类型；通过标题读取详情。",
+      "ref_syntax": "achriom-56d9d70a@comic=<urlencoded-title>",
+      "examples": ["achriom-56d9d70a@comic=One%20Piece"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "media_type": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "game",
+      "description": "Achriom 媒体库中的游戏条目；通过标题读取详情。",
+      "ref_syntax": "achriom-56d9d70a@game=<urlencoded-title>",
+      "examples": ["achriom-56d9d70a@game=Outer%20Wilds"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "media_type": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "movie",
+      "description": "Achriom 媒体库中的电影条目；通过标题读取详情。",
+      "ref_syntax": "achriom-56d9d70a@movie=<urlencoded-title>",
+      "examples": ["achriom-56d9d70a@movie=Heat"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "media_type": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "podcast",
+      "description": "Achriom 媒体库中的播客条目；通过标题读取详情。",
+      "ref_syntax": "achriom-56d9d70a@podcast=<urlencoded-title>",
+      "examples": ["achriom-56d9d70a@podcast=The%20Daily"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "media_type": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:achriom-56d9d70a",
+      "name": "Achriom 媒体库",
+      "description": "在已登录的 Achriom 媒体库中按关键词查找图书、电影、动画、播客、游戏和漫画候选。"
+    }
+  ]
+}

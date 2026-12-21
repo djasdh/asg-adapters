@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "global-database-e5f072c2",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "GLOBAL_DATABASE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "856e88d874ea23f2a62d0709fdf9591dda2ee7ba17907a850f1885254394808e",
+    "index.mjs": "510348e55f348f514ab7016d04209a07d813647fc49b4d8c03abd1ec0fdc67c1",
+    "gateway.yaml": "5aefb42105d3b66714a82525e3d199f4a883dc97b1273f170d7a8852afe012b5"
+  }
+}

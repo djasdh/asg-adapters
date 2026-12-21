@@ -1,0 +1,89 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "saypage-9cab18be"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:SAYPAGE_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saypage_get_account",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saypage_list_instagram_posts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saypage_get_instagram_post",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saypage_list_instagram_comments",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "saypage-9cab18be"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "saypage-9cab18be@profile=me",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "saypage-9cab18be@collection=posts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "saypage-9cab18be@post=latest",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "saypage-9cab18be@comment=post:latest",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "saypage-9cab18be",
+  "version": "0.1.0",
+  "packageSha256": "bc7f20c07edd5bc955c65e548135b48bccf47517a3578e4ae04eb2cc175cb6a4",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 748
+}

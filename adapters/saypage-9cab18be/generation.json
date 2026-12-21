@@ -1,0 +1,18 @@
+{
+  "adapterId": "saypage-9cab18be",
+  "revision": "a1aa887b914f1ce7e1edbfee49cc0de2a1f3ccff",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 46175,
+      "output": 5095,
+      "reasoning": 19145,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 113876
+}

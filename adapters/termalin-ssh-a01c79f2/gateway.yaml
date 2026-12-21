@@ -1,0 +1,71 @@
+search:
+  sources:
+    termalin_hosts_list:
+      type: mcp
+      adapter_only: true
+      tool: hosts_list
+      transport:
+        type: http
+        url: "https://termal.in/mcp"
+        headers:
+          Authorization: "env:TERMALIN_AUTHORIZATION"
+      timeout_ms: 30000
+    termalin_server_metrics:
+      type: mcp
+      adapter_only: true
+      tool: server_metrics
+      transport:
+        type: http
+        url: "https://termal.in/mcp"
+        headers:
+          Authorization: "env:TERMALIN_AUTHORIZATION"
+      timeout_ms: 30000
+    termalin_data_tables:
+      type: mcp
+      adapter_only: true
+      tool: data_tables
+      transport:
+        type: http
+        url: "https://termal.in/mcp"
+        headers:
+          Authorization: "env:TERMALIN_AUTHORIZATION"
+      timeout_ms: 30000
+    termalin_data_query:
+      type: mcp
+      adapter_only: true
+      tool: data_query
+      transport:
+        type: http
+        url: "https://termal.in/mcp"
+        headers:
+          Authorization: "env:TERMALIN_AUTHORIZATION"
+      timeout_ms: 60000
+    termalin_sftp_read:
+      type: mcp
+      adapter_only: true
+      tool: sftp_read
+      transport:
+        type: http
+        url: "https://termal.in/mcp"
+        headers:
+          Authorization: "env:TERMALIN_AUTHORIZATION"
+      timeout_ms: 30000
+    termalin_sftp_list:
+      type: mcp
+      adapter_only: true
+      tool: sftp_list
+      transport:
+        type: http
+        url: "https://termal.in/mcp"
+        headers:
+          Authorization: "env:TERMALIN_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  termalin-ssh-a01c79f2:
+    mcp_sources:
+      - termalin_hosts_list
+      - termalin_server_metrics
+      - termalin_data_tables
+      - termalin_data_query
+      - termalin_sftp_read
+      - termalin_sftp_list

@@ -1,0 +1,27 @@
+search:
+  sources:
+    achriom_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: http
+        url: "https://mcp.achriom.com/mcp"
+        headers:
+          Authorization: "env:ACHRIOM_AUTHORIZATION"
+      timeout_ms: 30000
+    achriom_get_details:
+      type: mcp
+      adapter_only: true
+      tool: get_details
+      transport:
+        type: http
+        url: "https://mcp.achriom.com/mcp"
+        headers:
+          Authorization: "env:ACHRIOM_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  achriom-56d9d70a:
+    mcp_sources:
+      - achriom_search
+      - achriom_get_details

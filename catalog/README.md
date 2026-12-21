@@ -1,7 +1,8 @@
-# 已生成 658 个适配器
+# 已生成 665 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
+- [achriom-56d9d70a](../adapters/achriom-56d9d70a/) · entertainment · untested · anime、book、comic、game、movie、podcast
 - [ad-library-google-ads-transparency-l-930e5509](../adapters/ad-library-google-ads-transparency-l-930e5509/) · web · untested · company
 - [adbanana-ai-fashion-photoshoots-virt-448cb86b](../adapters/adbanana-ai-fashion-photoshoots-virt-448cb86b/) · commerce · untested · product、image、video
 - [ads-e-commerce-seo-app-store-and-tra-cef64e1c](../adapters/ads-e-commerce-seo-app-store-and-tra-cef64e1c/) · commerce · untested · store、transcript、flight、pdf
@@ -233,6 +234,7 @@
 - [gettranscript-736f356d](../adapters/gettranscript-736f356d/) · multimedia · untested · transcript
 - [github-official](../adapters/github-official/) · developer · untested · repository、issue、commit
 - [github-trending-repos-releases-monit-ce078b06](../adapters/github-trending-repos-releases-monit-ce078b06/) · developer · untested · release、releases
+- [global-database-e5f072c2](../adapters/global-database-e5f072c2/) · data · untested · company、companies、registry、financials、ownership、digital
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [gmaps-lead-finder-267c001f](../adapters/gmaps-lead-finder-267c001f/) · web · untested · map、review、image
 - [gmapsscraper-216c330d](../adapters/gmapsscraper-216c330d/) · geo · failed · place、map、email
@@ -263,6 +265,7 @@
 - [hermoso-social-media-manager-0e606f99](../adapters/hermoso-social-media-manager-0e606f99/) · social · untested · channel、post、collection、inbox
 - [heurion-clinical-deep-review-eccbd94b](../adapters/heurion-clinical-deep-review-eccbd94b/) · research · failed · review、comment、table、slide、citation、document
 - [hi-new-3f45452f](../adapters/hi-new-3f45452f/) · geo · untested · address、group、message、notification
+- [honeyb-35d5a913](../adapters/honeyb-35d5a913/) · data · untested · model、api
 - [hot-topics-ac2b9091](../adapters/hot-topics-ac2b9091/) · chinese · untested · trend
 - [hsk-chinese-vocabulary-09195bc8](../adapters/hsk-chinese-vocabulary-09195bc8/) · chinese · failed · order
 - [hugging-face-blog-announcements-buy-4f686d21](../adapters/hugging-face-blog-announcements-buy-4f686d21/) · data · failed · feed
@@ -461,6 +464,7 @@
 - [prosyo-linkedin-055ef1e6](../adapters/prosyo-linkedin-055ef1e6/) · social · failed · overview、campaigns、inbox_stats、intent_leads、prospect_lists、workspaces
 - [proweblook-bf2b13fa](../adapters/proweblook-bf2b13fa/) · web · untested · email、search-result
 - [publicrows-web-3275c17a](../adapters/publicrows-web-3275c17a/) · web · untested · search-result、pdf、contact、map
+- [qlane-29f8a004](../adapters/qlane-29f8a004/) · web · untested · project、pull-request、answer
 - [qpm-796b3fca](../adapters/qpm-796b3fca/) · productivity · failed · company、project、task、workspace
 - [quadfile-efd0da32](../adapters/quadfile-efd0da32/) · data · failed · school
 - [quanta1810-web-audit-lazada-6333f9ed](../adapters/quanta1810-web-audit-lazada-6333f9ed/) · web · untested · email
@@ -490,6 +494,7 @@
 - [safety-65f534ed](../adapters/safety-65f534ed/) · other · untested · guide、contract、kit_catalog、search
 - [samugit83-redamon-e3607a17](../adapters/samugit83-redamon-e3607a17/) · chinese · untested · issue、pull-request
 - [sapiens-sint-ticos-3d9780ee](../adapters/sapiens-sint-ticos-3d9780ee/) · multimedia · untested · article、image、video
+- [saypage-9cab18be](../adapters/saypage-9cab18be/) · social · untested · profile、collection、post、comment
 - [scholar-feed-57f67d35](../adapters/scholar-feed-57f67d35/) · research · partial · paper、citation、feed
 - [scigantic-9e428b35](../adapters/scigantic-9e428b35/) · research · partial · dataset、schema
 - [scrapebeaver-86e46b03](../adapters/scrapebeaver-86e46b03/) · web · untested · news、image、video
@@ -558,7 +563,9 @@
 - [telefindr-global-telegram-search-osi-bea52ebd](../adapters/telefindr-global-telegram-search-osi-bea52ebd/) · social · failed · channel、group、file
 - [telegram-beautyfree](../adapters/telegram-beautyfree/) · social · untested · dialog、message
 - [telegram-public-channel-messages-5a02b814](../adapters/telegram-public-channel-messages-5a02b814/) · social · passed · channel
+- [teletraff-docs-aeeec165](../adapters/teletraff-docs-aeeec165/) · productivity · failed · document
 - [tensorfeed-d81fd86d](../adapters/tensorfeed-d81fd86d/) · news · failed · model、news
+- [termalin-ssh-a01c79f2](../adapters/termalin-ssh-a01c79f2/) · other · untested · metric、database、table、file、directory
 - [the-infxl-angle-12e22efc](../adapters/the-infxl-angle-12e22efc/) · finance · failed · sample-brief、company、brief、collection、account
 - [the-valuation-street-4ec12fb0](../adapters/the-valuation-street-4ec12fb0/) · finance · untested · sheet
 - [tikdataapi-tiktok-data-ffb948c4](../adapters/tikdataapi-tiktok-data-ffb948c4/) · data · untested · profile、video、hashtag、comment

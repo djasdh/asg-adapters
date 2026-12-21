@@ -1,0 +1,91 @@
+{
+  "id": "qlane-29f8a004",
+  "name": "Qlane",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:qlane",
+      "name": "Qlane 项目",
+      "description": "按项目名称或 owner/repo 查找 Qlane 项目候选，不替调用者选定项目。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "project",
+      "description": "Qlane 项目；地址使用项目名称，适配器在读取前将其解析为上游项目 ID。",
+      "ref_syntax": "qlane-29f8a004@project=<name>",
+      "examples": ["qlane-29f8a004@project=my-app"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_project 返回的项目数据，保留原始字段。",
+        "properties": {
+          "id": { "type": ["string", "number"] },
+          "name": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "pull-request",
+      "description": "指定 GitHub/GitLab 仓库与 PR 号在 Qlane 中的测试运行列表；仅保留 repoFullName 与仓库匹配的运行。",
+      "ref_syntax": "qlane-29f8a004@pull-request=<owner>/<repo>#<number>",
+      "examples": ["qlane-29f8a004@pull-request=acme/demo#1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "project": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": ["string", "null"] }
+            },
+            "required": ["id"],
+            "additionalProperties": true
+          },
+          "repository": { "type": "string" },
+          "pullRequestNumber": { "type": "integer", "minimum": 1 },
+          "sessions": {
+            "type": "array",
+            "items": { "type": "object", "additionalProperties": true }
+          },
+          "unmatchedSessions": {
+            "type": "array",
+            "description": "缺少 repoFullName、无法与仓库匹配的运行。",
+            "items": { "type": "object", "additionalProperties": true }
+          },
+          "otherRepositorySessionCount": { "type": "integer", "minimum": 0 }
+        },
+        "required": ["project", "repository", "pullRequestNumber", "sessions"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "answer",
+      "description": "Qlane 对指定 PR 记录的 QA 结论汇总，即 list_defects 返回的计划、缺陷、运行与未计划数量；不是单条测试证据。",
+      "ref_syntax": "qlane-29f8a004@answer=<owner>/<repo>#<number>",
+      "examples": ["qlane-29f8a004@answer=acme/demo#1"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "project": {
+            "type": "object",
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": ["string", "null"] }
+            },
+            "required": ["id"],
+            "additionalProperties": true
+          },
+          "repository": { "type": "string" },
+          "pullRequestNumber": { "type": "integer", "minimum": 1 }
+        },
+        "required": ["project", "repository", "pullRequestNumber"],
+        "additionalProperties": true
+      }
+    }
+  ]
+}

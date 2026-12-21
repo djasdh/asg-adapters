@@ -118,6 +118,125 @@
     ]
   },
   {
+    "adapterId": "achriom-56d9d70a",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "achriom/achriom-mcp",
+    "url": "https://mcp.achriom.com/mcp",
+    "objects": [
+      "anime",
+      "book",
+      "comic",
+      "game",
+      "movie",
+      "podcast"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Achriom 媒体库",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d103366d0b3fd43a6eed648e0892ab7981c76bb3327b47d740d0ec536736c29d",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "ACHRIOM_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "achriom-56d9d70a",
+        "capability": {
+          "type": "anime",
+          "searchable": false,
+          "description": "Achriom 媒体库中的动画条目；通过标题读取详情。",
+          "refSyntax": "achriom-56d9d70a@anime=<urlencoded-title>",
+          "examples": [
+            "achriom-56d9d70a@anime=Cowboy%20Bebop"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "achriom-56d9d70a",
+        "capability": {
+          "type": "book",
+          "searchable": false,
+          "description": "Achriom 媒体库中的图书条目；通过标题读取详情。",
+          "refSyntax": "achriom-56d9d70a@book=<urlencoded-title>",
+          "examples": [
+            "achriom-56d9d70a@book=Dune"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "achriom-56d9d70a",
+        "capability": {
+          "type": "comic",
+          "searchable": false,
+          "description": "Achriom 媒体库中的漫画条目，对应上游 manga 类型；通过标题读取详情。",
+          "refSyntax": "achriom-56d9d70a@comic=<urlencoded-title>",
+          "examples": [
+            "achriom-56d9d70a@comic=One%20Piece"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "achriom-56d9d70a",
+        "capability": {
+          "type": "game",
+          "searchable": false,
+          "description": "Achriom 媒体库中的游戏条目；通过标题读取详情。",
+          "refSyntax": "achriom-56d9d70a@game=<urlencoded-title>",
+          "examples": [
+            "achriom-56d9d70a@game=Outer%20Wilds"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "achriom-56d9d70a",
+        "capability": {
+          "type": "movie",
+          "searchable": false,
+          "description": "Achriom 媒体库中的电影条目；通过标题读取详情。",
+          "refSyntax": "achriom-56d9d70a@movie=<urlencoded-title>",
+          "examples": [
+            "achriom-56d9d70a@movie=Heat"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "achriom-56d9d70a",
+        "capability": {
+          "type": "podcast",
+          "searchable": false,
+          "description": "Achriom 媒体库中的播客条目；通过标题读取详情。",
+          "refSyntax": "achriom-56d9d70a@podcast=<urlencoded-title>",
+          "examples": [
+            "achriom-56d9d70a@podcast=The%20Daily"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:achriom-56d9d70a",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Dune",
+            "science fiction"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "ad-library-google-ads-transparency-l-930e5509",
     "platforms": [
       "apify",
@@ -14374,6 +14493,125 @@
     ]
   },
   {
+    "adapterId": "global-database-e5f072c2",
+    "platforms": [],
+    "domain": "data",
+    "repo": "global-database/mcp-server",
+    "url": "https://mcp.globaldatabase.com/mcp",
+    "objects": [
+      "company",
+      "companies",
+      "registry",
+      "financials",
+      "ownership",
+      "digital"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Global Database 公司数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "d3ee0f91881a82d19efc565165cc338cd49d489fc6a18579a360d4904bfa932a",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "GLOBAL_DATABASE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "global-database-e5f072c2",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "公司完整档案；可按上游公司 ID 或官网域名直接读取。",
+          "refSyntax": "global-database-e5f072c2@company=<id:company_id|website:domain>",
+          "examples": [
+            "global-database-e5f072c2@company=website:tesco.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "global-database-e5f072c2",
+        "capability": {
+          "type": "companies",
+          "searchable": false,
+          "description": "按筛选条件读取的一页公司候选集合，条目引用 company 对象。",
+          "refSyntax": "global-database-e5f072c2@companies?<filters>&page=<page>&per_page=<per_page>",
+          "examples": [
+            "global-database-e5f072c2@companies?name=Tesco&location_countries=GB&page=1&per_page=5"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "global-database-e5f072c2",
+        "capability": {
+          "type": "registry",
+          "searchable": false,
+          "description": "公司的官方注册记录（KYB 注册处详情）。",
+          "refSyntax": "global-database-e5f072c2@registry=<id:company_id|website:domain>",
+          "examples": [
+            "global-database-e5f072c2@registry=website:tesco.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "global-database-e5f072c2",
+        "capability": {
+          "type": "financials",
+          "searchable": false,
+          "description": "公司的商业财务数据，包含资产负债、比率与年度指标。",
+          "refSyntax": "global-database-e5f072c2@financials=<id:company_id|website:domain>",
+          "examples": [
+            "global-database-e5f072c2@financials=website:tesco.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "global-database-e5f072c2",
+        "capability": {
+          "type": "ownership",
+          "searchable": false,
+          "description": "公司的股东、受益所有权与集团结构信息。",
+          "refSyntax": "global-database-e5f072c2@ownership=<id:company_id|website:domain>",
+          "examples": [
+            "global-database-e5f072c2@ownership=website:tesco.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "global-database-e5f072c2",
+        "capability": {
+          "type": "digital",
+          "searchable": false,
+          "description": "公司的数字足迹，包括网站流量、排名、技术栈与 WHOIS。",
+          "refSyntax": "global-database-e5f072c2@digital=<id:company_id|website:domain>",
+          "examples": [
+            "global-database-e5f072c2@digital=website:tesco.com"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:global-database",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "tesco.com",
+            "Tesco PLC"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "glucobeat-c701cd55",
     "platforms": [],
     "domain": "social",
@@ -16386,6 +16624,57 @@
           "refSyntax": "hi-new-3f45452f@notification=<list|id>[&cursor=<token>]",
           "examples": [
             "hi-new-3f45452f@notification=list"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "honeyb-35d5a913",
+    "platforms": [],
+    "domain": "data",
+    "repo": "Honeyb-AI/honeyb-mcp",
+    "url": "https://platform.honeyb.ai/mcp",
+    "objects": [
+      "model",
+      "api"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Honeyb AI 可见性与 SEO 数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b5039afbf8ef4dc93098e7a6072ec164079ed641316b894e7220fc9ff0187bf6",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "HONEYB_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "honeyb-35d5a913",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "Honeyb 支持的 AI 引擎/模型条目；指定 ID 读取单个引擎，model=* 返回引擎集合。",
+          "refSyntax": "honeyb-35d5a913@model=<engine_id>",
+          "examples": [
+            "honeyb-35d5a913@model=chatgpt",
+            "honeyb-35d5a913@model=*"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "honeyb-35d5a913",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "Honeyb API 账户的预付额度状态；当前仅支持 api=balance。",
+          "refSyntax": "honeyb-35d5a913@api=balance",
+          "examples": [
+            "honeyb-35d5a913@api=balance"
           ]
         }
       }
@@ -28972,6 +29261,83 @@
     ]
   },
   {
+    "adapterId": "qlane-29f8a004",
+    "platforms": [],
+    "domain": "web",
+    "repo": "qlaneai/agent-plugin",
+    "url": "https://mcp.qlane.ai/mcp",
+    "objects": [
+      "project",
+      "pull-request",
+      "answer"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Qlane",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "228d35023ea99b611e6295fe42d0e8bfbd05d3ac6d1514306c8789b7a0665d17",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "QLANE_MCP_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "qlane-29f8a004",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "Qlane 项目；地址使用项目名称，适配器在读取前将其解析为上游项目 ID。",
+          "refSyntax": "qlane-29f8a004@project=<name>",
+          "examples": [
+            "qlane-29f8a004@project=my-app"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "qlane-29f8a004",
+        "capability": {
+          "type": "pull-request",
+          "searchable": false,
+          "description": "指定 GitHub/GitLab 仓库与 PR 号在 Qlane 中的测试运行列表；仅保留 repoFullName 与仓库匹配的运行。",
+          "refSyntax": "qlane-29f8a004@pull-request=<owner>/<repo>#<number>",
+          "examples": [
+            "qlane-29f8a004@pull-request=acme/demo#1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "qlane-29f8a004",
+        "capability": {
+          "type": "answer",
+          "searchable": false,
+          "description": "Qlane 对指定 PR 记录的 QA 结论汇总，即 list_defects 返回的计划、缺陷、运行与未计划数量；不是单条测试证据。",
+          "refSyntax": "qlane-29f8a004@answer=<owner>/<repo>#<number>",
+          "examples": [
+            "qlane-29f8a004@answer=acme/demo#1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:qlane",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "checkout",
+            "qlaneai/agent-plugin"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "qpm-796b3fca",
     "platforms": [],
     "domain": "productivity",
@@ -30815,6 +31181,86 @@
           "refSyntax": "sapiens-sint-ticos-3d9780ee@video=<videoId>",
           "examples": [
             "sapiens-sint-ticos-3d9780ee@video=substitua-pelo-video-id"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "saypage-9cab18be",
+    "platforms": [
+      "instagram"
+    ],
+    "domain": "social",
+    "repo": "saypage-ai/saypage-plugin",
+    "url": "https://api.saypage.ai/mcp",
+    "objects": [
+      "profile",
+      "collection",
+      "post",
+      "comment"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Saypage",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bc7f20c07edd5bc955c65e548135b48bccf47517a3578e4ae04eb2cc175cb6a4",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "SAYPAGE_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "saypage-9cab18be",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "当前已连接 Saypage 账号及其 Instagram 专业账户的资料、套餐和能力标记。",
+          "refSyntax": "saypage-9cab18be@profile=me",
+          "examples": [
+            "saypage-9cab18be@profile=me"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "saypage-9cab18be",
+        "capability": {
+          "type": "collection",
+          "searchable": false,
+          "description": "账号帖子分页集合，每条记录是指向 post 对象的可解析引用。",
+          "refSyntax": "saypage-9cab18be@collection=posts[&cursor=<cursor>]",
+          "examples": [
+            "saypage-9cab18be@collection=posts"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "saypage-9cab18be",
+        "capability": {
+          "type": "post",
+          "searchable": false,
+          "description": "一条 Instagram 帖子、Reel、轮播或 Story。可用 latest 明确选择最新非 Story 帖子，或使用集合中返回的 provider_media_id 读取指定帖子。",
+          "refSyntax": "saypage-9cab18be@post=<latest|provider_media_id>",
+          "examples": [
+            "saypage-9cab18be@post=latest"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "saypage-9cab18be",
+        "capability": {
+          "type": "comment",
+          "searchable": false,
+          "description": "某条 Instagram 帖子下的评论页，包含评论及其回复；评论行内嵌在 data.comments 中。可用 latest 明确选择最新非 Story 帖子，或使用 provider_media_id 指定帖子。",
+          "refSyntax": "saypage-9cab18be@comment=post:<latest|provider_media_id>[&cursor=<cursor>]",
+          "examples": [
+            "saypage-9cab18be@comment=post:latest"
           ]
         }
       }
@@ -35457,6 +35903,57 @@
     ]
   },
   {
+    "adapterId": "teletraff-docs-aeeec165",
+    "platforms": [
+      "telegram",
+      "github"
+    ],
+    "domain": "productivity",
+    "repo": "teletraff-guides/teletraff-mcp",
+    "url": "https://teletraff.com/api/public/v1/docs-mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "TeleTraff 文档",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "ac2d95d982afd9b07db1988602924bbe3bc61058a2a5bfff6e94b2ac23ad8f13",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "teletraff-docs-aeeec165",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "TeleTraff 公开帮助文档或指南中的一篇文档",
+          "refSyntax": "teletraff-docs-aeeec165@document=<文档标识>",
+          "examples": [
+            "teletraff-docs-aeeec165@document=api"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:teletraff-docs-aeeec165",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Telegram limits",
+            "API reference",
+            "module guides"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "tensorfeed-d81fd86d",
     "platforms": [],
     "domain": "news",
@@ -35515,6 +36012,111 @@
           "examples": [
             "Claude Sonnet",
             "OpenAI"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "termalin-ssh-a01c79f2",
+    "platforms": [],
+    "domain": "other",
+    "repo": "termalinapp/termalin-plugin",
+    "url": "https://termal.in/mcp",
+    "objects": [
+      "metric",
+      "database",
+      "table",
+      "file",
+      "directory"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Termalin SSH 只读运维对象",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "fae466317624de0e406f7872dcb5fef736344dcec48bb4fe76559233150ccf41",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "TERMALIN_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "termalin-ssh-a01c79f2",
+        "capability": {
+          "type": "metric",
+          "searchable": false,
+          "description": "一台 Termalin 已连接服务器的监控指标，通过 server_metrics 读取。",
+          "refSyntax": "termalin-ssh-a01c79f2@metric=<host>[?hours=<小时数>]",
+          "examples": [
+            "termalin-ssh-a01c79f2@metric=prod",
+            "termalin-ssh-a01c79f2@metric=prod?hours=24"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "termalin-ssh-a01c79f2",
+        "capability": {
+          "type": "database",
+          "searchable": false,
+          "description": "一台服务器上的某个数据库，通过 data_tables 读取其表清单。",
+          "refSyntax": "termalin-ssh-a01c79f2@database=<host>/<engine>/<database>",
+          "examples": [
+            "termalin-ssh-a01c79f2@database=prod/postgres/postgres"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "termalin-ssh-a01c79f2",
+        "capability": {
+          "type": "table",
+          "searchable": false,
+          "description": "SQL 数据库中的一张表的一页只读行数据，通过 data_query 执行带 LIMIT/OFFSET 的 SELECT。",
+          "refSyntax": "termalin-ssh-a01c79f2@table=<host>/<engine>/<database>/<table>[?limit=<1-500>&offset=<非负整数>]",
+          "examples": [
+            "termalin-ssh-a01c79f2@table=prod/postgres/postgres/pg_class?limit=10&offset=0"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "termalin-ssh-a01c79f2",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "服务器上的一个文件内容，通过 sftp_read 读取。",
+          "refSyntax": "termalin-ssh-a01c79f2@file=<host>:/<绝对路径>",
+          "examples": [
+            "termalin-ssh-a01c79f2@file=prod:/etc/os-release"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "termalin-ssh-a01c79f2",
+        "capability": {
+          "type": "directory",
+          "searchable": false,
+          "description": "服务器上的一个目录清单，通过 sftp_list 读取，data.items 为 file 或 directory 引用记录数组。",
+          "refSyntax": "termalin-ssh-a01c79f2@directory=<host>:/<绝对路径>",
+          "examples": [
+            "termalin-ssh-a01c79f2@directory=prod:/etc/"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:termalin-ssh-a01c79f2",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "prod"
           ]
         }
       }

@@ -1,0 +1,23 @@
+search:
+  sources:
+    teletraff_docs_list_guides:
+      type: mcp
+      adapter_only: true
+      tool: list_guides
+      transport:
+        type: http
+        url: "https://teletraff.com/api/public/v1/docs-mcp"
+      timeout_ms: 30000
+    teletraff_docs_get_guide:
+      type: mcp
+      adapter_only: true
+      tool: get_guide
+      transport:
+        type: http
+        url: "https://teletraff.com/api/public/v1/docs-mcp"
+      timeout_ms: 30000
+extensions:
+  teletraff-docs-aeeec165:
+    mcp_sources:
+      - teletraff_docs_list_guides
+      - teletraff_docs_get_guide

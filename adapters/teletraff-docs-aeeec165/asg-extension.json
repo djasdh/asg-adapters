@@ -1,0 +1,30 @@
+{
+  "id": "teletraff-docs-aeeec165",
+  "name": "TeleTraff 文档",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:teletraff-docs-aeeec165",
+      "name": "teletraff-docs-aeeec165",
+      "description": "搜索 TeleTraff 公开文档指南，并返回可继续读取的文档引用"
+    }
+  ],
+  "objects": [
+    {
+      "type": "document",
+      "description": "TeleTraff 公开帮助文档或指南中的一篇文档",
+      "ref_syntax": "teletraff-docs-aeeec165@document=<文档标识>",
+      "examples": [
+        "teletraff-docs-aeeec165@document=api"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_guide 返回的文档对象；保真保留上游字段"
+      }
+    }
+  ]
+}
