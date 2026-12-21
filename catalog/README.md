@@ -1,4 +1,4 @@
-# 已生成 100 个适配器
+# 已生成 103 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -23,6 +23,7 @@
 - [nordicmcp-google-mail-5356537f](../adapters/nordicmcp-google-mail-5356537f/) · web · failed · message
 - [forgekit-website-contact-email-socia-858aa0c0](../adapters/forgekit-website-contact-email-socia-858aa0c0/) · web · untested · contact
 - [com-mambabuilt-google-flights-fares-ef4c6fb5](../adapters/com-mambabuilt-google-flights-fares-ef4c6fb5/) · web · untested · route、flight
+- [dockhold-c5361e22](../adapters/dockhold-c5361e22/) · web · untested · collection、project、deployment、log
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -39,6 +40,7 @@
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
 - [user-stories-bot-9f7e13af](../adapters/user-stories-bot-9f7e13af/) · multimedia · untested · run、video、stories、collection
 - [bibigpt-youtube-video-summarizer-99ff1352](../adapters/bibigpt-youtube-video-summarizer-99ff1352/) · multimedia · untested · video、chapter、transcript
+- [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -89,6 +91,7 @@
 - [filltrace-0055653c](../adapters/filltrace-0055653c/) · commerce · failed · book、order、price
 - [coupang-korea-studio-001-d6997213](../adapters/coupang-korea-studio-001-d6997213/) · commerce · failed · product、price、stock
 - [swaprail-905a5b04](../adapters/swaprail-905a5b04/) · commerce · passed · quote
+- [logbrew-26e8b792](../adapters/logbrew-26e8b792/) · commerce · untested · issue、log、product
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

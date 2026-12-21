@@ -1,0 +1,23 @@
+{
+  "id": "tuck-exact-mb-video-bitrate-upload-l-f8c13784",
+  "name": "Tuck 视频压缩与上传限制",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "video",
+      "description": "Tuck 视频体积与上传限制产品指南，包含产品事实、精确 MB 基准、零上传浏览器工具、本地 CLI/MCP 设置及 App Store 信息；当前为单例对象",
+      "ref_syntax": "tuck-exact-mb-video-bitrate-upload-l-f8c13784@video=guide",
+      "examples": [
+        "tuck-exact-mb-video-bitrate-upload-l-f8c13784@video=guide"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "tuck_app_guide 返回的结构化产品指南数据"
+      }
+    }
+  ]
+}

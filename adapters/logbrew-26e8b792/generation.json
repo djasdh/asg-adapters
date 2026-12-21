@@ -1,0 +1,18 @@
+{
+  "adapterId": "logbrew-26e8b792",
+  "revision": "ed6e336b607424c66347b33f1df8b4eccddd0864",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3909,
+      "output": 2084,
+      "reasoning": 7287,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 34720
+}

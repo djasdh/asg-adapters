@@ -376,6 +376,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "dockhold-c5361e22",
+    "platforms": [],
+    "domain": "web",
+    "repo": "dockhold/mcp",
+    "url": "https://api.dockhold.eu/mcp",
+    "objects": [
+      "collection",
+      "project",
+      "deployment",
+      "log"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -626,6 +640,20 @@
       "transcript"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "tuck-exact-mb-video-bitrate-upload-l-f8c13784",
+    "platforms": [
+      "target",
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "hyperdrive-build/.github",
+    "url": "https://tuckvideo.com/mcp",
+    "objects": [
+      "video"
+    ],
+    "status": "passed"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -1479,6 +1507,19 @@
       "quote"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "logbrew-26e8b792",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "LogBrewCo/mcp",
+    "url": "https://logbrew.co/mcp",
+    "objects": [
+      "issue",
+      "log",
+      "product"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "us-address-27b9bdbc",

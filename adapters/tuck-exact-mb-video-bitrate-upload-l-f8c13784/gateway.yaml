@@ -1,0 +1,14 @@
+search:
+  sources:
+    tuck_app_guide:
+      type: mcp
+      adapter_only: true
+      tool: tuck_app_guide
+      transport:
+        type: http
+        url: https://tuckvideo.com/mcp
+      timeout_ms: 30000
+extensions:
+  tuck-exact-mb-video-bitrate-upload-l-f8c13784:
+    mcp_sources:
+      - tuck_app_guide
