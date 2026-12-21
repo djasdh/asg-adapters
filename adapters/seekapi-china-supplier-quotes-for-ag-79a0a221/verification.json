@@ -1,0 +1,45 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "seekapi-china-supplier-quotes-for-ag-79a0a221"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "seekapi-china-supplier-quotes-for-ag-79a0a221"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "seekapi-china-supplier-quotes-for-ag-79a0a221@price=verified_rfq_basic",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:seekapi-china-supplier-quotes-for-ag-79a0a221",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "seekapi-china-supplier-quotes-for-ag-79a0a221",
+  "reason": "检查失败",
+  "elapsedMs": 928
+}

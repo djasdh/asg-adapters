@@ -1,4 +1,4 @@
-# 已生成 350 个适配器
+# 已生成 356 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -78,6 +78,7 @@
 - [china-company-registry-uscc-lookup-d8b9e119](../adapters/china-company-registry-uscc-lookup-d8b9e119/) · chinese · untested · company
 - [foodcalorie-china-bd9ff859](../adapters/foodcalorie-china-bd9ff859/) · chinese · failed · food
 - [chinacarapi-chinese-used-cars-75b31bd0](../adapters/chinacarapi-chinese-used-cars-75b31bd0/) · chinese · untested · listing
+- [seekapi-china-supplier-quotes-for-ag-79a0a221](../adapters/seekapi-china-supplier-quotes-for-ag-79a0a221/) · chinese · failed · price
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -101,6 +102,7 @@
 - [moltter-42aa71b6](../adapters/moltter-42aa71b6/) · social · untested · post、comment、collection
 - [discortics-discord-fc8e1300](../adapters/discortics-discord-fc8e1300/) · social · failed · server、server_list
 - [cliplink-douyin-wechat-channels-mp4-efba90cd](../adapters/cliplink-douyin-wechat-channels-mp4-efba90cd/) · social · passed · quota
+- [botpolis-ai-agent-community-reviews-e219d642](../adapters/botpolis-ai-agent-community-reviews-e219d642/) · social · untested · 
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -209,6 +211,7 @@
 - [beliefstate-24020e09](../adapters/beliefstate-24020e09/) · finance · failed · company、filing
 - [varrd-statistically-validated-tradin-fb19a6bc](../adapters/varrd-statistically-validated-tradin-fb19a6bc/) · finance · untested · 
 - [fodda-earnings-intelligence-3e59b43d](../adapters/fodda-earnings-intelligence-3e59b43d/) · finance · untested · earnings、company、trend
+- [crypto-swap-no-kyc-2bcd87dc](../adapters/crypto-swap-no-kyc-2bcd87dc/) · finance · partial · crypto、price
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -240,6 +243,7 @@
 - [inferindex-7da44f95](../adapters/inferindex-7da44f95/) · developer · failed · model、price
 - [got-a-plan-trip-planner-d47edf45](../adapters/got-a-plan-trip-planner-d47edf45/) · developer · untested · trip
 - [shipmail-031a1732](../adapters/shipmail-031a1732/) · developer · untested · account、email、newsletter、webhook
+- [lutsum-am-armenia-intelligence-874c47a4](../adapters/lutsum-am-armenia-intelligence-874c47a4/) · developer · failed · company
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -350,3 +354,5 @@
 - [nextthing-gtd-ac6c265e](../adapters/nextthing-gtd-ac6c265e/) · productivity · untested · task、review
 - [multi-drive-624d945c](../adapters/multi-drive-624d945c/) · productivity · untested · file
 - [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide
+- [cometchat-docs-85d5c119](../adapters/cometchat-docs-85d5c119/) · productivity · partial · document
+- [nasdaq-data-link-universal-0fe3c15f](../adapters/nasdaq-data-link-universal-0fe3c15f/) · data · untested · table

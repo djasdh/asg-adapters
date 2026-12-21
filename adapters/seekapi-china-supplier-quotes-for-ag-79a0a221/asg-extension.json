@@ -1,0 +1,47 @@
+{
+  "id": "seekapi-china-supplier-quotes-for-ag-79a0a221",
+  "name": "SeekAPI 服务价格",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "price",
+      "description": "SeekAPI 服务的实时价格、支付方式与购买准入发现信息。数据来自免费 MCP 发现工具，只读，不创建订单、不购买、不付款。",
+      "ref_syntax": "seekapi-china-supplier-quotes-for-ag-79a0a221@price=<service>",
+      "examples": [
+        "seekapi-china-supplier-quotes-for-ag-79a0a221@price=verified_rfq_basic",
+        "seekapi-china-supplier-quotes-for-ag-79a0a221@price=china_supply_check"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["service", "name", "discovery"],
+        "properties": {
+          "service": {
+            "type": "string",
+            "enum": ["verified_rfq_basic", "china_supply_check"],
+            "description": "服务稳定标识。verified_rfq_basic 为付费供应商询价服务，china_supply_check 为可选供应商筛查服务。"
+          },
+          "name": {
+            "type": "string",
+            "description": "服务名称。"
+          },
+          "discovery": {
+            "type": "object",
+            "description": "对应 discover_*_v0 工具返回的实时 JSON 对象，原样保留。当前价格、支付方式、准入状态等以该运行时结果为准。"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:seekapi-china-supplier-quotes-for-ag-79a0a221",
+      "name": "SeekAPI 服务价格",
+      "description": "按服务关键词实时读取 SeekAPI Verified RFQ Basic 与 China Supply Check 的当前发现结果。"
+    }
+  ]
+}

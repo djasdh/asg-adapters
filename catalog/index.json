@@ -1130,6 +1130,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "seekapi-china-supplier-quotes-for-ag-79a0a221",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "kiddhu/seekapi-public",
+    "url": "https://api.seekapi.ai/mcp",
+    "objects": [
+      "price"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -1446,6 +1459,15 @@
       "quota"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "botpolis-ai-agent-community-reviews-e219d642",
+    "platforms": [],
+    "domain": "social",
+    "repo": "feixuefeixuefu/botpolis-skill",
+    "url": "https://botpolis.ai/mcp",
+    "objects": [],
+    "status": "untested"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -3007,6 +3029,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "crypto-swap-no-kyc-2bcd87dc",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "zcashswap/crypto-swap-no-kyc-mcp",
+    "url": "https://zcashswap.app/mcp",
+    "objects": [
+      "crypto",
+      "price"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -3549,6 +3583,19 @@
       "webhook"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "lutsum-am-armenia-intelligence-874c47a4",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "sergei11082026-sys/lutsum-mcp",
+    "url": "https://lutsum.am/mcp",
+    "objects": [
+      "company"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "legalone-8e556b93",
@@ -5093,6 +5140,47 @@
       "note",
       "sheet",
       "slide"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "cometchat-docs-85d5c119",
+    "platforms": [
+      "github"
+    ],
+    "domain": "productivity",
+    "repo": "cometchat/docs-mcp",
+    "url": "https://mcp.cometchat.com/mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "partial"
+  },
+  {
+    "adapterId": "nasdaq-data-link-universal-0fe3c15f",
+    "platforms": [
+      "nasdaq",
+      "claude",
+      "openai",
+      "newrelic",
+      "microsoft-365",
+      "excel",
+      "snowflake",
+      "datadog",
+      "yelp",
+      "sendgrid",
+      "coda",
+      "azure",
+      "slack",
+      "shopify",
+      "stripe",
+      "railway"
+    ],
+    "domain": "data",
+    "repo": "LancasterAgentic/universalmcp",
+    "url": "https://api.universalmcp.app/mcp/nasdaq-data-link-time-series-and-table-data",
+    "objects": [
+      "table"
     ],
     "status": "untested"
   }

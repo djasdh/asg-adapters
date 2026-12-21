@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "nasdaq-data-link-universal-0fe3c15f"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:UNIVERSALMCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:nasdaq_table",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "nasdaq-data-link-universal-0fe3c15f"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "nasdaq-data-link-universal-0fe3c15f@table=WIKI",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "nasdaq-data-link-universal-0fe3c15f",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 936
+}

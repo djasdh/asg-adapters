@@ -1,0 +1,23 @@
+{
+  "id": "nasdaq-data-link-universal-0fe3c15f",
+  "name": "Nasdaq Data Link 只读表数据适配器",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "table",
+      "description": "通过 Universal MCP 托管的 Nasdaq Data Link 表或数据集读数，以表代码独立寻址。",
+      "ref_syntax": "nasdaq-data-link-universal-0fe3c15f@table=<table_code>",
+      "examples": [
+        "nasdaq-data-link-universal-0fe3c15f@table=WIKI"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

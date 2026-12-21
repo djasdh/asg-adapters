@@ -1,0 +1,18 @@
+{
+  "adapterId": "botpolis-ai-agent-community-reviews-e219d642",
+  "revision": "e5399f1055e47b72320847fba84cec30f1d61557",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3029,
+      "output": 1333,
+      "reasoning": 3117,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 38553
+}

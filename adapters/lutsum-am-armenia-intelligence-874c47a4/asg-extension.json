@@ -1,0 +1,25 @@
+{
+  "id": "lutsum-am-armenia-intelligence-874c47a4",
+  "name": "LUTSUM.AM 亚美尼亚公开数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "亚美尼亚法人实体档案，包含上游返回的税务登记、合规、银行与分支等信息",
+      "ref_syntax": "lutsum-am-armenia-intelligence-874c47a4@company=<标识>",
+      "examples": ["lutsum-am-armenia-intelligence-874c47a4@company=02955391"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:lutsum-am-armenia-intelligence-874c47a4",
+      "name": "LUTSUM.AM 公开数据搜索",
+      "description": "通过 LUTSUM.AM 三语全站搜索查找亚美尼亚公司，仅返回可映射为公司引用的结果。"
+    }
+  ]
+}

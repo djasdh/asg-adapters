@@ -1,0 +1,46 @@
+{
+  "id": "crypto-swap-no-kyc-2bcd87dc",
+  "name": "Crypto Swap No KYC",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:crypto-swap-no-kyc-2bcd87dc",
+      "name": "Crypto Swap No KYC",
+      "description": "按名称、符号或网络查找 Zcash Swap 支持的币种及网络代码"
+    }
+  ],
+  "objects": [
+    {
+      "type": "crypto",
+      "description": "一种可交换的加密货币或代币及其网络代码",
+      "ref_syntax": "crypto-swap-no-kyc-2bcd87dc@crypto=<code>",
+      "examples": [
+        "crypto-swap-no-kyc-2bcd87dc@crypto=BTC",
+        "crypto-swap-no-kyc-2bcd87dc@crypto=USDT-TRX"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "price",
+      "description": "指定数量的源币种兑换目标币种时的实时报价",
+      "ref_syntax": "crypto-swap-no-kyc-2bcd87dc@price=<from>-><to>?amount=<amount>",
+      "examples": [
+        "crypto-swap-no-kyc-2bcd87dc@price=BTC->ETH?amount=1",
+        "crypto-swap-no-kyc-2bcd87dc@price=USDT-TRX->BTC?amount=100"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

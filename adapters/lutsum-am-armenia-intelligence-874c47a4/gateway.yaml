@@ -1,0 +1,21 @@
+search:
+  sources:
+    lutsum_get_company_360:
+      type: mcp
+      adapter_only: true
+      tool: get_company_360
+      transport:
+        type: http
+        url: "https://lutsum.am/mcp"
+      timeout_ms: 30000
+    lutsum_search_armenia:
+      type: mcp
+      adapter_only: true
+      tool: search_armenia
+      transport:
+        type: http
+        url: "https://lutsum.am/mcp"
+      timeout_ms: 30000
+extensions:
+  lutsum-am-armenia-intelligence-874c47a4:
+    mcp_sources: [lutsum_get_company_360, lutsum_search_armenia]

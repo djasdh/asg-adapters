@@ -1,0 +1,30 @@
+{
+  "id": "cometchat-docs-85d5c119",
+  "name": "CometChat 文档",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "document",
+      "description": "CometChat 官方文档页面，可按页面 URL 或站内路径读取完整 Markdown 内容。",
+      "ref_syntax": "cometchat-docs-85d5c119@document=<url-or-path>",
+      "examples": [
+        "cometchat-docs-85d5c119@document=https://www.cometchat.com/docs/mcp-server"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 fetch_cometchat_doc_page 返回的结构化文档结果。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:cometchat-docs-85d5c119",
+      "name": "CometChat 文档搜索",
+      "description": "使用 CometChat 官方 MCP 的公开文档检索工具，按主题、API 名称或错误信息搜索文档，返回可解析的文档引用和摘要。"
+    }
+  ]
+}

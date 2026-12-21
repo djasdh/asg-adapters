@@ -1,0 +1,23 @@
+search:
+  sources:
+    seekapi_rfq_discovery:
+      type: mcp
+      adapter_only: true
+      tool: discover_rfq_basic_v0
+      transport:
+        type: http
+        url: "https://api.seekapi.ai/mcp"
+      timeout_ms: 30000
+    seekapi_supply_check_discovery:
+      type: mcp
+      adapter_only: true
+      tool: discover_china_supply_check_v0
+      transport:
+        type: http
+        url: "https://api.seekapi.ai/mcp"
+      timeout_ms: 30000
+extensions:
+  seekapi_china_supplier_quotes_for_ag_79a0a221:
+    mcp_sources:
+      - seekapi_rfq_discovery
+      - seekapi_supply_check_discovery
