@@ -7156,6 +7156,50 @@
     "status": "failed"
   },
   {
+    "adapterId": "safetocall-contract-change-check-not-8f4138ec",
+    "platforms": [
+      "who"
+    ],
+    "domain": "public",
+    "repo": "AvrahamAdvisory/safetocall-mcp",
+    "url": "https://safetocall.xyz/mcp",
+    "objects": [
+      "contract"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "rag-city-korean-law-4c559acf",
+    "platforms": [
+      "github"
+    ],
+    "domain": "public",
+    "repo": "prsky99/rag-city-korean-law",
+    "url": "https://document-garden-heath-month.trycloudflare.com/mcp",
+    "objects": [
+      "law",
+      "article"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "patent-fda-orange-book-breakout-orac-15c95bc9",
+    "platforms": [
+      "fda",
+      "epo",
+      "uspto",
+      "github"
+    ],
+    "domain": "public",
+    "repo": "pjrpjr/patent-fda-breakout-oracle",
+    "url": "https://bazaar.fastmesh.dev/x402/cards/patent_fda_505b2_breakout_actuator_v2/mcp",
+    "objects": [
+      "book",
+      "patent"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -7514,6 +7558,35 @@
       "disaster"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "passage-data-cited-environmental-lim-bc04b2ab",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "kedu21-beep/passage-data-mcp",
+    "url": "https://passage-data.com/mcp",
+    "objects": [
+      "species"
+    ],
+    "status": "passed"
+  },
+  {
+    "adapterId": "com-ludivin-ephemeris-3090a24e",
+    "platforms": [
+      "nasa"
+    ],
+    "domain": "environment",
+    "repo": "kairosastro-sketch/mcp-ephemeris",
+    "url": "https://ludivin.com/api/mcp",
+    "objects": [
+      "sky",
+      "moon_phase",
+      "aspects",
+      "current_sky"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "tmdb-6dd07c34",

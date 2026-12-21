@@ -1,4 +1,4 @@
-# 已生成 551 个适配器
+# 已生成 556 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -497,6 +497,9 @@
 - [conduit-law-injury-settlement-calcul-a05ca786](../adapters/conduit-law-injury-settlement-calcul-a05ca786/) · public · passed · law、filing
 - [orbel-7c48373c](../adapters/orbel-7c48373c/) · public · failed · answer
 - [japan-gov-subsidies-e-gov-law-v2-202-a5fb15da](../adapters/japan-gov-subsidies-e-gov-law-v2-202-a5fb15da/) · public · failed · law
+- [safetocall-contract-change-check-not-8f4138ec](../adapters/safetocall-contract-change-check-not-8f4138ec/) · public · failed · contract
+- [rag-city-korean-law-4c559acf](../adapters/rag-city-korean-law-4c559acf/) · public · failed · law、article
+- [patent-fda-orange-book-breakout-orac-15c95bc9](../adapters/patent-fda-orange-book-breakout-orac-15c95bc9/) · public · untested · book、patent
 - [taiwan-carbon-open-data-unofficial-579b454f](../adapters/taiwan-carbon-open-data-unofficial-579b454f/) · environment · partial · carbon、emission、inventory
 - [criora-climate-risk-74b34495](../adapters/criora-climate-risk-74b34495/) · environment · failed · climate、place
 - [star-wars-swapi-build-13f2ac56](../adapters/star-wars-swapi-build-13f2ac56/) · environment · failed · film、person、planet、species、starship、vehicle
@@ -522,6 +525,8 @@
 - [io-github-uxjulie-climate-sustainabi-3d42131d](../adapters/io-github-uxjulie-climate-sustainabi-3d42131d/) · environment · untested · climate、carbon
 - [airnow-7f0fe732](../adapters/airnow-7f0fe732/) · environment · passed · air-quality、forecast
 - [io-github-cyanheads-noaa-climate-b463ac30](../adapters/io-github-cyanheads-noaa-climate-b463ac30/) · environment · partial · collection、dataset、station、observation、storm、disaster
+- [passage-data-cited-environmental-lim-bc04b2ab](../adapters/passage-data-cited-environmental-lim-bc04b2ab/) · environment · passed · species
+- [com-ludivin-ephemeris-3090a24e](../adapters/com-ludivin-ephemeris-3090a24e/) · environment · failed · sky、moon_phase、aspects、current_sky
 - [tmdb-6dd07c34](../adapters/tmdb-6dd07c34/) · entertainment · failed · movie
 - [ai-smithery-bielacki-igdb-7e8eb042](../adapters/ai-smithery-bielacki-igdb-7e8eb042/) · entertainment · untested · game
 - [dreamboard-studio-board-game-card-ga-42802684](../adapters/dreamboard-studio-board-game-card-ga-42802684/) · entertainment · failed · template、collection

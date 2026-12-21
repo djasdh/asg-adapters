@@ -1,0 +1,57 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "patent-fda-orange-book-breakout-orac-15c95bc9"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:patent_fda_breakout_analyze",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:patent_fda_breakout_scan",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "patent-fda-orange-book-breakout-orac-15c95bc9"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "patent-fda-orange-book-breakout-orac-15c95bc9@book=cliffs",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "patent-fda-orange-book-breakout-orac-15c95bc9@patent=US8387612B2",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "patent-fda-orange-book-breakout-orac-15c95bc9",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 973
+}
