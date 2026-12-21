@@ -890,6 +890,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "screenshot-scout-7ee4e063",
+    "platforms": [],
+    "domain": "web",
+    "repo": "screenshotscout/screenshotscout-mcp",
+    "url": "https://mcp.screenshotscout.com/mcp/api-key",
+    "objects": [
+      "screenshot",
+      "image",
+      "pdf",
+      "webpage"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -6480,6 +6494,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "lintelly-hr-deutschland-2aeef4f3",
+    "platforms": [],
+    "domain": "public",
+    "repo": "Lintelly/lintelly-hr-deutschland",
+    "url": "https://hr.lintelly.com/mcp",
+    "objects": [
+      "contract",
+      "law"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6700,6 +6726,17 @@
       "article",
       "filing",
       "game"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "ludo-ai-game-assets-aa2a9eba",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "Ludo-AI/ludo-mcp",
+    "url": "https://mcp.ludo.ai/mcp",
+    "objects": [
+      "job"
     ],
     "status": "untested"
   },

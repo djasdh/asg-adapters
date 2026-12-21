@@ -1,0 +1,127 @@
+{
+  "id": "screenshot-scout-7ee4e063",
+  "name": "Screenshot Scout",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "screenshot",
+      "description": "用 Screenshot Scout 将指定网页捕获为 JPEG 截图，返回临时结果地址及上游原始捕获信息。",
+      "ref_syntax": "screenshot-scout-7ee4e063@screenshot=<URL 编码后的 http(s) 网页地址>",
+      "examples": [
+        "screenshot-scout-7ee4e063@screenshot=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "被捕获的网页地址"
+          },
+          "format": {
+            "type": "string",
+            "enum": ["jpg"]
+          },
+          "mode": {
+            "type": "string",
+            "enum": ["url_only"]
+          },
+          "capture": {
+            "type": "object",
+            "description": "上游 capture_screenshot 返回的捕获信息；纯文本结果会按实际内容封装为 resultUrl 或 text"
+          }
+        },
+        "required": ["url", "format", "mode", "capture"]
+      }
+    },
+    {
+      "type": "image",
+      "description": "用 Screenshot Scout 将指定网页捕获为 PNG 图片，返回临时结果地址及上游原始捕获信息。",
+      "ref_syntax": "screenshot-scout-7ee4e063@image=<URL 编码后的 http(s) 网页地址>",
+      "examples": [
+        "screenshot-scout-7ee4e063@image=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "被捕获的网页地址"
+          },
+          "format": {
+            "type": "string",
+            "enum": ["png"]
+          },
+          "mode": {
+            "type": "string",
+            "enum": ["url_only"]
+          },
+          "capture": {
+            "type": "object",
+            "description": "上游 capture_screenshot 返回的捕获信息；纯文本结果会按实际内容封装为 resultUrl 或 text"
+          }
+        },
+        "required": ["url", "format", "mode", "capture"]
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "用 Screenshot Scout 将指定网页捕获为 PDF，返回临时结果地址及上游原始捕获信息。",
+      "ref_syntax": "screenshot-scout-7ee4e063@pdf=<URL 编码后的 http(s) 网页地址>",
+      "examples": [
+        "screenshot-scout-7ee4e063@pdf=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "被捕获的网页地址"
+          },
+          "format": {
+            "type": "string",
+            "enum": ["pdf"]
+          },
+          "mode": {
+            "type": "string",
+            "enum": ["url_only"]
+          },
+          "capture": {
+            "type": "object",
+            "description": "上游 capture_screenshot 返回的捕获信息；纯文本结果会按实际内容封装为 resultUrl 或 text"
+          }
+        },
+        "required": ["url", "format", "mode", "capture"]
+      }
+    },
+    {
+      "type": "webpage",
+      "description": "用 Screenshot Scout 读取指定网页的 Markdown 内容，并附带上游返回的结构化元数据（如有）。",
+      "ref_syntax": "screenshot-scout-7ee4e063@webpage=<URL 编码后的 http(s) 网页地址>",
+      "examples": [
+        "screenshot-scout-7ee4e063@webpage=https%3A%2F%2Fexample.com%2F"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "被读取的网页地址"
+          },
+          "markdown": {
+            "type": "string",
+            "description": "网页的 Markdown 内容"
+          },
+          "metadata": {
+            "type": "object",
+            "description": "上游 get_webpage_markdown 返回的结构化元数据（如有）"
+          }
+        },
+        "required": ["url", "markdown"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "lintelly-hr-deutschland-2aeef4f3",
+  "revision": "559fd2ba656f35e4afbbd67a37907ec9a73e6f27",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4720,
+      "output": 4699,
+      "reasoning": 19407,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 161725
+}
