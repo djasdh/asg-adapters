@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "easygroupflights-9eb01889"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "easygroupflights-9eb01889"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "easygroupflights-9eb01889@flight=<offer_id>",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "easygroupflights-9eb01889",
+  "reason": "检查失败",
+  "elapsedMs": 734
+}

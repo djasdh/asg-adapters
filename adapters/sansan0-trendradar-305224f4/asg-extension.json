@@ -1,0 +1,58 @@
+{
+  "id": "sansan0-trendradar-305224f4",
+  "name": "TrendRadar 热点新闻",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "news",
+      "description": "TrendRadar 抓取并缓存的单条热点新闻，可按最新列表、指定日期或关键词搜索结果定位。",
+      "ref_syntax": "sansan0-trendradar-305224f4@news=<latest|date:YYYY-MM-DD|search:base64url(关键词)>:<序号>",
+      "examples": [
+        "sansan0-trendradar-305224f4@news=latest:1",
+        "sansan0-trendradar-305224f4@news=date:2026-12-20:1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "url": { "type": "string" },
+          "source": { "type": "string" },
+          "date": { "type": "string" },
+          "rank": { "type": "integer" }
+        },
+        "required": ["title"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "trend",
+      "description": "TrendRadar 汇总的热点话题，可按当前、每日、每周或每月模式及榜单序号定位。",
+      "ref_syntax": "sansan0-trendradar-305224f4@trend=<current|daily|weekly|monthly>:<序号>",
+      "examples": [
+        "sansan0-trendradar-305224f4@trend=current:1",
+        "sansan0-trendradar-305224f4@trend=weekly:1"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "rank": { "type": "integer" },
+          "mode": { "type": "string" }
+        },
+        "required": ["title"],
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:sansan0-trendradar-305224f4",
+      "name": "TrendRadar 新闻搜索",
+      "description": "在 TrendRadar 已抓取的历史新闻中按关键词搜索，返回可继续解析的新闻引用。"
+    }
+  ]
+}

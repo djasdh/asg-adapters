@@ -1,0 +1,67 @@
+{
+  "id": "screenfire-626df305",
+  "name": "ScreenFire 门店屏幕与菜单",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:screenfire-626df305",
+      "name": "screenfire-626df305",
+      "description": "按名称、分类、描述、标签搜索当前 ScreenFire 门店菜单中的商品，返回可定位到具体商品的引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "overview",
+      "description": "当前授权门店的概览：屏幕及在线状态、商品分类与数量、是否接入来源系统。",
+      "ref_syntax": "screenfire-626df305@overview=current",
+      "examples": ["screenfire-626df305@overview=current"],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "collection",
+      "description": "当前门店的完整菜单商品集合，每个条目是指向具体 product 的引用记录。",
+      "ref_syntax": "screenfire-626df305@menu=all",
+      "examples": ["screenfire-626df305@menu=all"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": { "type": "string" },
+                "text": { "type": "string" }
+              },
+              "required": ["ref"]
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "product",
+      "description": "菜单中的单个商品，包含名称、分类、价格、库存/可售状态、描述、标签和徽章等行内字段。引用键由分类名和商品名的 JSON 数组经 encodeURIComponent 编码得到，可从 menu=all 的条目中获得。",
+      "ref_syntax": "screenfire-626df305@product=<encodeURIComponent(JSON.stringify([分类名,商品名]))>",
+      "examples": ["screenfire-626df305@product=%5B%22Coffee%22%2C%22Latte%22%5D"],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "screen",
+      "description": "门店中的一块屏幕及其概览信息，例如当前展示内容和是否在线。引用键取自概览响应中屏幕的 id、screenId、name 或 title，可从 overview=current 的 screens 中获得。",
+      "ref_syntax": "screenfire-626df305@screen=<encodeURIComponent(屏幕标识)>",
+      "examples": ["screenfire-626df305@screen=Main%20TV"],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

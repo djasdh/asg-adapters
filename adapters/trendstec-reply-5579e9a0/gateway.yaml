@@ -1,0 +1,16 @@
+search:
+  sources:
+    trendstec_reply_5579e9a0_list_clients:
+      type: mcp
+      adapter_only: true
+      tool: list_clients
+      transport:
+        type: http
+        url: "https://trendstec.com/mcp"
+        headers:
+          Authorization: "env:TRENDSTEC_REPLY_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  trendstec-reply-5579e9a0:
+    mcp_sources:
+      - trendstec_reply_5579e9a0_list_clients

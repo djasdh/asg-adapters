@@ -1,0 +1,18 @@
+{
+  "adapterId": "good-nature-vibe-catalog-dec066b6",
+  "revision": "24cd281a645c75025bdbe4a418decbe88232d0a1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 7845,
+      "output": 5122,
+      "reasoning": 22440,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 173975
+}

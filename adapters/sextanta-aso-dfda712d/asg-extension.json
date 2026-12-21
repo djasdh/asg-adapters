@@ -1,0 +1,51 @@
+{
+  "id": "sextanta-aso-dfda712d",
+  "name": "Sextanta ASO",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "search-result",
+      "description": "某国家 App Store 关键词搜索结果集合，条目引用到 store 对象",
+      "ref_syntax": "sextanta-aso-dfda712d@search-result=<国家代码>/<查询词>",
+      "examples": [
+        "sextanta-aso-dfda712d@search-result=us/fitness"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "store",
+      "description": "App Store 应用条目，包含标题、副标题、开发者、评分、版本与历史信息",
+      "ref_syntax": "sextanta-aso-dfda712d@store=<应用数字 ID>",
+      "examples": [
+        "sextanta-aso-dfda712d@store=389801252"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "review",
+      "description": "标题、副标题和关键词字段的 App Review 与元数据检查结果",
+      "ref_syntax": "sextanta-aso-dfda712d@review=<标题>/<副标题>/<关键词字段>",
+      "examples": [
+        "sextanta-aso-dfda712d@review=Fitness%20Coach/Personal%20trainer/workout%2Cgym"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:sextanta-aso-dfda712d",
+      "name": "Sextanta ASO 应用搜索",
+      "description": "检索美国区 App Store 应用，结果引用到可独立读取的 store 对象"
+    }
+  ]
+}

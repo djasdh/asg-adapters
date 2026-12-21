@@ -747,6 +747,23 @@
     "status": "failed"
   },
   {
+    "adapterId": "sansan0-trendradar-305224f4",
+    "platforms": [
+      "docker",
+      "feishu",
+      "rss",
+      "wechat",
+      "dingtalk"
+    ],
+    "domain": "chinese",
+    "repo": "sansan0/TrendRadar",
+    "objects": [
+      "news",
+      "trend"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -929,6 +946,19 @@
       "file"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "trendstec-reply-5579e9a0",
+    "platforms": [
+      "telegram"
+    ],
+    "domain": "social",
+    "repo": "Trendstec/reply-mcp",
+    "url": "https://trendstec.com/mcp",
+    "objects": [
+      "agency"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "henrycrawl-youtube-42db8655",
@@ -1260,6 +1290,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "screenfire-626df305",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "kalyanram23/screenfire-mcp",
+    "url": "https://console.screenfire.ai/mcp",
+    "objects": [
+      "overview",
+      "collection",
+      "product",
+      "screen"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -1568,6 +1612,22 @@
       "schema"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "good-nature-vibe-catalog-dec066b6",
+    "platforms": [
+      "nature"
+    ],
+    "domain": "research",
+    "repo": "aiagentcycle/gnv-catalog-mcp",
+    "url": "https://catalog-mcp.goodnaturevibe.com/mcp",
+    "objects": [
+      "product",
+      "knowledge",
+      "profile",
+      "contact"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -1929,6 +1989,21 @@
     "url": "https://www.pops4.com/boards/mcp",
     "objects": [
       "company"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "the-infxl-angle-12e22efc",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "infxl/angle-mcp",
+    "url": "https://mcp.angle.app.infxl.com/mcp",
+    "objects": [
+      "sample-brief",
+      "company",
+      "brief",
+      "collection",
+      "account"
     ],
     "status": "failed"
   },
@@ -2882,6 +2957,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "sextanta-aso-dfda712d",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "kodsgn/sextanta-aso-mcp",
+    "url": "https://api.sextanta.com/mcp",
+    "objects": [
+      "search-result",
+      "store",
+      "review"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -3230,6 +3318,17 @@
     "url": "https://www.sparkflights.com/mcp/search",
     "objects": [
       "route"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "easygroupflights-9eb01889",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "codeblockssk/easygroupflights-mcp",
+    "url": "https://mcp.easygroupflights.com/mcp",
+    "objects": [
+      "flight"
     ],
     "status": "failed"
   }

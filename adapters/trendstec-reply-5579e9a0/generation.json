@@ -1,0 +1,18 @@
+{
+  "adapterId": "trendstec-reply-5579e9a0",
+  "revision": "9b3f95ce4df5a90804bb30ab292eb2535d4f5884",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3107,
+      "output": 2765,
+      "reasoning": 10431,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 80222
+}

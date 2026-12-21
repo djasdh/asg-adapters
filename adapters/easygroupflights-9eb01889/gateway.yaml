@@ -1,0 +1,13 @@
+search:
+  sources:
+    easygroupflights_get_offer:
+      type: mcp
+      adapter_only: true
+      tool: egf_get_offer
+      transport:
+        type: http
+        url: "https://mcp.easygroupflights.com/mcp"
+      timeout_ms: 30000
+extensions:
+  easygroupflights-9eb01889:
+    mcp_sources: [easygroupflights_get_offer]

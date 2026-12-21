@@ -1,0 +1,41 @@
+{
+  "id": "trendstec-reply-5579e9a0",
+  "name": "Trendstec Reply 客户工作区",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "agency",
+      "description": "代理机构通过 list_clients 管理的客户工作区。agency=list 返回只读集合，集合项可继续解析为单个客户工作区。",
+      "ref_syntax": "trendstec-reply-5579e9a0@agency=<list|id:ID>",
+      "examples": [
+        "trendstec-reply-5579e9a0@agency=list"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "集合地址返回 data.items 引用数组；单条地址返回 list_clients 中对应的原始客户工作区对象。",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": ["ref", "text"]
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

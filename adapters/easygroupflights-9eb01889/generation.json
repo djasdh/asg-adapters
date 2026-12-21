@@ -1,0 +1,18 @@
+{
+  "adapterId": "easygroupflights-9eb01889",
+  "revision": "52e2ee9a55f12e835f7f4ebc1c4c0fd0582925b1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5981,
+      "output": 1834,
+      "reasoning": 5477,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 94220
+}

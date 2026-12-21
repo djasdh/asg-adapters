@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "trendstec-reply-5579e9a0"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:TRENDSTEC_REPLY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:trendstec_reply_5579e9a0_list_clients",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "trendstec-reply-5579e9a0"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "trendstec-reply-5579e9a0@agency=list",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "trendstec-reply-5579e9a0",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 607
+}

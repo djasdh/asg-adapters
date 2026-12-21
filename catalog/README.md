@@ -1,4 +1,4 @@
-# 已生成 214 个适配器
+# 已生成 221 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -49,6 +49,7 @@
 - [me-ai-know-memory-852643ae](../adapters/me-ai-know-memory-852643ae/) · chinese · failed · profile、workspace
 - [china-news-feed-5b838b29](../adapters/china-news-feed-5b838b29/) · chinese · failed · news、feed
 - [ai-4b388b4f](../adapters/ai-4b388b4f/) · chinese · failed · answer、law
+- [sansan0-trendradar-305224f4](../adapters/sansan0-trendradar-305224f4/) · chinese · failed · news、trend
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [mattermost-491dea2a](../adapters/mattermost-491dea2a/) · social · failed · post
@@ -62,6 +63,7 @@
 - [agentmsgr-0c3a2f1b](../adapters/agentmsgr-0c3a2f1b/) · social · untested · chat、message、collection
 - [xcircle-055518dc](../adapters/xcircle-055518dc/) · social · failed · profile、post、thread
 - [telefindr-global-telegram-search-osi-bea52ebd](../adapters/telefindr-global-telegram-search-osi-bea52ebd/) · social · failed · channel、group、file
+- [trendstec-reply-5579e9a0](../adapters/trendstec-reply-5579e9a0/) · social · untested · agency
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -84,6 +86,7 @@
 - [yt-to-text-youtube-transcript-ce0a176e](../adapters/yt-to-text-youtube-transcript-ce0a176e/) · multimedia · untested · transcript、listing
 - [pleosa-6899c471](../adapters/pleosa-6899c471/) · multimedia · untested · capability、account、collection
 - [youtube-transcripts-search-jobs-ston-d2a7d73f](../adapters/youtube-transcripts-search-jobs-ston-d2a7d73f/) · multimedia · failed · transcript、channel、comment
+- [screenfire-626df305](../adapters/screenfire-626df305/) · multimedia · untested · overview、collection、product、screen
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -105,6 +108,7 @@
 - [common-paper-a3d2715f](../adapters/common-paper-a3d2715f/) · research · failed · contract
 - [newscatcher-e34a02cd](../adapters/newscatcher-e34a02cd/) · research · failed · news
 - [scigantic-9e428b35](../adapters/scigantic-9e428b35/) · research · partial · dataset、schema
+- [good-nature-vibe-catalog-dec066b6](../adapters/good-nature-vibe-catalog-dec066b6/) · research · failed · product、knowledge、profile、contact
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -130,6 +134,7 @@
 - [jawad-khan-portfolio-066354bc](../adapters/jawad-khan-portfolio-066354bc/) · finance · partial · portfolio、profile、project
 - [robosystems-bridge-953f4594](../adapters/robosystems-bridge-953f4594/) · finance · untested · graph、collection
 - [pops4-filing-boards-1463402e](../adapters/pops4-filing-boards-1463402e/) · finance · failed · company
+- [the-infxl-angle-12e22efc](../adapters/the-infxl-angle-12e22efc/) · finance · failed · sample-brief、company、brief、collection、account
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
@@ -189,6 +194,7 @@
 - [pangolinfo-e-commerce-amazon-data-ed5bcc89](../adapters/pangolinfo-e-commerce-amazon-data-ed5bcc89/) · commerce · failed · product、review、search-result
 - [unofficial-kroger-38744d40](../adapters/unofficial-kroger-38744d40/) · commerce · failed · store、product
 - [juegos-de-oferta-precios-de-juegos-64761f96](../adapters/juegos-de-oferta-precios-de-juegos-64761f96/) · commerce · failed · game、price、store
+- [sextanta-aso-dfda712d](../adapters/sextanta-aso-dfda712d/) · commerce · failed · search-result、store、review
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -214,3 +220,4 @@
 - [whalesync-0a332509](../adapters/whalesync-0a332509/) · geo · untested · issue
 - [buddygeo-maps-geocoding-ai-address-r-4e1ed56d](../adapters/buddygeo-maps-geocoding-ai-address-r-4e1ed56d/) · geo · untested · address
 - [sparkflights-6656d058](../adapters/sparkflights-6656d058/) · geo · failed · route
+- [easygroupflights-9eb01889](../adapters/easygroupflights-9eb01889/) · geo · failed · flight
