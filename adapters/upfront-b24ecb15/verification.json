@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "upfront-b24ecb15"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "upfront-b24ecb15"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "upfront-b24ecb15@event=Knicks",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "upfront-b24ecb15@venue=MetLife%20Stadium",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:upfront-b24ecb15",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "upfront-b24ecb15",
+  "reason": "检查失败",
+  "elapsedMs": 729
+}

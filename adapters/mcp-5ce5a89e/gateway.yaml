@@ -1,0 +1,50 @@
+search:
+  sources:
+    xzb_search_campus_jobs:
+      type: mcp
+      adapter_only: true
+      tool: search_campus_jobs
+      transport:
+        type: http
+        url: "https://xiaozhaobao.com.cn/mcp"
+      timeout_ms: 30000
+    xzb_get_job_detail:
+      type: mcp
+      adapter_only: true
+      tool: get_job_detail
+      transport:
+        type: http
+        url: "https://xiaozhaobao.com.cn/mcp"
+      timeout_ms: 30000
+    xzb_get_company_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_company_profile
+      transport:
+        type: http
+        url: "https://xiaozhaobao.com.cn/mcp"
+      timeout_ms: 30000
+    xzb_list_urgent_deadlines:
+      type: mcp
+      adapter_only: true
+      tool: list_urgent_deadlines
+      transport:
+        type: http
+        url: "https://xiaozhaobao.com.cn/mcp"
+      timeout_ms: 30000
+    xzb_get_stats:
+      type: mcp
+      adapter_only: true
+      tool: get_stats
+      transport:
+        type: http
+        url: "https://xiaozhaobao.com.cn/mcp"
+      timeout_ms: 30000
+extensions:
+  mcp-5ce5a89e:
+    mcp_sources:
+      - xzb_search_campus_jobs
+      - xzb_get_job_detail
+      - xzb_get_company_profile
+      - xzb_list_urgent_deadlines
+      - xzb_get_stats

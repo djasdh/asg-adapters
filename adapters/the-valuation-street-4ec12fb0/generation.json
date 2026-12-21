@@ -1,0 +1,18 @@
+{
+  "adapterId": "the-valuation-street-4ec12fb0",
+  "revision": "0348a33bb2ecb47529e2b80f417931bc25eb1331",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3268,
+      "output": 1789,
+      "reasoning": 9252,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 67045
+}

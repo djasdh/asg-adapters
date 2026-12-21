@@ -1,0 +1,18 @@
+{
+  "adapterId": "startups-espa-olas-press-desk-3c58e586",
+  "revision": "e49b0d331d17e3ae1974ac030a1504b24f0bd284",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2642,
+      "output": 4619,
+      "reasoning": 20308,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 149774
+}

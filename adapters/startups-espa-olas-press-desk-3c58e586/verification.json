@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "startups-espa-olas-press-desk-3c58e586"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "startups-espa-olas-press-desk-3c58e586"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "startups-espa-olas-press-desk-3c58e586@agency=startups-espanolas.es",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "startups-espa-olas-press-desk-3c58e586@release=startups-espanolas.es|https://startups-espanolas.es/notas-de-prensa/",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:startups-espa-olas-press-desk-3c58e586",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "startups-espa-olas-press-desk-3c58e586",
+  "reason": "检查失败",
+  "elapsedMs": 710
+}

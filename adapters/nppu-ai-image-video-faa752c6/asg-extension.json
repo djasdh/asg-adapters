@@ -1,0 +1,30 @@
+{
+  "id": "nppu-ai-image-video-faa752c6",
+  "name": "NPPU AI 图像与视频工具目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "NPPU 按次计费的图像与视频工具目录条目，可读取工具用途、输入参数与报价。目录读取工具无需登录。",
+      "ref_syntax": "nppu-ai-image-video-faa752c6@api=<工具名>",
+      "examples": [
+        "nppu-ai-image-video-faa752c6@api=search_tools",
+        "nppu-ai-image-video-faa752c6@api=get_tool"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:nppu-ai-image-video-faa752c6",
+      "name": "NPPU 工具目录",
+      "description": "按关键词搜索 NPPU 的 AI 图像、视频工具，并返回可继续查看参数与报价的目录条目引用。"
+    }
+  ]
+}

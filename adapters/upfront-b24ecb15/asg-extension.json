@@ -1,0 +1,47 @@
+{
+  "id": "upfront-b24ecb15",
+  "name": "UPFRONT 票务",
+  "description": "读取 UPFRONT 在售活动的最低价与全包报价、票档，以及场馆指南和布局。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:upfront-b24ecb15",
+      "name": "UPFRONT 活动搜索",
+      "description": "按球队、艺人、场馆或关键词检索 UPFRONT 在售的美国活动，返回可解析的活动引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "event",
+      "description": "一场在售活动及其 UPFRONT 全包报价或票档。ref 优先使用 find_events 返回的活动标识，也可使用可检索名称；名称引用会解析到最匹配或最早的一场。",
+      "ref_syntax": "upfront-b24ecb15@event=<URL 编码的事件 ID 或检索名称>",
+      "examples": [
+        "upfront-b24ecb15@event=Knicks",
+        "upfront-b24ecb15@event=Olivia%20Rodrigo"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "保留 compare_prices 返回的活动字段，并内嵌 prices 或 listings 报价列表。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "venue",
+      "description": "UPFRONT 场馆指南，包含入场、行李、交通、餐饮等信息，并在可用时附带三维场馆布局。",
+      "ref_syntax": "upfront-b24ecb15@venue=<URL 编码的场馆名称或标识>",
+      "examples": [
+        "upfront-b24ecb15@venue=MetLife%20Stadium",
+        "upfront-b24ecb15@venue=Lumen%20Field"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "venue_info 返回的场馆指南字段；若 get_venue_layout 成功，则附加 layout。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

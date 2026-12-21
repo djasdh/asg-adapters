@@ -1,0 +1,25 @@
+{
+  "id": "the-valuation-street-4ec12fb0",
+  "name": "The Valuation Street",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "sheet",
+      "description": "某只股票的 15 年 Street Sheet 财务数据，通过上游只读工具 get_street_sheet 读取；需要已授权的 Valuation Street 访问令牌。",
+      "ref_syntax": "the-valuation-street-4ec12fb0@sheet=<ticker>",
+      "examples": [
+        "the-valuation-street-4ec12fb0@sheet=AAPL",
+        "the-valuation-street-4ec12fb0@sheet=MSFT"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_street_sheet 返回的结构化 Street Sheet；字段以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

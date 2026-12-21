@@ -459,6 +459,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "mcp-5ce5a89e",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "kknee-dev/recruit-hub",
+    "url": "https://xiaozhaobao.com.cn/mcp",
+    "objects": [
+      "job",
+      "company",
+      "deadlines",
+      "stats"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -677,6 +691,17 @@
     "url": "https://mcp.csoluble.media/api/mcp",
     "objects": [
       "podcast"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "nppu-ai-image-video-faa752c6",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "nppu-prog/nppu-mcp",
+    "url": "https://nppu.ai/mcp",
+    "objects": [
+      "api"
     ],
     "status": "failed"
   },
@@ -1053,6 +1078,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "the-valuation-street-4ec12fb0",
+    "platforms": [
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "thevaluationstreet/mcp-server",
+    "url": "https://thevaluationstreet.com/api/mcp/pro",
+    "objects": [
+      "sheet"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -1271,6 +1310,25 @@
     "status": "failed"
   },
   {
+    "adapterId": "youtube-transcripts-search-summaries-22348287",
+    "platforms": [
+      "youtube",
+      "apify",
+      "youtube-api",
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "gunnargray-dev/youtube-transcripts-mcp",
+    "url": "https://parallelstudio--youtube-transcripts-mcp.apify.actor/mcp",
+    "objects": [
+      "video",
+      "transcript",
+      "chapters",
+      "summary"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -1461,6 +1519,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "startups-espa-olas-press-desk-3c58e586",
+    "platforms": [],
+    "domain": "news",
+    "repo": "martinschenk/startups-espanolas-mcp",
+    "url": "https://app.startups-espanolas.es/mcp",
+    "objects": [
+      "agency",
+      "release"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -1586,6 +1656,18 @@
     "objects": [
       "game",
       "price"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "upfront-b24ecb15",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "UPFRONTtickets/ai",
+    "url": "https://api.upfront.tickets/mcp",
+    "objects": [
+      "event",
+      "venue"
     ],
     "status": "failed"
   },
@@ -1747,6 +1829,19 @@
     "objects": [
       "campaign",
       "client"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "parseapi-74e9673e",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "parseapi/mcp",
+    "url": "https://mcp.parseapi.com",
+    "objects": [
+      "email",
+      "place",
+      "weather"
     ],
     "status": "untested"
   }

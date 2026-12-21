@@ -1,0 +1,23 @@
+search:
+  sources:
+    startups_es_ver_medios:
+      type: mcp
+      adapter_only: true
+      tool: ver_medios
+      transport:
+        type: http
+        url: "https://app.startups-espanolas.es/mcp"
+      timeout_ms: 30000
+    startups_es_buscar_notas:
+      type: mcp
+      adapter_only: true
+      tool: buscar_notas
+      transport:
+        type: http
+        url: "https://app.startups-espanolas.es/mcp"
+      timeout_ms: 30000
+extensions:
+  startups-espa-olas-press-desk-3c58e586:
+    mcp_sources:
+      - startups_es_ver_medios
+      - startups_es_buscar_notas
