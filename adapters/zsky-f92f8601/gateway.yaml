@@ -1,0 +1,21 @@
+search:
+  sources:
+    zsky_about:
+      type: mcp
+      adapter_only: true
+      tool: zsky_about
+      transport:
+        type: http
+        url: https://mcp.zsky.ai/mcp
+      timeout_ms: 30000
+    zsky_usage:
+      type: mcp
+      adapter_only: true
+      tool: zsky_usage
+      transport:
+        type: http
+        url: https://mcp.zsky.ai/mcp
+      timeout_ms: 30000
+extensions:
+  zsky-f92f8601:
+    mcp_sources: [zsky_about, zsky_usage]

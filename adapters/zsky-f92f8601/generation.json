@@ -1,0 +1,18 @@
+{
+  "adapterId": "zsky-f92f8601",
+  "revision": "0793017aebc2c32f1033ebcd2e3578081aaa598d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 48580,
+      "output": 2647,
+      "reasoning": 4279,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 35877
+}

@@ -1,0 +1,32 @@
+search:
+  sources:
+    vouch_d5c93800_ask:
+      type: mcp
+      adapter_only: true
+      tool: ask
+      transport:
+        type: http
+        url: https://vouchindex.dev/mcp
+      timeout_ms: 30000
+    vouch_d5c93800_topic:
+      type: mcp
+      adapter_only: true
+      tool: topic
+      transport:
+        type: http
+        url: https://vouchindex.dev/mcp
+      timeout_ms: 30000
+    vouch_d5c93800_asked:
+      type: mcp
+      adapter_only: true
+      tool: asked
+      transport:
+        type: http
+        url: https://vouchindex.dev/mcp
+      timeout_ms: 30000
+extensions:
+  vouch-d5c93800:
+    mcp_sources:
+      - vouch_d5c93800_ask
+      - vouch_d5c93800_topic
+      - vouch_d5c93800_asked

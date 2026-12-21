@@ -1,0 +1,18 @@
+{
+  "adapterId": "cymosoft-a0d1a6c0",
+  "revision": "1.0.0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2300,
+      "output": 1927,
+      "reasoning": 5207,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 47275
+}

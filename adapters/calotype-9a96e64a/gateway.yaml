@@ -1,0 +1,15 @@
+search:
+  sources:
+    calotype_screenshot:
+      type: mcp
+      adapter_only: true
+      tool: screenshot
+      transport:
+        type: http
+        url: "https://calotype.dev/mcp?ref=mcp-registry"
+        headers:
+          Authorization: "env:CALOTYPE_AUTHORIZATION"
+      timeout_ms: 120000
+extensions:
+  calotype-9a96e64a:
+    mcp_sources: [calotype_screenshot]

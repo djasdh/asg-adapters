@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "zsky-f92f8601"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "zsky-f92f8601"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "zsky-f92f8601@service=current",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "zsky-f92f8601@usage=current",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "zsky-f92f8601",
+  "version": "0.1.0",
+  "packageSha256": "5308d01d5c7e94723634ec6e2c2e2121d90cc079d6082ad5722c03110494a6ff",
+  "reason": "检查失败",
+  "elapsedMs": 1253
+}

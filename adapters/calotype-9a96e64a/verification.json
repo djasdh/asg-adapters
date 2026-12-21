@@ -1,0 +1,53 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "calotype-9a96e64a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CALOTYPE_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:calotype_screenshot",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "calotype-9a96e64a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "calotype-9a96e64a@screenshot=https%3A%2F%2Fexample.com",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "calotype-9a96e64a",
+  "version": "0.1.0",
+  "packageSha256": "b01afc929489a135bc29eaaac676d11963b3bdc12cb0c0cffab121724561be9e",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 906
+}

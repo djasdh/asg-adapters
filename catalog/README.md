@@ -1,4 +1,4 @@
-# 已生成 642 个适配器
+# 已生成 650 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -30,6 +30,7 @@
 - [amazon-ludodelot](../adapters/amazon-ludodelot/) · commerce · passed · product
 - [amber-finance-f175b804](../adapters/amber-finance-f175b804/) · finance · partial · company、filing、stock
 - [amit-automations-for-apify-cac4863b](../adapters/amit-automations-for-apify-cac4863b/) · developer · untested · contact、dataset、subtitle
+- [analyticstrend-d0359134](../adapters/analyticstrend-d0359134/) · data · untested · product、event、trend
 - [antiwave-personal-voice-writing-stud-b511a786](../adapters/antiwave-personal-voice-writing-stud-b511a786/) · chinese · untested · account、recent
 - [anythink-all-in-one-backend-data-aut-b339302b](../adapters/anythink-all-in-one-backend-data-aut-b339302b/) · data · untested · workflow、workflows、file、files、api
 - [apick-b2b-356eb698](../adapters/apick-b2b-356eb698/) · web · untested · package、email
@@ -81,6 +82,7 @@
 - [bump-fm-artist-audio-23fa85de](../adapters/bump-fm-artist-audio-23fa85de/) · multimedia · untested · audio
 - [calibration-ledger-forecast-track-re-9437fdd5](../adapters/calibration-ledger-forecast-track-re-9437fdd5/) · geo · untested · track-record
 - [calori-313acd06](../adapters/calori-313acd06/) · commerce · untested · user
+- [calotype-9a96e64a](../adapters/calotype-9a96e64a/) · web · untested · screenshot
 - [can-i-pay-with-crypto-822723e9](../adapters/can-i-pay-with-crypto-822723e9/) · finance · failed · store、crypto
 - [canopy-fe274e8b](../adapters/canopy-fe274e8b/) · commerce · untested · product、price
 - [capit-net-30f4b650](../adapters/capit-net-30f4b650/) · social · untested · city、album、chat、email
@@ -154,12 +156,14 @@
 - [cryptonews-is-1bfb42b4](../adapters/cryptonews-is-1bfb42b4/) · news · untested · news、crypto
 - [currencykit-0886f27f](../adapters/currencykit-0886f27f/) · developer · untested · exchange-rate
 - [cutpro-0e137b61](../adapters/cutpro-0e137b61/) · multimedia · untested · model、generation
+- [cymosoft-a0d1a6c0](../adapters/cymosoft-a0d1a6c0/) · chinese · failed · profile
 - [czb-news-21e95d18](../adapters/czb-news-21e95d18/) · news · untested · briefs、topics、alerts、article
 - [dacrel-droit-fran-ais-ue-date-et-v-r-210433a6](../adapters/dacrel-droit-fran-ais-ue-date-et-v-r-210433a6/) · research · untested · citation、law
 - [dailymeteo-45d5dee6](../adapters/dailymeteo-45d5dee6/) · geo · failed · climate、location、weather
 - [databook-nyc-35af2e6b](../adapters/databook-nyc-35af2e6b/) · data · untested · contract、law、project
 - [dearkarl-2a5ca4ad](../adapters/dearkarl-2a5ca4ad/) · geo · untested · address、collection、file
 - [debitura-cross-border-debt-collectio-d0371f2d](../adapters/debitura-cross-border-debt-collectio-d0371f2d/) · productivity · untested · coverage
+- [depesh-86d1217d](../adapters/depesh-86d1217d/) · other · untested · inbox、message、contact、file
 - [desktop-steward-ea9a1d11](../adapters/desktop-steward-ea9a1d11/) · developer · failed · file、pdf、folder、file_search
 - [dev-snaplab-snaplab-d37d5aed](../adapters/dev-snaplab-snaplab-d37d5aed/) · web · untested · screenshot、pdf、image、usage
 - [discortics-discord-fc8e1300](../adapters/discortics-discord-fc8e1300/) · social · failed · server、server_list
@@ -210,6 +214,7 @@
 - [fodda-earnings-intelligence-3e59b43d](../adapters/fodda-earnings-intelligence-3e59b43d/) · finance · untested · earnings、company、trend
 - [forgekit-website-contact-email-socia-858aa0c0](../adapters/forgekit-website-contact-email-socia-858aa0c0/) · web · untested · contact
 - [formsfort-e2d86531](../adapters/formsfort-e2d86531/) · web · failed · form
+- [freedom-edd4ae97](../adapters/freedom-edd4ae97/) · public · failed · deployment、poll
 - [freepost-460f175d](../adapters/freepost-460f175d/) · chinese · untested · post
 - [frenchie-fbd36036](../adapters/frenchie-fbd36036/) · developer · untested · file、image、transcript
 - [fulfillbot-china-sourcing-dropshippi-3bfb8217](../adapters/fulfillbot-china-sourcing-dropshippi-3bfb8217/) · chinese · failed · overview、shipping_estimate、help、sourcing_request、quote、purchase_order、product、inventory、dropshipping_order、shipment、wallet、wallet_ledger
@@ -284,6 +289,7 @@
 - [japan-financial-watch-570950a6](../adapters/japan-financial-watch-570950a6/) · finance · partial · company、earnings、price
 - [japanese-law-diet-records-e-gov-c85e82bc](../adapters/japanese-law-diet-records-e-gov-c85e82bc/) · public · untested · law、article、citation
 - [jasonjarvan-zhihu-collections-ecf38259](../adapters/jasonjarvan-zhihu-collections-ecf38259/) · chinese · failed · collection
+- [jaybird-digital-8ce2d34a](../adapters/jaybird-digital-8ce2d34a/) · web · partial · domain
 - [joinbot-704448be](../adapters/joinbot-704448be/) · web · untested · answer
 - [joxo-23187666](../adapters/joxo-23187666/) · social · failed · project、collection、task
 - [json-schema-enforcer-atom-b87211ca](../adapters/json-schema-enforcer-atom-b87211ca/) · news · untested · verdict
@@ -594,6 +600,7 @@
 - [viroo-ai-64927a13](../adapters/viroo-ai-64927a13/) · multimedia · failed · workflow
 - [viventii-events-leisure-pois-tickets-1176e02f](../adapters/viventii-events-leisure-pois-tickets-1176e02f/) · entertainment · untested · event、place、ticket
 - [vortex-zero-de3d7cd6](../adapters/vortex-zero-de3d7cd6/) · social · partial · icon、chat、form
+- [vouch-d5c93800](../adapters/vouch-d5c93800/) · productivity · partial · api、review、task
 - [vox-by-leefast-68576a3c](../adapters/vox-by-leefast-68576a3c/) · multimedia · untested · locale_catalog、credit_balance
 - [wafflebase-a9e69f1c](../adapters/wafflebase-a9e69f1c/) · productivity · untested · document、note、sheet、slide
 - [walmart-by-kompy-9bc39360](../adapters/walmart-by-kompy-9bc39360/) · commerce · untested · product、price、review
@@ -642,3 +649,4 @@
 - [zillow-property-data-zillodata-95ad8d42](../adapters/zillow-property-data-zillodata-95ad8d42/) · data · untested · listing
 - [zip-codes-com-location-intelligence-6361af9c](../adapters/zip-codes-com-location-intelligence-6361af9c/) · geo · untested · location、address
 - [ziptax-sales-tax-25736835](../adapters/ziptax-sales-tax-25736835/) · geo · untested · location、account
+- [zsky-f92f8601](../adapters/zsky-f92f8601/) · social · failed · service、usage

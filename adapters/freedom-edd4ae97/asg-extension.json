@@ -1,0 +1,29 @@
+{
+  "id": "freedom-edd4ae97",
+  "name": "Freedom Tool",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "deployment",
+      "description": "Freedom Tool 独立投票部署（deployment）的公开信息",
+      "ref_syntax": "freedom-edd4ae97@deployment=<id>",
+      "examples": ["freedom-edd4ae97@deployment=1"],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "poll",
+      "description": "Freedom Tool 公民投票（poll）的公开信息",
+      "ref_syntax": "freedom-edd4ae97@poll=<id>",
+      "examples": ["freedom-edd4ae97@poll=1"],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

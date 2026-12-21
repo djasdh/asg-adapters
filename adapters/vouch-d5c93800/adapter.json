@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "vouch-d5c93800",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "74607f1f638040f0e1609ced7752ee0a586d7e4b62df4ff46cd6fe3d2951e94d",
+    "index.mjs": "1447552ac07c43293ce478c2eb39362a40be684161c8494d79c6fb892c6327a0",
+    "gateway.yaml": "d749c62b8bc5ac41f7e430199c351d05f55c20db3cfb71c58d1a83b9b2e0ade8"
+  }
+}

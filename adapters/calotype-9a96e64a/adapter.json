@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "calotype-9a96e64a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "CALOTYPE_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "2a96a7bafe5a3da9315fab473c584f7e1ce64e5a0d2b4777fbbaac02ce49b9cb",
+    "index.mjs": "34c7b559cc48cbc9c9ac3d516f613b933bac070b6611b75b5fbea7bfde9e5a4a",
+    "gateway.yaml": "13c479156c3c3dc48592c37c0170150fc71348a7a7d07e548cb8b7eb84c49434"
+  }
+}

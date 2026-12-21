@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "jaybird-digital-8ce2d34a",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "d2c84979b1535a22b1b6b58e36be2659b23ad05c3a3d9cee6bdc84208b5bd401",
+    "index.mjs": "8cf4567bd9026d22d71164b6f0a35c49e9bbc5f53f6639c4af8941b33e998a37",
+    "gateway.yaml": "6b33a8a93292a1e19d1efbce89e806165665ea05ecc870939b99345307a1a358"
+  }
+}

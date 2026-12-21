@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "freedom-edd4ae97"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "freedom-edd4ae97"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "freedom-edd4ae97@deployment=1",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "freedom-edd4ae97@poll=1",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "freedom-edd4ae97",
+  "version": "0.1.0",
+  "packageSha256": "644e0b32893fc74f7217b7f7bcafbda80a3f44d03c4cf9a172df6ea560cbdb20",
+  "reason": "检查失败",
+  "elapsedMs": 625
+}

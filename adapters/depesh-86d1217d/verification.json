@@ -1,0 +1,89 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "depesh-86d1217d"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:DEPESH_MCP_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:depesh_list_inbox",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:depesh_read_message",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:depesh_list_contacts",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:depesh_read_file",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "depesh-86d1217d"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "depesh-86d1217d@inbox=open",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "depesh-86d1217d@message=msg_7k2m9q4x8w1v3b6n",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "depesh-86d1217d@contact=alex%40example.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "depesh-86d1217d@file=msg_7k2m9q4x8w1v3b6n/notes%2Fplan.md",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "depesh-86d1217d",
+  "version": "0.1.0",
+  "packageSha256": "39fb81a7787a734ec264eb697358b64c09f88a85b54e3c5a43ba3b1a8f6024e4",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 823
+}

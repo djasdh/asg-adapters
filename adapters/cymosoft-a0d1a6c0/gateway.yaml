@@ -1,0 +1,14 @@
+search:
+  sources:
+    cymosoft_a0d1a6c0_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_profile
+      transport:
+        type: http
+        url: "https://cymosoft.com/mcp"
+      timeout_ms: 30000
+extensions:
+  cymosoft-a0d1a6c0:
+    mcp_sources:
+      - cymosoft_a0d1a6c0_profile

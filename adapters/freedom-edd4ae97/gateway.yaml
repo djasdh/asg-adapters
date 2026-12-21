@@ -1,0 +1,21 @@
+search:
+  sources:
+    freedom_deployment:
+      type: mcp
+      adapter_only: true
+      tool: deployment
+      transport:
+        type: http
+        url: "https://freedomtool.org/mcp"
+      timeout_ms: 30000
+    freedom_poll:
+      type: mcp
+      adapter_only: true
+      tool: poll
+      transport:
+        type: http
+        url: "https://freedomtool.org/mcp"
+      timeout_ms: 30000
+extensions:
+  freedom-edd4ae97:
+    mcp_sources: [freedom_deployment, freedom_poll]

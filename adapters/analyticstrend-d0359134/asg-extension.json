@@ -1,0 +1,64 @@
+{
+  "id": "analyticstrend-d0359134",
+  "name": "AnalyticsTrend 产品分析",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:analyticstrend-d0359134",
+      "name": "AnalyticsTrend 产品搜索",
+      "description": "按项目名称、项目 ID 或类型搜索 AnalyticsTrend 中可读取的产品项目"
+    }
+  ],
+  "objects": [
+    {
+      "type": "product",
+      "description": "AnalyticsTrend 中的项目，包含网站、扩展或应用；读取项目描述、类型和设置。",
+      "ref_syntax": "analyticstrend-d0359134@product=<项目ID或唯一项目名>",
+      "examples": ["analyticstrend-d0359134@product=AnalyticsTrend"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "project": { "type": "object" },
+          "name": { "type": "string" },
+          "kind": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "event",
+      "description": "指定项目中当前事件排行里的一个具名事件，包含该事件的统计值和所属项目。",
+      "ref_syntax": "analyticstrend-d0359134@event=<项目ID或唯一项目名>:<URL编码后的事件名>",
+      "examples": ["analyticstrend-d0359134@event=AnalyticsTrend:page_view"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "projectId": { "type": "string" },
+          "projectName": { "type": "string" },
+          "name": { "type": "string" }
+        },
+        "required": ["name"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "trend",
+      "description": "指定项目的概览与时间趋势，包括访客序列、总量、主要事件、国家、设备和访问指标。",
+      "ref_syntax": "analyticstrend-d0359134@trend=<项目ID或唯一项目名>",
+      "examples": ["analyticstrend-d0359134@trend=AnalyticsTrend"],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "series": { "type": "array" },
+          "totals": { "type": "object" },
+          "scope": { "type": "object" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

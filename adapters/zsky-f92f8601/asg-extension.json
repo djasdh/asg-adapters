@@ -1,0 +1,33 @@
+{
+  "id": "zsky-f92f8601",
+  "name": "ZSky 能力与账户用量",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "service",
+      "description": "ZSky 托管 MCP 连接的能力说明，来自只读工具 zsky_about。该工具不读取账户数据，但托管服务仍可能要求先完成客户端登录。",
+      "ref_syntax": "zsky-f92f8601@service=current",
+      "examples": ["zsky-f92f8601@service=current"],
+      "schema": {
+        "type": "object",
+        "description": "保留上游返回的对象结构；若上游仅返回纯文本，则为 {text: string}。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "usage",
+      "description": "当前 ZSky 账户在此连接中的可用额度与用量说明，来自只读工具 zsky_usage。需要已登录且已授权的 ZSky 账户，免费账户也可使用。",
+      "ref_syntax": "zsky-f92f8601@usage=current",
+      "examples": ["zsky-f92f8601@usage=current"],
+      "schema": {
+        "type": "object",
+        "description": "保留上游返回的对象结构；若上游仅返回纯文本，则为 {text: string}。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

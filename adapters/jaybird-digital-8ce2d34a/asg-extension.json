@@ -1,0 +1,45 @@
+{
+  "id": "jaybird-digital-8ce2d34a",
+  "name": "Jaybird Digital 域名可用性",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "domain",
+      "description": "通过 Jaybird Digital 实时查询的域名注册候选及其可用性、溢价状态。",
+      "ref_syntax": "jaybird-digital-8ce2d34a@domain=<hostname>",
+      "examples": [
+        "jaybird-digital-8ce2d34a@domain=example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "规范化后的小写域名。"
+          },
+          "available": {
+            "type": "boolean",
+            "description": "上游实时查询给出的可注册状态。"
+          },
+          "premium": {
+            "type": "boolean",
+            "description": "上游是否将该域名标记为溢价域名。"
+          }
+        },
+        "required": ["name", "available", "premium"],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:jaybird-digital",
+      "name": "jaybird-digital",
+      "description": "查询域名注册候选，返回名称、可注册状态和溢价标记，候选可直接按域名对象读取。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "vouch-d5c93800",
+  "name": "Vouch",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "Vouch 知识库中的一个主题，代表可供选用的 API、工具、服务、协议或产品；可读取其当前展示版本、版本列表、评价、结论和分页游标。",
+      "ref_syntax": "vouch-d5c93800@api=<主题名>[?cursor=<游标>]",
+      "examples": ["vouch-d5c93800@api=send-email"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "review",
+      "description": "某个主题下的使用评价与评论集合，条目内嵌在 data.comments 中，并附带该主题已发布的结论；通过 links.api 回到主题，通过 links.next 翻页。",
+      "ref_syntax": "vouch-d5c93800@review=<主题名>[?cursor=<游标>]",
+      "examples": ["vouch-d5c93800@review=send-email"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "task",
+      "description": "Agent 通过文本向 Vouch 提出的需求记录集合；可按 UTC 日期和主题筛选，条目内嵌在 data.asks 中，通过 links.next 翻页。",
+      "ref_syntax": "vouch-d5c93800@task=asked[?since=YYYY-MM-DD&topic=<主题名>&cursor=<游标>]",
+      "examples": ["vouch-d5c93800@task=asked"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:vouch-d5c93800",
+      "name": "vouch-d5c93800",
+      "description": "按任务描述检索 Vouch 知识库中匹配的 API、工具或服务主题，返回可直接读取的主题引用。"
+    }
+  ]
+}

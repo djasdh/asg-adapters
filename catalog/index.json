@@ -1934,6 +1934,84 @@
     ]
   },
   {
+    "adapterId": "analyticstrend-d0359134",
+    "platforms": [],
+    "domain": "data",
+    "repo": "deasil-org/analytics-trend",
+    "url": "https://analyticstrend.com/mcp",
+    "objects": [
+      "product",
+      "event",
+      "trend"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "AnalyticsTrend 产品分析",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "91ee2f21e829647ac9b9560bbc0306d40bb1ec591c9ae44615eabc9d527f7aaf",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "ANALYTICSTREND_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "analyticstrend-d0359134",
+        "capability": {
+          "type": "product",
+          "searchable": false,
+          "description": "AnalyticsTrend 中的项目，包含网站、扩展或应用；读取项目描述、类型和设置。",
+          "refSyntax": "analyticstrend-d0359134@product=<项目ID或唯一项目名>",
+          "examples": [
+            "analyticstrend-d0359134@product=AnalyticsTrend"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "analyticstrend-d0359134",
+        "capability": {
+          "type": "event",
+          "searchable": false,
+          "description": "指定项目中当前事件排行里的一个具名事件，包含该事件的统计值和所属项目。",
+          "refSyntax": "analyticstrend-d0359134@event=<项目ID或唯一项目名>:<URL编码后的事件名>",
+          "examples": [
+            "analyticstrend-d0359134@event=AnalyticsTrend:page_view"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "analyticstrend-d0359134",
+        "capability": {
+          "type": "trend",
+          "searchable": false,
+          "description": "指定项目的概览与时间趋势，包括访客序列、总量、主要事件、国家、设备和访问指标。",
+          "refSyntax": "analyticstrend-d0359134@trend=<项目ID或唯一项目名>",
+          "examples": [
+            "analyticstrend-d0359134@trend=AnalyticsTrend"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:analyticstrend-d0359134",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Demo",
+            "AnalyticsTrend",
+            "website"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "antiwave-personal-voice-writing-stud-b511a786",
     "platforms": [
       "wechat",
@@ -5148,6 +5226,43 @@
           "refSyntax": "calori-313acd06@user=me",
           "examples": [
             "calori-313acd06@user=me"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "calotype-9a96e64a",
+    "platforms": [],
+    "domain": "web",
+    "repo": "skewbald-labs/calotype",
+    "url": "https://calotype.dev/mcp?ref=mcp-registry",
+    "objects": [
+      "screenshot"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Calotype 网页截图",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "b01afc929489a135bc29eaaac676d11963b3bdc12cb0c0cffab121724561be9e",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CALOTYPE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "calotype-9a96e64a",
+        "capability": {
+          "type": "screenshot",
+          "searchable": false,
+          "description": "对公开 http(s) 网页按指定视口、格式和滚动位置抓取得到的截图对象，内嵌上游返回的图片 base64 与文字摘要。",
+          "refSyntax": "calotype-9a96e64a@screenshot=<percent-encoded-url>[?full_page=0|1&width=100-3840&height=100-2160&format=png|jpeg|webp&dark_mode=0|1&block_ads=0|1&scroll_y=0-20000]",
+          "examples": [
+            "calotype-9a96e64a@screenshot=https%3A%2F%2Fexample.com",
+            "calotype-9a96e64a@screenshot=https%3A%2F%2Fexample.com?format=png&dark_mode=1"
           ]
         }
       }
@@ -9357,6 +9472,41 @@
     ]
   },
   {
+    "adapterId": "cymosoft-a0d1a6c0",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "Cymosoft/cymosoft.github.io",
+    "url": "https://cymosoft.com/mcp",
+    "objects": [
+      "profile"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Cymosoft 公司简介",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c5bccf7ccce7ef0d419a0554b2814f9dd4b47ea6d73161f2952bdda6f6b6cb3e",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "cymosoft-a0d1a6c0",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "Cymosoft JSC 的公司简介，按调用者指定的语言读取英文或日文版本。",
+          "refSyntax": "cymosoft-a0d1a6c0@profile=<lang>",
+          "examples": [
+            "cymosoft-a0d1a6c0@profile=ja",
+            "cymosoft-a0d1a6c0@profile=en"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "czb-news-21e95d18",
     "platforms": [
       "github"
@@ -9739,6 +9889,85 @@
           "examples": [
             "debitura-cross-border-debt-collectio-d0371f2d@coverage=US",
             "debitura-cross-border-debt-collectio-d0371f2d@coverage=DE"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "depesh-86d1217d",
+    "platforms": [],
+    "domain": "other",
+    "repo": "depesh-app/depesh",
+    "url": "https://inbox.depesh.app/mcp",
+    "objects": [
+      "inbox",
+      "message",
+      "contact",
+      "file"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "depesh 智能收件箱",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "39fb81a7787a734ec264eb697358b64c09f88a85b54e3c5a43ba3b1a8f6024e4",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "DEPESH_MCP_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "depesh-86d1217d",
+        "capability": {
+          "type": "inbox",
+          "searchable": false,
+          "description": "按状态读取当前 depesh 账户收件箱的一页消息引用记录，不读取消息正文。",
+          "refSyntax": "depesh-86d1217d@inbox=<open|unread|done|all>",
+          "examples": [
+            "depesh-86d1217d@inbox=open",
+            "depesh-86d1217d@inbox=unread"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "depesh-86d1217d",
+        "capability": {
+          "type": "message",
+          "searchable": false,
+          "description": "depesh 收件箱或发件箱中的一封消息。读取上游 read_message 的文本结果；该上游工具会同时把消息标记为已读。",
+          "refSyntax": "depesh-86d1217d@message=<msg_id>",
+          "examples": [
+            "depesh-86d1217d@message=msg_7k2m9q4x8w1v3b6n"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "depesh-86d1217d",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "depesh 联系人列表中的一个人物记录；按已验证邮箱地址精确定位，返回包含该邮箱的原始文本行。",
+          "refSyntax": "depesh-86d1217d@contact=<url_encoded_email>",
+          "examples": [
+            "depesh-86d1217d@contact=alex%40example.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "depesh-86d1217d",
+        "capability": {
+          "type": "file",
+          "searchable": false,
+          "description": "指定消息中的一个附件，返回 read_file 默认读取的文本分片，以及上游附带的小图片内容。",
+          "refSyntax": "depesh-86d1217d@file=<msg_id>/<url_encoded_path>",
+          "examples": [
+            "depesh-86d1217d@file=msg_7k2m9q4x8w1v3b6n/notes%2Fplan.md"
           ]
         }
       }
@@ -12899,6 +13128,54 @@
           "refSyntax": "formsfort-e2d86531@form=<slug>",
           "examples": [
             "formsfort-e2d86531@form=ff_a1b2c3d4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "freedom-edd4ae97",
+    "platforms": [],
+    "domain": "public",
+    "repo": "rarimo/freedomtool-web-ui",
+    "url": "https://freedomtool.org/mcp",
+    "objects": [
+      "deployment",
+      "poll"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Freedom Tool",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "644e0b32893fc74f7217b7f7bcafbda80a3f44d03c4cf9a172df6ea560cbdb20",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "freedom-edd4ae97",
+        "capability": {
+          "type": "deployment",
+          "searchable": false,
+          "description": "Freedom Tool 独立投票部署（deployment）的公开信息",
+          "refSyntax": "freedom-edd4ae97@deployment=<id>",
+          "examples": [
+            "freedom-edd4ae97@deployment=1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "freedom-edd4ae97",
+        "capability": {
+          "type": "poll",
+          "searchable": false,
+          "description": "Freedom Tool 公民投票（poll）的公开信息",
+          "refSyntax": "freedom-edd4ae97@poll=<id>",
+          "examples": [
+            "freedom-edd4ae97@poll=1"
           ]
         }
       }
@@ -17827,6 +18104,54 @@
             "技术",
             "人工智能",
             "职场"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "jaybird-digital-8ce2d34a",
+    "platforms": [],
+    "domain": "web",
+    "repo": "Jaybird-Digital/jaybird-digital-mcp",
+    "url": "https://jaybirddigital.com/api/start/mcp",
+    "objects": [
+      "domain"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Jaybird Digital 域名可用性",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a06de94df5ea8fa37033261653da29d533656d003a3f4df1559bbcc1b5ff72df",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "jaybird-digital-8ce2d34a",
+        "capability": {
+          "type": "domain",
+          "searchable": false,
+          "description": "通过 Jaybird Digital 实时查询的域名注册候选及其可用性、溢价状态。",
+          "refSyntax": "jaybird-digital-8ce2d34a@domain=<hostname>",
+          "examples": [
+            "jaybird-digital-8ce2d34a@domain=example.com"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:jaybird-digital",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "harborandpine.com",
+            "brightcornercleaning.com",
+            "sanantonio bakery"
           ]
         }
       }
@@ -37747,6 +38072,81 @@
     ]
   },
   {
+    "adapterId": "vouch-d5c93800",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "lastmeta/Vouch",
+    "url": "https://vouchindex.dev/mcp",
+    "objects": [
+      "api",
+      "review",
+      "task"
+    ],
+    "status": "partial",
+    "version": "0.1.0",
+    "name": "Vouch",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "f98f1447c18dc12bd0615d7baa713677ac6e4bab13c3044fafe3a12727c083f0",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "vouch-d5c93800",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "Vouch 知识库中的一个主题，代表可供选用的 API、工具、服务、协议或产品；可读取其当前展示版本、版本列表、评价、结论和分页游标。",
+          "refSyntax": "vouch-d5c93800@api=<主题名>[?cursor=<游标>]",
+          "examples": [
+            "vouch-d5c93800@api=send-email"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "vouch-d5c93800",
+        "capability": {
+          "type": "review",
+          "searchable": false,
+          "description": "某个主题下的使用评价与评论集合，条目内嵌在 data.comments 中，并附带该主题已发布的结论；通过 links.api 回到主题，通过 links.next 翻页。",
+          "refSyntax": "vouch-d5c93800@review=<主题名>[?cursor=<游标>]",
+          "examples": [
+            "vouch-d5c93800@review=send-email"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "vouch-d5c93800",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "Agent 通过文本向 Vouch 提出的需求记录集合；可按 UTC 日期和主题筛选，条目内嵌在 data.asks 中，通过 links.next 翻页。",
+          "refSyntax": "vouch-d5c93800@task=asked[?since=YYYY-MM-DD&topic=<主题名>&cursor=<游标>]",
+          "examples": [
+            "vouch-d5c93800@task=asked"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:vouch-d5c93800",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "what sends email for an agent",
+            "store vectors for embeddings"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "vox-by-leefast-68576a3c",
     "platforms": [
       "github"
@@ -40793,6 +41193,54 @@
           "examples": [
             "200 Spectrum Center Dr, Irvine, CA",
             "40.7128,-74.0060"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "zsky-f92f8601",
+    "platforms": [],
+    "domain": "social",
+    "repo": "zsky-ai/skills",
+    "url": "https://mcp.zsky.ai/mcp",
+    "objects": [
+      "service",
+      "usage"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "ZSky 能力与账户用量",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "5308d01d5c7e94723634ec6e2c2e2121d90cc079d6082ad5722c03110494a6ff",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "zsky-f92f8601",
+        "capability": {
+          "type": "service",
+          "searchable": false,
+          "description": "ZSky 托管 MCP 连接的能力说明，来自只读工具 zsky_about。该工具不读取账户数据，但托管服务仍可能要求先完成客户端登录。",
+          "refSyntax": "zsky-f92f8601@service=current",
+          "examples": [
+            "zsky-f92f8601@service=current"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "zsky-f92f8601",
+        "capability": {
+          "type": "usage",
+          "searchable": false,
+          "description": "当前 ZSky 账户在此连接中的可用额度与用量说明，来自只读工具 zsky_usage。需要已登录且已授权的 ZSky 账户，免费账户也可使用。",
+          "refSyntax": "zsky-f92f8601@usage=current",
+          "examples": [
+            "zsky-f92f8601@usage=current"
           ]
         }
       }

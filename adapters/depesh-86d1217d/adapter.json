@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "depesh-86d1217d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "DEPESH_MCP_AUTHORIZATION"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "921a9fd42965f1fa9ef6ba7b94db4b264803e4b55fc9dd1ebd80c890cbd9e72a",
+    "index.mjs": "605e5cd0dc6bb9a55dfd3f5407097e830b75c2be3b4adfe7e17e6df3c0454bf0",
+    "gateway.yaml": "7aa5badffe9c03519d74eb7f3099c4ca6ba1a4cb0369064c745a3ca33831bc8c"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "jaybird-digital-8ce2d34a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "jaybird-digital-8ce2d34a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "jaybird-digital-8ce2d34a@domain=example.com",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:jaybird-digital"
+    },
+    {
+      "kind": "search",
+      "status": "passed",
+      "ref": "gateway.search:jaybird-digital"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "jaybird-digital-8ce2d34a@domain=harbornpine.com"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "passed",
+      "ref": "jaybird-digital-8ce2d34a@domain=harborandpine.net"
+    },
+    {
+      "kind": "candidate-resolve",
+      "status": "untested",
+      "ref": "jaybird-digital-8ce2d34a@domain=harborandpine.org",
+      "code": "CANDIDATE_LIMIT"
+    }
+  ],
+  "adapterId": "jaybird-digital-8ce2d34a",
+  "version": "0.1.0",
+  "packageSha256": "a06de94df5ea8fa37033261653da29d533656d003a3f4df1559bbcc1b5ff72df",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 11712
+}

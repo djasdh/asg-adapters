@@ -1,0 +1,18 @@
+{
+  "adapterId": "calotype-9a96e64a",
+  "revision": "2f7c4b7fd75696caae3015e01c832443445c580f",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 51851,
+      "output": 4936,
+      "reasoning": 14385,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 109145
+}

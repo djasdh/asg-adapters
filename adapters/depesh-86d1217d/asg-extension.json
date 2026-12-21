@@ -1,0 +1,101 @@
+{
+  "id": "depesh-86d1217d",
+  "name": "depesh 智能收件箱",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "inbox",
+      "description": "按状态读取当前 depesh 账户收件箱的一页消息引用记录，不读取消息正文。",
+      "ref_syntax": "depesh-86d1217d@inbox=<open|unread|done|all>",
+      "examples": [
+        "depesh-86d1217d@inbox=open",
+        "depesh-86d1217d@inbox=unread"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["status", "items"],
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": ["open", "unread", "done", "all"]
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["ref"],
+              "properties": {
+                "ref": {"type": "string"},
+                "text": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "message",
+      "description": "depesh 收件箱或发件箱中的一封消息。读取上游 read_message 的文本结果；该上游工具会同时把消息标记为已读。",
+      "ref_syntax": "depesh-86d1217d@message=<msg_id>",
+      "examples": [
+        "depesh-86d1217d@message=msg_7k2m9q4x8w1v3b6n"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id", "text"],
+        "properties": {
+          "id": {"type": "string"},
+          "text": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "contact",
+      "description": "depesh 联系人列表中的一个人物记录；按已验证邮箱地址精确定位，返回包含该邮箱的原始文本行。",
+      "ref_syntax": "depesh-86d1217d@contact=<url_encoded_email>",
+      "examples": [
+        "depesh-86d1217d@contact=alex%40example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["email", "text"],
+        "properties": {
+          "email": {"type": "string"},
+          "text": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "file",
+      "description": "指定消息中的一个附件，返回 read_file 默认读取的文本分片，以及上游附带的小图片内容。",
+      "ref_syntax": "depesh-86d1217d@file=<msg_id>/<url_encoded_path>",
+      "examples": [
+        "depesh-86d1217d@file=msg_7k2m9q4x8w1v3b6n/notes%2Fplan.md"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["messageId", "path", "text"],
+        "properties": {
+          "messageId": {"type": "string"},
+          "path": {"type": "string"},
+          "text": {"type": "string"},
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["mimeType", "data"],
+              "properties": {
+                "mimeType": {"type": "string"},
+                "data": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "cymosoft-a0d1a6c0",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "355797ac74096a8339b2bfa5a06bce08ef507527bba22e624000eb3a62b787fd",
+    "index.mjs": "8f031b1446adfa4dce60239789af665f879910e29dc738b2c2fff112fadca1b5",
+    "gateway.yaml": "a8035227ebfc3478c979c5d2e3c670e88ba7e5d95f6fd55bee5b1470b0fea0ee"
+  }
+}

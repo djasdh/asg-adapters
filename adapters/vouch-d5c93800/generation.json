@@ -1,0 +1,18 @@
+{
+  "adapterId": "vouch-d5c93800",
+  "revision": "202249f72bf13cda9c91103fb128d85063309a42",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 52359,
+      "output": 4050,
+      "reasoning": 13221,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 74662
+}
