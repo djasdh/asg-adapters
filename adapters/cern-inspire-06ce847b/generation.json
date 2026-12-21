@@ -1,0 +1,18 @@
+{
+  "adapterId": "cern-inspire-06ce847b",
+  "revision": "a0283ef19cbe453e56903a1762cad355158785a0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5167,
+      "output": 4757,
+      "reasoning": 18116,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 256527
+}

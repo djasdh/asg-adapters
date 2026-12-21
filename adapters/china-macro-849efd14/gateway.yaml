@@ -1,0 +1,50 @@
+search:
+  sources:
+    china_macro_lpr:
+      type: mcp
+      adapter_only: true
+      tool: china_lpr
+      transport:
+        type: http
+        url: https://gateway.pipeworx.io/china-macro/mcp
+      timeout_ms: 30000
+    china_macro_lpr_latest:
+      type: mcp
+      adapter_only: true
+      tool: china_lpr_latest
+      transport:
+        type: http
+        url: https://gateway.pipeworx.io/china-macro/mcp
+      timeout_ms: 30000
+    china_macro_indicator:
+      type: mcp
+      adapter_only: true
+      tool: china_macro_indicator
+      transport:
+        type: http
+        url: https://gateway.pipeworx.io/china-macro/mcp
+      timeout_ms: 30000
+    china_macro_house_prices:
+      type: mcp
+      adapter_only: true
+      tool: china_house_prices
+      transport:
+        type: http
+        url: https://gateway.pipeworx.io/china-macro/mcp
+      timeout_ms: 30000
+    china_macro_rates:
+      type: mcp
+      adapter_only: true
+      tool: china_rates
+      transport:
+        type: http
+        url: https://gateway.pipeworx.io/china-macro/mcp
+      timeout_ms: 30000
+extensions:
+  china-macro-849efd14:
+    mcp_sources:
+      - china_macro_lpr
+      - china_macro_lpr_latest
+      - china_macro_indicator
+      - china_macro_house_prices
+      - china_macro_rates

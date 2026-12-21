@@ -1,0 +1,66 @@
+{
+  "id": "china-macro-849efd14",
+  "name": "China Macro",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "lpr",
+      "description": "中国贷款市场报价利率（LPR）：最新一期 1 年期与 5 年期报价，或最近最多 12 个月的历史报价。",
+      "ref_syntax": "china-macro-849efd14@lpr=<latest|history[&months=N]>",
+      "examples": [
+        "china-macro-849efd14@lpr=latest",
+        "china-macro-849efd14@lpr=history&months=6"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 china_lpr_latest 或 china_lpr 返回的 LPR 数据；包含报价利率、参考日期或历史报价序列。"
+      }
+    },
+    {
+      "type": "indicator",
+      "description": "国家统计局主要宏观指标及可选的 NBS 直连口径：CPI、PPI、PMI、GDP、工业增加值、社会消费品零售总额、固定资产投资、货币供应量和进出口。",
+      "ref_syntax": "china-macro-849efd14@indicator=<indicator>[&periods=N][&source=nbs][&region=<region>]",
+      "examples": [
+        "china-macro-849efd14@indicator=cpi",
+        "china-macro-849efd14@indicator=gdp&periods=4&source=nbs",
+        "china-macro-849efd14@indicator=cpi&source=nbs&region=all"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 china_macro_indicator 返回的指标数据；包含期数、指标口径、单位、数值或历史序列。"
+      }
+    },
+    {
+      "type": "house-price",
+      "description": "70 个大中城市新建商品住宅和二手住宅销售价格指数：最新月份截面、指定城市历史或指定月份截面。",
+      "ref_syntax": "china-macro-849efd14@house-price=<latest|city:CITY|month:YYYY-MM>",
+      "examples": [
+        "china-macro-849efd14@house-price=latest",
+        "china-macro-849efd14@house-price=city:Beijing",
+        "china-macro-849efd14@house-price=month:2024-12"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 china_house_prices 返回的 70 城住宅价格指数数据；城市参数使用英文城市名。"
+      }
+    },
+    {
+      "type": "rate",
+      "description": "上海银行间同业拆放利率（SHIBOR）或中国国债收益率曲线。",
+      "ref_syntax": "china-macro-849efd14@rate=<shibor[&days=N]|yield_curve[&periods=N]>",
+      "examples": [
+        "china-macro-849efd14@rate=shibor",
+        "china-macro-849efd14@rate=shibor&days=30",
+        "china-macro-849efd14@rate=yield_curve&periods=20"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 china_rates 返回的利率数据；SHIBOR 包含期限品种和日度历史，国债曲线包含基准历史与实时报价曲线。"
+      }
+    }
+  ]
+}

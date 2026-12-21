@@ -1,0 +1,32 @@
+search:
+  sources:
+    timeline_trips_places_get_current_location:
+      type: mcp
+      adapter_only: true
+      tool: get_current_location
+      transport:
+        type: http
+        url: "https://timeline.place/mcp"
+      timeout_ms: 30000
+    timeline_trips_places_list_saved_places:
+      type: mcp
+      adapter_only: true
+      tool: list_saved_places
+      transport:
+        type: http
+        url: "https://timeline.place/mcp"
+      timeout_ms: 30000
+    timeline_trips_places_search_visits:
+      type: mcp
+      adapter_only: true
+      tool: search_visits
+      transport:
+        type: http
+        url: "https://timeline.place/mcp"
+      timeout_ms: 30000
+extensions:
+  timeline_trips_places_a77a7624:
+    mcp_sources:
+      - timeline_trips_places_get_current_location
+      - timeline_trips_places_list_saved_places
+      - timeline_trips_places_search_visits

@@ -1,0 +1,18 @@
+{
+  "adapterId": "capturewren-website-screenshot-for-a-bcfc0212",
+  "revision": "1.0.3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2119,
+      "output": 3508,
+      "reasoning": 9421,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 149220
+}

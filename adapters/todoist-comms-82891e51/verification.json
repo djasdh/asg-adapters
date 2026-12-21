@@ -1,0 +1,101 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "todoist-comms-82891e51"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:COMMS_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:todoist_comms_82891e51_fetch_inbox"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:todoist_comms_82891e51_load_conversation"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:todoist_comms_82891e51_load_thread"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:todoist_comms_82891e51_fetch_inbox",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:todoist_comms_82891e51_load_thread",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:todoist_comms_82891e51_load_conversation",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "todoist-comms-82891e51"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "todoist-comms-82891e51@inbox",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "todoist-comms-82891e51@thread=latest",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "todoist-comms-82891e51@conversation=latest",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:todoist-comms-82891e51"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:todoist-comms-82891e51",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "todoist-comms-82891e51",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 624
+}

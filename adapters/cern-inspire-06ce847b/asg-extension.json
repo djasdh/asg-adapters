@@ -1,0 +1,111 @@
+{
+  "id": "cern-inspire-06ce847b",
+  "name": "INSPIRE-HEP 高能物理文献与引文",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "citation",
+      "description": "某篇 INSPIRE-HEP 论文的施引文献集合，按 citedby 查询分页返回论文引用。",
+      "ref_syntax": "cern-inspire-06ce847b@citation=<论文recid>[&page=<页码>]",
+      "examples": [
+        "cern-inspire-06ce847b@citation=451647"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "description": "施引论文引用记录",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string",
+                  "description": "施引论文对象地址"
+                },
+                "text": {
+                  "type": "string",
+                  "description": "论文标题及可用的作者、日期、标识信息"
+                }
+              },
+              "required": ["ref"],
+              "additionalProperties": true
+            }
+          },
+          "page": {
+            "type": "integer",
+            "description": "当前页码"
+          },
+          "size": {
+            "type": "integer",
+            "description": "每页条数"
+          },
+          "totalCount": {
+            "type": "integer",
+            "description": "上游返回的命中总数（如提供）"
+          }
+        },
+        "required": ["items"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "metric",
+      "description": "作者或文献查询的引用指标摘要，包含 h-index、引用总数、引用分桶与逐年引用等上游返回内容。",
+      "ref_syntax": "cern-inspire-06ce847b@metric=<author:作者标识|query:INSPIRE查询>",
+      "examples": [
+        "cern-inspire-06ce847b@metric=query:higgs"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_citation_summary 返回的引用指标对象，字段随作者或查询摘要而定。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "paper",
+      "description": "INSPIRE-HEP 单篇文献记录，可通过 recid、arXiv ID、DOI 或受支持的文献 URL 冷启动读取。",
+      "ref_syntax": "cern-inspire-06ce847b@paper=<recid|arXiv ID|DOI|文献URL>",
+      "examples": [
+        "cern-inspire-06ce847b@paper=451647"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "recid": {
+            "type": ["string", "number"],
+            "description": "INSPIRE 文献记录号"
+          },
+          "title": {
+            "type": "string",
+            "description": "论文标题"
+          },
+          "resolvedAs": {
+            "type": "string",
+            "description": "上游识别出的输入标识形式"
+          },
+          "mergedFrom": {
+            "type": ["string", "number"],
+            "description": "发生记录合并时，请求的旧 recid"
+          },
+          "nextAuthorOffset": {
+            "type": ["integer", "null"],
+            "description": "继续读取作者列表时的偏移量"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:cern-inspire-06ce847b",
+      "name": "INSPIRE-HEP 文献检索",
+      "description": "检索 INSPIRE-HEP 高能物理论文，返回可继续读取的论文引用。"
+    }
+  ]
+}

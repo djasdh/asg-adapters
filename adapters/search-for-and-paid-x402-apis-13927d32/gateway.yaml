@@ -1,0 +1,13 @@
+search:
+  sources:
+    llorm_trust_services:
+      type: mcp
+      adapter_only: true
+      tool: search_services
+      transport:
+        type: http
+        url: "https://trust.llorm.com/mcp?profile=search"
+      timeout_ms: 30000
+extensions:
+  search-for-and-paid-x402-apis-13927d32:
+    mcp_sources: [llorm_trust_services]

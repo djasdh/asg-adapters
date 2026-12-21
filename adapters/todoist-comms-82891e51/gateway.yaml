@@ -1,0 +1,41 @@
+search:
+  sources:
+    todoist_comms_82891e51_fetch_inbox:
+      type: mcp
+      adapter_only: true
+      tool: fetchInbox
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@todoist/comms-mcp@16.1.0"]
+        env:
+          COMMS_API_KEY: "env:COMMS_API_KEY"
+      timeout_ms: 30000
+    todoist_comms_82891e51_load_thread:
+      type: mcp
+      adapter_only: true
+      tool: loadThread
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@todoist/comms-mcp@16.1.0"]
+        env:
+          COMMS_API_KEY: "env:COMMS_API_KEY"
+      timeout_ms: 30000
+    todoist_comms_82891e51_load_conversation:
+      type: mcp
+      adapter_only: true
+      tool: loadConversation
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@todoist/comms-mcp@16.1.0"]
+        env:
+          COMMS_API_KEY: "env:COMMS_API_KEY"
+      timeout_ms: 30000
+extensions:
+  todoist-comms-82891e51:
+    mcp_sources:
+      - todoist_comms_82891e51_fetch_inbox
+      - todoist_comms_82891e51_load_thread
+      - todoist_comms_82891e51_load_conversation

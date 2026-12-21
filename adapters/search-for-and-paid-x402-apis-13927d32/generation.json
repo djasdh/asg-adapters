@@ -1,0 +1,18 @@
+{
+  "adapterId": "search-for-and-paid-x402-apis-13927d32",
+  "revision": "6efccac5ed89e71cf2497f313a71c109aaba6dee",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3805,
+      "output": 2739,
+      "reasoning": 9322,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 84583
+}

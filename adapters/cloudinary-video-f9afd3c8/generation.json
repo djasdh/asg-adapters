@@ -1,0 +1,18 @@
+{
+  "adapterId": "cloudinary-video-f9afd3c8",
+  "revision": "0fbcbce384135ebc830e4ca4d7f491121f1f0e53",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4633,
+      "output": 2463,
+      "reasoning": 9322,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 78895
+}

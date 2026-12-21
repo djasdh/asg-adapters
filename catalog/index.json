@@ -270,6 +270,65 @@
     "status": "untested"
   },
   {
+    "adapterId": "capturewren-website-screenshot-for-a-bcfc0212",
+    "platforms": [
+      "apify",
+      "github",
+      "rss",
+      "line",
+      "sec-edgar",
+      "square",
+      "who",
+      "google",
+      "resend",
+      "sendgrid",
+      "amazon",
+      "youtube",
+      "bing"
+    ],
+    "domain": "web",
+    "repo": "CyberMax-tools/product-factory",
+    "url": "https://mcp.apify.com?tools=cybermax/website-screenshot",
+    "objects": [
+      "capture"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "china-macro-849efd14",
+    "platforms": [
+      "eastmoney",
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "pipeworx-io/mcp-china-macro",
+    "url": "https://gateway.pipeworx.io/china-macro/mcp",
+    "objects": [
+      "lpr",
+      "indicator",
+      "house-price",
+      "rate"
+    ],
+    "status": "passed"
+  },
+  {
+    "adapterId": "todoist-comms-82891e51",
+    "platforms": [
+      "todoist",
+      "github",
+      "threads"
+    ],
+    "domain": "social",
+    "repo": "todoist/comms-mcp",
+    "url": "https://ai.todoist.net/mcp/comms",
+    "objects": [
+      "inbox",
+      "thread",
+      "conversation"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -315,6 +374,21 @@
       "post"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "cloudinary-video-f9afd3c8",
+    "platforms": [
+      "cloudinary"
+    ],
+    "domain": "multimedia",
+    "repo": "cloudinary/video-mcp",
+    "url": "https://video.mcp.cloudinary.com/mcp",
+    "objects": [
+      "video",
+      "image",
+      "transcript"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -381,6 +455,22 @@
     "repo": "qhuanwrites/strata-mcp",
     "url": "https://strataagent.pythonanywhere.com/mcp/papers",
     "objects": [
+      "paper"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "cern-inspire-06ce847b",
+    "platforms": [
+      "inspirehep",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "cyanheads/cern-inspire-mcp-server",
+    "url": "https://cern-inspire.caseyjhand.com/mcp",
+    "objects": [
+      "citation",
+      "metric",
       "paper"
     ],
     "status": "failed"
@@ -618,6 +708,32 @@
     "status": "untested"
   },
   {
+    "adapterId": "keg-real-time-global-news-entity-sea-c95ef5d3",
+    "platforms": [
+      "bluesky",
+      "hackernews",
+      "jira",
+      "slack",
+      "threads",
+      "gmail",
+      "outlook",
+      "line",
+      "github",
+      "linear",
+      "shopify",
+      "stripe",
+      "sqlite",
+      "google"
+    ],
+    "domain": "news",
+    "repo": "doco-studios/apikeg-mcp",
+    "url": "https://news-pulse.apikeg.com/mcp",
+    "objects": [
+      "article"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -653,6 +769,18 @@
       "transcript"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "search-for-and-paid-x402-apis-13927d32",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "dewtears1/agent-trust-search",
+    "url": "https://trust.llorm.com/mcp?profile=search",
+    "objects": [
+      "api",
+      "task"
+    ],
+    "status": "partial"
   },
   {
     "adapterId": "us-address-27b9bdbc",
@@ -692,6 +820,19 @@
       "transit",
       "event",
       "park"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "timeline-trips-places-a77a7624",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "marcelmarais/timeline-mcp",
+    "url": "https://timeline.place/mcp",
+    "objects": [
+      "location",
+      "place",
+      "event"
     ],
     "status": "failed"
   }

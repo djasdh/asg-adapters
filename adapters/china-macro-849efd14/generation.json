@@ -1,0 +1,18 @@
+{
+  "adapterId": "china-macro-849efd14",
+  "revision": "20ab72dafef36941209a82183909047e886a7e92",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3726,
+      "output": 4023,
+      "reasoning": 7612,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 35618
+}

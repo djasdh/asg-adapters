@@ -1,0 +1,31 @@
+{
+  "id": "keg-real-time-global-news-entity-sea-c95ef5d3",
+  "name": "API Keg 实时新闻搜索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "article",
+      "description": "按查询词和结果排名定位的一篇新闻文章记录，数据来自上游新闻搜索的单条结果。",
+      "ref_syntax": "keg-real-time-global-news-entity-sea-c95ef5d3@article=query=<查询词>&rank=<从1开始的排名>",
+      "examples": [
+        "keg-real-time-global-news-entity-sea-c95ef5d3@article=query=climate&rank=1",
+        "keg-real-time-global-news-entity-sea-c95ef5d3@article=query=artificial%20intelligence&rank=2"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游搜索返回的单条文章对象，字段随上游响应保留。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:keg-real-time-global-news-entity-sea-c95ef5d3",
+      "name": "API Keg 实时新闻搜索",
+      "description": "按关键词搜索全球新闻，返回可寻址的文章结果；每条结果引用可通过查询词与排名重新解析。"
+    }
+  ]
+}

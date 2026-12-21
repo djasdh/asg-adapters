@@ -1,0 +1,62 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "timeline-trips-places-a77a7624"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "timeline-trips-places-a77a7624"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "timeline-trips-places-a77a7624@location=current",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "timeline-trips-places-a77a7624@place=saved",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "timeline-trips-places-a77a7624@event=coffee",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:timeline-trips-places-a77a7624"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:timeline-trips-places-a77a7624",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "timeline-trips-places-a77a7624",
+  "reason": "检查失败",
+  "elapsedMs": 869
+}

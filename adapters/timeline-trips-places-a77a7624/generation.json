@@ -1,0 +1,18 @@
+{
+  "adapterId": "timeline-trips-places-a77a7624",
+  "revision": "07c4710c6ed5b05060a20db0860d6f09f9e3cf16",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5137,
+      "output": 3162,
+      "reasoning": 5151,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 98984
+}
