@@ -1304,6 +1304,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "verify-china-supplier-supplier-check-05a2c2e9",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "lu7897859-tech/china-sourcing-audit",
+    "url": "https://x402-stable-door.lu7897859.workers.dev/mcp",
+    "objects": [
+      "company"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -5661,6 +5674,17 @@
     "status": "passed"
   },
   {
+    "adapterId": "gemmein-06faecde",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "gemmeinhq/gemmein-release",
+    "url": "https://api.gemmein.com/mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -5823,6 +5847,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "every-law-firm-agent-72ac49f4",
+    "platforms": [
+      "digitalocean",
+      "github"
+    ],
+    "domain": "public",
+    "repo": "sammollaei/everylawfirmagent",
+    "url": "https://mcp.everylawfirmagent.com/mcp",
+    "objects": [
+      "task"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -5836,5 +5874,17 @@
       "inventory"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "criora-climate-risk-74b34495",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "thothbot/criora-mcp",
+    "url": "https://criora.com/mcp",
+    "objects": [
+      "climate",
+      "place"
+    ],
+    "status": "failed"
   }
 ]

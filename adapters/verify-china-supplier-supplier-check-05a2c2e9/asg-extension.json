@@ -1,0 +1,24 @@
+{
+  "id": "verify-china-supplier-supplier-check-05a2c2e9",
+  "name": "中国供应商核验（Verify China Supplier）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "company",
+      "description": "通过上游 verify_supplier 获取的中国供应商（公司）核验档案，包含注册、资本、招聘及风险信号等上游返回内容。",
+      "ref_syntax": "verify-china-supplier-supplier-check-05a2c2e9@company=<公司名称；特殊字符请 URL 编码>",
+      "examples": [
+        "verify-china-supplier-supplier-check-05a2c2e9@company=%E6%AF%94%E4%BA%9A%E8%BF%AA%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 verify_supplier 返回的公司档案。除无法解析为 JSON 时使用 report 字段包装文本外，键名与上游结构化结果一致；具体字段以上游实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}
