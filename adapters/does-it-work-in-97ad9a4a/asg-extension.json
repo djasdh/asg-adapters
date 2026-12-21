@@ -1,0 +1,56 @@
+{
+  "id": "does-it-work-in-97ad9a4a",
+  "name": "Does It Work In 地图指南",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "map",
+      "description": "按目的地 slug 查询的当地地图与导航应用可用性指南，涵盖 Google Maps、Amap、Naver Map 等在该国家或地区的实际可用情况。",
+      "ref_syntax": "does-it-work-in-97ad9a4a@map=<slug>",
+      "examples": [
+        "does-it-work-in-97ad9a4a@map=china",
+        "does-it-work-in-97ad9a4a@map=japan",
+        "does-it-work-in-97ad9a4a@map=hong-kong"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["slug", "path", "url", "title", "guide"],
+        "properties": {
+          "slug": {
+            "type": "string",
+            "description": "目的地 slug，例如 china、japan、hong-kong"
+          },
+          "path": {
+            "type": "string",
+            "description": "Does It Work In 的地图指南路径，例如 /china/maps"
+          },
+          "url": {
+            "type": "string",
+            "description": "对应地图指南的公开网页地址"
+          },
+          "title": {
+            "type": "string",
+            "description": "指南标题，优先取自上游返回的 title/name/headline"
+          },
+          "guide": {
+            "type": "object",
+            "description": "上游 get_guide 返回的完整指南内容",
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:does-it-work-in-97ad9a4a",
+      "name": "Does It Work In 地图指南",
+      "description": "检索各目的地的地图与导航应用可用性指南，仅返回可解析为 map 对象的引用。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "cmssy-ec43a59a",
+  "revision": "b6b1cb1e4e4d53774e0e9047a66a0ae40e9bc3b3",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 6944,
+      "output": 4487,
+      "reasoning": 22599,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 311366
+}

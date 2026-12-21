@@ -1,0 +1,70 @@
+search:
+  sources:
+    cmssy_ec43a59a_list_forms:
+      type: mcp
+      adapter_only: true
+      tool: list_forms
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@cmssy/mcp-server@0.159.0"]
+        env:
+          CMSSY_API_TOKEN: "env:CMSSY_API_TOKEN"
+          CMSSY_WORKSPACE_ID: "env:CMSSY_WORKSPACE_ID"
+      timeout_ms: 30000
+    cmssy_ec43a59a_get_form:
+      type: mcp
+      adapter_only: true
+      tool: get_form
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@cmssy/mcp-server@0.159.0"]
+        env:
+          CMSSY_API_TOKEN: "env:CMSSY_API_TOKEN"
+          CMSSY_WORKSPACE_ID: "env:CMSSY_WORKSPACE_ID"
+      timeout_ms: 30000
+    cmssy_ec43a59a_list_orders:
+      type: mcp
+      adapter_only: true
+      tool: list_orders
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@cmssy/mcp-server@0.159.0"]
+        env:
+          CMSSY_API_TOKEN: "env:CMSSY_API_TOKEN"
+          CMSSY_WORKSPACE_ID: "env:CMSSY_WORKSPACE_ID"
+      timeout_ms: 30000
+    cmssy_ec43a59a_get_order:
+      type: mcp
+      adapter_only: true
+      tool: get_order
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@cmssy/mcp-server@0.159.0"]
+        env:
+          CMSSY_API_TOKEN: "env:CMSSY_API_TOKEN"
+          CMSSY_WORKSPACE_ID: "env:CMSSY_WORKSPACE_ID"
+      timeout_ms: 30000
+    cmssy_ec43a59a_list_products:
+      type: mcp
+      adapter_only: true
+      tool: list_products
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@cmssy/mcp-server@0.159.0"]
+        env:
+          CMSSY_API_TOKEN: "env:CMSSY_API_TOKEN"
+          CMSSY_WORKSPACE_ID: "env:CMSSY_WORKSPACE_ID"
+      timeout_ms: 30000
+extensions:
+  cmssy_ec43a59a:
+    mcp_sources:
+      - cmssy_ec43a59a_list_forms
+      - cmssy_ec43a59a_get_form
+      - cmssy_ec43a59a_list_orders
+      - cmssy_ec43a59a_get_order
+      - cmssy_ec43a59a_list_products

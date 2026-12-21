@@ -1,0 +1,88 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "cmssy-ec43a59a"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CMSSY_API_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CMSSY_WORKSPACE_ID",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:cmssy_ec43a59a_get_form"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:cmssy_ec43a59a_get_order"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:cmssy_ec43a59a_list_forms"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:cmssy_ec43a59a_list_orders"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:cmssy_ec43a59a_list_products"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "cmssy-ec43a59a"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "cmssy-ec43a59a@form=acme/store/7b1e5c2a-3f4d-4a6b-9c8d-1e2f3a4b5c6d",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "cmssy-ec43a59a@order=acme/store/1a2b3c4d-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "cmssy-ec43a59a@product=acme/store/9f8e7d6c-5b4a-4938-a271-60514233f2e1",
+      "code": "MCP_SOURCE_DENIED"
+    }
+  ],
+  "adapterId": "cmssy-ec43a59a",
+  "reason": "检查失败",
+  "elapsedMs": 621
+}

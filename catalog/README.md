@@ -1,4 +1,4 @@
-# 已生成 46 个适配器
+# 已生成 50 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -19,6 +19,7 @@
 - [website-screenshot-e6b4c0ec](../adapters/website-screenshot-e6b4c0ec/) · web · untested · screenshot
 - [capturewren-website-screenshot-for-a-bcfc0212](../adapters/capturewren-website-screenshot-for-a-bcfc0212/) · web · untested · capture
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
+- [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
@@ -28,6 +29,7 @@
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
 - [strata-academic-paper-search-f79e4041](../adapters/strata-academic-paper-search-f79e4041/) · research · failed · paper
 - [cern-inspire-06ce847b](../adapters/cern-inspire-06ce847b/) · research · failed · citation、metric、paper
+- [io-github-johnisanerd-google-scholar-2714774e](../adapters/io-github-johnisanerd-google-scholar-2714774e/) · research · failed · paper、citation、profile
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -39,9 +41,11 @@
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
 - [czb-news-21e95d18](../adapters/czb-news-21e95d18/) · news · untested · briefs、topics、alerts、article
 - [keg-real-time-global-news-entity-sea-c95ef5d3](../adapters/keg-real-time-global-news-entity-sea-c95ef5d3/) · news · failed · article
+- [kineticist-1dcf900e](../adapters/kineticist-1dcf900e/) · news · failed · game、news、place
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
+- [cmssy-ec43a59a](../adapters/cmssy-ec43a59a/) · commerce · failed · form、order、product
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park

@@ -1,0 +1,80 @@
+{
+  "id": "kineticist-1dcf900e",
+  "name": "Kineticist 弹球数据库",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "game",
+      "description": "Kineticist 弹球游戏条目，保留上游搜索返回的字段并归一化 id、slug、标题、链接和摘要。",
+      "ref_syntax": "kineticist-1dcf900e@game=<slug>",
+      "examples": [
+        "kineticist-1dcf900e@game=medieval-madness",
+        "kineticist-1dcf900e@game=godzilla",
+        "kineticist-1dcf900e@game=the-addams-family"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "slug": {"type": "string"},
+          "title": {"type": "string"},
+          "url": {"type": "string"},
+          "summary": {"type": "string"}
+        },
+        "required": ["id", "slug", "title"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "news",
+      "description": "Kineticist 新闻条目，按页面 slug 定位并返回上游搜索给出的标题、链接和摘要。",
+      "ref_syntax": "kineticist-1dcf900e@news=<slug>",
+      "examples": [
+        "kineticist-1dcf900e@news=this-week-in-pinball"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "slug": {"type": "string"},
+          "title": {"type": "string"},
+          "url": {"type": "string"},
+          "summary": {"type": "string"}
+        },
+        "required": ["id", "slug", "title"],
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "place",
+      "description": "Kineticist 收录的弹球游玩场所，按场所页面 slug 定位并返回上游搜索字段。",
+      "ref_syntax": "kineticist-1dcf900e@place=<slug>",
+      "examples": [
+        "kineticist-1dcf900e@place=pin-museum"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {"type": "string"},
+          "slug": {"type": "string"},
+          "title": {"type": "string"},
+          "url": {"type": "string"},
+          "summary": {"type": "string"}
+        },
+        "required": ["id", "slug", "title"],
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:kineticist-1dcf900e",
+      "name": "Kineticist 弹球数据库",
+      "description": "检索 Kineticist 中的弹球游戏、新闻和游玩场所，返回可独立解析的对象引用。"
+    }
+  ]
+}

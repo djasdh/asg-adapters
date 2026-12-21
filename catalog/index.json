@@ -312,6 +312,21 @@
     "status": "passed"
   },
   {
+    "adapterId": "does-it-work-in-97ad9a4a",
+    "platforms": [
+      "alipay",
+      "wechat",
+      "wechat-pay"
+    ],
+    "domain": "chinese",
+    "repo": "doesitworkin/doesitworkin-mcp",
+    "url": "https://doesitworkin.com/mcp",
+    "objects": [
+      "map"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "todoist-comms-82891e51",
     "platforms": [
       "todoist",
@@ -472,6 +487,24 @@
       "citation",
       "metric",
       "paper"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "io-github-johnisanerd-google-scholar-2714774e",
+    "platforms": [
+      "google",
+      "google-scholar",
+      "apify",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "johnisanerd/alphaosint-mcp-servers",
+    "url": "https://mcp.apify.com/?tools=johnvc/google-scholar-api",
+    "objects": [
+      "paper",
+      "citation",
+      "profile"
     ],
     "status": "failed"
   },
@@ -734,6 +767,19 @@
     "status": "failed"
   },
   {
+    "adapterId": "kineticist-1dcf900e",
+    "platforms": [],
+    "domain": "news",
+    "repo": "colinize/kineticist-mcp",
+    "url": "https://www.kineticist.com/api/mcp",
+    "objects": [
+      "game",
+      "news",
+      "place"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "taobao-tmall-c054536d",
     "platforms": [
       "taobao",
@@ -781,6 +827,21 @@
       "task"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "cmssy-ec43a59a",
+    "platforms": [
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "cmssy-io/cmssy-mcp",
+    "url": "https://api.cmssy.io/mcp",
+    "objects": [
+      "form",
+      "order",
+      "product"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "us-address-27b9bdbc",

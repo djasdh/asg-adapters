@@ -1,0 +1,69 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-johnisanerd-google-scholar-2714774e"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:google_scholar_api",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-johnisanerd-google-scholar-2714774e"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-johnisanerd-google-scholar-2714774e@paper=12345678901234567890",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-johnisanerd-google-scholar-2714774e@citation=12345678901234567890",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "io-github-johnisanerd-google-scholar-2714774e@profile=LSsXyncAAAAJ",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:io-github-johnisanerd-google-scholar-2714774e",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "io-github-johnisanerd-google-scholar-2714774e",
+  "reason": "检查失败",
+  "elapsedMs": 813
+}

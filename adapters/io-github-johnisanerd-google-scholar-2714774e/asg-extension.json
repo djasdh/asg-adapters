@@ -1,0 +1,51 @@
+{
+  "id": "io-github-johnisanerd-google-scholar-2714774e",
+  "name": "Google Scholar 学术检索",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "Google Scholar 论文记录，以 result_id（论文聚类 ID）标识，可通过 cluster 查询论文及其版本",
+      "ref_syntax": "io-github-johnisanerd-google-scholar-2714774e@paper=<result_id>",
+      "examples": [
+        "io-github-johnisanerd-google-scholar-2714774e@paper=12345678901234567890"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "citation",
+      "description": "论文引用格式（MLA、APA、Chicago、BibTeX），以论文 result_id 标识",
+      "ref_syntax": "io-github-johnisanerd-google-scholar-2714774e@citation=<result_id>",
+      "examples": [
+        "io-github-johnisanerd-google-scholar-2714774e@citation=12345678901234567890"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "profile",
+      "description": "Google Scholar 作者档案，以 Google Scholar author_id 标识",
+      "ref_syntax": "io-github-johnisanerd-google-scholar-2714774e@profile=<author_id>",
+      "examples": [
+        "io-github-johnisanerd-google-scholar-2714774e@profile=LSsXyncAAAAJ"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:io-github-johnisanerd-google-scholar-2714774e",
+      "name": "Google Scholar 论文搜索",
+      "description": "按关键词检索 Google Scholar 论文，返回可继续读取的论文引用"
+    }
+  ]
+}

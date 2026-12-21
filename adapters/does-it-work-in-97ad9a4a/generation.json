@@ -1,0 +1,18 @@
+{
+  "adapterId": "does-it-work-in-97ad9a4a",
+  "revision": "f02add1c590b3f8ec0e086160d1400c60e2f9eb6",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3058,
+      "output": 3127,
+      "reasoning": 12188,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 175587
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "kineticist-1dcf900e",
+  "revision": "6148ff6102164d79f68f035a157d6728b2f0f3ac",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5821,
+      "output": 4454,
+      "reasoning": 21503,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 171287
+}
