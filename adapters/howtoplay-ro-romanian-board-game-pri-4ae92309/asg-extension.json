@@ -1,0 +1,32 @@
+{
+  "id": "howtoplay-ro-romanian-board-game-pri-4ae92309",
+  "name": "howtoplay.ro 罗马尼亚桌游比价",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:howtoplay-ro-romanian-board-game-pri-4ae92309",
+      "name": "howtoplay 桌游搜索",
+      "description": "按名称搜索 howtoplay.ro 收录的桌游，返回可继续读取的 game 引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "game",
+      "description": "howtoplay.ro 收录的一款桌游及其价格概览",
+      "ref_syntax": "howtoplay-ro-romanian-board-game-pri-4ae92309@game=<id>",
+      "examples": ["howtoplay-ro-romanian-board-game-pri-4ae92309@game=13"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "price",
+      "description": "某款桌游在 howtoplay.ro 上聚合的当前价格与历史价格数据",
+      "ref_syntax": "howtoplay-ro-romanian-board-game-pri-4ae92309@price=<game-id>",
+      "examples": ["howtoplay-ro-romanian-board-game-pri-4ae92309@price=13"],
+      "schema": {"type": "object"}
+    }
+  ]
+}

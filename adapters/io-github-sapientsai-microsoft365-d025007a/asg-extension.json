@@ -1,0 +1,159 @@
+{
+  "id": "io-github-sapientsai-microsoft365-d025007a",
+  "name": "Microsoft 365（邮件、联系人、OneDrive 文件）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:io-github-sapientsai-microsoft365-d025007a",
+      "name": "Microsoft 365",
+      "description": "在已登录用户的 Outlook 邮件、联系人和 OneDrive 文件中搜索，返回可解析的对象引用"
+    }
+  ],
+  "objects": [
+    {
+      "type": "contact",
+      "description": "Outlook 联系人（Microsoft Graph contact）",
+      "ref_syntax": "io-github-sapientsai-microsoft365-d025007a@contact=<id>",
+      "examples": [
+        "io-github-sapientsai-microsoft365-d025007a@contact=AAMkAGI2NGVhLTQxYzEtNGJmZi1hM2I0LTVhZGI0Y2YxOWQyZgBGAAAAAADUAAA="
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": { "type": "string" },
+          "displayName": { "type": "string" },
+          "givenName": { "type": "string" },
+          "surname": { "type": "string" },
+          "emailAddresses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "address": { "type": "string" }
+              }
+            }
+          },
+          "businessPhones": { "type": "array", "items": { "type": "string" } },
+          "mobilePhone": { "type": "string" },
+          "companyName": { "type": "string" },
+          "jobTitle": { "type": "string" },
+          "department": { "type": "string" },
+          "createdDateTime": { "type": "string", "format": "date-time" },
+          "lastModifiedDateTime": { "type": "string", "format": "date-time" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "email",
+      "description": "Outlook 邮件（Microsoft Graph message）",
+      "ref_syntax": "io-github-sapientsai-microsoft365-d025007a@email=<id>",
+      "examples": [
+        "io-github-sapientsai-microsoft365-d025007a@email=AAMkAGI2NGVhLTQxYzEtNGJmZi1hM2I0LTVhZGI0Y2YxOWQyZgBGAAAAAADUAAAB="
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": { "type": "string" },
+          "conversationId": { "type": "string" },
+          "internetMessageId": { "type": "string" },
+          "subject": { "type": "string" },
+          "from": {
+            "type": "object",
+            "properties": {
+              "emailAddress": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string" },
+                  "address": { "type": "string" }
+                }
+              }
+            }
+          },
+          "toRecipients": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "emailAddress": {
+                  "type": "object",
+                  "properties": {
+                    "name": { "type": "string" },
+                    "address": { "type": "string" }
+                  }
+                }
+              }
+            }
+          },
+          "ccRecipients": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "emailAddress": {
+                  "type": "object",
+                  "properties": {
+                    "name": { "type": "string" },
+                    "address": { "type": "string" }
+                  }
+                }
+              }
+            }
+          },
+          "receivedDateTime": { "type": "string", "format": "date-time" },
+          "sentDateTime": { "type": "string", "format": "date-time" },
+          "bodyPreview": { "type": "string" },
+          "webLink": { "type": "string" },
+          "hasAttachments": { "type": "boolean" },
+          "importance": { "type": "string" },
+          "isRead": { "type": "boolean" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "file",
+      "description": "OneDrive 文件或文件夹（Microsoft Graph driveItem）",
+      "ref_syntax": "io-github-sapientsai-microsoft365-d025007a@file=<id>",
+      "examples": [
+        "io-github-sapientsai-microsoft365-d025007a@file=01BYE5RZ6QN3ZWBTUFOFD3GSPGOHDJD36K"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "size": { "type": "integer" },
+          "webUrl": { "type": "string" },
+          "createdDateTime": { "type": "string", "format": "date-time" },
+          "lastModifiedDateTime": { "type": "string", "format": "date-time" },
+          "file": { "type": "object" },
+          "folder": {
+            "type": "object",
+            "properties": {
+              "childCount": { "type": "integer" }
+            }
+          },
+          "parentReference": {
+            "type": "object",
+            "properties": {
+              "driveId": { "type": "string" },
+              "id": { "type": "string" },
+              "path": { "type": "string" },
+              "siteId": { "type": "string" }
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  ]
+}

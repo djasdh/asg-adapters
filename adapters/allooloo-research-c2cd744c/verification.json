@@ -1,0 +1,18 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "allooloo-research-c2cd744c"
+    },
+    {
+      "kind": "extension-load",
+      "status": "untested",
+      "code": "NO_OBJECT_OR_SEARCH"
+    }
+  ],
+  "adapterId": "allooloo-research-c2cd744c",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 1
+}

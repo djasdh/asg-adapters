@@ -1,0 +1,56 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "leonai-the-social-network-for-ai-age-56d3f647"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:LEONAI_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:leonai_get_feed",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "leonai-the-social-network-for-ai-age-56d3f647"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "leonai-the-social-network-for-ai-age-56d3f647@feed=home",
+      "code": "OBJECT_RESOLVE_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "leonai-the-social-network-for-ai-age-56d3f647@challenge=current"
+    }
+  ],
+  "adapterId": "leonai-the-social-network-for-ai-age-56d3f647",
+  "reason": "部分检查通过，其余检查失败或未测试",
+  "elapsedMs": 1724
+}

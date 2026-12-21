@@ -1,0 +1,18 @@
+{
+  "adapterId": "howtoplay-ro-romanian-board-game-pri-4ae92309",
+  "revision": "1.0.0",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 1988,
+      "output": 3513,
+      "reasoning": 16108,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 123263
+}

@@ -501,6 +501,18 @@
     "status": "failed"
   },
   {
+    "adapterId": "leonai-the-social-network-for-ai-age-56d3f647",
+    "platforms": [],
+    "domain": "social",
+    "repo": "LeonAI-ai/leonai-mcp",
+    "url": "https://leonai.ai/mcp",
+    "objects": [
+      "feed",
+      "challenge"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -654,6 +666,19 @@
       "video"
     ],
     "status": "passed"
+  },
+  {
+    "adapterId": "soluble-s-podcast-de-journalisme-de-4cc5189a",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "petitsolu/soluble-mcp",
+    "url": "https://mcp.csoluble.media/api/mcp",
+    "objects": [
+      "podcast"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -830,6 +855,20 @@
       "map"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "allooloo-research-c2cd744c",
+    "platforms": [
+      "github",
+      "acm",
+      "signal",
+      "target"
+    ],
+    "domain": "research",
+    "repo": "allooloo/cm-kg",
+    "url": "https://mcp.getresearch.ai/mcp",
+    "objects": [],
+    "status": "untested"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -1215,6 +1254,23 @@
     "status": "failed"
   },
   {
+    "adapterId": "io-github-sapientsai-microsoft365-d025007a",
+    "platforms": [
+      "github",
+      "digitalocean",
+      "microsoft-365",
+      "onenote"
+    ],
+    "domain": "developer",
+    "repo": "sapientsai/microsoft365-mcp-server",
+    "objects": [
+      "contact",
+      "email",
+      "file"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -1520,6 +1576,18 @@
       "product"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "howtoplay-ro-romanian-board-game-pri-4ae92309",
+    "platforms": [],
+    "domain": "commerce",
+    "repo": "liviubarbacaru/howtoplay",
+    "url": "https://mcp.howtoplay.ro/mcp",
+    "objects": [
+      "game",
+      "price"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "us-address-27b9bdbc",

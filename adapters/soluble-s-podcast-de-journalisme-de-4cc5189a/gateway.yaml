@@ -1,0 +1,14 @@
+search:
+  sources:
+    soluble_podcast_search:
+      type: mcp
+      adapter_only: true
+      tool: search_solutions_concretes
+      transport:
+        type: http
+        url: "https://mcp.csoluble.media/api/mcp"
+      timeout_ms: 30000
+extensions:
+  soluble-s-podcast-de-journalisme-de-4cc5189a:
+    mcp_sources:
+      - soluble_podcast_search

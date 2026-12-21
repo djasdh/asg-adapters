@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "howtoplay-ro-romanian-board-game-pri-4ae92309"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "howtoplay-ro-romanian-board-game-pri-4ae92309"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "howtoplay-ro-romanian-board-game-pri-4ae92309@game=13",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "howtoplay-ro-romanian-board-game-pri-4ae92309@price=13",
+      "code": "OBJECT_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:howtoplay-ro-romanian-board-game-pri-4ae92309",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "howtoplay-ro-romanian-board-game-pri-4ae92309",
+  "reason": "检查失败",
+  "elapsedMs": 1261
+}
