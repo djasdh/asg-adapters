@@ -1,0 +1,63 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "io-github-runapi-builder-runapi-35929b38"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:RUNAPI_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:runapi_check_balance",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "io-github-runapi-builder-runapi-35929b38"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-runapi-builder-runapi-35929b38@model=gpt-image-1",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "io-github-runapi-builder-runapi-35929b38@user=me",
+      "code": "MCP_UPSTREAM"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:io-github-runapi-builder-runapi-35929b38",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "io-github-runapi-builder-runapi-35929b38",
+  "reason": "检查失败",
+  "elapsedMs": 1118
+}

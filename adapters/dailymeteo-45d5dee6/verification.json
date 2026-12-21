@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "dailymeteo-45d5dee6"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "dailymeteo-45d5dee6"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "dailymeteo@climate=44.8125,20.4612",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "dailymeteo@location=Belgrade",
+      "code": "OBJECT_NOT_FOUND"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "dailymeteo@weather=44.8125,20.4612",
+      "code": "OBJECT_NOT_FOUND"
+    }
+  ],
+  "adapterId": "dailymeteo-45d5dee6",
+  "reason": "检查失败",
+  "elapsedMs": 949
+}

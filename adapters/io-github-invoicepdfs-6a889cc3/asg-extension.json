@@ -1,0 +1,28 @@
+{
+  "id": "io-github-invoicepdfs-6a889cc3",
+  "name": "InvoicePDFs 商业文档",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "document",
+      "description": "InvoicePDFs 中的商业文档（发票、报价单、收据、采购订单等），通过文档 ID 独立寻址。",
+      "ref_syntax": "io-github-invoicepdfs-6a889cc3@document=<id>",
+      "examples": [
+        "io-github-invoicepdfs-6a889cc3@document=doc_123"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "文档 ID"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6",
+  "name": "Dacrel — Droit français & UE, à date et vérifiable",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "citation",
+      "description": "法国或欧盟法律引文核验对象。地址中的引文文本采用 URL 编码，通过上游 verify_citations 工具核验其法律有效性。",
+      "ref_syntax": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6@citation=<URL编码的引文>",
+      "examples": [
+        "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6@citation=Article%201240%20du%20code%20civil"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 verify_citations 返回的核验记录，包含引文及其匹配或有效性信息。"
+      }
+    },
+    {
+      "type": "law",
+      "description": "法国或欧盟法律文献对象。使用上游返回的精确 doc_id 定位法典、条文、判例、BOFiP 或其他官方法律语料。",
+      "ref_syntax": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6@law=<doc_id>",
+      "examples": [
+        "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6@law=LEGITEXT000006070721"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_documents_batch 返回的单条法律文献记录，包含 doc_id、标题、来源、法律状态、生效日期与官方永久链接等上游字段。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:dacrel-droit-fran-ais-ue-date-et-v-r-210433a6",
+      "name": "Dacrel 法国与欧盟法律",
+      "description": "通过 Dacrel 的 search_law（fast 模式）检索法国与欧盟官方法律语料，结果引用可独立寻址的 law 对象。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6",
+  "revision": "1e1f6bc90cc4bcb9bff394d3ee0d3d6567a4ee25",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4901,
+      "output": 3949,
+      "reasoning": 14861,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 126413
+}

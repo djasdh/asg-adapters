@@ -1,0 +1,73 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "e-commerce-store-leads-tech-enricher-a847a4a4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ecom_store_leads_enrich"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:ecom_store_leads_qualify"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ecom_store_leads_enrich",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:ecom_store_leads_qualify",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "e-commerce-store-leads-tech-enricher-a847a4a4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "e-commerce-store-leads-tech-enricher-a847a4a4@store=allbirds.com",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "failed",
+      "ref": "gateway.search:e-commerce-store-leads-tech-enricher-a847a4a4",
+      "code": "SEARCH_SOURCE_NOT_DISCOVERED"
+    }
+  ],
+  "adapterId": "e-commerce-store-leads-tech-enricher-a847a4a4",
+  "reason": "检查失败",
+  "elapsedMs": 723
+}

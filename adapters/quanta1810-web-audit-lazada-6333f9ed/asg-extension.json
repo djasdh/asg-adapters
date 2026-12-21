@@ -1,0 +1,49 @@
+{
+  "id": "quanta1810-web-audit-lazada-6333f9ed",
+  "name": "Quanta1810 网站公开联系邮箱",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "email",
+      "description": "网站公开页面上披露的联系邮箱及其来源页面、联系页和公司社交主页链接",
+      "ref_syntax": "quanta1810-web-audit-lazada-6333f9ed@email=<website>~<address>",
+      "examples": [
+        "quanta1810-web-audit-lazada-6333f9ed@email=example.com~info@example.com"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "format": "email",
+            "description": "网站公开的联系邮箱"
+          },
+          "website": {
+            "type": "string",
+            "description": "提供该邮箱的网站域名"
+          },
+          "page": {
+            "type": "string",
+            "description": "发现该邮箱的页面 URL"
+          },
+          "contactPage": {
+            "type": "string",
+            "description": "网站联系页面 URL"
+          },
+          "socialLinks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "公司社交主页链接"
+          }
+        },
+        "required": ["email", "website"]
+      }
+    }
+  ]
+}

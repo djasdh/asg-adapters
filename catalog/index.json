@@ -660,6 +660,21 @@
     "status": "untested"
   },
   {
+    "adapterId": "quanta1810-web-audit-lazada-6333f9ed",
+    "platforms": [
+      "apify",
+      "lazada",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "QuanTa1810/quanta1810-mcp",
+    "url": "https://mcp.apify.com/?tools=quanta1810/website-health-audit,quanta1810/bulk-pagespeed,quanta1810/bulk-redirect-checker,quanta1810/lazada-scraper,quanta1810/dmarc-spf-checker,quanta1810/ssl-certificate-checker,quanta1810/website-contact-finder",
+    "objects": [
+      "email"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1776,6 +1791,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "io-github-runapi-builder-runapi-35929b38",
+    "platforms": [
+      "github"
+    ],
+    "domain": "multimedia",
+    "repo": "runapi-ai/mcp",
+    "url": "https://mcp.runapi.ai/mcp",
+    "objects": [
+      "model",
+      "user"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -2168,6 +2197,18 @@
       "log"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6",
+    "platforms": [],
+    "domain": "research",
+    "repo": "dacrel/mcp",
+    "url": "https://mcp.dacrel.com/mcp",
+    "objects": [
+      "citation",
+      "law"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "stock-technicals-earnings-be8143c2",
@@ -3129,6 +3170,19 @@
     "status": "untested"
   },
   {
+    "adapterId": "io-github-invoicepdfs-6a889cc3",
+    "platforms": [
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "invoicepdfs/invoicepdfs-mcp",
+    "url": "https://invoicepdfs.com/mcp",
+    "objects": [
+      "document"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -4022,6 +4076,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "e-commerce-store-leads-tech-enricher-a847a4a4",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "jvondev/store-leads-mcp",
+    "url": "https://jvon--store-leads-enricher.apify.actor/mcp",
+    "objects": [
+      "store"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "us-address-27b9bdbc",
     "platforms": [],
     "domain": "geo",
@@ -4456,5 +4524,20 @@
       "listing"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "dailymeteo-45d5dee6",
+    "platforms": [
+      "github"
+    ],
+    "domain": "geo",
+    "repo": "srpp011/dailymeteo-mcp",
+    "url": "https://mcp.gilab.rs/mcp",
+    "objects": [
+      "climate",
+      "location",
+      "weather"
+    ],
+    "status": "failed"
   }
 ]

@@ -1,4 +1,4 @@
-# 已生成 303 个适配器
+# 已生成 309 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -43,6 +43,7 @@
 - [browserless-62a960c3](../adapters/browserless-62a960c3/) · web · untested · pdf、screenshot、workflow
 - [formsfort-e2d86531](../adapters/formsfort-e2d86531/) · web · failed · form
 - [geekflare-75496b4d](../adapters/geekflare-75496b4d/) · web · untested · page
+- [quanta1810-web-audit-lazada-6333f9ed](../adapters/quanta1810-web-audit-lazada-6333f9ed/) · web · untested · email
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
@@ -123,6 +124,7 @@
 - [goenhance-c54786f9](../adapters/goenhance-c54786f9/) · multimedia · partial · model、collection
 - [vibetool-ai-audio-generator-55010c81](../adapters/vibetool-ai-audio-generator-55010c81/) · multimedia · failed · api、audio、voice、speech-model、voice-category、voice-clone
 - [lanson-live-26e35689](../adapters/lanson-live-26e35689/) · multimedia · untested · audio、video、transcript
+- [io-github-runapi-builder-runapi-35929b38](../adapters/io-github-runapi-builder-runapi-35929b38/) · multimedia · failed · model、user
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -150,6 +152,7 @@
 - [citestamp-e9ef1f5a](../adapters/citestamp-e9ef1f5a/) · research · failed · paper、citation
 - [bullrun-global-stock-ucits-etf-resea-7e2b0b0d](../adapters/bullrun-global-stock-ucits-etf-resea-7e2b0b0d/) · research · failed · etf、stock
 - [aim-workout-journal-74cd4135](../adapters/aim-workout-journal-74cd4135/) · research · failed · workout、log
+- [dacrel-droit-fran-ais-ue-date-et-v-r-210433a6](../adapters/dacrel-droit-fran-ais-ue-date-et-v-r-210433a6/) · research · untested · citation、law
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -209,6 +212,7 @@
 - [apinoa-90839992](../adapters/apinoa-90839992/) · developer · failed · product、post、search-result、answer
 - [amit-automations-for-apify-cac4863b](../adapters/amit-automations-for-apify-cac4863b/) · developer · untested · contact、dataset、subtitle
 - [frenchie-fbd36036](../adapters/frenchie-fbd36036/) · developer · untested · file、image、transcript
+- [io-github-invoicepdfs-6a889cc3](../adapters/io-github-invoicepdfs-6a889cc3/) · developer · untested · document
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -272,6 +276,7 @@
 - [vpn-scouting-vpn-prices-renewals-14-99c0ac87](../adapters/vpn-scouting-vpn-prices-renewals-14-99c0ac87/) · commerce · failed · provider、collection、price_index
 - [ecomdrive-afede7a8](../adapters/ecomdrive-afede7a8/) · commerce · untested · store、order、inventory
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
+- [e-commerce-store-leads-tech-enricher-a847a4a4](../adapters/e-commerce-store-leads-tech-enricher-a847a4a4/) · commerce · failed · store
 - [us-address-27b9bdbc](../adapters/us-address-27b9bdbc/) · geo · failed · address、collection
 - [atlas-red-mind-maps-acfe7948](../adapters/atlas-red-mind-maps-acfe7948/) · geo · failed · map、map_list
 - [ottawa-transit-abff5440](../adapters/ottawa-transit-abff5440/) · geo · failed · transit、event、park
@@ -303,3 +308,4 @@
 - [dearkarl-2a5ca4ad](../adapters/dearkarl-2a5ca4ad/) · geo · untested · address、collection、file
 - [serpgrab-google-search-maps-and-jobs-3ad23d13](../adapters/serpgrab-google-search-maps-and-jobs-3ad23d13/) · geo · failed · web_search、maps_search
 - [local-seo-data-apple-maps-and-bing-p-3fb74a49](../adapters/local-seo-data-apple-maps-and-bing-p-3fb74a49/) · geo · untested · map、listing
+- [dailymeteo-45d5dee6](../adapters/dailymeteo-45d5dee6/) · geo · failed · climate、location、weather

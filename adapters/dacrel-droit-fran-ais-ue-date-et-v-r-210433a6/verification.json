@@ -1,0 +1,80 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:DACREL_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:dacrel_documents_batch",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:dacrel_search_law",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:dacrel_verify_citations",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6@citation=Article%201240%20du%20code%20civil",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6@law=LEGITEXT000006070721",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:dacrel-droit-fran-ais-ue-date-et-v-r-210433a6"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:dacrel-droit-fran-ais-ue-date-et-v-r-210433a6",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "dacrel-droit-fran-ais-ue-date-et-v-r-210433a6",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 642
+}

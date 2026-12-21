@@ -1,0 +1,63 @@
+{
+  "id": "dailymeteo-45d5dee6",
+  "name": "DailyMeteo 历史天气与气候常年值",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": [
+    "mcp"
+  ],
+  "objects": [
+    {
+      "type": "climate",
+      "description": "指定陆地坐标的气候常年值，包括 1961–1990、1991–2020 及两期变化；由上游 get_climate_normals 读取。",
+      "ref_syntax": "dailymeteo@climate=<latitude>,<longitude>",
+      "examples": [
+        "dailymeteo@climate=44.8125,20.4612",
+        "dailymeteo@climate=38.7223,-9.1393"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_climate_normals 返回的气候常年值对象或数组。"
+      }
+    },
+    {
+      "type": "location",
+      "description": "通过上游 find_location 对地名进行地理编码得到的陆地地点记录。地址中的地名采用 URL 编码。",
+      "ref_syntax": "dailymeteo@location=<urlencoded-place>",
+      "examples": [
+        "dailymeteo@location=Belgrade",
+        "dailymeteo@location=Novi%20Sad"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游地点记录，并规范化 name、latitude、longitude 字段。",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "latitude": {
+            "type": "number"
+          },
+          "longitude": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    {
+      "type": "weather",
+      "description": "指定陆地坐标的历史天气统计，由上游 get_weather 读取。本适配器不传粒度等可选参数，使用上游默认口径；月度与年度值无需凭据，日值可能需要 API key。",
+      "ref_syntax": "dailymeteo@weather=<latitude>,<longitude>",
+      "examples": [
+        "dailymeteo@weather=44.8125,20.4612",
+        "dailymeteo@weather=38.7223,-9.1393"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_weather 返回的历史天气统计对象、数组或文本封装。"
+      }
+    }
+  ]
+}

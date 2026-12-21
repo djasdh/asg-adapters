@@ -1,0 +1,30 @@
+{
+  "id": "e-commerce-store-leads-tech-enricher-a847a4a4",
+  "name": "电商店铺线索与技术栈增强",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "store",
+      "description": "在线店铺及其公开技术栈、像素、社交链接和 MX 验证联系邮箱线索",
+      "ref_syntax": "e-commerce-store-leads-tech-enricher-a847a4a4@store=<domain>",
+      "examples": [
+        "e-commerce-store-leads-tech-enricher-a847a4a4@store=allbirds.com"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "由 enrich_store_lead 返回的店铺线索对象；上游字段原样保留。"
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:e-commerce-store-leads-tech-enricher-a847a4a4",
+      "name": "电商店铺线索搜索",
+      "description": "按细分或商品关键词发现店铺线索，并返回可解析的店铺引用。"
+    }
+  ]
+}

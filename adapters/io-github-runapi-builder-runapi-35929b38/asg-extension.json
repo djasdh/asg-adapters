@@ -1,0 +1,43 @@
+{
+  "id": "io-github-runapi-builder-runapi-35929b38",
+  "name": "RunAPI 多模态模型目录",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "model",
+      "description": "RunAPI 模型目录中的可执行模型条目，返回服务、动作、模态、输入约束与当前运行价格等信息。",
+      "ref_syntax": "io-github-runapi-builder-runapi-35929b38@model=<model-slug>[&service=<service>&action=<action>]",
+      "examples": [
+        "io-github-runapi-builder-runapi-35929b38@model=gpt-image-1",
+        "io-github-runapi-builder-runapi-35929b38@model=flux-schnell"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "user",
+      "description": "当前 RunAPI 账户的余额与消费概览，需要 API Key 鉴权。",
+      "ref_syntax": "io-github-runapi-builder-runapi-35929b38@user=me",
+      "examples": [
+        "io-github-runapi-builder-runapi-35929b38@user=me"
+      ],
+      "schema": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:io-github-runapi-builder-runapi-35929b38",
+      "name": "RunAPI 模型目录",
+      "description": "按关键词检索 RunAPI 公开模型目录，返回可独立解析的模型引用。"
+    }
+  ]
+}

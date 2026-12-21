@@ -1,0 +1,16 @@
+search:
+  sources:
+    quanta1810_website_contact_finder:
+      type: mcp
+      adapter_only: true
+      tool: quanta1810--website-contact-finder
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=quanta1810/website-contact-finder"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+extensions:
+  quanta1810-web-audit-lazada-6333f9ed:
+    mcp_sources:
+      - quanta1810_website_contact_finder
