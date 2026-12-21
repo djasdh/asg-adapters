@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "emission-factors-abdf1b80"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "emission-factors-abdf1b80"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "emission-factors-abdf1b80@emission=94105"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "emission-factors-abdf1b80@carbon=94105?kwh=100000"
+    },
+    {
+      "kind": "link-resolve",
+      "status": "passed",
+      "ref": "emission-factors-abdf1b80@emission=94105"
+    }
+  ],
+  "adapterId": "emission-factors-abdf1b80",
+  "elapsedMs": 2418
+}

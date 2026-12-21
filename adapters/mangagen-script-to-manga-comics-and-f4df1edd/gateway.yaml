@@ -1,0 +1,27 @@
+search:
+  sources:
+    mangagen_get_credit_balance:
+      type: mcp
+      adapter_only: true
+      tool: get_credit_balance
+      transport:
+        type: http
+        url: "https://api.mangagen.io/api/creator/mcp/"
+        headers:
+          Authorization: "env:MANGAGEN_AUTHORIZATION"
+      timeout_ms: 30000
+    mangagen_get_media_pricing:
+      type: mcp
+      adapter_only: true
+      tool: get_media_pricing
+      transport:
+        type: http
+        url: "https://api.mangagen.io/api/creator/mcp/"
+        headers:
+          Authorization: "env:MANGAGEN_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  mangagen-script-to-manga-comics-and-f4df1edd:
+    mcp_sources:
+      - mangagen_get_credit_balance
+      - mangagen_get_media_pricing

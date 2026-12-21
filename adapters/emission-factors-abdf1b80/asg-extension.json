@@ -1,0 +1,37 @@
+{
+  "id": "emission-factors-abdf1b80",
+  "name": "Emission Factors",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "emission",
+      "description": "美国某个 ZIP 编码对应的 EPA eGRID 电网排放因子，包括 CO2e、碳免费比例、发电结构、eGRID 子区域等；可指定 2023 或 2024 版。",
+      "ref_syntax": "emission-factors-abdf1b80@emission=<ZIP>[?year=2023|2024]",
+      "examples": [
+        "emission-factors-abdf1b80@emission=94105",
+        "emission-factors-abdf1b80@emission=80202?year=2024"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 lookup_emission_factor 返回的排放因子数据"
+      }
+    },
+    {
+      "type": "carbon",
+      "description": "指定 ZIP 与用电量（kWh）下的 Scope 2 碳排放计算结果，支持可选的 Green-e 可再生电量；不是固定真实站点，而是由地址中的参数派生。",
+      "ref_syntax": "emission-factors-abdf1b80@carbon=<ZIP>?kwh=<用电量>[&renewable=<可再生电量>]",
+      "examples": [
+        "emission-factors-abdf1b80@carbon=94105?kwh=100000",
+        "emission-factors-abdf1b80@carbon=94105?kwh=100000&renewable=20000"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 calculate_emissions 返回的位置法与市场法 Scope 2 排放结果"
+      }
+    }
+  ]
+}

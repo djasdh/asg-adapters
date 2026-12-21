@@ -1,0 +1,18 @@
+{
+  "adapterId": "mangagen-script-to-manga-comics-and-f4df1edd",
+  "revision": "7d846e0add119efb369ec89663c7b5b343a02104",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3168,
+      "output": 1778,
+      "reasoning": 4131,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 55317
+}

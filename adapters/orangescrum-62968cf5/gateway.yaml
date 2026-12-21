@@ -1,0 +1,50 @@
+search:
+  sources:
+    orangescrum_get_project:
+      type: mcp
+      adapter_only: true
+      tool: get_project
+      transport:
+        type: http
+        url: https://mcp.orangescrum.com/mcp/partner
+        headers:
+          Authorization: "env:ORANGESCRUM_AUTHORIZATION"
+      timeout_ms: 30000
+    orangescrum_get_release:
+      type: mcp
+      adapter_only: true
+      tool: get_release
+      transport:
+        type: http
+        url: https://mcp.orangescrum.com/mcp/partner
+        headers:
+          Authorization: "env:ORANGESCRUM_AUTHORIZATION"
+      timeout_ms: 30000
+    orangescrum_get_task:
+      type: mcp
+      adapter_only: true
+      tool: get_task
+      transport:
+        type: http
+        url: https://mcp.orangescrum.com/mcp/partner
+        headers:
+          Authorization: "env:ORANGESCRUM_AUTHORIZATION"
+      timeout_ms: 30000
+    orangescrum_get_user:
+      type: mcp
+      adapter_only: true
+      tool: get_user
+      transport:
+        type: http
+        url: https://mcp.orangescrum.com/mcp/partner
+        headers:
+          Authorization: "env:ORANGESCRUM_AUTHORIZATION"
+      timeout_ms: 30000
+
+extensions:
+  orangescrum-62968cf5:
+    mcp_sources:
+      - orangescrum_get_project
+      - orangescrum_get_release
+      - orangescrum_get_task
+      - orangescrum_get_user

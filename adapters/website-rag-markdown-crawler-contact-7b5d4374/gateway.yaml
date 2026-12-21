@@ -1,0 +1,15 @@
+search:
+  sources:
+    website_rag_contact_finder:
+      type: mcp
+      adapter_only: true
+      tool: find_company_emails_phones_tech
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?actors=church_of_loujess/fast-website-content-crawler"
+        headers:
+          Authorization: "env:APIFY_API_TOKEN"
+      timeout_ms: 120000
+extensions:
+  website-rag-markdown-crawler-contact-7b5d4374:
+    mcp_sources: [website_rag_contact_finder]

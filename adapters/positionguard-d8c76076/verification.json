@@ -1,0 +1,73 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "positionguard-d8c76076"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:POSITIONGUARD_API_KEY",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:positionguard_list_areas"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:positionguard_list_groups"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:positionguard_list_groups",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:positionguard_list_areas",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "positionguard-d8c76076"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "positionguard-d8c76076@group=3f0c9a2e-7b41-4d8a-9c2f-1a6e5d7b8c90",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "positionguard-d8c76076@location=8a1d4e6f-2c3b-4f5a-9e7d-6b0c1d2e3f40",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "positionguard-d8c76076",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 715
+}

@@ -916,6 +916,22 @@
     "status": "untested"
   },
   {
+    "adapterId": "website-rag-markdown-crawler-contact-7b5d4374",
+    "platforms": [
+      "apify",
+      "github"
+    ],
+    "domain": "web",
+    "repo": "willowswt/web-markdown-contacts-mcp",
+    "url": "https://mcp.apify.com/?actors=church_of_loujess/fast-website-content-crawler",
+    "objects": [
+      "contact",
+      "email",
+      "model"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -1573,6 +1589,22 @@
       "citation"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "bazi-13e44c4b",
+    "platforms": [],
+    "domain": "chinese",
+    "repo": "Zsmboom/bazi-lab-mcp",
+    "url": "https://www.bazi-lab.com/mcp",
+    "objects": [
+      "chart",
+      "luck",
+      "trajectory",
+      "compatibility",
+      "almanac",
+      "knowledge"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "todoist-comms-82891e51",
@@ -6159,6 +6191,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "orangescrum-62968cf5",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "Orangescrum/orangescrum-mcp-server",
+    "url": "https://mcp.orangescrum.com/mcp/partner",
+    "objects": [
+      "project",
+      "release",
+      "task",
+      "user"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "nasdaq-data-link-universal-0fe3c15f",
     "platforms": [
       "nasdaq",
@@ -6531,6 +6577,20 @@
     "status": "failed"
   },
   {
+    "adapterId": "positionguard-d8c76076",
+    "platforms": [
+      "who"
+    ],
+    "domain": "public",
+    "repo": "positionguard/positionguard-mcp",
+    "url": "https://mcp.positionguardai.com/mcp",
+    "objects": [
+      "group",
+      "location"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "taiwan-carbon-open-data-unofficial-579b454f",
     "platforms": [
       "github"
@@ -6674,6 +6734,20 @@
     "status": "passed"
   },
   {
+    "adapterId": "emission-factors-abdf1b80",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "rozetyp/emission-factors-mcp",
+    "url": "https://emission-factors.com/mcp",
+    "objects": [
+      "emission",
+      "carbon"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "tmdb-6dd07c34",
     "platforms": [
       "tmdb",
@@ -6780,6 +6854,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "mangagen-script-to-manga-comics-and-f4df1edd",
+    "platforms": [],
+    "domain": "entertainment",
+    "repo": "mangagen-io/mangagen-mcp",
+    "url": "https://api.mangagen.io/api/creator/mcp/",
+    "objects": [
+      "credit",
+      "pricing"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "wwai-bio-microscope-5eb07791",
     "platforms": [],
     "domain": "other",
@@ -6826,5 +6912,18 @@
       "template"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "dubbly-e240d9a6",
+    "platforms": [],
+    "domain": "other",
+    "repo": "ocrrouter/dubbly",
+    "url": "https://dubbly.ai/api/mcp",
+    "objects": [
+      "podcast",
+      "episode",
+      "transcript"
+    ],
+    "status": "partial"
   }
 ]
