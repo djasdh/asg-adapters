@@ -1,0 +1,64 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:CARBONNODE_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:carbon_uk_search_factors",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5@carbon=natural-gas",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:carbon-uk"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:carbon-uk",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5",
+  "version": "0.1.0",
+  "packageSha256": "c8da6e889324ecd2f3110136874f9fd6d778d98df1a3b27f460c604e875b7a0d",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 603
+}

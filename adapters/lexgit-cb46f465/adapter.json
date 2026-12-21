@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "lexgit-cb46f465",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "3f21fc251c670a95e9e52dafc37e5ebe4d1ac24dd1a59745a88844d048fa535b",
+    "index.mjs": "177d30eb1e7a73c771b51a3f90ba2a98d1a544b23182843981a5503d6d16a432",
+    "gateway.yaml": "21168515313f52c3f8b5ab03e5bbac5c392744298ef061e5b74834957ac1c984"
+  }
+}

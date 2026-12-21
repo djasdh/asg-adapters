@@ -1,0 +1,18 @@
+{
+  "adapterId": "china-reachability-audit-d03d0774",
+  "revision": "b0ab8c6abec5e6337af5809f5d9d6113973eea20",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 17961,
+      "output": 3584,
+      "reasoning": 13801,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 103695
+}

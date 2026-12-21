@@ -1,0 +1,46 @@
+{
+  "id": "intern-kim-8649459b",
+  "name": "Intern Kim",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "email",
+      "description": "公司邮箱邮件：recent 返回最近邮件的一页引用，mailbox 与 uid 定位单封邮件。",
+      "ref_syntax": "intern-kim-8649459b@email=recent | intern-kim-8649459b@email=mailbox=<mailbox>&uid=<uid>",
+      "examples": ["intern-kim-8649459b@email=recent"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "message",
+      "description": "工作区消息：按查询返回内嵌消息结果，或读取当前请求所在会话上下文。",
+      "ref_syntax": "intern-kim-8649459b@message=search&q=<query> | intern-kim-8649459b@message=context",
+      "examples": ["intern-kim-8649459b@message=search&q=project"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "task",
+      "description": "工作区任务：list 返回任务页引用，指定任务 ID 读取单个任务。",
+      "ref_syntax": "intern-kim-8649459b@task=list | intern-kim-8649459b@task=<id>",
+      "examples": ["intern-kim-8649459b@task=list"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "workspace",
+      "description": "当前公司工作区资料。",
+      "ref_syntax": "intern-kim-8649459b@workspace=current",
+      "examples": ["intern-kim-8649459b@workspace=current"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:intern-kim-8649459b",
+      "name": "Intern Kim",
+      "description": "在 Intern Kim 中搜索邮件与任务，返回可读候选引用。"
+    }
+  ]
+}

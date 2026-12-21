@@ -1,0 +1,71 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "rpg-story-toolkit-72a74af3"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:RPGST_ACCESS_TOKEN",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:rpgst_get_overview",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:rpgst_read_document",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "rpg-story-toolkit-72a74af3"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rpg-story-toolkit-72a74af3@project=My%20Campaign",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rpg-story-toolkit-72a74af3@document=My%20Campaign/Start%20Here",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "rpg-story-toolkit-72a74af3@table=My%20Campaign/Characters",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "rpg-story-toolkit-72a74af3",
+  "version": "0.1.0",
+  "packageSha256": "a1a181809ee79c378907c32c3c0ce1c904e95d6f0bddabd31d27f5bfd2b682c0",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 610
+}

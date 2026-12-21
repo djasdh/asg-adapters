@@ -1,4 +1,4 @@
-# 已生成 626 个适配器
+# 已生成 631 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -86,6 +86,7 @@
 - [capturebatch-d6967b26](../adapters/capturebatch-d6967b26/) · productivity · failed · screenshot
 - [capturewren-website-screenshot-for-a-bcfc0212](../adapters/capturewren-website-screenshot-for-a-bcfc0212/) · web · untested · capture
 - [carbon-93145a0b](../adapters/carbon-93145a0b/) · environment · failed · carbon、document
+- [carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5](../adapters/carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5/) · environment · untested · carbon
 - [carbonmeld-8d6c086f](../adapters/carbonmeld-8d6c086f/) · environment · untested · project
 - [cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7](../adapters/cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7/) · chinese · untested · iching_hexagram、almanac、bazi_benchmark
 - [cartaregistada-pt-9c625e47](../adapters/cartaregistada-pt-9c625e47/) · research · untested · senders、letters、batches
@@ -99,6 +100,7 @@
 - [china-med-voyage-verified-hospital-d-0ee1c630](../adapters/china-med-voyage-verified-hospital-d-0ee1c630/) · chinese · failed · hospital
 - [china-medical-care-66132448](../adapters/china-medical-care-66132448/) · chinese · partial · hospital-directory、cost-benchmark、precision-platforms、guide-toc、guide-hit、freshness
 - [china-policysignal-227a79d4](../adapters/china-policysignal-227a79d4/) · chinese · failed · article、document
+- [china-reachability-audit-d03d0774](../adapters/china-reachability-audit-d03d0774/) · chinese · failed · reachability、x402_compliance
 - [china-tax-knowledge-base-284154bc](../adapters/china-tax-knowledge-base-284154bc/) · chinese · untested · document、law、price
 - [china-workday-calendar-3fc06275](../adapters/china-workday-calendar-3fc06275/) · chinese · passed · package、vulnerability
 - [china-xianyu-goofish-ali-auction-pro-a05c57ea](../adapters/china-xianyu-goofish-ali-auction-pro-a05c57ea/) · chinese · untested · escrow、guide、inspection
@@ -259,6 +261,7 @@
 - [indonesian-news-153b2edf](../adapters/indonesian-news-153b2edf/) · news · untested · news、article
 - [inferindex-7da44f95](../adapters/inferindex-7da44f95/) · developer · failed · model、price
 - [intelliform-by-chemenova-567fb9e8](../adapters/intelliform-by-chemenova-567fb9e8/) · environment · untested · carbon
+- [intern-kim-8649459b](../adapters/intern-kim-8649459b/) · productivity · untested · email、message、task、workspace
 - [invos-03ea40c1](../adapters/invos-03ea40c1/) · chinese · untested · period
 - [io-github-0xka13b-ms-contacts-63586ca7](../adapters/io-github-0xka13b-ms-contacts-63586ca7/) · developer · untested · contact
 - [io-github-abangdwie-calmlet-c0b654b0](../adapters/io-github-abangdwie-calmlet-c0b654b0/) · developer · failed · weather、forecast、email
@@ -311,6 +314,7 @@
 - [levelrail-973c2120](../adapters/levelrail-973c2120/) · developer · untested · database、databases、deployment、deployments
 - [lexapi-a6ef2851](../adapters/lexapi-a6ef2851/) · public · untested · law、citation、api
 - [lexar-f1fc411a](../adapters/lexar-f1fc411a/) · public · untested · citation、law、regulation
+- [lexgit-cb46f465](../adapters/lexgit-cb46f465/) · public · failed · law、citation
 - [lfg-atlas-5646ab78](../adapters/lfg-atlas-5646ab78/) · news · failed · group
 - [link-in-bio-creator-contact-enricher-81e217db](../adapters/link-in-bio-creator-contact-enricher-81e217db/) · web · untested · profile
 - [linkmcp-hosted-linkedin-868b1d60](../adapters/linkmcp-hosted-linkedin-868b1d60/) · social · untested · profile、company、user
@@ -460,6 +464,7 @@
 - [rixl-media-cloud-5a8524d6](../adapters/rixl-media-cloud-5a8524d6/) · multimedia · untested · video、image、feed、subtitle、audio、music-track
 - [robosystems-bridge-953f4594](../adapters/robosystems-bridge-953f4594/) · finance · untested · graph、collection
 - [routeanyday-travel-search-34d79e2e](../adapters/routeanyday-travel-search-34d79e2e/) · other · untested · flight
+- [rpg-story-toolkit-72a74af3](../adapters/rpg-story-toolkit-72a74af3/) · other · untested · project、document、table
 - [ryujin-labs-f08d2f3e](../adapters/ryujin-labs-f08d2f3e/) · news · failed · event、news
 - [safetocall-contract-change-check-not-8f4138ec](../adapters/safetocall-contract-change-check-not-8f4138ec/) · public · untested · contract
 - [safety-65f534ed](../adapters/safety-65f534ed/) · other · untested · guide、contract、kit_catalog、search

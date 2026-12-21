@@ -1,0 +1,18 @@
+{
+  "adapterId": "intern-kim-8649459b",
+  "revision": "4b4359d6d75aad1013a0518e648cfaf6d2abfc01",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 55955,
+      "output": 5477,
+      "reasoning": 26008,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 175113
+}

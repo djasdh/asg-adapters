@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "lexgit-cb46f465"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "lexgit-cb46f465"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "lexgit-cb46f465@law=lg:fr:code-civil",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "lexgit-cb46f465@citation=rel:1",
+      "code": "UPSTREAM_ERROR"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:lexgit-cb46f465"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:lexgit-cb46f465",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "lexgit-cb46f465",
+  "version": "0.1.0",
+  "packageSha256": "bfbada739977fafbe88240210fba5a4ab538f28c5d81810bc58ccc6b48c9513b",
+  "reason": "检查失败",
+  "elapsedMs": 911
+}

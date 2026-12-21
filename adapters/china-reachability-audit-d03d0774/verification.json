@@ -1,0 +1,47 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "china-reachability-audit-d03d0774"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "china-reachability-audit-d03d0774"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "china-reachability-audit-d03d0774@reachability=https%3A%2F%2Fexample.com",
+      "code": "OBJECT_READ_FAILED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "china-reachability-audit-d03d0774@x402_compliance=https%3A%2F%2Fchina-reach-audit.2390098382-380.workers.dev%2Faudit-plus-v2",
+      "code": "OBJECT_READ_FAILED"
+    }
+  ],
+  "adapterId": "china-reachability-audit-d03d0774",
+  "version": "0.1.0",
+  "packageSha256": "c53ab79e0b0b90b235d56768c134cdfbbe57ab348fa543b00f85c60aa587b1d7",
+  "reason": "检查失败",
+  "elapsedMs": 959
+}

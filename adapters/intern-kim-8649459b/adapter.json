@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "intern-kim-8649459b",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "INTERN_KIM_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "4687ea9835e04ac198137e31e2d9441d8187e249e0f3e5aa8be534d4ce4f8607",
+    "index.mjs": "f024ad474a87b387805b36ae35c6f365ae9c2cb996ff7e78420834462a88af5b",
+    "gateway.yaml": "966ef432c8461d88863c374c27eb0128dd99db1e00b9ded8a4597122d89d199e"
+  }
+}

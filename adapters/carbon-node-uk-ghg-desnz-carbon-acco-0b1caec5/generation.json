@@ -1,0 +1,18 @@
+{
+  "adapterId": "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5",
+  "revision": "fdac1988a27a796ace13df6707272517a26cdb11",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4544,
+      "output": 4106,
+      "reasoning": 12374,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 98800
+}

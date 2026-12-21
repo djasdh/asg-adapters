@@ -1,0 +1,25 @@
+search:
+  sources:
+    rpgst_get_overview:
+      type: mcp
+      adapter_only: true
+      tool: get_overview
+      transport:
+        type: http
+        url: https://app.rpgstorytoolkit.com/mcp
+        headers:
+          Authorization: "env:RPGST_ACCESS_TOKEN"
+      timeout_ms: 30000
+    rpgst_read_document:
+      type: mcp
+      adapter_only: true
+      tool: read_document
+      transport:
+        type: http
+        url: https://app.rpgstorytoolkit.com/mcp
+        headers:
+          Authorization: "env:RPGST_ACCESS_TOKEN"
+      timeout_ms: 30000
+extensions:
+  rpg-story-toolkit-72a74af3:
+    mcp_sources: [rpgst_get_overview, rpgst_read_document]

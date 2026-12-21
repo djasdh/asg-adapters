@@ -5452,6 +5452,56 @@
     ]
   },
   {
+    "adapterId": "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5",
+    "platforms": [],
+    "domain": "environment",
+    "repo": "alexandruionescu/carbonnode-uk-mcp",
+    "url": "https://carbonnode.co.uk/mcp",
+    "objects": [
+      "carbon"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Carbon Node UK — GHG & DESNZ Carbon Accounting",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c8da6e889324ecd2f3110136874f9fd6d778d98df1a3b27f460c604e875b7a0d",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "CARBONNODE_AUTHORIZATION"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5",
+        "capability": {
+          "type": "carbon",
+          "searchable": false,
+          "description": "Carbon Node UK 返回的英国 DESNZ/DEFRA 温室气体排放因子条目，保留上游返回字段（名称、范围、单位、目录链接等）。",
+          "refSyntax": "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5@carbon=<id>",
+          "examples": [
+            "carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5@carbon=natural-gas"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:carbon-uk",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "natural gas kWh",
+            "petrol litres",
+            "UK electricity supplier"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "carbonmeld-8d6c086f",
     "platforms": [],
     "domain": "environment",
@@ -6275,6 +6325,56 @@
             "二十届三中全会 决定",
             "习近平 自信自立",
             "新质生产力 政策文件"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "china-reachability-audit-d03d0774",
+    "platforms": [
+      "github"
+    ],
+    "domain": "chinese",
+    "repo": "lsl17625394467/china-reachability-api",
+    "url": "https://china-reach-audit.2390098382-380.workers.dev/mcp",
+    "objects": [
+      "reachability",
+      "x402_compliance"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "中国大陆可达性与 x402 端点审计",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "c53ab79e0b0b90b235d56768c134cdfbbe57ab348fa543b00f85c60aa587b1d7",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "china-reachability-audit-d03d0774",
+        "capability": {
+          "type": "reachability",
+          "searchable": false,
+          "description": "从真实中国大陆住宅网络测量一个 URL 的可达性，返回 HTTP 状态、解析到的边缘 IP 与 DNS/TCP/TLS/TTFB/总耗时等上游测量结果。",
+          "refSyntax": "china-reachability-audit-d03d0774@reachability=<URL 编码的绝对 http(s) URL>",
+          "examples": [
+            "china-reachability-audit-d03d0774@reachability=https%3A%2F%2Fexample.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "china-reachability-audit-d03d0774",
+        "capability": {
+          "type": "x402_compliance",
+          "searchable": false,
+          "description": "在不付款的情况下请求一个 x402 受保护端点，并返回其 HTTP 402 挑战与合规问题检查结果。",
+          "refSyntax": "china-reachability-audit-d03d0774@x402_compliance=<URL 编码的绝对 http(s) URL>",
+          "examples": [
+            "china-reachability-audit-d03d0774@x402_compliance=https%3A%2F%2Fchina-reach-audit.2390098382-380.workers.dev%2Faudit-plus-v2"
           ]
         }
       }
@@ -16013,6 +16113,99 @@
     ]
   },
   {
+    "adapterId": "intern-kim-8649459b",
+    "platforms": [
+      "github"
+    ],
+    "domain": "productivity",
+    "repo": "yeomyeonggeori/internkim-plugin",
+    "url": "https://api.intern.kim/v1/mcp",
+    "objects": [
+      "email",
+      "message",
+      "task",
+      "workspace"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Intern Kim",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "0b67c1ab44787b3d0029768911298ed3825e718d119ef24a0d269c4581ef094b",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "INTERN_KIM_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "intern-kim-8649459b",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "公司邮箱邮件：recent 返回最近邮件的一页引用，mailbox 与 uid 定位单封邮件。",
+          "refSyntax": "intern-kim-8649459b@email=recent | intern-kim-8649459b@email=mailbox=<mailbox>&uid=<uid>",
+          "examples": [
+            "intern-kim-8649459b@email=recent"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "intern-kim-8649459b",
+        "capability": {
+          "type": "message",
+          "searchable": false,
+          "description": "工作区消息：按查询返回内嵌消息结果，或读取当前请求所在会话上下文。",
+          "refSyntax": "intern-kim-8649459b@message=search&q=<query> | intern-kim-8649459b@message=context",
+          "examples": [
+            "intern-kim-8649459b@message=search&q=project"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "intern-kim-8649459b",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "工作区任务：list 返回任务页引用，指定任务 ID 读取单个任务。",
+          "refSyntax": "intern-kim-8649459b@task=list | intern-kim-8649459b@task=<id>",
+          "examples": [
+            "intern-kim-8649459b@task=list"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "intern-kim-8649459b",
+        "capability": {
+          "type": "workspace",
+          "searchable": false,
+          "description": "当前公司工作区资料。",
+          "refSyntax": "intern-kim-8649459b@workspace=current",
+          "examples": [
+            "intern-kim-8649459b@workspace=current"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:intern-kim-8649459b",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "계약서 메일",
+            "이번 주 업무"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "invos-03ea40c1",
     "platforms": [],
     "domain": "chinese",
@@ -19321,6 +19514,67 @@
             "rett til ferie",
             "aml § 15-7",
             "arbeidsmiljøloven"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "lexgit-cb46f465",
+    "platforms": [],
+    "domain": "public",
+    "repo": "zengdard/legal-git-v1",
+    "url": "https://app.lexgit.fr/mcp",
+    "objects": [
+      "law",
+      "citation"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "LexGit 法律与引用",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "bfbada739977fafbe88240210fba5a4ab538f28c5d81810bc58ccc6b48c9513b",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "lexgit-cb46f465",
+        "capability": {
+          "type": "law",
+          "searchable": false,
+          "description": "一部经版本化整理的法律文本（法国、卢森堡或欧盟法），包含标题、管辖域、官方标识、日期、来源与哈希等元数据。",
+          "refSyntax": "lexgit-cb46f465@law=<document_id>",
+          "examples": [
+            "lexgit-cb46f465@law=lg:fr:code-civil"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "lexgit-cb46f465",
+        "capability": {
+          "type": "citation",
+          "searchable": false,
+          "description": "一条法律引用或关系记录（如援引、修订、废止、实施），描述来源对象、目标对象、关系类型与证据。",
+          "refSyntax": "lexgit-cb46f465@citation=<citation_id>",
+          "examples": [
+            "lexgit-cb46f465@citation=rel:1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:lexgit-cb46f465",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "Code civil",
+            "loi informatique et libertés"
           ]
         }
       }
@@ -28707,6 +28961,70 @@
           "examples": [
             "JFK LHR 2027-03-15",
             "JFK LHR 2027-03-15 2027-03-22 2 adults"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "rpg-story-toolkit-72a74af3",
+    "platforms": [],
+    "domain": "other",
+    "repo": "jamesxujohnson/rpgstorytoolkit",
+    "url": "https://app.rpgstorytoolkit.com/mcp",
+    "objects": [
+      "project",
+      "document",
+      "table"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "RPG Story Toolkit",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "a1a181809ee79c378907c32c3c0ce1c904e95d6f0bddabd31d27f5bfd2b682c0",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "RPGST_ACCESS_TOKEN"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "rpg-story-toolkit-72a74af3",
+        "capability": {
+          "type": "project",
+          "searchable": false,
+          "description": "RPG Story Toolkit 项目概览，包含文档目录、表格字段与记录数、条件表字段与条目数。",
+          "refSyntax": "rpg-story-toolkit-72a74af3@project=<项目名或项目ID，URL编码>",
+          "examples": [
+            "rpg-story-toolkit-72a74af3@project=My%20Campaign"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "rpg-story-toolkit-72a74af3",
+        "capability": {
+          "type": "document",
+          "searchable": false,
+          "description": "项目中的一篇文档，以 Markdown 文本返回。",
+          "refSyntax": "rpg-story-toolkit-72a74af3@document=<项目名或项目ID，URL编码>/<文档标题、文件夹路径或文档ID，URL编码>",
+          "examples": [
+            "rpg-story-toolkit-72a74af3@document=My%20Campaign/Start%20Here"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "rpg-story-toolkit-72a74af3",
+        "capability": {
+          "type": "table",
+          "searchable": false,
+          "description": "项目中的一张表格的元数据：表路径、记录数、字段定义。记录行未在此对象中暴露。",
+          "refSyntax": "rpg-story-toolkit-72a74af3@table=<项目名或项目ID，URL编码>/<表格路径或唯一表名，URL编码>",
+          "examples": [
+            "rpg-story-toolkit-72a74af3@table=My%20Campaign/Characters"
           ]
         }
       }

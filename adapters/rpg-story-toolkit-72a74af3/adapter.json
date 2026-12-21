@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "rpg-story-toolkit-72a74af3",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": [
+      "RPGST_ACCESS_TOKEN"
+    ]
+  },
+  "files": {
+    "asg-extension.json": "8fd281c213e5417b846a4782daf7a333f9785a874fd4a47841be8ace75bf29cc",
+    "index.mjs": "64b4ba329e27c576007f11208b376e60fecdfafd790f1f10a0b1ad72b7973303",
+    "gateway.yaml": "0911599244afe5163afc31333ced0150af270b4bcedc330ea535e3c4af1d43d8"
+  }
+}
