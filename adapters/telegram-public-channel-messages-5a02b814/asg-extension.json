@@ -1,0 +1,40 @@
+{
+  "id": "telegram-public-channel-messages-5a02b814",
+  "name": "Telegram 公开频道消息",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "channel",
+      "description": "Telegram 公开频道，以及该频道近期公开消息（单次最多由上游返回 20 条，消息内嵌在频道对象的 data.messages 中）",
+      "ref_syntax": "telegram-public-channel-messages-5a02b814@channel=<username>",
+      "examples": [
+        "telegram-public-channel-messages-5a02b814@channel=telegram"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["channel", "messages"],
+        "properties": {
+          "channel": {
+            "type": "string",
+            "description": "带 @ 的频道用户名"
+          },
+          "messages": {
+            "type": "array",
+            "description": "上游返回的近期消息原始记录",
+            "items": {
+              "type": "object"
+            }
+          },
+          "info": {
+            "type": "object",
+            "description": "上游随响应返回的频道附加信息（若存在）"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "telegram-public-channel-messages-5a02b814",
+  "revision": "b0c62c97a286993ccd342da3a70ff9680937b0ba",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4002,
+      "output": 2516,
+      "reasoning": 12006,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 143230
+}

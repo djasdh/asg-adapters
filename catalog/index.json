@@ -1470,6 +1470,23 @@
     "status": "untested"
   },
   {
+    "adapterId": "telegram-public-channel-messages-5a02b814",
+    "platforms": [
+      "telegram",
+      "shopify",
+      "google",
+      "google-ads",
+      "youtube"
+    ],
+    "domain": "social",
+    "repo": "ByKite/datatoll-mcp",
+    "url": "https://datatoll.app/mcp",
+    "objects": [
+      "channel"
+    ],
+    "status": "passed"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -1995,6 +2012,18 @@
     "status": "untested"
   },
   {
+    "adapterId": "vidtidy-video-0cd26f85",
+    "platforms": [],
+    "domain": "multimedia",
+    "repo": "langgoo5249-a11y/vidtidy-mcp",
+    "url": "https://mcp.vidtidy.cn/mcp",
+    "objects": [
+      "video",
+      "transcript"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
     "platforms": [
       "arxiv",
@@ -2453,6 +2482,20 @@
     "repo": "Amano-Tooko/paper-fetch-mcp",
     "objects": [
       "paper"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "nomas-research-da191ebb",
+    "platforms": [
+      "sec-edgar",
+      "github"
+    ],
+    "domain": "research",
+    "repo": "carterchencc/nomas_mcp",
+    "url": "https://mcp.nomas.fyi/mcp",
+    "objects": [
+      "issuer"
     ],
     "status": "failed"
   },
@@ -3039,6 +3082,18 @@
       "price"
     ],
     "status": "partial"
+  },
+  {
+    "adapterId": "onchain-watch-774f4abf",
+    "platforms": [],
+    "domain": "finance",
+    "repo": "Open-Agent-Utilities/onchainwatch-api",
+    "url": "https://digital-asset-mart.org/mcp",
+    "objects": [
+      "price",
+      "crypto"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",

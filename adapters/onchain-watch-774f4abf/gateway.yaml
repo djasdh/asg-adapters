@@ -1,0 +1,27 @@
+search:
+  sources:
+    onchain_watch_price:
+      type: mcp
+      adapter_only: true
+      tool: ocw_price
+      transport:
+        type: http
+        url: "https://digital-asset-mart.org/mcp"
+        headers:
+          Authorization: "env:ONCHAIN_WATCH_API_KEY"
+      timeout_ms: 30000
+    onchain_watch_crypto:
+      type: mcp
+      adapter_only: true
+      tool: ocw_crypto
+      transport:
+        type: http
+        url: "https://digital-asset-mart.org/mcp"
+        headers:
+          Authorization: "env:ONCHAIN_WATCH_API_KEY"
+      timeout_ms: 30000
+extensions:
+  onchain-watch-774f4abf:
+    mcp_sources:
+      - onchain_watch_price
+      - onchain_watch_crypto

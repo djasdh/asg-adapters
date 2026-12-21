@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "telegram-public-channel-messages-5a02b814"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "source:telegram_public_channel_extract_5a02b814"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "telegram-public-channel-messages-5a02b814"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "passed",
+      "ref": "telegram-public-channel-messages-5a02b814@channel=telegram"
+    }
+  ],
+  "adapterId": "telegram-public-channel-messages-5a02b814",
+  "elapsedMs": 2477
+}

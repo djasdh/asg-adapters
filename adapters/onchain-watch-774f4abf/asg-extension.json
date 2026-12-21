@@ -1,0 +1,31 @@
+{
+  "id": "onchain-watch-774f4abf",
+  "name": "OnChain Watch",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "price",
+      "description": "加密资产实时价格快照，按交易符号寻址，例如 BTC。",
+      "ref_syntax": "onchain-watch-774f4abf@price=<symbol>",
+      "examples": ["onchain-watch-774f4abf@price=BTC"],
+      "schema": {
+        "type": "object",
+        "description": "上游价格工具返回的原始价格对象，字段以上游响应为准。"
+      }
+    },
+    {
+      "type": "crypto",
+      "description": "加密资产基础信息，按资产标识寻址，例如 bitcoin。",
+      "ref_syntax": "onchain-watch-774f4abf@crypto=<asset_id>",
+      "examples": ["onchain-watch-774f4abf@crypto=bitcoin"],
+      "schema": {
+        "type": "object",
+        "description": "上游资产工具返回的原始资产对象，字段以上游响应为准。"
+      }
+    }
+  ]
+}

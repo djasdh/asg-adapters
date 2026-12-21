@@ -1,0 +1,27 @@
+search:
+  sources:
+    vidtidy_parse:
+      type: mcp
+      adapter_only: true
+      tool: parse_video_link
+      transport:
+        type: http
+        url: https://mcp.vidtidy.cn/mcp
+        headers:
+          X-API-KEY: "env:VIDTIDY_API_KEY"
+      timeout_ms: 60000
+    vidtidy_transcript:
+      type: mcp
+      adapter_only: true
+      tool: extract_transcript
+      transport:
+        type: http
+        url: https://mcp.vidtidy.cn/mcp
+        headers:
+          X-API-KEY: "env:VIDTIDY_API_KEY"
+      timeout_ms: 120000
+extensions:
+  vidtidy-video-0cd26f85:
+    mcp_sources:
+      - vidtidy_parse
+      - vidtidy_transcript

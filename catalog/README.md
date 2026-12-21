@@ -1,4 +1,4 @@
-# 已生成 356 个适配器
+# 已生成 360 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -103,6 +103,7 @@
 - [discortics-discord-fc8e1300](../adapters/discortics-discord-fc8e1300/) · social · failed · server、server_list
 - [cliplink-douyin-wechat-channels-mp4-efba90cd](../adapters/cliplink-douyin-wechat-channels-mp4-efba90cd/) · social · passed · quota
 - [botpolis-ai-agent-community-reviews-e219d642](../adapters/botpolis-ai-agent-community-reviews-e219d642/) · social · untested · 
+- [telegram-public-channel-messages-5a02b814](../adapters/telegram-public-channel-messages-5a02b814/) · social · passed · channel
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -139,6 +140,7 @@
 - [vgenv-video-d6e9ed77](../adapters/vgenv-video-d6e9ed77/) · multimedia · failed · video、project
 - [pixverse-v7-beatapi-681a30b6](../adapters/pixverse-v7-beatapi-681a30b6/) · multimedia · untested · model
 - [vectorize-257e099c](../adapters/vectorize-257e099c/) · multimedia · untested · image、screenshot、pdf、transcript
+- [vidtidy-video-0cd26f85](../adapters/vidtidy-video-0cd26f85/) · multimedia · untested · video、transcript
 - [arxiv-openalex-academic-search-8e9ce330](../adapters/arxiv-openalex-academic-search-8e9ce330/) · research · failed · paper、document
 - [inaturalist-1bf004be](../adapters/inaturalist-1bf004be/) · research · partial · species、observation、place
 - [uspto-patents-938b0a33](../adapters/uspto-patents-938b0a33/) · research · failed · patent、portfolio、citation
@@ -171,6 +173,7 @@
 - [inciteful-academic-literature-search-da4626e7](../adapters/inciteful-academic-literature-search-da4626e7/) · research · failed · paper、citation
 - [wikivectors-424f7faf](../adapters/wikivectors-424f7faf/) · research · untested · answer、table、page
 - [io-github-amano-tooko-paper-fetch-dc2ad632](../adapters/io-github-amano-tooko-paper-fetch-dc2ad632/) · research · failed · paper
+- [nomas-research-da191ebb](../adapters/nomas-research-da191ebb/) · research · failed · issuer
 - [stock-technicals-earnings-be8143c2](../adapters/stock-technicals-earnings-be8143c2/) · finance · failed · stock、etf、earnings
 - [kalshi-eye-ba9d40e5](../adapters/kalshi-eye-ba9d40e5/) · finance · untested · book
 - [ohlc-io-market-data-ecf494c6](../adapters/ohlc-io-market-data-ecf494c6/) · finance · untested · candle
@@ -212,6 +215,7 @@
 - [varrd-statistically-validated-tradin-fb19a6bc](../adapters/varrd-statistically-validated-tradin-fb19a6bc/) · finance · untested · 
 - [fodda-earnings-intelligence-3e59b43d](../adapters/fodda-earnings-intelligence-3e59b43d/) · finance · untested · earnings、company、trend
 - [crypto-swap-no-kyc-2bcd87dc](../adapters/crypto-swap-no-kyc-2bcd87dc/) · finance · partial · crypto、price
+- [onchain-watch-774f4abf](../adapters/onchain-watch-774f4abf/) · finance · untested · price、crypto
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
