@@ -1,0 +1,16 @@
+search:
+  sources:
+    gff_fares:
+      type: mcp
+      adapter_only: true
+      tool: get_google_flights_fares
+      transport:
+        type: stdio
+        command: npx
+        args: ['-y', '@mambalabsdev/mcp-google-flights-fares@1.0.6']
+        env:
+          APIFY_TOKEN: env:APIFY_TOKEN
+      timeout_ms: 600000
+extensions:
+  com-mambabuilt-google-flights-fares-ef4c6fb5:
+    mcp_sources: [gff_fares]

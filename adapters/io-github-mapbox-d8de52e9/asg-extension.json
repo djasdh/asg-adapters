@@ -1,0 +1,68 @@
+{
+  "id": "io-github-mapbox-d8de52e9",
+  "name": "Mapbox 地理空间",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:io-github-mapbox-d8de52e9",
+      "name": "Mapbox 地点搜索",
+      "description": "按关键词检索地点、地址或兴趣点，返回可独立读取的 place 引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "place",
+      "description": "由经纬度定位的地点或地址，数据来自 Mapbox 逆地理编码结果。",
+      "ref_syntax": "io-github-mapbox-d8de52e9@place=<经度>,<纬度>",
+      "examples": [
+        "io-github-mapbox-d8de52e9@place=-74.0445,40.6892"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "longitude": { "type": "number" },
+          "latitude": { "type": "number" },
+          "feature": { "type": "object" }
+        },
+        "required": ["longitude", "latitude", "feature"]
+      }
+    },
+    {
+      "type": "route",
+      "description": "两点之间的 Mapbox 路线方案，包含上游返回的 routes 与 waypoints。",
+      "ref_syntax": "io-github-mapbox-d8de52e9@route=<profile>/<起点经度>,<起点纬度>;<终点经度>,<终点纬度>",
+      "examples": [
+        "io-github-mapbox-d8de52e9@route=driving/-74.0445,40.6892;-73.9855,40.7580"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "profile": { "type": "string" },
+          "origin": {
+            "type": "object",
+            "properties": {
+              "longitude": { "type": "number" },
+              "latitude": { "type": "number" }
+            },
+            "required": ["longitude", "latitude"]
+          },
+          "destination": {
+            "type": "object",
+            "properties": {
+              "longitude": { "type": "number" },
+              "latitude": { "type": "number" }
+            },
+            "required": ["longitude", "latitude"]
+          },
+          "routes": { "type": "array" },
+          "waypoints": { "type": "array" }
+        },
+        "required": ["profile", "origin", "destination", "routes"]
+      }
+    }
+  ]
+}

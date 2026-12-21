@@ -1,0 +1,14 @@
+search:
+  sources:
+    gridhub_get_map_snapshot:
+      type: mcp
+      adapter_only: true
+      tool: get_map_snapshot
+      transport:
+        type: http
+        url: "https://api.grid-hub.app/mcp"
+      timeout_ms: 30000
+extensions:
+  gridhub-electricity-market-data-1363202d:
+    mcp_sources:
+      - gridhub_get_map_snapshot

@@ -1,0 +1,18 @@
+{
+  "adapterId": "the-token-reporter-9af396d4",
+  "revision": "3555d7a5832e1a08d44f6cc3409ea8b7b4cf8be8",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2439,
+      "output": 4350,
+      "reasoning": 10454,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 179585
+}

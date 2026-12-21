@@ -1,0 +1,98 @@
+{
+  "id": "the-token-reporter-9af396d4",
+  "name": "The Token Reporter",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:the-token-reporter-9af396d4",
+      "name": "The Token Reporter",
+      "description": "按语义检索 The Token Reporter 最近 30 天的 AI 新闻、活动、模型和开源项目。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "news",
+      "description": "The Token Reporter 最近 30 天收录的 AI 新闻或文章。",
+      "ref_syntax": "the-token-reporter-9af396d4@news=<编码后的文章 URL>|<编码后的标题>",
+      "examples": [
+        "the-token-reporter-9af396d4@news=https%3A%2F%2Ftokenreporter.ai%2F|The%20Token%20Reporter"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["type", "title", "url"],
+        "properties": {
+          "type": {"const": "news"},
+          "title": {"type": "string"},
+          "url": {"type": "string"},
+          "summary": {"type": "string"},
+          "kind": {"type": "string"},
+          "publishedAt": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "event",
+      "description": "The Token Reporter 最近 30 天收录的 AI 活动。",
+      "ref_syntax": "the-token-reporter-9af396d4@event=<编码后的活动 URL>|<编码后的标题>",
+      "examples": [
+        "the-token-reporter-9af396d4@event=https%3A%2F%2Ftokenreporter.ai%2Ffor-you|The%20Token%20Reporter%20for%20you"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["type", "title", "url"],
+        "properties": {
+          "type": {"const": "event"},
+          "title": {"type": "string"},
+          "url": {"type": "string"},
+          "summary": {"type": "string"},
+          "kind": {"type": "string"},
+          "publishedAt": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "model",
+      "description": "The Token Reporter 最近 30 天收录的 AI 模型。",
+      "ref_syntax": "the-token-reporter-9af396d4@model=<编码后的模型页面 URL>|<编码后的标题>",
+      "examples": [
+        "the-token-reporter-9af396d4@model=https%3A%2F%2Ftokenreporter.ai%2F|The%20Token%20Reporter"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["type", "title", "url"],
+        "properties": {
+          "type": {"const": "model"},
+          "title": {"type": "string"},
+          "url": {"type": "string"},
+          "summary": {"type": "string"},
+          "kind": {"type": "string"},
+          "publishedAt": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "project",
+      "description": "The Token Reporter 追踪的开源 AI 项目仓库。",
+      "ref_syntax": "the-token-reporter-9af396d4@project=<编码后的仓库 URL>|<编码后的标题>",
+      "examples": [
+        "the-token-reporter-9af396d4@project=https%3A%2F%2Fgithub.com%2Ftokenreporter%2Ftoken-reporter-skill|tokenreporter%2Ftoken-reporter-skill"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["type", "title", "url"],
+        "properties": {
+          "type": {"const": "project"},
+          "title": {"type": "string"},
+          "url": {"type": "string"},
+          "summary": {"type": "string"},
+          "kind": {"type": "string"},
+          "publishedAt": {"type": "string"}
+        }
+      }
+    }
+  ]
+}

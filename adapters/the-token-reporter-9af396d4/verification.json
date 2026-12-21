@@ -1,0 +1,68 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "the-token-reporter-9af396d4"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "the-token-reporter-9af396d4"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "the-token-reporter-9af396d4@news=[REDACTED]s%3A%2F%2Ftokenreporter.ai%2F|The%20Token%20Reporter",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "the-token-reporter-9af396d4@event=[REDACTED]s%3A%2F%2Ftokenreporter.ai%2Ffor-you|The%20Token%20Reporter%20for%20you",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "the-token-reporter-9af396d4@model=[REDACTED]s%3A%2F%2Ftokenreporter.ai%2F|The%20Token%20Reporter",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "the-token-reporter-9af396d4@project=[REDACTED]s%3A%2F%2Fgithub.com%2Ftokenreporter%2Ftoken-reporter-skill|tokenreporter%2Ftoken-reporter-skill",
+      "code": "OBJECT_INVALID_REF"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:the-token-reporter-9af396d4"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:the-token-reporter-9af396d4",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "the-token-reporter-9af396d4",
+  "reason": "检查失败",
+  "elapsedMs": 741
+}

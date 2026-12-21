@@ -1,0 +1,18 @@
+{
+  "adapterId": "com-mambabuilt-google-flights-fares-ef4c6fb5",
+  "revision": "3053758a58b843906c198561177ff400a9e73167",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5838,
+      "output": 3096,
+      "reasoning": 10517,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 96686
+}

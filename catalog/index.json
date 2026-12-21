@@ -362,6 +362,20 @@
     "status": "untested"
   },
   {
+    "adapterId": "com-mambabuilt-google-flights-fares-ef4c6fb5",
+    "platforms": [
+      "google"
+    ],
+    "domain": "web",
+    "repo": "mambalabsdev/mcp-google-flights-fares",
+    "url": "https://mcp.mambabuilt.com/google-flights-fares/mcp",
+    "objects": [
+      "route",
+      "flight"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "china-macro-849efd14",
     "platforms": [
       "eastmoney",
@@ -431,6 +445,17 @@
       "inbox",
       "thread",
       "conversation"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "glucobeat-c701cd55",
+    "platforms": [],
+    "domain": "social",
+    "repo": "dmbejar/glucobeat-mcp",
+    "url": "https://mcp.glucobeat.com",
+    "objects": [
+      "profile"
     ],
     "status": "untested"
   },
@@ -814,6 +839,21 @@
     "status": "failed"
   },
   {
+    "adapterId": "gridhub-electricity-market-data-1363202d",
+    "platforms": [
+      "carbon-intensity",
+      "github"
+    ],
+    "domain": "finance",
+    "repo": "jalcodev/gridhub-mcp",
+    "url": "https://api.grid-hub.app/mcp",
+    "objects": [
+      "carbon",
+      "price"
+    ],
+    "status": "partial"
+  },
+  {
     "adapterId": "io-github-mrfentmen-tvdb-acedfdd8",
     "platforms": [
       "github",
@@ -962,6 +1002,21 @@
     "objects": [
       "package",
       "model"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "io-github-mapbox-d8de52e9",
+    "platforms": [
+      "mapbox",
+      "github"
+    ],
+    "domain": "developer",
+    "repo": "mapbox/mcp-server",
+    "url": "https://mcp.mapbox.com/mcp",
+    "objects": [
+      "place",
+      "route"
     ],
     "status": "failed"
   },
@@ -1124,6 +1179,20 @@
       "collection"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "the-token-reporter-9af396d4",
+    "platforms": [],
+    "domain": "news",
+    "repo": "tokenreporter/token-reporter-skill",
+    "url": "https://tokenreporter.ai/mcp",
+    "objects": [
+      "news",
+      "event",
+      "model",
+      "project"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "taobao-tmall-c054536d",
@@ -1331,6 +1400,19 @@
       "balance",
       "runs",
       "schedules"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "notamet-db041211",
+    "platforms": [],
+    "domain": "geo",
+    "repo": "elCanosail/notamet",
+    "url": "https://notamet.com/api/mcp",
+    "objects": [
+      "flight",
+      "route",
+      "climate"
     ],
     "status": "untested"
   }

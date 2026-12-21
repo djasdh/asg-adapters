@@ -1,0 +1,49 @@
+search:
+  sources:
+    notamet_metar:
+      type: mcp
+      adapter_only: true
+      tool: get_metar
+      transport:
+        type: http
+        url: "https://notamet.com/api/mcp"
+        headers:
+          Authorization: "env:NOTAMET_API_KEY"
+      timeout_ms: 30000
+    notamet_taf:
+      type: mcp
+      adapter_only: true
+      tool: get_taf
+      transport:
+        type: http
+        url: "https://notamet.com/api/mcp"
+        headers:
+          Authorization: "env:NOTAMET_API_KEY"
+      timeout_ms: 30000
+    notamet_route:
+      type: mcp
+      adapter_only: true
+      tool: get_route_briefing
+      transport:
+        type: http
+        url: "https://notamet.com/api/mcp"
+        headers:
+          Authorization: "env:NOTAMET_API_KEY"
+      timeout_ms: 30000
+    notamet_climate:
+      type: mcp
+      adapter_only: true
+      tool: get_climate_normals
+      transport:
+        type: http
+        url: "https://notamet.com/api/mcp"
+        headers:
+          Authorization: "env:NOTAMET_API_KEY"
+      timeout_ms: 30000
+extensions:
+  notamet-db041211:
+    mcp_sources:
+      - notamet_metar
+      - notamet_taf
+      - notamet_route
+      - notamet_climate

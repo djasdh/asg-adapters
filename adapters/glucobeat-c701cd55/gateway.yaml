@@ -1,0 +1,17 @@
+search:
+  sources:
+    glucobeat_get_profile:
+      type: mcp
+      adapter_only: true
+      tool: get_profile
+      transport:
+        type: http
+        url: "https://mcp.glucobeat.com"
+        headers:
+          Authorization: "env:GLUCOBEAT_ACCESS_TOKEN"
+      timeout_ms: 30000
+
+extensions:
+  glucobeat-c701cd55:
+    mcp_sources:
+      - glucobeat_get_profile

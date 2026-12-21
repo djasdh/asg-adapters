@@ -1,0 +1,22 @@
+{
+  "id": "glucobeat-c701cd55",
+  "name": "GlucoBeat 个人资料",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "profile",
+      "description": "GlucoBeat 账户的只读个人资料，包含计量单位、目标范围、时区以及当前套餐允许读取的数据范围。",
+      "ref_syntax": "glucobeat-c701cd55@profile=me",
+      "examples": ["glucobeat-c701cd55@profile=me"],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_profile 返回的个人资料对象；具体字段名以 Upstream 实际响应为准。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

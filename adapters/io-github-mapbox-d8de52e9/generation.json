@@ -1,0 +1,18 @@
+{
+  "adapterId": "io-github-mapbox-d8de52e9",
+  "revision": "3b61ab84952170c503ec70978484d84eac0a1b5d",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 2693,
+      "output": 4389,
+      "reasoning": 20328,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 203285
+}

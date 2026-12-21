@@ -1,4 +1,4 @@
-# 已生成 79 个适配器
+# 已生成 85 个适配器
 
 - [bilibili-mcp](../adapters/bilibili-mcp/) · multimedia · partial · video、video.comments、video.subtitle、video.danmaku、user
 - [open-meteo-cmer81](../adapters/open-meteo-cmer81/) · environment · passed · forecast、geocoding、weather_archive
@@ -22,11 +22,13 @@
 - [chenjim-jim-search-docker-ebfe2046](../adapters/chenjim-jim-search-docker-ebfe2046/) · web · failed · document
 - [nordicmcp-google-mail-5356537f](../adapters/nordicmcp-google-mail-5356537f/) · web · failed · message
 - [forgekit-website-contact-email-socia-858aa0c0](../adapters/forgekit-website-contact-email-socia-858aa0c0/) · web · untested · contact
+- [com-mambabuilt-google-flights-fares-ef4c6fb5](../adapters/com-mambabuilt-google-flights-fares-ef4c6fb5/) · web · untested · route、flight
 - [china-macro-849efd14](../adapters/china-macro-849efd14/) · chinese · passed · lpr、indicator、house-price、rate
 - [does-it-work-in-97ad9a4a](../adapters/does-it-work-in-97ad9a4a/) · chinese · failed · map
 - [memecub-bfdbda44](../adapters/memecub-bfdbda44/) · chinese · failed · meme、category
 - [checkchinatransit-china-24-240-hour-5a68f94d](../adapters/checkchinatransit-china-24-240-hour-5a68f94d/) · chinese · failed · transit、route
 - [todoist-comms-82891e51](../adapters/todoist-comms-82891e51/) · social · untested · inbox、thread、conversation
+- [glucobeat-c701cd55](../adapters/glucobeat-c701cd55/) · social · untested · profile
 - [henrycrawl-youtube-42db8655](../adapters/henrycrawl-youtube-42db8655/) · multimedia · untested · transcript、comments、usage
 - [tiktok-by-1social-24dd3b09](../adapters/tiktok-by-1social-24dd3b09/) · multimedia · failed · channel、post
 - [cloudinary-video-f9afd3c8](../adapters/cloudinary-video-f9afd3c8/) · multimedia · untested · video、image、transcript
@@ -50,11 +52,13 @@
 - [crypto-news-feed-86be28fc](../adapters/crypto-news-feed-86be28fc/) · finance · failed · news
 - [vpsding-live-vps-stock-coupons-ip-pu-77af3c80](../adapters/vpsding-live-vps-stock-coupons-ip-pu-77af3c80/) · finance · failed · stock、coupon
 - [paw-pulse-81996d52](../adapters/paw-pulse-81996d52/) · finance · failed · monitor
+- [gridhub-electricity-market-data-1363202d](../adapters/gridhub-electricity-market-data-1363202d/) · finance · partial · carbon、price
 - [io-github-mrfentmen-tvdb-acedfdd8](../adapters/io-github-mrfentmen-tvdb-acedfdd8/) · developer · failed · tv-show
 - [youtube-search-results-scraper-keywo-41f31eba](../adapters/youtube-search-results-scraper-keywo-41f31eba/) · developer · untested · search-result
 - [youtube-scraper-comments-dislike-est-f1db0f05](../adapters/youtube-scraper-comments-dislike-est-f1db0f05/) · developer · failed · video、channel
 - [pain-spotter-e00f04a4](../adapters/pain-spotter-e00f04a4/) · developer · untested · product
 - [packages-01035bb5](../adapters/packages-01035bb5/) · developer · failed · package、model
+- [io-github-mapbox-d8de52e9](../adapters/io-github-mapbox-d8de52e9/) · developer · failed · place、route
 - [legalone-8e556b93](../adapters/legalone-8e556b93/) · news · untested · api、package
 - [aidrivelab-ai-news-remote-no-key-5bb71ad8](../adapters/aidrivelab-ai-news-remote-no-key-5bb71ad8/) · news · failed · hot_topics、latest_news、briefing、gallery
 - [alfa-google-news-rss-full-text-markd-fc05bfd1](../adapters/alfa-google-news-rss-full-text-markd-fc05bfd1/) · news · failed · article、rss-feed、news
@@ -65,6 +69,7 @@
 - [versicherungs-news-kompakt-versicher-952a8e94](../adapters/versicherungs-news-kompakt-versicher-952a8e94/) · news · failed · versicherer
 - [ryujin-labs-f08d2f3e](../adapters/ryujin-labs-f08d2f3e/) · news · failed · event、news
 - [aegis-risk-events-d5f75aac](../adapters/aegis-risk-events-d5f75aac/) · news · untested · event、collection
+- [the-token-reporter-9af396d4](../adapters/the-token-reporter-9af396d4/) · news · failed · news、event、model、project
 - [taobao-tmall-c054536d](../adapters/taobao-tmall-c054536d/) · commerce · untested · product
 - [ecommerce-data-70719969](../adapters/ecommerce-data-70719969/) · commerce · untested · api、product、transcript
 - [search-for-and-paid-x402-apis-13927d32](../adapters/search-for-and-paid-x402-apis-13927d32/) · commerce · partial · api、task
@@ -79,3 +84,4 @@
 - [geml-a-plain-text-document-format-bu-22dba016](../adapters/geml-a-plain-text-document-format-bu-22dba016/) · geo · failed · document、file
 - [automatic-qa-32c8db18](../adapters/automatic-qa-32c8db18/) · geo · passed · scan、finding、fix
 - [google-maps-openscraper-3ff00d85](../adapters/google-maps-openscraper-3ff00d85/) · geo · untested · balance、runs、schedules
+- [notamet-db041211](../adapters/notamet-db041211/) · geo · untested · flight、route、climate

@@ -1,0 +1,32 @@
+search:
+  sources:
+    tokenreporter_search:
+      type: mcp
+      adapter_only: true
+      tool: search
+      transport:
+        type: http
+        url: "https://tokenreporter.ai/mcp"
+      timeout_ms: 30000
+    tokenreporter_this_week:
+      type: mcp
+      adapter_only: true
+      tool: this_week
+      transport:
+        type: http
+        url: "https://tokenreporter.ai/mcp"
+      timeout_ms: 30000
+    tokenreporter_today:
+      type: mcp
+      adapter_only: true
+      tool: today
+      transport:
+        type: http
+        url: "https://tokenreporter.ai/mcp"
+      timeout_ms: 30000
+extensions:
+  the_token_reporter_9af396d4:
+    mcp_sources:
+      - tokenreporter_search
+      - tokenreporter_this_week
+      - tokenreporter_today
