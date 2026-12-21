@@ -1,0 +1,16 @@
+search:
+  sources:
+    legalone_8e556b93_metadata:
+      type: mcp
+      adapter_only: true
+      tool: legalone_metadata
+      transport:
+        type: http
+        url: "https://api.mcp.ai/p_legalone"
+        headers:
+          Authorization: "env:LEGALONE_AUTHORIZATION"
+      timeout_ms: 30000
+extensions:
+  legalone-8e556b93:
+    mcp_sources:
+      - legalone_8e556b93_metadata

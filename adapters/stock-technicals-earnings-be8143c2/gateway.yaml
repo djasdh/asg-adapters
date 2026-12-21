@@ -1,0 +1,23 @@
+search:
+  sources:
+    ste_quote_be8143c2:
+      type: mcp
+      adapter_only: true
+      tool: get_stock_technicals
+      transport:
+        type: http
+        url: "https://mcp.do4.xyz/stocks/mcp"
+      timeout_ms: 30000
+    ste_earnings_be8143c2:
+      type: mcp
+      adapter_only: true
+      tool: get_earnings_calendar
+      transport:
+        type: http
+        url: "https://mcp.do4.xyz/stocks/mcp"
+      timeout_ms: 30000
+extensions:
+  stock-technicals-earnings-be8143c2:
+    mcp_sources:
+      - ste_quote_be8143c2
+      - ste_earnings_be8143c2

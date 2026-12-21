@@ -1,0 +1,23 @@
+search:
+  sources:
+    xiaohongshu_xpzouying_search_feeds:
+      type: mcp
+      adapter_only: true
+      tool: search_feeds
+      transport:
+        type: http
+        url: "http://127.0.0.1:18060/mcp"
+      timeout_ms: 60000
+    xiaohongshu_xpzouying_get_feed_detail:
+      type: mcp
+      adapter_only: true
+      tool: get_feed_detail
+      transport:
+        type: http
+        url: "http://127.0.0.1:18060/mcp"
+      timeout_ms: 120000
+extensions:
+  xiaohongshu-xpzouying:
+    mcp_sources:
+      - xiaohongshu_xpzouying_search_feeds
+      - xiaohongshu_xpzouying_get_feed_detail

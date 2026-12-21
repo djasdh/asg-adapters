@@ -1,0 +1,27 @@
+search:
+  sources:
+    taobao_tmall_search_c054536d:
+      type: mcp
+      adapter_only: true
+      tool: zen-studio--taobao-search-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,zen-studio/taobao-search-scraper,zen-studio/taobao-detail-scraper,zen-studio/taobao-seller-products-scraper"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+    taobao_tmall_detail_c054536d:
+      type: mcp
+      adapter_only: true
+      tool: zen-studio--taobao-detail-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,zen-studio/taobao-search-scraper,zen-studio/taobao-detail-scraper,zen-studio/taobao-seller-products-scraper"
+        headers:
+          Authorization: "env:APIFY_TOKEN"
+      timeout_ms: 180000
+extensions:
+  taobao-tmall-c054536d:
+    mcp_sources:
+      - taobao_tmall_search_c054536d
+      - taobao_tmall_detail_c054536d

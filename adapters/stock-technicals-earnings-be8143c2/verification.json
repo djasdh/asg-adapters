@@ -1,0 +1,51 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "stock-technicals-earnings-be8143c2"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "stock-technicals-earnings-be8143c2"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "stock-technicals-earnings-be8143c2@stock=AAPL",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "stock-technicals-earnings-be8143c2@etf=SPY",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "stock-technicals-earnings-be8143c2@earnings=AAPL",
+      "code": "OBJECT_UPSTREAM_ERROR"
+    }
+  ],
+  "adapterId": "stock-technicals-earnings-be8143c2",
+  "reason": "检查失败",
+  "elapsedMs": 5133
+}

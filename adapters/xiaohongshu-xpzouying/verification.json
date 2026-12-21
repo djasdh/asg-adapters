@@ -1,0 +1,56 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "xiaohongshu-xpzouying"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "xiaohongshu-xpzouying"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "xiaohongshu-xpzouying@post=66c1a2b3d4e5f6a7b8c9d0e1|EXAMPLE_XSEC_TOKEN",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "failed",
+      "ref": "xiaohongshu-xpzouying@comment=66c1a2b3d4e5f6a7b8c9d0e1|EXAMPLE_XSEC_TOKEN|66c1a2b3d4e5f6a7b8c9d0e2",
+      "code": "MCP_SOURCE_DENIED"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:xiaohongshu-xpzouying"
+    },
+    {
+      "kind": "search",
+      "status": "failed",
+      "ref": "gateway.search:xiaohongshu-xpzouying",
+      "code": "SEARCH_UPSTREAM"
+    }
+  ],
+  "adapterId": "xiaohongshu-xpzouying",
+  "reason": "检查失败",
+  "elapsedMs": 741
+}

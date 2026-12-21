@@ -1,0 +1,18 @@
+{
+  "adapterId": "arxiv-openalex-academic-search-8e9ce330",
+  "revision": "6d958683df770d0c1af37a50499aeb6a6186314e",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5647,
+      "output": 7198,
+      "reasoning": 22616,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 323872
+}

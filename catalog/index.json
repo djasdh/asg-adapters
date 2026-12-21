@@ -130,5 +130,126 @@
       "calendar"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "context7-upstash",
+    "platforms": [
+      "context7"
+    ],
+    "domain": "developer",
+    "repo": "upstash/context7",
+    "url": "https://mcp.context7.com/mcp",
+    "objects": [
+      "documentation"
+    ],
+    "status": "partial"
+  },
+  {
+    "adapterId": "xiaohongshu-xpzouying",
+    "platforms": [
+      "xiaohongshu"
+    ],
+    "domain": "chinese",
+    "repo": "xpzouying/xiaohongshu-mcp",
+    "objects": [
+      "post",
+      "comment"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "reddit-buddy",
+    "platforms": [
+      "reddit"
+    ],
+    "domain": "social",
+    "repo": "karanb192/reddit-mcp-buddy",
+    "objects": [
+      "post",
+      "comment"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "arxiv-openalex-academic-search-8e9ce330",
+    "platforms": [
+      "arxiv",
+      "openalex",
+      "github",
+      "google",
+      "google-maps",
+      "binance",
+      "bybit"
+    ],
+    "domain": "research",
+    "repo": "ralf9090/arxiv-academic-search-mcp",
+    "url": "https://agent-kiosk.vercel.app/mcp",
+    "objects": [
+      "paper",
+      "document"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "stock-technicals-earnings-be8143c2",
+    "platforms": [
+      "nasdaq",
+      "aliyun-oss",
+      "crates",
+      "npm",
+      "pypi",
+      "sec-edgar",
+      "signal",
+      "worldbank",
+      "hackernews",
+      "linear",
+      "openai",
+      "stripe",
+      "threads",
+      "polygon-io",
+      "binance",
+      "bybit",
+      "okx"
+    ],
+    "domain": "finance",
+    "repo": "do4-xyz/do4-xyz",
+    "url": "https://mcp.do4.xyz/stocks/mcp",
+    "objects": [
+      "stock",
+      "etf",
+      "earnings"
+    ],
+    "status": "failed"
+  },
+  {
+    "adapterId": "legalone-8e556b93",
+    "platforms": [
+      "reuters",
+      "github"
+    ],
+    "domain": "news",
+    "repo": "mcp-dir/legalone-mcp",
+    "url": "https://api.mcp.ai/p_legalone",
+    "objects": [
+      "api",
+      "package"
+    ],
+    "status": "untested"
+  },
+  {
+    "adapterId": "taobao-tmall-c054536d",
+    "platforms": [
+      "taobao",
+      "tmall",
+      "apify",
+      "github"
+    ],
+    "domain": "commerce",
+    "repo": "zen-studio-labs/taobao-tmall-mcp",
+    "url": "https://mcp.apify.com/?tools=fetch-actor-details,get-actor-run,get-dataset-items,zen-studio/taobao-search-scraper,zen-studio/taobao-detail-scraper,zen-studio/taobao-seller-products-scraper",
+    "objects": [
+      "product"
+    ],
+    "status": "untested"
   }
 ]

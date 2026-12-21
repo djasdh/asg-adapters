@@ -1,0 +1,68 @@
+{
+  "id": "reddit-buddy",
+  "name": "Reddit 帖文与评论",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "post",
+      "description": "Reddit 帖文。地址使用 Reddit 帖文 URL，经 get_post_details 读取；返回值来自上游帖文对象，并移除内联的 comments 字段。",
+      "ref_syntax": "reddit-buddy@post=https://www.reddit.com/r/<subreddit>/comments/<postId>/<slug>/",
+      "examples": [
+        "reddit-buddy@post=https://www.reddit.com/r/redditdev/comments/1wubcvf/moving_data_api_apps_to_the_developer_platform/"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_post_details 返回的帖文对象，常见字段如下；字段集合以实际响应为准。",
+        "properties": {
+          "id": { "type": "string", "description": "Reddit 帖文 ID" },
+          "name": { "type": "string", "description": "Reddit fullname，例如 t3_xxxxxx" },
+          "title": { "type": "string" },
+          "author": { "type": "string" },
+          "subreddit": { "type": "string" },
+          "selftext": { "type": "string" },
+          "url": { "type": "string" },
+          "permalink": { "type": "string" },
+          "score": { "type": "number" },
+          "num_comments": { "type": "number" },
+          "created_utc": { "type": "number" }
+        },
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "comment",
+      "description": "Reddit 评论。地址由所属帖文 URL 加上评论路径 comment/<commentId>/ 构成；通过读取所属帖文并按上游评论 ID 定位。返回 links.post 指向所属帖文。",
+      "ref_syntax": "reddit-buddy@comment=https://www.reddit.com/r/<subreddit>/comments/<postId>/<slug>/comment/<commentId>/",
+      "examples": [
+        "reddit-buddy@comment=https://www.reddit.com/r/redditdev/comments/1wubcvf/moving_data_api_apps_to_the_developer_platform/comment/abc123/"
+      ],
+      "schema": {
+        "type": "object",
+        "description": "上游 get_post_details 返回的评论对象，常见字段如下；字段集合以实际响应为准。",
+        "properties": {
+          "id": { "type": "string", "description": "Reddit 评论 ID" },
+          "name": { "type": "string", "description": "Reddit fullname，例如 t2_xxxxxx" },
+          "author": { "type": "string" },
+          "body": { "type": "string" },
+          "score": { "type": "number" },
+          "created_utc": { "type": "number" },
+          "permalink": { "type": "string" },
+          "parent_id": { "type": "string" },
+          "link_id": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:reddit-buddy",
+      "name": "reddit-buddy",
+      "description": "通过 Reddit MCP Buddy 的 search_reddit 搜索帖文，返回可解析的 post 引用。需要已获批准的 Reddit API 凭据，并依赖上游返回 JSON。"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "adapterId": "taobao-tmall-c054536d",
+  "revision": "4dc7392ef0a3ce3cc063c279b8d97153e1a380d1",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 3619,
+      "output": 3553,
+      "reasoning": 18125,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 139352
+}

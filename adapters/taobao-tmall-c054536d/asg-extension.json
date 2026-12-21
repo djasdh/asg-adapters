@@ -1,0 +1,29 @@
+{
+  "id": "taobao-tmall-c054536d",
+  "name": "淘宝 / 天猫商品",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:taobao-tmall-c054536d",
+      "name": "淘宝天猫商品搜索",
+      "description": "按关键词搜索淘宝和天猫商品，返回可继续读取的商品引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "product",
+      "description": "淘宝或天猫商品，包含价格、销量、SKU、店铺信息及上游随详情返回的买家评价。",
+      "ref_syntax": "taobao-tmall-c054536d@product=<taobao|tmall>:<商品ID>",
+      "examples": [
+        "taobao-tmall-c054536d@product=tmall:123456789012"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

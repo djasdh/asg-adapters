@@ -1,0 +1,18 @@
+{
+  "adapterId": "reddit-buddy",
+  "revision": "2a635285fe4f4189cb8213915f61dfb65324df6b",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 4245,
+      "output": 5418,
+      "reasoning": 20307,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 197350
+}

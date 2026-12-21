@@ -1,0 +1,150 @@
+{
+  "id": "arxiv-openalex-academic-search-8e9ce330",
+  "name": "学术论文与网页提取",
+  "description": "检索 arXiv 与 OpenAlex 学术论文，并按标识读取论文元数据；也可按公开 URL 提取网页 Markdown。",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [
+    "search"
+  ],
+  "services": [
+    "mcp"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:arxiv-openalex-academic-search-8e9ce330",
+      "name": "arXiv / OpenAlex 论文检索",
+      "description": "按主题、标题或论文标识检索 arXiv 与 OpenAlex 论文，返回标题、作者、年份、摘要、被引次数和可定位论文引用。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "paper",
+      "description": "学术论文或预印本。使用 DOI、arXiv ID 或 OpenAlex Work ID 定位，通过 academic_search 精确检索并校验标识；免费额度用尽时可能要求付费密钥。",
+      "ref_syntax": "arxiv-openalex-academic-search-8e9ce330@paper=<arxiv:arXivID|doi:DOI|openalex:WID>",
+      "examples": [
+        "arxiv-openalex-academic-search-8e9ce330@paper=arxiv:1706.03762",
+        "arxiv-openalex-academic-search-8e9ce330@paper=doi:10.1038/nature14539"
+      ],
+      "schema": {
+        "type": "object",
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "规范化论文标识，如 arxiv:1706.03762、doi:10.1038/nature14539、openalex:W123"
+          },
+          "title": {
+            "type": "string"
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "year": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "abstract": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "citations": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "上游返回的被引次数"
+          },
+          "venue": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "arxivId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "openAlexId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pdfUrl": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "type": "document",
+      "description": "通过 web_extract 从公开 HTTP(S) 页面提取的 Markdown 文档，包含提示注入扫描结果（如果上游返回）。目标站点可能需要登录、阻止自动访问或限制正文长度。",
+      "ref_syntax": "arxiv-openalex-academic-search-8e9ce330@document=<URL 编码的 http(s) 地址>",
+      "examples": [
+        "arxiv-openalex-academic-search-8e9ce330@document=https%3A%2F%2Farxiv.org%2Fabs%2F1706.03762"
+      ],
+      "schema": {
+        "type": "object",
+        "required": [
+          "url",
+          "markdown"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "请求提取的 HTTP(S) 地址"
+          },
+          "title": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "markdown": {
+            "type": "string",
+            "description": "上游提取的干净 Markdown 正文"
+          },
+          "injectionWarning": {
+            "type": [
+              "boolean",
+              "string",
+              "object",
+              "array",
+              "null"
+            ],
+            "description": "上游提示注入扫描结果；上游未返回时为 null"
+          }
+        }
+      }
+    }
+  ]
+}

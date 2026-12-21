@@ -1,0 +1,31 @@
+search:
+  sources:
+    reddit_buddy_get_post_details:
+      type: mcp
+      adapter_only: true
+      tool: get_post_details
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "reddit-mcp-buddy@1.4.2"]
+        env:
+          REDDIT_CLIENT_ID: env:REDDIT_CLIENT_ID
+          REDDIT_CLIENT_SECRET: env:REDDIT_CLIENT_SECRET
+      timeout_ms: 30000
+    reddit_buddy_search_reddit:
+      type: mcp
+      adapter_only: true
+      tool: search_reddit
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "reddit-mcp-buddy@1.4.2"]
+        env:
+          REDDIT_CLIENT_ID: env:REDDIT_CLIENT_ID
+          REDDIT_CLIENT_SECRET: env:REDDIT_CLIENT_SECRET
+      timeout_ms: 30000
+extensions:
+  reddit-buddy:
+    mcp_sources:
+      - reddit_buddy_get_post_details
+      - reddit_buddy_search_reddit
