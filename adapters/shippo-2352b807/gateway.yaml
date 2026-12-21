@@ -1,0 +1,45 @@
+search:
+  sources:
+    shippo_get_address:
+      type: mcp
+      adapter_only: true
+      tool: GetAddress
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@shippo/shippo-mcp@3.0.4"]
+      timeout_ms: 60000
+    shippo_list_addresses:
+      type: mcp
+      adapter_only: true
+      tool: ListAddresses
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@shippo/shippo-mcp@3.0.4"]
+      timeout_ms: 60000
+    shippo_get_parcel:
+      type: mcp
+      adapter_only: true
+      tool: GetParcel
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@shippo/shippo-mcp@3.0.4"]
+      timeout_ms: 60000
+    shippo_get_track:
+      type: mcp
+      adapter_only: true
+      tool: GetTrack
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "@shippo/shippo-mcp@3.0.4"]
+      timeout_ms: 60000
+extensions:
+  shippo-2352b807:
+    mcp_sources:
+      - shippo_get_address
+      - shippo_list_addresses
+      - shippo_get_parcel
+      - shippo_get_track

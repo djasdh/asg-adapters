@@ -3642,6 +3642,70 @@
     ]
   },
   {
+    "adapterId": "aybiza-75750d16",
+    "platforms": [],
+    "domain": "productivity",
+    "repo": "aybizaos/aybiza-skills",
+    "url": "https://app.aybiza.com/mcp/connector",
+    "objects": [
+      "contact",
+      "task",
+      "workspace"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "AYBIZA 只读适配器",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "14af2c42906ae4563be5aaae909e4b4f814f3be2dbba1be233a41aba97d7d1d9",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "AYBIZA_MCP_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "aybiza-75750d16",
+        "capability": {
+          "type": "contact",
+          "searchable": false,
+          "description": "AYBIZA 工作区中的联系人记录",
+          "refSyntax": "aybiza-75750d16@contact=<id>",
+          "examples": [
+            "aybiza-75750d16@contact=CONTACT_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "aybiza-75750d16",
+        "capability": {
+          "type": "task",
+          "searchable": false,
+          "description": "AYBIZA 工作区中的任务记录",
+          "refSyntax": "aybiza-75750d16@task=<id>",
+          "examples": [
+            "aybiza-75750d16@task=TASK_ID"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "aybiza-75750d16",
+        "capability": {
+          "type": "workspace",
+          "searchable": false,
+          "description": "当前已授权凭据所属的 AYBIZA 工作区",
+          "refSyntax": "aybiza-75750d16@workspace=current",
+          "examples": [
+            "aybiza-75750d16@workspace=current"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "b2b-lead-ats-jobs-shopify-google-new-0bda459d",
     "platforms": [
       "apify",
@@ -5612,6 +5676,73 @@
           "refSyntax": "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@benchmark=22",
           "examples": [
             "cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7@benchmark=22"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "carousel-social-image-generator-inst-6279258d",
+    "platforms": [
+      "apify",
+      "instagram",
+      "linkedin",
+      "github"
+    ],
+    "domain": "social",
+    "repo": "faithdrivencreator/apify-agent-tools",
+    "url": "https://mcp.apify.com/?tools=fluidfaith/carousel-social-image-generator",
+    "objects": [
+      "article",
+      "image",
+      "pdf"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "社交轮播图与分享图生成",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "06eeefdc9526a8e011cdb3991dc15596623bc240603297a75fd9723e44b6b40e",
+    "requires": {
+      "commands": [],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "carousel-social-image-generator-inst-6279258d",
+        "capability": {
+          "type": "article",
+          "searchable": false,
+          "description": "一条轮播文案及其品牌设定触发生成的完整结果：源文案、品牌、按平台/格式归一化的图片列表和轮播 PDF。",
+          "refSyntax": "carousel-social-image-generator-inst-6279258d@article=<job>",
+          "examples": [
+            "carousel-social-image-generator-inst-6279258d@article=text=Launch%20week%3A%203%20tips%20for%20better%20social%20posts|brand=Acme|platforms=instagram%2Clinkedin|format=png"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "carousel-social-image-generator-inst-6279258d",
+        "capability": {
+          "type": "image",
+          "searchable": false,
+          "description": "指定轮播任务在某个平台、某种格式下生成的一张社交图片。",
+          "refSyntax": "carousel-social-image-generator-inst-6279258d@image=<job>;<platform>;<format>",
+          "examples": [
+            "carousel-social-image-generator-inst-6279258d@image=text=Launch%20week%3A%203%20tips%20for%20better%20social%20posts|brand=Acme|platforms=instagram%2Clinkedin|format=png;instagram;png"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "carousel-social-image-generator-inst-6279258d",
+        "capability": {
+          "type": "pdf",
+          "searchable": false,
+          "description": "指定轮播任务生成的轮播 PDF。",
+          "refSyntax": "carousel-social-image-generator-inst-6279258d@pdf=<job>",
+          "examples": [
+            "carousel-social-image-generator-inst-6279258d@pdf=text=Launch%20week%3A%203%20tips%20for%20better%20social%20posts|brand=Acme|platforms=instagram%2Clinkedin|format=png"
           ]
         }
       }
@@ -30512,6 +30643,84 @@
     ]
   },
   {
+    "adapterId": "shippo-2352b807",
+    "platforms": [],
+    "domain": "other",
+    "repo": "goshippo/ai",
+    "url": "https://mcp.shippo.com",
+    "objects": [
+      "address",
+      "package",
+      "music-track"
+    ],
+    "status": "failed",
+    "version": "0.1.0",
+    "name": "Shippo 物流查询",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "00ed403213c4530d2108afba0583ba28425da11122e2c4386dbca48984b6492e",
+    "requires": {
+      "commands": [
+        "npx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "shippo-2352b807",
+        "capability": {
+          "type": "address",
+          "searchable": false,
+          "description": "Shippo 账户中的地址对象，可按地址对象 ID 读取。",
+          "refSyntax": "shippo-2352b807@address=<object_id>",
+          "examples": [
+            "shippo-2352b807@address=5ce0a2b7c4e1d40001a1b2c3"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shippo-2352b807",
+        "capability": {
+          "type": "package",
+          "searchable": false,
+          "description": "Shippo 账户中的包裹对象，可按包裹对象 ID 读取。",
+          "refSyntax": "shippo-2352b807@package=<object_id>",
+          "examples": [
+            "shippo-2352b807@package=d799c2679e644279b4ffac6b1a5f5b2b"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "shippo-2352b807",
+        "capability": {
+          "type": "music-track",
+          "searchable": false,
+          "description": "任务指定的追踪对象类型，实际承载 Shippo 物流追踪结果；按承运商和追踪号读取。",
+          "refSyntax": "shippo-2352b807@music-track=<carrier>/<tracking_number>",
+          "examples": [
+            "shippo-2352b807@music-track=usps/9400111899223100001236"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:shippo-2352b807",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "350 Fifth Ave New York",
+            "Hacker Way Menlo Park",
+            "USPS 9400111899223100001236"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "adapterId": "shiptrail-5cb13ba1",
     "platforms": [],
     "domain": "geo",
@@ -31717,6 +31926,104 @@
           "description": "通用网页搜索",
           "examples": [
             "城市骑行"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "soma-ai-emission-factors-saef-99ccc517",
+    "platforms": [
+      "github"
+    ],
+    "domain": "environment",
+    "repo": "guillermollopis/soma-ai-emission-factors",
+    "objects": [
+      "emission",
+      "carbon",
+      "model",
+      "region"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "SOMA AI 排放因子（SAEF）",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "3f3016127ac50dedce04589a47a3465a7b65583009b785eaee5c842b89b19e90",
+    "requires": {
+      "commands": [
+        "uvx"
+      ],
+      "credentials": []
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "soma-ai-emission-factors-saef-99ccc517",
+        "capability": {
+          "type": "emission",
+          "searchable": false,
+          "description": "一次 AI 推理的 SAEF 排放、能源与水资源估算。文本模型按计费 token 计算；嵌入、图像、语音等非文本模型按计费单位计算。",
+          "refSyntax": "soma-ai-emission-factors-saef-99ccc517@emission=footprint?model=<模型标识>&tokens=<非负整数>&region=<区域，可选，默认 global>；或 soma-ai-emission-factors-saef-99ccc517@emission=modality?model=<模型标识>&unit=<计费单位>&count=<非负数>&region=<区域，可选>&megapixels=<正数，可选>",
+          "examples": [
+            "soma-ai-emission-factors-saef-99ccc517@emission=footprint?model=gpt-4o&tokens=1000000&region=eu-west-1",
+            "soma-ai-emission-factors-saef-99ccc517@emission=modality?model=text-embedding-3-small&unit=input_tokens&count=2000000&region=eu-west-1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "soma-ai-emission-factors-saef-99ccc517",
+        "capability": {
+          "type": "carbon",
+          "searchable": false,
+          "description": "同一文本模型与 token 工作量在多个区域之间的碳排与水资源比较，按 kg_co2e 从低到高返回有效区域行，并单列无法识别的区域。",
+          "refSyntax": "soma-ai-emission-factors-saef-99ccc517@carbon=compare?model=<模型标识>&tokens=<非负整数>&region=<区域>&region=<区域>",
+          "examples": [
+            "soma-ai-emission-factors-saef-99ccc517@carbon=compare?model=gpt-4o&tokens=1000000&region=eu-north-1&region=us-east-1"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "soma-ai-emission-factors-saef-99ccc517",
+        "capability": {
+          "type": "model",
+          "searchable": false,
+          "description": "SAEF 文本模型类别，按模型标识给出 A（小）、B（中）、C（大）类别及说明。未匹配的标识由上游按保守类别 C 处理并给出说明。",
+          "refSyntax": "soma-ai-emission-factors-saef-99ccc517@model=<URL 编码的模型标识>",
+          "examples": [
+            "soma-ai-emission-factors-saef-99ccc517@model=gpt-4o",
+            "soma-ai-emission-factors-saef-99ccc517@model=claude-sonnet-4-5"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "soma-ai-emission-factors-saef-99ccc517",
+        "capability": {
+          "type": "region",
+          "searchable": false,
+          "description": "SAEF 可接收的单个区域：特殊区域（global、eu-27）、云厂商区域或 ISO-3 国家/地区代码。",
+          "refSyntax": "soma-ai-emission-factors-saef-99ccc517@region=special:<id>；soma-ai-emission-factors-saef-99ccc517@region=country:<ISO-3>；soma-ai-emission-factors-saef-99ccc517@region=cloud:<provider>:<region>",
+          "examples": [
+            "soma-ai-emission-factors-saef-99ccc517@region=special:global",
+            "soma-ai-emission-factors-saef-99ccc517@region=country:ESP",
+            "soma-ai-emission-factors-saef-99ccc517@region=cloud:aws:eu-west-1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:soma-ai-emission-factors-saef-99ccc517",
+        "capability": {
+          "category": "general",
+          "requiresQuery": true,
+          "description": "通用网页搜索",
+          "examples": [
+            "eu-west-1",
+            "aws eu-west",
+            "ESP",
+            "global"
           ]
         }
       }
@@ -35277,6 +35584,84 @@
           "examples": [
             "bitcoin lang:en since:2026-11-01",
             "AI agents from:OpenAI"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "adapterId": "two-bit-17315639",
+    "platforms": [],
+    "domain": "data",
+    "repo": "twobit-ai/twobit-api",
+    "url": "https://api.twobit.ai/mcp",
+    "objects": [
+      "api",
+      "company",
+      "email",
+      "profile"
+    ],
+    "status": "untested",
+    "version": "0.1.0",
+    "name": "Two Bit 企业与人物数据",
+    "gatewayMin": "0.7.0",
+    "packageSha256": "883772605ae560ee668f40c4c10b8495d544f1d9e378b01dcf82847116fd94b0",
+    "requires": {
+      "commands": [],
+      "credentials": [
+        "TWO_BIT_API_KEY"
+      ]
+    },
+    "capabilities": [
+      {
+        "tool": "object",
+        "sourceId": "two-bit-17315639",
+        "capability": {
+          "type": "api",
+          "searchable": false,
+          "description": "Two Bit API 密钥状态与账户检查结果。",
+          "refSyntax": "two-bit-17315639@api=health",
+          "examples": [
+            "two-bit-17315639@api=health"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "two-bit-17315639",
+        "capability": {
+          "type": "company",
+          "searchable": false,
+          "description": "按公司域名读取的公司详情对象。",
+          "refSyntax": "two-bit-17315639@company=<domain>",
+          "examples": [
+            "two-bit-17315639@company=microsoft.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "two-bit-17315639",
+        "capability": {
+          "type": "email",
+          "searchable": false,
+          "description": "单个邮箱地址的可用性验证结果对象。",
+          "refSyntax": "two-bit-17315639@email=<address>",
+          "examples": [
+            "two-bit-17315639@email=ada@example.com"
+          ]
+        }
+      },
+      {
+        "tool": "object",
+        "sourceId": "two-bit-17315639",
+        "capability": {
+          "type": "profile",
+          "searchable": false,
+          "description": "按用户名读取的人物资料对象。",
+          "refSyntax": "two-bit-17315639@profile=<username>",
+          "examples": [
+            "two-bit-17315639@profile=satyanadella"
           ]
         }
       }

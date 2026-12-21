@@ -1,0 +1,55 @@
+{
+  "id": "two-bit-17315639",
+  "name": "Two Bit 企业与人物数据",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "api",
+      "description": "Two Bit API 密钥状态与账户检查结果。",
+      "ref_syntax": "two-bit-17315639@api=health",
+      "examples": ["two-bit-17315639@api=health"],
+      "schema": {
+        "type": "object",
+        "description": "上游健康检查接口返回的账户状态对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "company",
+      "description": "按公司域名读取的公司详情对象。",
+      "ref_syntax": "two-bit-17315639@company=<domain>",
+      "examples": ["two-bit-17315639@company=microsoft.com"],
+      "schema": {
+        "type": "object",
+        "description": "上游公司详情接口返回的公司数据对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "email",
+      "description": "单个邮箱地址的可用性验证结果对象。",
+      "ref_syntax": "two-bit-17315639@email=<address>",
+      "examples": ["two-bit-17315639@email=ada@example.com"],
+      "schema": {
+        "type": "object",
+        "description": "上游邮箱验证接口返回的验证结果对象。",
+        "additionalProperties": true
+      }
+    },
+    {
+      "type": "profile",
+      "description": "按用户名读取的人物资料对象。",
+      "ref_syntax": "two-bit-17315639@profile=<username>",
+      "examples": ["two-bit-17315639@profile=satyanadella"],
+      "schema": {
+        "type": "object",
+        "description": "上游人物资料接口返回的人物数据对象。",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

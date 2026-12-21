@@ -1,0 +1,100 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "soma-ai-emission-factors-saef-99ccc517"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saef_compare_regions",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saef_estimate_footprint",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saef_estimate_modality",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saef_list_regions",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:saef_model_class",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "soma-ai-emission-factors-saef-99ccc517"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "soma-ai-emission-factors-saef-99ccc517@emission=footprint?model=gpt-4o&tokens=1000000&region=eu-west-1",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "soma-ai-emission-factors-saef-99ccc517@carbon=compare?model=gpt-4o&tokens=1000000&region=eu-north-1&region=us-east-1",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "soma-ai-emission-factors-saef-99ccc517@model=gpt-4o",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "soma-ai-emission-factors-saef-99ccc517@region=special:global",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    },
+    {
+      "kind": "search-discover",
+      "status": "passed",
+      "ref": "gateway.search:soma-ai-emission-factors-saef-99ccc517"
+    },
+    {
+      "kind": "search",
+      "status": "untested",
+      "ref": "gateway.search:soma-ai-emission-factors-saef-99ccc517",
+      "code": "UPSTREAM_COMMAND_MISSING"
+    }
+  ],
+  "adapterId": "soma-ai-emission-factors-saef-99ccc517",
+  "version": "0.1.0",
+  "packageSha256": "3f3016127ac50dedce04589a47a3465a7b65583009b785eaee5c842b89b19e90",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 762
+}

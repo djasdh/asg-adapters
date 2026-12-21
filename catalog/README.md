@@ -1,4 +1,4 @@
-# 已生成 631 个适配器
+# 已生成 636 个适配器
 
 - [abu-dhabi-property-transactions-apif-60b74566](../adapters/abu-dhabi-property-transactions-apif-60b74566/) · commerce · untested · transactions
 - [academic-research-openalex-pubmed-ar-00ccbb0e](../adapters/academic-research-openalex-pubmed-ar-00ccbb0e/) · research · untested · paper、citation
@@ -56,6 +56,7 @@
 - [autoreels-faceless-ai-video-channels-18c54844](../adapters/autoreels-faceless-ai-video-channels-18c54844/) · multimedia · untested · tv-show、video、collection
 - [autoshort-ab400d4e](../adapters/autoshort-ab400d4e/) · multimedia · untested · video
 - [awesome-for-supabase-592ba848](../adapters/awesome-for-supabase-592ba848/) · data · failed · issue、pull-request、file
+- [aybiza-75750d16](../adapters/aybiza-75750d16/) · productivity · untested · contact、task、workspace
 - [b2b-lead-ats-jobs-shopify-google-new-0bda459d](../adapters/b2b-lead-ats-jobs-shopify-google-new-0bda459d/) · news · untested · news、store、email
 - [b2b-website-lead-contact-tech-stack-e75289e2](../adapters/b2b-website-lead-contact-tech-stack-e75289e2/) · web · failed · company、email
 - [bar-chart-race-video-maker-csv-to-mp-9d6dbaa2](../adapters/bar-chart-race-video-maker-csv-to-mp-9d6dbaa2/) · multimedia · untested · video
@@ -89,6 +90,7 @@
 - [carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5](../adapters/carbon-node-uk-ghg-desnz-carbon-acco-0b1caec5/) · environment · untested · carbon
 - [carbonmeld-8d6c086f](../adapters/carbonmeld-8d6c086f/) · environment · untested · project
 - [cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7](../adapters/cardmove-bazi-qi-men-dun-jia-i-ching-2f491ba7/) · chinese · untested · iching_hexagram、almanac、bazi_benchmark
+- [carousel-social-image-generator-inst-6279258d](../adapters/carousel-social-image-generator-inst-6279258d/) · social · failed · article、image、pdf
 - [cartaregistada-pt-9c625e47](../adapters/cartaregistada-pt-9c625e47/) · research · untested · senders、letters、batches
 - [championsport-ug-de11361d](../adapters/championsport-ug-de11361d/) · news · passed · news、table、collection
 - [checkchinatransit-china-24-240-hour-5a68f94d](../adapters/checkchinatransit-china-24-240-hour-5a68f94d/) · chinese · failed · transit、route
@@ -487,6 +489,7 @@
 - [sharepdf-56e155fe](../adapters/sharepdf-56e155fe/) · public · untested · account、documents
 - [shawarma-capital-equity-research-754697ef](../adapters/shawarma-capital-equity-research-754697ef/) · research · failed · stock、filing、form、subtitle
 - [shipmail-031a1732](../adapters/shipmail-031a1732/) · developer · untested · account、email、newsletter、webhook
+- [shippo-2352b807](../adapters/shippo-2352b807/) · other · failed · address、package、music-track
 - [shiptrail-5cb13ba1](../adapters/shiptrail-5cb13ba1/) · geo · partial · place、shipment、trend
 - [shj1995-creatorflow-194a7347](../adapters/shj1995-creatorflow-194a7347/) · chinese · untested · video、channel、workflow、user
 - [shooster-holdings-9ee380f3](../adapters/shooster-holdings-9ee380f3/) · research · failed · portfolio
@@ -504,6 +507,7 @@
 - [slothflowlabs-duckle-d172012f](../adapters/slothflowlabs-duckle-d172012f/) · developer · untested · component
 - [sluicebox-youtube-threads-and-reddit-696b1cda](../adapters/sluicebox-youtube-threads-and-reddit-696b1cda/) · social · untested · actor
 - [social2api-5e6c190a](../adapters/social2api-5e6c190a/) · chinese · untested · channel
+- [soma-ai-emission-factors-saef-99ccc517](../adapters/soma-ai-emission-factors-saef-99ccc517/) · environment · untested · emission、carbon、model、region
 - [soundcloud-and-by-cotlet-d49e10fa](../adapters/soundcloud-and-by-cotlet-d49e10fa/) · multimedia · untested · api
 - [source-foshan-furniture-4f1113e9](../adapters/source-foshan-furniture-4f1113e9/) · chinese · untested · hs_lookup、cbm_estimate、visa_entry_check
 - [sparkflights-6656d058](../adapters/sparkflights-6656d058/) · geo · failed · route
@@ -559,6 +563,7 @@
 - [tuck-exact-mb-video-bitrate-upload-l-f8c13784](../adapters/tuck-exact-mb-video-bitrate-upload-l-f8c13784/) · multimedia · passed · video
 - [twitch-streams-channels-vod-chat-dfbc6c74](../adapters/twitch-streams-channels-vod-chat-dfbc6c74/) · social · untested · game-streams、vod-chat
 - [twitter-scraper-x-tweets-x-posts-pro-9eebbdd0](../adapters/twitter-scraper-x-tweets-x-posts-pro-9eebbdd0/) · web · untested · post、profile、user、follower
+- [two-bit-17315639](../adapters/two-bit-17315639/) · data · untested · api、company、email、profile
 - [ucsc-genome-browser-reference-genomi-19791ca1](../adapters/ucsc-genome-browser-reference-genomi-19791ca1/) · web · failed · genome
 - [ugooto-ugaeo-4d127475](../adapters/ugooto-ugaeo-4d127475/) · chinese · failed · platform、collection
 - [uier-6761a5b0](../adapters/uier-6761a5b0/) · social · untested · file、files、thread、threads

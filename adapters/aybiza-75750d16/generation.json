@@ -1,0 +1,18 @@
+{
+  "adapterId": "aybiza-75750d16",
+  "revision": "afb55a8b0d482125e6cb0b9a7374e56a5488c5f9",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "variant": "low",
+  "usage": [
+    {
+      "input": 5658,
+      "output": 3341,
+      "reasoning": 7452,
+      "cache": {
+        "read": 256,
+        "write": 0
+      }
+    }
+  ],
+  "elapsedMs": 69077
+}

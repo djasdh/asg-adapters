@@ -1,0 +1,134 @@
+{
+  "id": "soma-ai-emission-factors-saef-99ccc517",
+  "name": "SOMA AI 排放因子（SAEF）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "emission",
+      "description": "一次 AI 推理的 SAEF 排放、能源与水资源估算。文本模型按计费 token 计算；嵌入、图像、语音等非文本模型按计费单位计算。",
+      "ref_syntax": "soma-ai-emission-factors-saef-99ccc517@emission=footprint?model=<模型标识>&tokens=<非负整数>&region=<区域，可选，默认 global>；或 soma-ai-emission-factors-saef-99ccc517@emission=modality?model=<模型标识>&unit=<计费单位>&count=<非负数>&region=<区域，可选>&megapixels=<正数，可选>",
+      "examples": [
+        "soma-ai-emission-factors-saef-99ccc517@emission=footprint?model=gpt-4o&tokens=1000000&region=eu-west-1",
+        "soma-ai-emission-factors-saef-99ccc517@emission=modality?model=text-embedding-3-small&unit=input_tokens&count=2000000&region=eu-west-1"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["carbon", "model_class", "region_used", "dataset_version"],
+        "properties": {
+          "carbon": {
+            "type": "object",
+            "description": "碳排估算，含 kg_co2e、g_co2e、高估情形；非文本模型另有 low/high 范围"
+          },
+          "model": {"type": ["string", "null"]},
+          "model_class": {"type": "string"},
+          "model_type": {"type": "string"},
+          "class_basis": {"type": "string"},
+          "region_used": {"type": "string"},
+          "grid_kg_co2e_per_kwh": {"type": "number"},
+          "billed_tokens": {"type": ["number", "null"]},
+          "energy": {"type": "object"},
+          "water": {"type": "object"},
+          "warnings": {"type": "array", "items": {"type": "string"}},
+          "provenance": {"type": "array", "items": {"type": "object"}},
+          "dataset_version": {"type": "string"},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "carbon",
+      "description": "同一文本模型与 token 工作量在多个区域之间的碳排与水资源比较，按 kg_co2e 从低到高返回有效区域行，并单列无法识别的区域。",
+      "ref_syntax": "soma-ai-emission-factors-saef-99ccc517@carbon=compare?model=<模型标识>&tokens=<非负整数>&region=<区域>&region=<区域>",
+      "examples": [
+        "soma-ai-emission-factors-saef-99ccc517@carbon=compare?model=gpt-4o&tokens=1000000&region=eu-north-1&region=us-east-1"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["tokens", "regions", "errors", "dataset_version"],
+        "properties": {
+          "tokens": {"type": "number"},
+          "model": {"type": "string"},
+          "model_class": {"type": ["string", "null"]},
+          "regions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "region": {"type": "string"},
+                "region_used": {"type": "string"},
+                "kg_co2e": {"type": "number"},
+                "g_co2e": {"type": "number"},
+                "high_case_kg_co2e": {"type": "number"},
+                "water_ml": {"type": ["number", "null"]}
+              }
+            }
+          },
+          "errors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "region": {"type": "string"},
+                "error": {"type": "string"}
+              }
+            }
+          },
+          "dataset_version": {"type": "string"},
+          "note": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "model",
+      "description": "SAEF 文本模型类别，按模型标识给出 A（小）、B（中）、C（大）类别及说明。未匹配的标识由上游按保守类别 C 处理并给出说明。",
+      "ref_syntax": "soma-ai-emission-factors-saef-99ccc517@model=<URL 编码的模型标识>",
+      "examples": [
+        "soma-ai-emission-factors-saef-99ccc517@model=gpt-4o",
+        "soma-ai-emission-factors-saef-99ccc517@model=claude-sonnet-4-5"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["model", "model_class", "description", "dataset_version"],
+        "properties": {
+          "model": {"type": "string"},
+          "model_class": {"type": "string"},
+          "description": {"type": "string"},
+          "dataset_version": {"type": "string"}
+        }
+      }
+    },
+    {
+      "type": "region",
+      "description": "SAEF 可接收的单个区域：特殊区域（global、eu-27）、云厂商区域或 ISO-3 国家/地区代码。",
+      "ref_syntax": "soma-ai-emission-factors-saef-99ccc517@region=special:<id>；soma-ai-emission-factors-saef-99ccc517@region=country:<ISO-3>；soma-ai-emission-factors-saef-99ccc517@region=cloud:<provider>:<region>",
+      "examples": [
+        "soma-ai-emission-factors-saef-99ccc517@region=special:global",
+        "soma-ai-emission-factors-saef-99ccc517@region=country:ESP",
+        "soma-ai-emission-factors-saef-99ccc517@region=cloud:aws:eu-west-1"
+      ],
+      "schema": {
+        "type": "object",
+        "required": ["kind", "id", "dataset_version"],
+        "properties": {
+          "kind": {"type": "string", "enum": ["special", "cloud", "country"]},
+          "id": {"type": "string"},
+          "provider": {"type": "string"},
+          "name": {"type": "string"},
+          "description": {"type": "string"},
+          "dataset_version": {"type": "string"}
+        }
+      }
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:soma-ai-emission-factors-saef-99ccc517",
+      "name": "SAEF 区域搜索",
+      "description": "按区域 ID、云厂商、国家/地区代码或名称检索 SAEF 可用区域，返回可冷启动读取的 region 对象引用。"
+    }
+  ]
+}

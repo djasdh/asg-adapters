@@ -1,0 +1,15 @@
+search:
+  sources:
+    carousel_social_image_generator:
+      type: mcp
+      adapter_only: true
+      tool: fluidfaith--carousel-social-image-generator
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=fluidfaith/carousel-social-image-generator"
+        headers:
+          Authorization: "Bearer env:APIFY_TOKEN"
+      timeout_ms: 120000
+extensions:
+  carousel-social-image-generator-inst-6279258d:
+    mcp_sources: [carousel_social_image_generator]

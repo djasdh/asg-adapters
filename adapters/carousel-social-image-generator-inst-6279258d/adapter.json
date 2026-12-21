@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "carousel-social-image-generator-inst-6279258d",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "02ab9a2568097e6babd189f04d1fd398539b47d265ca3c895242ed6829ba783f",
+    "index.mjs": "f3272b517e00c0ccc6224aa1f1da350c64560964e9205dd3423103ac2ded09d7",
+    "gateway.yaml": "2cb14ecf1d0492aa777db057ee69bb23dcafdcd9cac069c964e5dbb629801e67"
+  }
+}

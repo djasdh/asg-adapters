@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "shippo-2352b807",
+  "version": "0.1.0",
+  "kind": "extension",
+  "gateway_min": "0.7.0",
+  "requires": {
+    "commands": [
+      "npx"
+    ],
+    "credentials": []
+  },
+  "files": {
+    "asg-extension.json": "105e192b268f8e7fd37f2f4941baf126097abba078e32f3b002c0e664967ae1f",
+    "index.mjs": "f12e916af470cd9d4e7389a1b6718aef25ff80380c5a0a25ecc3d1e221fc745e",
+    "gateway.yaml": "0c3418b299f03f03e570228d7c71f895aedd4dd90fd9438df315164bbd55101c"
+  }
+}

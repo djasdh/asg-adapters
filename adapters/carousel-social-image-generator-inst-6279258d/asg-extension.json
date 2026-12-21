@@ -1,0 +1,63 @@
+{
+  "id": "carousel-social-image-generator-inst-6279258d",
+  "name": "社交轮播图与分享图生成",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "article",
+      "description": "一条轮播文案及其品牌设定触发生成的完整结果：源文案、品牌、按平台/格式归一化的图片列表和轮播 PDF。",
+      "ref_syntax": "carousel-social-image-generator-inst-6279258d@article=<job>",
+      "examples": [
+        "carousel-social-image-generator-inst-6279258d@article=text=Launch%20week%3A%203%20tips%20for%20better%20social%20posts|brand=Acme|platforms=instagram%2Clinkedin|format=png"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string", "description": "轮播文案原文" },
+          "brand": { "type": "object", "description": "品牌对象；地址里只写品牌名时会转换为 {name}" },
+          "platforms": { "type": ["array", "null"], "items": { "type": "string" } },
+          "format": { "type": ["string", "null"] },
+          "images": { "type": "array", "items": { "type": "object" } },
+          "pdf": { "type": ["object", "null"] }
+        },
+        "required": ["text", "brand", "images"]
+      }
+    },
+    {
+      "type": "image",
+      "description": "指定轮播任务在某个平台、某种格式下生成的一张社交图片。",
+      "ref_syntax": "carousel-social-image-generator-inst-6279258d@image=<job>;<platform>;<format>",
+      "examples": [
+        "carousel-social-image-generator-inst-6279258d@image=text=Launch%20week%3A%203%20tips%20for%20better%20social%20posts|brand=Acme|platforms=instagram%2Clinkedin|format=png;instagram;png"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "platform": { "type": "string" },
+          "format": { "type": "string", "enum": ["png", "jpeg"] }
+        },
+        "required": ["url", "platform", "format"]
+      }
+    },
+    {
+      "type": "pdf",
+      "description": "指定轮播任务生成的轮播 PDF。",
+      "ref_syntax": "carousel-social-image-generator-inst-6279258d@pdf=<job>",
+      "examples": [
+        "carousel-social-image-generator-inst-6279258d@pdf=text=Launch%20week%3A%203%20tips%20for%20better%20social%20posts|brand=Acme|platforms=instagram%2Clinkedin|format=png"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": { "type": "string", "format": "uri" }
+        },
+        "required": ["url"]
+      }
+    }
+  ]
+}

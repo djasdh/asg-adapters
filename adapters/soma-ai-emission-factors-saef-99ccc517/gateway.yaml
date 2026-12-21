@@ -1,0 +1,55 @@
+search:
+  sources:
+    saef_estimate_footprint:
+      type: mcp
+      adapter_only: true
+      tool: estimate_footprint
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "saef[mcp]==3.15.0", "python", "-m", "saef.mcp_server"]
+      timeout_ms: 60000
+    saef_estimate_modality:
+      type: mcp
+      adapter_only: true
+      tool: estimate_modality
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "saef[mcp]==3.15.0", "python", "-m", "saef.mcp_server"]
+      timeout_ms: 60000
+    saef_compare_regions:
+      type: mcp
+      adapter_only: true
+      tool: compare_regions
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "saef[mcp]==3.15.0", "python", "-m", "saef.mcp_server"]
+      timeout_ms: 60000
+    saef_model_class:
+      type: mcp
+      adapter_only: true
+      tool: model_class
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "saef[mcp]==3.15.0", "python", "-m", "saef.mcp_server"]
+      timeout_ms: 60000
+    saef_list_regions:
+      type: mcp
+      adapter_only: true
+      tool: list_regions
+      transport:
+        type: stdio
+        command: uvx
+        args: ["--from", "saef[mcp]==3.15.0", "python", "-m", "saef.mcp_server"]
+      timeout_ms: 60000
+extensions:
+  soma-ai-emission-factors-saef-99ccc517:
+    mcp_sources:
+      - saef_estimate_footprint
+      - saef_estimate_modality
+      - saef_compare_regions
+      - saef_model_class
+      - saef_list_regions
