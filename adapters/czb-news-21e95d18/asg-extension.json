@@ -1,0 +1,46 @@
+{
+  "id": "czb-news-21e95d18",
+  "name": "CZB News",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "briefs",
+      "description": "最新晨报、周报和月报摘要，来自最新的报告摘要数据",
+      "ref_syntax": "czb-news-21e95d18@briefs",
+      "examples": ["czb-news-21e95d18@briefs"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "topics",
+      "description": "CZB News 用于组织报道的主题列表",
+      "ref_syntax": "czb-news-21e95d18@topics",
+      "examples": ["czb-news-21e95d18@topics"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "alerts",
+      "description": "最新链上警报，包括稳定币铸造与销毁、大额转账、比特币难度和以太坊 gas",
+      "ref_syntax": "czb-news-21e95d18@alerts",
+      "examples": ["czb-news-21e95d18@alerts"],
+      "schema": {"type": "object"}
+    },
+    {
+      "type": "article",
+      "description": "按上游文章或报告 ID 读取单篇内容及来源列表",
+      "ref_syntax": "czb-news-21e95d18@article=<id>",
+      "examples": ["czb-news-21e95d18@article=123"],
+      "schema": {"type": "object"}
+    }
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:czb-news-21e95d18",
+      "name": "CZB News 文章搜索",
+      "description": "按关键词搜索 CZB News 文章和报告，返回可继续读取的文章引用"
+    }
+  ]
+}

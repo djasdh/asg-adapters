@@ -253,6 +253,23 @@
     "status": "failed"
   },
   {
+    "adapterId": "website-screenshot-e6b4c0ec",
+    "platforms": [
+      "apify",
+      "github",
+      "prometheus",
+      "line",
+      "excel"
+    ],
+    "domain": "web",
+    "repo": "prometheus-maker/apify-tools-examples",
+    "url": "https://mcp.apify.com/?tools=prometheus-maker/website-screenshot",
+    "objects": [
+      "screenshot"
+    ],
+    "status": "untested"
+  },
+  {
     "adapterId": "henrycrawl-youtube-42db8655",
     "platforms": [
       "youtube",
@@ -273,6 +290,31 @@
       "usage"
     ],
     "status": "untested"
+  },
+  {
+    "adapterId": "tiktok-by-1social-24dd3b09",
+    "platforms": [
+      "tiktok",
+      "twitter",
+      "threads",
+      "telegram",
+      "instagram",
+      "bluesky",
+      "youtube",
+      "tumblr",
+      "linkedin",
+      "facebook",
+      "discord",
+      "pinterest"
+    ],
+    "domain": "multimedia",
+    "repo": "sultanlive/1social-mcp",
+    "url": "https://mcp.1social.dev/mcp/tiktok",
+    "objects": [
+      "channel",
+      "post"
+    ],
+    "status": "failed"
   },
   {
     "adapterId": "arxiv-openalex-academic-search-8e9ce330",
@@ -483,6 +525,32 @@
     "status": "untested"
   },
   {
+    "adapterId": "youtube-scraper-comments-dislike-est-f1db0f05",
+    "platforms": [
+      "youtube",
+      "apify",
+      "github",
+      "instagram",
+      "google",
+      "google-maps",
+      "ctrip",
+      "bestbuy",
+      "homedepot",
+      "ikea",
+      "costco",
+      "instacart",
+      "who"
+    ],
+    "domain": "developer",
+    "repo": "ArpitGandhi1934/yugenox-mcp",
+    "url": "https://mcp.apify.com/?tools=fetch-actor-details,yugenox/youtube-scraper",
+    "objects": [
+      "video",
+      "channel"
+    ],
+    "status": "failed"
+  },
+  {
     "adapterId": "legalone-8e556b93",
     "platforms": [
       "reuters",
@@ -532,6 +600,22 @@
       "news"
     ],
     "status": "failed"
+  },
+  {
+    "adapterId": "czb-news-21e95d18",
+    "platforms": [
+      "github"
+    ],
+    "domain": "news",
+    "repo": "czblabs/czb-news-mcp",
+    "url": "https://news.czb.com/mcp",
+    "objects": [
+      "briefs",
+      "topics",
+      "alerts",
+      "article"
+    ],
+    "status": "untested"
   },
   {
     "adapterId": "taobao-tmall-c054536d",

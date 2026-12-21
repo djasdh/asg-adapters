@@ -1,0 +1,51 @@
+{
+  "status": "untested",
+  "checks": [
+    {
+      "kind": "manifest",
+      "status": "passed",
+      "ref": "website-screenshot-e6b4c0ec"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_ROOT"
+    },
+    {
+      "kind": "environment",
+      "status": "passed",
+      "ref": "ASG_PYTHON"
+    },
+    {
+      "kind": "gateway-config",
+      "status": "passed",
+      "ref": "gateway.yaml"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "env:APIFY_AUTHORIZATION",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "environment",
+      "status": "untested",
+      "ref": "source:website_screenshot_actor",
+      "code": "ENV_MISSING"
+    },
+    {
+      "kind": "object-discover",
+      "status": "passed",
+      "ref": "website-screenshot-e6b4c0ec"
+    },
+    {
+      "kind": "object-resolve",
+      "status": "untested",
+      "ref": "website-screenshot-e6b4c0ec@screenshot=aHR0cHM6Ly9leGFtcGxlLmNvbS8",
+      "code": "ENV_MISSING"
+    }
+  ],
+  "adapterId": "website-screenshot-e6b4c0ec",
+  "reason": "前置条件不足或未执行有效检查",
+  "elapsedMs": 878
+}

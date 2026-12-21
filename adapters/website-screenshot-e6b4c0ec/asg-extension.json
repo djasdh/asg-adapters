@@ -1,0 +1,54 @@
+{
+  "id": "website-screenshot-e6b4c0ec",
+  "name": "Website Screenshot API",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "screenshot",
+      "description": "指定网页的截图对象。解析时调用 Apify 上的 Website Screenshot API，返回上游生成的截图或 PDF 文件地址、原始输出；若上游直接返回图像内容，则同时保留 MIME 类型与 Base64 数据。",
+      "ref_syntax": "website-screenshot-e6b4c0ec@screenshot=<base64url(URL)>",
+      "examples": [
+        "website-screenshot-e6b4c0ec@screenshot=aHR0cHM6Ly9leGFtcGxlLmNvbS8"
+      ],
+      "schema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "目标网页 URL"
+          },
+          "screenshotUrl": {
+            "type": "string",
+            "format": "uri",
+            "description": "上游结果中识别出的首个截图或 PDF 文件地址"
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            },
+            "description": "上游结果中识别出的截图或 PDF 文件地址列表"
+          },
+          "mimeType": {
+            "type": "string",
+            "description": "上游以内嵌图像返回时的 MIME 类型"
+          },
+          "contentBase64": {
+            "type": "string",
+            "description": "上游以内嵌图像返回时的 Base64 数据"
+          },
+          "output": {
+            "description": "上游原始结构化输出，或上游纯文本结果与内嵌媒体摘要"
+          }
+        },
+        "required": ["url", "files", "output"]
+      }
+    }
+  ]
+}

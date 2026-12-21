@@ -1,0 +1,33 @@
+{
+  "id": "tiktok-by-1social-24dd3b09",
+  "name": "TikTok by 1Social",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": [],
+  "services": ["mcp"],
+  "objects": [
+    {
+      "type": "channel",
+      "description": "已连接到 1Social 的发布频道或社交账号；ID 来自 list_accounts 返回的账号记录。",
+      "ref_syntax": "tiktok-by-1social-24dd3b09@channel=<channelId>",
+      "examples": [
+        "tiktok-by-1social-24dd3b09@channel=YOUR_CHANNEL_ID"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "post",
+      "description": "通过 1Social 发布或调度的帖子，包含各网络的投递结果与已存储的互动指标；ID 来自 list_posts 返回的帖子记录。",
+      "ref_syntax": "tiktok-by-1social-24dd3b09@post=<postId>",
+      "examples": [
+        "tiktok-by-1social-24dd3b09@post=YOUR_POST_ID"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

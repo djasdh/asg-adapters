@@ -1,0 +1,41 @@
+{
+  "id": "youtube-scraper-comments-dislike-est-f1db0f05",
+  "name": "YouTube 视频与频道（评论与点踩估计）",
+  "api_version": 2,
+  "version": "0.1.0",
+  "entry": "index.mjs",
+  "provides": ["search"],
+  "services": ["mcp"],
+  "search_engines": [
+    {
+      "id": "gateway.search:youtube-scraper-comments-dislike-est-f1db0f05",
+      "name": "YouTube 视频搜索（评论与点踩估计）",
+      "description": "按关键词调用上游 YouTube Scraper，返回视频引用和单行摘要；摘要可包含标题、频道、播放、点赞、点踩估计与评论数。"
+    }
+  ],
+  "objects": [
+    {
+      "type": "video",
+      "description": "YouTube 视频行，包含视频统计、点踩估计及上游返回的热门评论；评论直接内嵌在 data 中。",
+      "ref_syntax": "youtube-scraper-comments-dislike-est-f1db0f05@video=<11位YouTube视频ID>",
+      "examples": [
+        "youtube-scraper-comments-dislike-est-f1db0f05@video=dQw4w9WgXcQ"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "channel",
+      "description": "YouTube 频道，内嵌该频道抓取到的视频行；频道元数据从上游行中的频道字段提取。",
+      "ref_syntax": "youtube-scraper-comments-dislike-est-f1db0f05@channel=<@handle或UC开头的频道ID>",
+      "examples": [
+        "youtube-scraper-comments-dislike-est-f1db0f05@channel=@MrBeast",
+        "youtube-scraper-comments-dislike-est-f1db0f05@channel=UCX6OQ3DkcsbYNE6H8uQQuVA"
+      ],
+      "schema": {
+        "type": "object"
+      }
+    }
+  ]
+}

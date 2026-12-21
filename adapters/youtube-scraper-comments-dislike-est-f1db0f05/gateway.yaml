@@ -1,0 +1,49 @@
+search:
+  sources:
+    yts_actor_details:
+      type: mcp
+      adapter_only: true
+      tool: fetch-actor-details
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=fetch-actor-details,yugenox/youtube-scraper"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 30000
+    yts_actor:
+      type: mcp
+      adapter_only: true
+      tool: yugenox--youtube-scraper
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=fetch-actor-details,yugenox/youtube-scraper"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 300000
+    yts_actor_run:
+      type: mcp
+      adapter_only: true
+      tool: get-actor-run
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=fetch-actor-details,yugenox/youtube-scraper"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 30000
+    yts_dataset_items:
+      type: mcp
+      adapter_only: true
+      tool: get-dataset-items
+      transport:
+        type: http
+        url: "https://mcp.apify.com/?tools=fetch-actor-details,yugenox/youtube-scraper"
+        headers:
+          Authorization: "env:APIFY_AUTHORIZATION"
+      timeout_ms: 60000
+extensions:
+  youtube-scraper-comments-dislike-est-f1db0f05:
+    mcp_sources:
+      - yts_actor_details
+      - yts_actor
+      - yts_actor_run
+      - yts_dataset_items

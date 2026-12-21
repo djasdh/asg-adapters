@@ -1,0 +1,60 @@
+search:
+  sources:
+    czb_news_latest_reports:
+      type: mcp
+      adapter_only: true
+      tool: latest_reports
+      transport:
+        type: http
+        url: https://news.czb.com/mcp
+        headers:
+          X-API-Key: env:CZB_NEWS_API_KEY
+      timeout_ms: 30000
+    czb_news_list_topics:
+      type: mcp
+      adapter_only: true
+      tool: list_topics
+      transport:
+        type: http
+        url: https://news.czb.com/mcp
+        headers:
+          X-API-Key: env:CZB_NEWS_API_KEY
+      timeout_ms: 30000
+    czb_news_latest_onchain_alerts:
+      type: mcp
+      adapter_only: true
+      tool: latest_onchain_alerts
+      transport:
+        type: http
+        url: https://news.czb.com/mcp
+        headers:
+          X-API-Key: env:CZB_NEWS_API_KEY
+      timeout_ms: 30000
+    czb_news_search_articles:
+      type: mcp
+      adapter_only: true
+      tool: search_articles
+      transport:
+        type: http
+        url: https://news.czb.com/mcp
+        headers:
+          X-API-Key: env:CZB_NEWS_API_KEY
+      timeout_ms: 30000
+    czb_news_get_article:
+      type: mcp
+      adapter_only: true
+      tool: get_article
+      transport:
+        type: http
+        url: https://news.czb.com/mcp
+        headers:
+          X-API-Key: env:CZB_NEWS_API_KEY
+      timeout_ms: 30000
+extensions:
+  czb-news-21e95d18:
+    mcp_sources:
+      - czb_news_latest_reports
+      - czb_news_list_topics
+      - czb_news_latest_onchain_alerts
+      - czb_news_search_articles
+      - czb_news_get_article
