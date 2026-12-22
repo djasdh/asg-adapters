@@ -37219,10 +37219,10 @@
       "message"
     ],
     "status": "untested",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "name": "Telegram（beautyfree）",
     "gatewayMin": "0.7.0",
-    "packageSha256": "bf5e103debf2871500b4528d5f7078f1a3f4cc9afd153facdefbaf234bf078c6",
+    "packageSha256": "8c6512cefe7c84a2ed37eaa5011cd72348dcdffffef145dbc321b00ecf71a955",
     "requires": {
       "commands": [
         "npx"
@@ -37252,10 +37252,28 @@
         "capability": {
           "type": "message",
           "searchable": false,
-          "description": "指定会话中的一条消息；由 peer 与消息 ID 定位，当前实现从该会话最近 100 条消息中读取。",
+          "description": "指定会话中的一条消息；由 peer 与消息 ID 定位，先经上游 get_message 按 ID 精确读取，失败时回退到该会话最近 100 条消息。",
           "refSyntax": "telegram-beautyfree@message=<peer>:<messageId>",
           "examples": [
             "telegram-beautyfree@message=me:1"
+          ]
+        }
+      },
+      {
+        "tool": "search",
+        "sourceId": "gateway.search:telegram-beautyfree",
+        "capability": {
+          "category": "social_media",
+          "requiresQuery": true,
+          "description": "在 Telegram 已加入的会话中全局搜索消息",
+          "aliases": [
+            "Telegram 消息",
+            "TG 消息",
+            "telegram search",
+            "social media"
+          ],
+          "examples": [
+            "niri 配置"
           ]
         }
       }

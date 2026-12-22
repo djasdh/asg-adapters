@@ -24,7 +24,35 @@ search:
           TELEGRAM_API_ID: "env:TELEGRAM_API_ID"
           TELEGRAM_API_HASH: "env:TELEGRAM_API_HASH"
       timeout_ms: 30000
+    telegram_get_message:
+      type: mcp
+      adapter_only: true
+      tool: get_message
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-telegram@3.0.0"]
+        env:
+          TELEGRAM_API_ID: "env:TELEGRAM_API_ID"
+          TELEGRAM_API_HASH: "env:TELEGRAM_API_HASH"
+      timeout_ms: 30000
+    telegram_search_global:
+      type: mcp
+      adapter_only: true
+      tool: search_global
+      transport:
+        type: stdio
+        command: npx
+        args: ["-y", "mcp-telegram@3.0.0"]
+        env:
+          TELEGRAM_API_ID: "env:TELEGRAM_API_ID"
+          TELEGRAM_API_HASH: "env:TELEGRAM_API_HASH"
+      timeout_ms: 30000
 
 extensions:
   telegram-beautyfree:
-    mcp_sources: [telegram_list_dialogs, telegram_list_messages]
+    mcp_sources:
+      - telegram_list_dialogs
+      - telegram_list_messages
+      - telegram_get_message
+      - telegram_search_global

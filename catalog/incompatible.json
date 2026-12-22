@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total": 565,
-  "published": 385,
+  "total": 869,
+  "published": 689,
   "excluded": 180,
   "reasons": {
     "CAPABILITIES_EMPTY": 9,
