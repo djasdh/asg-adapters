@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "telegram-beautyfree",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "kind": "extension",
   "gateway_min": "0.7.0",
   "requires": {
@@ -14,8 +14,8 @@
     ]
   },
   "files": {
-    "asg-extension.json": "2e6a75746517118daa5ded87fe2eb1d553d60bd8014a588152287a4829e4e573",
-    "index.mjs": "a7fd130c52bf3f2a76f499c1c10dc4aec2650b15c02c456bdbfae711bce9bce2",
-    "gateway.yaml": "5f0e320fbfbda2ca590fecc22d2b5f2cf13b07c7cda417b6eec77fd3da826586"
+    "asg-extension.json": "421c6e5527c69b59e5e625893aeebbdaafc2742adb9f4de40bf17dc6f53befa1",
+    "index.mjs": "60ee4496fcfbabd488eb5eb47d567ac64a470b5773d54a75cb1c93d599dac526",
+    "gateway.yaml": "e8fa634aeb88778a037d25e14fedeb03e07817a3a9173e9bf00e2155406f5630"
   }
 }

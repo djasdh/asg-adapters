@@ -2,16 +2,29 @@
   "id": "telegram-beautyfree",
   "name": "Telegram（beautyfree）",
   "api_version": 2,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "entry": "index.mjs",
-  "provides": [],
-  "services": ["mcp"],
+  "provides": [
+    "search"
+  ],
+  "search_engines": [
+    {
+      "id": "gateway.search:telegram-beautyfree",
+      "name": "Telegram 消息（beautyfree MCP）",
+      "description": "通过 mcp-telegram 全局搜索 Telegram 已加入会话中的消息"
+    }
+  ],
+  "services": [
+    "mcp"
+  ],
   "objects": [
     {
       "type": "dialog",
       "description": "Telegram 账号中的一个会话、群组、频道或 Saved Messages；地址中的 peer 使用上游支持的数值 ID、@用户名或字面量 me。",
       "ref_syntax": "telegram-beautyfree@dialog=<peer>",
-      "examples": ["telegram-beautyfree@dialog=me"],
+      "examples": [
+        "telegram-beautyfree@dialog=me"
+      ],
       "schema": {
         "type": "object",
         "description": "上游 list_dialogs 返回的单个会话记录。"
@@ -19,12 +32,14 @@
     },
     {
       "type": "message",
-      "description": "指定会话中的一条消息；由 peer 与消息 ID 定位，当前实现从该会话最近 100 条消息中读取。",
+      "description": "指定会话中的一条消息；由 peer 与消息 ID 定位，先经上游 get_message 按 ID 精确读取，失败时回退到该会话最近 100 条消息。",
       "ref_syntax": "telegram-beautyfree@message=<peer>:<messageId>",
-      "examples": ["telegram-beautyfree@message=me:1"],
+      "examples": [
+        "telegram-beautyfree@message=me:1"
+      ],
       "schema": {
         "type": "object",
-        "description": "上游 list_messages 返回的单个消息记录。"
+        "description": "上游 list_messages 或 get_message 返回的单个消息记录。"
       }
     }
   ]
