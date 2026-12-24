@@ -1,2 +1,0 @@
-# 保持文件原始字节：Windows/macOS 的 core.autocrlf 不得改写换行，否则包文件与 adapter.json 摘要失效。
-* -text

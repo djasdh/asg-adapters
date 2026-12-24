@@ -1,1 +1,0 @@
-{"id":"heartbeat-by-cotlet-ab6468be","name":"Heartbeat by Cotlet 状态适配器","api_version":2,"version":"0.1.0","entry":"index.mjs","provides":[],"services":["mcp"],"objects":[{"type":"user","description":"当前 Cotlet 账号中 Heartbeat 集成的连接状态（只读）","ref_syntax":"heartbeat-by-cotlet-ab6468be@user=me","examples":["heartbeat-by-cotlet-ab6468be@user=me"],"schema":{"type":"object"}}]}
