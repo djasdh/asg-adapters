@@ -273,9 +273,12 @@ async function main() {
     return task;
   }));
   if (new Set(queue.map(t => t.adapterId)).size !== queue.length) throw Error('多个任务指向同一工作区');
-  if (mode === 'run' && !process.env.ASG_GATEWAY_ROOT) throw Error('请先设置 ASG_GATEWAY_ROOT');
+  if (mode === 'run' && !existsSync(join(process.env.ASG_GATEWAY_ROOT ?? '', 'dist/cli/asg.js'))) {
+    throw Error('请先设置 ASG_GATEWAY_ROOT，指向已编译的网关');
+  }
   const work = resolve(values.work);
   const results = [];
+  const total = queue.length;
   await Promise.all(Array.from({ length: Math.min(jobs, queue.length) }, async () => {
     while (queue.length) {
       const task = queue.shift();
@@ -285,6 +288,16 @@ async function main() {
     }
   }));
   await write(join(work, 'results.json'), results.sort((a, b) => a.adapterId.localeCompare(b.adapterId)));
+  if (mode === 'run') {
+    const first = results.filter(r => r.attempts[0]?.state === 'generated').length;
+    const retried = results.filter(r => r.attempts.length > 1);
+    const generated = results.filter(r => r.state === 'generated').length;
+    const rate = (n, d) => d ? `${n}/${d} (${(100*n/d).toFixed(2)}%)` : '未执行';
+    const summary = { first: rate(first,total), retry: rate(generated-first,retried.length),
+      cumulative: rate(generated,total), replay: rate(results.filter(r => r.replay === 'passed').length,total) };
+    await write(join(work,'summary.json'), summary);
+    console.log(summary);
+  }
   if (results.some(r => r.state === 'failed')) process.exitCode = 1;
 }
 

@@ -33,7 +33,7 @@ node factory/pipeline.mjs run --all --jobs 4 --retries 1
 node factory/pipeline.mjs check .runs/cmer81-open-meteo-mcp --rebuild --smoke
 ```
 
-`check` 不调用模型。`--rebuild` 从依赖 DAG 重建运行目录；`--smoke` 用正式网关执行每个业务节点的示例，可能需要外部账号和网络。重新生成会保留旧目录，修复重试则在当前目录进行。只跑单批 `run` 时，本轮汇总见 `.runs/results.json`。
+`check` 不调用模型。`--rebuild` 从依赖 DAG 重建运行目录；`--smoke` 用正式网关执行每个业务节点的示例，可能需要外部账号和网络。重新生成会保留旧目录，修复重试则在当前目录进行。`run` 本轮逐项结果见 `.runs/results.json`，首轮、重试和累计成功率见 `.runs/summary.json`。
 
 GitHub Actions 只手动触发。`selection=test` 运行测试；指定 ID（可空格分隔）或 `all` 运行第二批。默认最多同时 4 项、失败后修复一次。每个任务上传独立实验报告和成功交付包，勾选 `release` 时生成 GitHub 预发布。当前工作流在 Ubuntu x64 上原生构建。
 

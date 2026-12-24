@@ -32,6 +32,9 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: {node-version: 24}
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.12'}
+      - run: echo "ASG_PYTHON=$(command -v python3)" >> "$GITHUB_ENV"
       - run: npm ci
       - uses: actions/checkout@v7
         with:
@@ -43,7 +46,6 @@ jobs:
       - run: npm test
         env:
           ASG_GATEWAY_ROOT: ${{ github.workspace }}/gateway
-          ASG_PYTHON: /usr/bin/python3
       - id: choose
         env:
           TASKS: ${{ inputs.selection }}
@@ -78,16 +80,21 @@ jobs:
     env:
       TASK: ${{ matrix.id }}
       ASG_GATEWAY_ROOT: ${{ github.workspace }}/gateway
-      ASG_PYTHON: /usr/bin/python3
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: {node-version: 24}
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.12'}
+      - run: echo "ASG_PYTHON=$(command -v python3)" >> "$GITHUB_ENV"
       - uses: actions/download-artifact@v8
         with: {name: gateway-dist, path: gateway}
       - run: npm ci --omit=dev --prefix gateway
       - run: npm ci
-      - run: npm install --global @opencode/cli@2.6.6
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts @opencode/cli@2.6.6
+          node "$RUNNER_TEMP/cli/node_modules/@opencode/cli/postinstall.mjs"
+          echo "$RUNNER_TEMP/cli/node_modules/.bin" >> "$GITHUB_PATH"
       - run: node factory/pipeline.mjs run "$TASK" --retries "$RETRIES" ${{ inputs.smoke && '--smoke' || '' }}
         env:
           RETRIES: ${{ inputs.retries }}
@@ -108,22 +115,32 @@ jobs:
           path: ${{ matrix.id }}.tar.gz
           if-no-files-found: error
   summary:
-    needs: generate
+    needs: [prepare, generate]
     if: always() && !cancelled() && needs.generate.result != 'skipped'
     runs-on: ubuntu-24.04
     permissions: {contents: write}
     steps:
+      - uses: actions/setup-node@v7
+        with: {node-version: 24}
       - uses: actions/download-artifact@v8
         with: {pattern: 'evidence-*', path: reports}
-      - run: |
+      - env:
+          IDS: ${{ needs.prepare.outputs.ids }}
+        run: |
           node --input-type=module <<'JS' >> "$GITHUB_STEP_SUMMARY"
-          import { readFileSync, globSync } from 'node:fs';
+          import { readFileSync, globSync, writeFileSync } from 'node:fs';
+          const ids = JSON.parse(process.env.IDS);
           const rows = globSync('reports/**/generation.json').map(p => JSON.parse(readFileSync(p)));
           const first = rows.filter(x => x.attempts[0]?.state === 'generated').length;
           const retried = rows.filter(x => x.attempts.length > 1);
           const ok = rows.filter(x => x.state === 'generated').length;
-          console.log(`收到记录 ${rows.length} 份，首轮成功 ${first}，重试 ${retried.length}，累计生成 ${ok}，其中回放通过 ${rows.filter(x=>x.replay==='passed').length}。`);
+          const rate = (n,d) => d ? `${n}/${d} (${(100*n/d).toFixed(2)}%)` : '未执行';
+          const missing = ids.filter(id=>!rows.some(r=>r.adapterId===id));
+          console.log(`首轮 ${rate(first,ids.length)}；重试 ${rate(ok-first,retried.length)}；累计 ${rate(ok,ids.length)}。回放通过 ${rows.filter(x=>x.replay==='passed').length}，缺报告 ${missing.length}。`);
+          writeFileSync('results.json',JSON.stringify({missing,rows},null,2));
           JS
+      - uses: actions/upload-artifact@v7
+        with: {name: batch-002-results, path: results.json}
       - uses: actions/download-artifact@v8
         if: inputs.release
         with: {pattern: 'bundle-*', path: bundles, merge-multiple: true}
