@@ -1,6 +1,6 @@
 # ASG Adapters · 第二批
 
-**[调整唯一生成提示词](prompts/adapt.md) · [第二批名单](batches/002/selection.jsonl) · [第一批生成基线](batches/001/baseline.md) · [手动流水线](.github/workflows/batch.yml)**
+**[调整唯一生成提示词](prompts/adapt.md) · [第二批名单](batches/002/selection.jsonl) · [第一批生成基线](batches/001/baseline.md) · [手动流水线](.github/workflows/batch.yml) · [Open-Meteo 实验](test/open-meteo.md)**
 
 一个 MCP 一个 OpenCode 工作区。模型固定为 `opencode-go/deepseek-v4.1-flash`。Agent 可读写文件、克隆关联项目、运行构建和实验工具。多个 MCP 可并行，每次修改提示词重新运行时，上一份工作区会保存在旁边，报告记录提示词摘要、模型各步用量和各轮结果。
 
