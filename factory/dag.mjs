@@ -91,7 +91,8 @@ function validateExperiment(exp, node, id, adapterId) {
     && (input === (object ? node.ref : node.query) || Array.isArray(node.examples) && node.examples.includes(input)),
   'EXPERIMENT_INVALID', `${id} 的身份或输入与节点 ${node.id} 不符`);
   requireThat(Array.isArray(exp.mocks) && exp.mocks.every(m => string(m.source) && record(m.args) && ('result' in m || 'error' in m))
-    && Array.isArray(exp.expect?.calls) && (exp.expect.error || exp.expect.markers?.length), 'EXPERIMENT_INVALID', `${id} 缺少回放或断言`);
+    && Array.isArray(exp.expect?.calls) && (exp.expect.error || exp.expect.markers?.length && exp.expect.calls.length),
+  'EXPERIMENT_INVALID', `${id} 缺少回放、调用或断言`);
   for (const variant of exp.perturbations ?? []) {
     requireThat(record(variant.expect) && record(variant.set) && Object.keys(variant.set).length === 1,
       'EXPERIMENT_INVALID', '每个对照只能改变一个变量，且需要 expect');
@@ -132,13 +133,15 @@ async function replay(exp, node, context, add) {
     if (node.kind === 'object') request.ref = input.ref;
     else request.query = input.query;
     const { calls, value, error } = await probe(request, cwd);
+    const failure = error ?? (node.kind === 'search' && value?.ok === false
+      ? { code: value.error?.code ?? value.error?.kind, message: value.error?.message } : undefined);
     const actual = calls.map(({ source, args }) => ({ source, args }));
     if (!equal(actual, expect.calls)) issue('CALL_MISMATCH', `期望 ${JSON.stringify(expect.calls)}，实际 ${JSON.stringify(actual)}`);
     if (expect.error) {
       const { code, message, messageIncludes } = expect.error;
-      if (!error || error.code !== code || message !== undefined && error.message !== message
-        || messageIncludes && !error.message?.includes(messageIncludes)) issue('ERROR_MISMATCH', `期望 ${code}，实际 ${error?.code}`);
-      return { error };
+      if (!failure || failure.code !== code || message !== undefined && failure.message !== message
+        || messageIncludes && !failure.message?.includes(messageIncludes)) issue('ERROR_MISMATCH', `期望 ${code}，实际 ${failure?.code}`);
+      return { error: failure };
     }
     requireThat(!error, 'UNEXPECTED_ERROR', error?.message);
     checkValue(value, node, types, issue);

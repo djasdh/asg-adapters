@@ -119,10 +119,15 @@ async function prepareDelivery(cwd, output, task, business, fullyRemote) {
   }
   const objects = manifest.objects ?? [];
   const search = manifest.search_engines ?? [];
+  const objectNodes = new Set(business.nodes.filter(n => n.kind === 'object').map(n => n.type));
+  for (const object of objects) {
+    if (!objectNodes.has(object.type)) throw Error(`对象 ${object.type} 缺少可冷读的业务节点`);
+  }
   const searches = business.nodes.filter(node => node.kind === 'search');
   if (Boolean(searches.length) !== manifest.provides.includes('search') || search.length !== Number(searches.length > 0)) {
     throw Error('搜索节点、provides 和 search_engines 不一致');
   }
+  if (searches.some(n => n.sourceId && n.sourceId !== search[0].id)) throw Error('业务图搜索源与 manifest 不一致');
   const capabilities = [
     ...objects.map(o => ({ tool: 'object', sourceId: id, capability: { type: o.type, searchable: !!o.searchable } })),
     ...search.map(o => ({ tool: 'search', sourceId: o.id, capability: { category: 'general', requiresQuery: true } })),
