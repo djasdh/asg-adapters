@@ -1,0 +1,12 @@
+{
+  "clickhouse-clickhouse": {
+    "count": 275,
+    "sha256": "1db42f2890d5f022c5837157c0b668f0bacca2e03d52b77e4cd1e3c0b737de1c",
+    "reason": "14 个基线回放通过；原先整组数组没有自动扰动。265 个叶子单独改动 structuredContent.result.$json 才能带动输出。另 10 个字段在该通道改动时触发数据库身份或列结构校验，不能确定为直接映射。"
+  },
+  "zsy-arch-stackoverflow-com": {
+    "count": 1,
+    "sha256": "da6fa5a9c9442b1243c25c68d7e67bcc2f60573063cb7e65b9e8ada2623efe10",
+    "reason": "历史失败稿 answers-3 将上游 has_more 声明为直接映射，但改成 true 后输出仍为 false，实际受窗口大小和返回条数影响。"
+  }
+}

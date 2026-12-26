@@ -422,17 +422,17 @@ test('validateGraphs: business 字段、引用归属与 evidence 格式校验', 
   }), 'INVALID_ADAPTER_ID');
 });
 
-test('verifyBusiness: 完整回放通过，probe 按依赖顺序收到 ref/query/mocks 与 cwd', async (t) => {
+test('verifyBusiness: 未标来源的手写样本完整回放仍是 unknown，按依赖顺序传入 ref/query/mocks 与 cwd', async (t) => {
   const cwd = await createWorkspace(t);
   const { probe, log } = makeAdapterProbe();
   const result = await verifyBusiness(cwd, ADAPTER, probe);
-  assert.equal(result.status, 'passed');
+  assert.equal(result.status, 'unknown');
   assert.deepEqual(result.issues, []);
-  assert.deepEqual(result.unknown, []);
+  assert.deepEqual(result.unknown.map(item => item.code), Array(3).fill('OBSERVATION_UNVERIFIED'));
   assert.deepEqual(result.types.manifest, ['item', 'note']);
   assert.deepEqual(new Set(result.types.business), new Set(['item', 'note']));
   assert.deepEqual(result.businessOrder, ['item', 'note', 'search']);
-  assert.ok(result.nodes.every((node) => node.status === 'passed'));
+  assert.ok(result.nodes.every((node) => node.status === 'unknown'));
   assert.equal(result.nodes.find((node) => node.id === 'item').evidence[0].perturbations, 1);
   assert.equal(log.length, 4);
   assert.ok(log.every((entry) => entry.cwd === cwd));
@@ -483,6 +483,23 @@ test('verifyBusiness: 缺失 evidence、缺失实验文件、模拟实验均为 
     assert.equal(log.length, 2);
     assert.ok(result.unknown.some((item) => item.code === 'EXPERIMENT_SIMULATED'));
   }
+});
+
+test('verifyBusiness: 自报 observed 或 simulated:false 不能证明已采集，模拟反例仍失败', async t => {
+  const exp = { ...itemExperiment(), simulated: false, observed: { tool: 'getItem', index: 0, markers: [] } };
+  const cwd = await createWorkspace(t, {
+    manifest: singleManifest(),
+    business: singleBusiness({ observation: { source: 'api.getItem', tool: 'getItem', sha256: '0'.repeat(64) } }),
+    experiments: { 'exp-item': exp },
+  });
+  const report = await verifyBusiness(cwd, ADAPTER, makeAdapterProbe().probe);
+  assert.equal(report.status, 'unknown');
+  assert.equal(report.unknown[0].code, 'OBSERVATION_UNVERIFIED');
+  exp.simulated = true;
+  await writeFile(join(cwd, 'experiments/exp-item.json'), JSON.stringify(exp));
+  const failed = await verifyBusiness(cwd, ADAPTER, makeAdapterProbe({fixedId: true}).probe);
+  assert.equal(failed.status, 'failed');
+  assert.equal(failed.issues[0].code, 'MARKER_MISMATCH');
 });
 
 test('verifyBusiness: manifest 类型双向覆盖、id 与引用归属核对', async (t) => {
@@ -585,7 +602,8 @@ test('verifyBusiness: ASG 类型、输出结构与 links 校验', async (t) => {
       ADAPTER,
       makeAdapterProbe({ links: { next: { ref: `${ADAPTER}@item=2` } } }).probe,
     );
-    assert.equal(result.status, 'passed');
+    assert.equal(result.status, 'unknown');
+    assert.deepEqual(result.issues, []);
   }
   {
     const cwd = await createWorkspace(t, {
@@ -601,6 +619,33 @@ test('verifyBusiness: ASG 类型、输出结构与 links 校验', async (t) => {
     assert.equal(result.status, 'failed');
     assert.ok(result.issues.some((item) => item.code === 'INVALID_REF'));
   }
+});
+
+test('verifyBusiness: links、集合成员及搜索候选必须引用本适配器声明的类型', async t => {
+  const cwd = await createWorkspace(t, { manifest: singleManifest(), business: singleBusiness() });
+  const oldProbe = makeAdapterProbe({links: {next: {ref:`${ADAPTER}@item?page=2`}}}).probe;
+  assert.equal((await verifyBusiness(cwd, ADAPTER, oldProbe, {strict:false})).status, 'unknown');
+  assert.equal((await verifyBusiness(cwd, ADAPTER, oldProbe)).status, 'failed');
+  for (const ref of ['other@item=2', `${ADAPTER}@note=2`, `${ADAPTER}@item=`]) {
+    const report = await verifyBusiness(cwd, ADAPTER, makeAdapterProbe({links: {next: {ref}}}).probe);
+    assert.equal(report.status, 'failed');
+    assert.match(report.issues[0].code, /^REF_(OWNER|TYPE)_MISMATCH$/);
+  }
+  const graph = singleBusiness({type: 'collection', ref: `${ADAPTER}@collection=1`});
+  const exp = itemExperiment();
+  exp.ref = graph.nodes[0].ref;
+  exp.expect.markers = [{path:'data.items', exists:true}];
+  exp.perturbations = [];
+  const collection = await createWorkspace(t, {manifest: singleManifest(['collection']), business: graph,
+    experiments: { 'exp-item': exp }});
+  const bad = await verifyBusiness(collection, ADAPTER, async () => ({calls: exp.expect.calls,
+    value: {type:'collection', data:{items:[{ref:`${ADAPTER}@missing=1`}]}}}));
+  assert.equal(bad.status, 'failed');
+  assert.match(bad.issues[0].message, /data.items\[0\].ref/);
+  const experiments = standardExperiments();
+  experiments['exp-search'].mocks[0].result.results[0].ref = `${ADAPTER}@note=1`;
+  const search = await verifyBusiness(await createWorkspace(t, { experiments }), ADAPTER, makeAdapterProbe().probe);
+  assert.equal(search.issues[0].code, 'REF_TYPE_MISMATCH');
 });
 
 test('verifyBusiness: 调用目标与参数不匹配会失败', async (t) => {
@@ -627,6 +672,82 @@ test('verifyBusiness: 输出标记路径断言失败会失败', async (t) => {
   const result = await verifyBusiness(cwd, ADAPTER, makeAdapterProbe().probe);
   assert.equal(result.status, 'failed');
   assert.ok(result.issues.some((item) => item.code === 'MARKER_MISMATCH'));
+  assert.equal(result.issues[0].phase,'baseline');
+  assert.equal(result.issues[0].expected,'99');
+  assert.equal(result.issues[0].actual,'1');
+  assert.equal(result.nodes[0].evidence[0].perturbations,0);
+});
+
+async function mapped(t, raw, marker, expected, project) {
+  const exp=itemExperiment();
+  exp.mocks[0].result=raw;
+  exp.observed={markers:[marker]};
+  exp.expect.markers=[{path:marker.to,equals:expected}];
+  delete exp.perturbations;
+  const cwd=await createWorkspace(t,{manifest:singleManifest(),business:singleBusiness(),experiments:{'exp-item':exp}});
+  const inputs=[];
+  const report=await verifyBusiness(cwd,ADAPTER,async ({mocks})=>{
+    const value=mocks[0].result;
+    inputs.push(value);
+    return {calls:exp.expect.calls,value:{type:'item',data:project(value)}};
+  });
+  return {report,inputs,stats:report.nodes[0].evidence[0]};
+}
+
+test('整对象基线失败时列出各个不同的字段及缺失值，不做扰动或来源猜测', async t=>{
+  const data={list:[{title:'书',id:2}],extra:null};
+  const {report,inputs}=await mapped(t,{data},{from:'data',to:'data'},data,()=>({list:[{title:'画',id:3}]}));
+  assert.equal(inputs.length,1);
+  assert.deepEqual(report.issues.map(x=>[x.phase,x.declaredSource,x.expected,x.actual]),[
+    ['baseline','data.list.0.title','书','画'],['baseline','data.list.0.id',2,3],['baseline','data.extra',null,{missing:true}]
+  ]);
+});
+
+test('整段 $json 对数组、嵌套对象以及特殊键逐叶单变量扰动，发现深层常量', async t=>{
+  const data={nested:[{'a.b':false,'$json':null,price:1.5},{id:4,description:''}],empty:[]};
+  const raw={body:JSON.stringify({doc:JSON.stringify(data)})};
+  const parse=r=>JSON.parse(JSON.parse(r.body).doc);
+  const {report,inputs,stats}=await mapped(t,raw,{from:'body.$json.doc.$json',to:'data'},data,r=>{
+    const d=parse(r);
+    d.nested[0]['a.b']=false;
+    d.nested[0]['$json']=null;
+    d.nested[1].id=4;
+    return d;
+  });
+  assert.equal(stats.perturbations,5);
+  assert.equal(stats.sourceProbes,0);
+  assert.equal(report.status,'failed');
+  assert.deepEqual(report.issues.map(i=>i.path),['data.nested.0["a.b"]','data.nested.0["$json"]','data.nested.1.id']);
+  assert.ok(report.issues.every(i=>i.phase==='perturbation' && !i.detectedSource && i.code==='MARKER_MISMATCH'));
+  const flatten=r=>parse(r).nested.flatMap(row=>Object.values(row));
+  for (const input of inputs.slice(1))assert.equal(flatten(input).filter((v,i)=>v!==flatten(raw)[i]).length,1);
+});
+
+test('相等不是因果：多来源、固定值和扰动导致上游错误时不认定唯一来源', async t=>{
+  const input={a:1,b:1,c:1};
+  const marker={from:'a',to:'data.id'};
+  const many=await mapped(t,input,marker,1,r=>({id:Math.max(r.b,r.c)}));
+  assert.deepEqual(many.report.issues[0].matchingSources,['b','c']);
+  assert.equal(many.report.issues[0].detectedSource,undefined);
+  const fixed=await mapped(t,input,marker,1,r=>{if(r.c!==1)throw Error('输入格式限制');return {id:1}});
+  assert.deepEqual(fixed.report.issues[0].matchingSources,[]);
+  assert.equal(fixed.report.issues.length,1);
+  assert.equal(fixed.stats.sourceProbes,2);
+  const invalid=await mapped(t,input,marker,1,r=>{if(r.a!==1)throw Error('上游拒绝');return {id:r.a}});
+  assert.equal(invalid.report.issues[0].phase,'perturbation');
+  assert.equal(invalid.report.issues[0].declaredSource,'a');
+  assert.equal(invalid.stats.sourceProbes,0);
+});
+
+test('来源可以反向定位到文本 JSON，直接映射显式跳过时单独计数',async t=>{
+  const raw={structuredContent:{code:7},content:[{text:'{"other":7}'}]};
+  const marker={from:'structuredContent.code',to:'data.code'};
+  const project=r=>({code:JSON.parse(r.content[0].text).other});
+  const {report}=await mapped(t,raw,marker,7,project);
+  assert.equal(report.issues[0].detectedSource,'content.0.text.$json.other');
+  const skipped=await mapped(t,raw,{...marker,perturb:false},7,project);
+  assert.equal(skipped.stats.skippedMarkers,1);
+  assert.equal(skipped.inputs.length,1);
 });
 
 test('verifyBusiness: 错误传播——匹配错误码/消息通过，不匹配或吞错失败', async (t) => {
@@ -659,7 +780,8 @@ test('verifyBusiness: 错误传播——匹配错误码/消息通过，不匹配
       },
     });
     const result = await verifyBusiness(cwd, ADAPTER, makeAdapterProbe().probe);
-    assert.equal(result.status, 'passed');
+    assert.equal(result.status, 'unknown');
+    assert.deepEqual(result.issues, []);
   }
   {
     const cwd = await createWorkspace(t, {
@@ -760,7 +882,8 @@ test('verifyBusiness: 搜索输出结构校验与候选引用格式', async (t) 
       experiments: { 'exp-search': experiment },
     });
     const result = await verifyBusiness(cwd, ADAPTER, makeAdapterProbe().probe);
-    assert.equal(result.status, 'passed');
+    assert.equal(result.status, 'unknown');
+    assert.deepEqual(result.issues, []);
   }
   {
     const experiment = standardExperiments()['exp-search'];

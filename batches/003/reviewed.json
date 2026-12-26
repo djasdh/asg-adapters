@@ -1,0 +1,656 @@
+{
+  "method": "固定 17 项首轮生成后，另取副本进行工程复核。原始与复核件分开统计，7 份沿用首轮包，10 份人工工程修订后独立严格验收，所有内层运行包摘要相同。使用解压后的 17 份归档串行安装到全新网关共享根。",
+  "evidence": "示例路由在调用上游前拦截；HTTP 请求头使用测试占位值交给正式网关解析；合成响应只测试进入正式网关的返回结构。未返回对象的合成样本不计入结构统计。回放只证明样本可以复现，真实业务抽测独立列出。",
+  "caveats": [
+    "Chess.com 的 is_player_online 在 erik 和 hikaru 两次实测均为 HTTP 404，未作为可用能力交付。",
+    "QQ 音乐的单曲及批量播放地址样本为空，回放通过不表示取得可播放链接。",
+    "钉钉需要登录的 dws。缺少真实企业凭证时，腾讯乐享等私有业务的参数、权限和响应结构仍待核实。",
+    "本次本地包在 Linux x64、系统 Python 3.14.10 和本地编译的网关上验收，未验证其他解释器版本。"
+  ],
+  "productionReportSha256": "489e0a20f488130fa75dd32b8341cb6d7702d65dfc91206d7d820cec7dfe36f4",
+  "originalFilesVerified": 1485,
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "usage": {
+    "steps": 641,
+    "total": 39596124,
+    "listPriceUSD": 0.690857184,
+    "input": 1117792,
+    "output": 329198,
+    "reasoning": 353806,
+    "cacheRead": 37795328,
+    "cacheWrite": 0
+  },
+  "extraGenerationCalls": 0,
+  "engineeringChanges": 10,
+  "offlineChecks": {
+    "automatic": {
+      "examples": 345,
+      "headerCount": 32,
+      "unresolved": 32,
+      "syntheticReturns": 173,
+      "unbound": 9,
+      "missed": 0,
+      "rejected": 65,
+      "invalidResultAdapters": [
+        "microsoft-azure-devops",
+        "k-jarzyna-miro",
+        "aliyun-alibabacloud-dataworks",
+        "keithyt06-quick-dingtalk",
+        "devinchen2014-kuaishou",
+        "tencent-lexiang-lexiang"
+      ]
+    },
+    "reviewed": {
+      "examples": 372,
+      "headerCount": 33,
+      "unresolved": 0,
+      "syntheticReturns": 196,
+      "unbound": 0,
+      "missed": 0,
+      "rejected": 0,
+      "invalidResultAdapters": []
+    }
+  },
+  "automatic": {
+    "delivered": 17,
+    "loaded": 17,
+    "capabilities": 236,
+    "types": {
+      "object": 219,
+      "search": 17
+    },
+    "missingCredentials": 12,
+    "fullyRemote": 3,
+    "nodes": {
+      "passed": 31,
+      "unknown": 206
+    },
+    "completeReplay": 1,
+    "roundtrips": {
+      "passed": 4,
+      "unknown": 62
+    }
+  },
+  "reviewed": {
+    "delivered": 17,
+    "loaded": 17,
+    "capabilities": 266,
+    "types": {
+      "object": 247,
+      "search": 19
+    },
+    "missingCredentials": 14,
+    "fullyRemote": 3,
+    "nodes": {
+      "passed": 31,
+      "unknown": 237
+    },
+    "completeReplay": 1,
+    "roundtrips": {
+      "passed": 5,
+      "unknown": 71
+    }
+  },
+  "combined": {
+    "delivered": 100,
+    "loaded": 100,
+    "capabilities": 1127,
+    "types": {
+      "object": 1039,
+      "search": 88
+    },
+    "missingCredentials": 62,
+    "fullyRemote": 16,
+    "nodes": {
+      "unknown": 869,
+      "passed": 276
+    },
+    "completeReplay": 16,
+    "roundtrips": {
+      "unknown": 268,
+      "passed": 62
+    }
+  },
+  "archiveInstall": {
+    "total": 17,
+    "loaded": 17,
+    "capabilities": 266,
+    "withAliases": 266
+  },
+  "toolBindings": 246,
+  "items": [
+    {
+      "adapterId": "buuzzy-tushare",
+      "name": "Tushare",
+      "revision": "5ff3b882c9453f8769a5520b8e15eacb546319ee",
+      "version": "0.1.1",
+      "changes": [
+        "恢复公募基金资料，按返回代码核实基金与 A 股身份"
+      ],
+      "capabilities": 15,
+      "automaticCapabilities": 14,
+      "tools": 28,
+      "priorOnly": [],
+      "credentials": [
+        "TUSHARE_TOKEN"
+      ],
+      "nodes": {
+        "passed": 9,
+        "unknown": 6
+      },
+      "roundtrips": {},
+      "archive": {
+        "file": "buuzzy-tushare.tar.gz",
+        "bytes": 80284103,
+        "sha256": "54746a7528ac1cf526a7414cd0f1ddf876d7c0c3856dd8c3ddae6c6c9b7d7522",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "wangkezun-qq-music",
+      "name": "QQ 音乐",
+      "revision": "55d4f47b8fbabe743bb7174b1faf5fa3d89f4fa8",
+      "version": "0.1.0",
+      "changes": [],
+      "capabilities": 10,
+      "automaticCapabilities": 10,
+      "tools": 10,
+      "priorOnly": [],
+      "credentials": [],
+      "nodes": {
+        "passed": 8,
+        "unknown": 2
+      },
+      "roundtrips": {
+        "passed": 1,
+        "unknown": 1
+      },
+      "archive": {
+        "file": "wangkezun-qq-music.tar.gz",
+        "bytes": 10785584,
+        "sha256": "a123602caa6fc79212bc4740d5ea6d51f8af19d58fa69c956a48d1f3aa43a627",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "microsoft-azure-devops",
+      "name": "Azure DevOps",
+      "revision": "2aca187a55a14886bd4c423e796cd564d22ac4b1",
+      "version": "0.1.1",
+      "changes": [
+        "保留重写版地址，合并旧稿同提交的九个上游读取工具及补充动作，修正依赖边；默认仅需组织和一个令牌",
+        "将关系和翻页链接按 ASG 正式返回契约封装为 {ref}"
+      ],
+      "capabilities": 34,
+      "automaticCapabilities": 13,
+      "tools": 17,
+      "priorOnly": [],
+      "credentials": [
+        "AZURE_DEVOPS_ORG",
+        "ADO_MCP_AUTH_TOKEN"
+      ],
+      "nodes": {
+        "unknown": 34
+      },
+      "roundtrips": {
+        "unknown": 11
+      },
+      "archive": {
+        "file": "microsoft-azure-devops.tar.gz",
+        "bytes": 51370561,
+        "sha256": "fc7968c3ebf230ec52b2b43e7572aba172875ef1d848eec38beb316503fbdaf8",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "supabase-5895351c98",
+      "name": "Supabase",
+      "revision": "f3e9cf1d11165998acdf5bc9b54a62ea2008cbd1",
+      "version": "0.23.0",
+      "changes": [],
+      "capabilities": 19,
+      "automaticCapabilities": 19,
+      "tools": 22,
+      "priorOnly": [],
+      "credentials": [
+        "SUPABASE_ACCESS_TOKEN"
+      ],
+      "nodes": {
+        "unknown": 18,
+        "passed": 1
+      },
+      "roundtrips": {
+        "unknown": 11
+      },
+      "archive": {
+        "file": "supabase-5895351c98.tar.gz",
+        "bytes": 939693,
+        "sha256": "666872d71bc28dd1e09b5a9c2c3abacc4327d8c3c915d2da6f3dd4f32ee993e7",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "k-jarzyna-miro",
+      "name": "Miro",
+      "revision": "3a9ab41464249373fe23ec33126304201f6116ad",
+      "version": "0.1.1",
+      "changes": [
+        "将关系和翻页链接按 ASG 正式返回契约封装为 {ref}"
+      ],
+      "capabilities": 40,
+      "automaticCapabilities": 40,
+      "tools": 39,
+      "priorOnly": [],
+      "credentials": [
+        "MIRO_ACCESS_TOKEN"
+      ],
+      "nodes": {
+        "unknown": 40
+      },
+      "roundtrips": {
+        "unknown": 12
+      },
+      "archive": {
+        "file": "k-jarzyna-miro.tar.gz",
+        "bytes": 376414,
+        "sha256": "7e59737050ff3f4e4d7340074e93e07bca05c964c03e5ce9179663bcc5873118",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "yunhaodou-weread",
+      "name": "微信读书",
+      "revision": "8055bd8317016bf42d9e0b2ae9161d4c587c8b5a",
+      "version": "0.1.1",
+      "changes": [
+        "五个对象使用 gateway.yaml 中的私有来源键；按日期独立读取每日统计"
+      ],
+      "capabilities": 7,
+      "automaticCapabilities": 6,
+      "tools": 6,
+      "priorOnly": [],
+      "credentials": [
+        "WEREAD_API_KEY"
+      ],
+      "nodes": {
+        "unknown": 7
+      },
+      "roundtrips": {
+        "unknown": 3
+      },
+      "archive": {
+        "file": "yunhaodou-weread.tar.gz",
+        "bytes": 9855251,
+        "sha256": "e768cdfecedde1fdcdd39b6c4455876343204a653e3fd7c5431fbd3e1187dab9",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "pab1it0-chess",
+      "name": "Chess.com",
+      "revision": "3f4068ed6befe0be34c4cef3e7e5e9234ebc3a3d",
+      "version": "0.1.0",
+      "changes": [],
+      "capabilities": 9,
+      "automaticCapabilities": 9,
+      "tools": 9,
+      "priorOnly": [
+        "is_player_online"
+      ],
+      "credentials": [],
+      "nodes": {
+        "passed": 9
+      },
+      "roundtrips": {
+        "passed": 3
+      },
+      "archive": {
+        "file": "pab1it0-chess.tar.gz",
+        "bytes": 22943086,
+        "sha256": "c7f1b691cb435e5f679977613bf77ce74610e645d83584e1771326032b9fdb3a",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "zsy-arch-stackoverflow-com",
+      "name": "Stack Overflow",
+      "revision": "d40ca9d895997aa6311122f8d1fa68fc0d72f3c7",
+      "version": "0.1.1",
+      "changes": [
+        "公共问答使用匿名绑定，仅 SOFA 来源声明所需凭据"
+      ],
+      "capabilities": 11,
+      "automaticCapabilities": 11,
+      "tools": 10,
+      "priorOnly": [],
+      "credentials": [
+        "SOFA_API_KEY"
+      ],
+      "nodes": {
+        "passed": 4,
+        "unknown": 7
+      },
+      "roundtrips": {
+        "passed": 1
+      },
+      "archive": {
+        "file": "zsy-arch-stackoverflow-com.tar.gz",
+        "bytes": 22312,
+        "sha256": "1eab471ad6adcd5c60e5419c79287f7259d3a3a10b557ef8670df04094552d96",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "tevonsb-homeassistant",
+      "name": "Home Assistant",
+      "revision": "da5c30bc5ef83a7dd96fd1ef8122f0b2f3b8c94b",
+      "version": "0.1.0",
+      "changes": [],
+      "capabilities": 11,
+      "automaticCapabilities": 11,
+      "tools": 6,
+      "priorOnly": [],
+      "credentials": [
+        "HASS_HOST",
+        "HASS_TOKEN"
+      ],
+      "nodes": {
+        "unknown": 11
+      },
+      "roundtrips": {
+        "unknown": 5
+      },
+      "archive": {
+        "file": "tevonsb-homeassistant.tar.gz",
+        "bytes": 21080112,
+        "sha256": "1b1469bfcac8ffec79c72d9dc0b8521625cfb5da94b588b9e19fc0692837fe45",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "piotr-agier-google-drive",
+      "name": "Google Drive",
+      "revision": "7c26e5fc39d2f20926c00b84c2c06b37193c9422",
+      "version": "0.1.0",
+      "changes": [],
+      "capabilities": 10,
+      "automaticCapabilities": 10,
+      "tools": 10,
+      "priorOnly": [],
+      "credentials": [
+        "GOOGLE_DRIVE_MCP_ACCESS_TOKEN",
+        "GOOGLE_DRIVE_MCP_REFRESH_TOKEN",
+        "GOOGLE_DRIVE_MCP_CLIENT_ID",
+        "GOOGLE_DRIVE_MCP_CLIENT_SECRET"
+      ],
+      "nodes": {
+        "unknown": 10
+      },
+      "roundtrips": {
+        "unknown": 1
+      },
+      "archive": {
+        "file": "piotr-agier-google-drive.tar.gz",
+        "bytes": 2023659,
+        "sha256": "3c867ee9e200790bab82c6048fee6fb0911aa16a566bb7b93f57363fe23462e1",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "aliyun-alibabacloud-dataworks",
+      "name": "阿里云 DataWorks",
+      "revision": "348888eb8817cbafc1be8dd20e17cdac30006d4a",
+      "version": "0.1.1",
+      "changes": [
+        "将关系和翻页链接按 ASG 正式返回契约封装为 {ref}"
+      ],
+      "capabilities": 29,
+      "automaticCapabilities": 29,
+      "tools": 28,
+      "priorOnly": [],
+      "credentials": [
+        "ALIBABA_CLOUD_ACCESS_KEY_ID",
+        "ALIBABA_CLOUD_ACCESS_KEY_SECRET",
+        "REGION"
+      ],
+      "nodes": {
+        "unknown": 29
+      },
+      "roundtrips": {
+        "unknown": 14
+      },
+      "archive": {
+        "file": "aliyun-alibabacloud-dataworks.tar.gz",
+        "bytes": 295113,
+        "sha256": "f2d7a8434d25a0a002d9a4af9768d2954acb5c76810b4f17a8a6bf0e6ee7397e",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "keithyt06-quick-dingtalk",
+      "name": "钉钉",
+      "revision": "3fd11f8f7ad9d98bb38b6d69ca01629a9c69f1d6",
+      "version": "0.1.1",
+      "changes": [
+        "补回待审批、会议纪要和工作日志；修正群、日程和钉盘关联引用",
+        "将关系和翻页链接按 ASG 正式返回契约封装为 {ref}"
+      ],
+      "capabilities": 26,
+      "automaticCapabilities": 20,
+      "tools": 17,
+      "priorOnly": [],
+      "credentials": [],
+      "nodes": {
+        "unknown": 28
+      },
+      "roundtrips": {
+        "unknown": 3
+      },
+      "archive": {
+        "file": "keithyt06-quick-dingtalk.tar.gz",
+        "bytes": 169688,
+        "sha256": "7e45f5d43441ced3440e3a4941c0a8fb752987d9e6d287d337b362fd0392ef09",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "domdomegg-airtable",
+      "name": "Airtable",
+      "revision": "b18b4ef97482a0777d7b3fc626dd5f631fe07cfa",
+      "version": "2.0.0",
+      "changes": [],
+      "capabilities": 9,
+      "automaticCapabilities": 9,
+      "tools": 7,
+      "priorOnly": [],
+      "credentials": [
+        "AIRTABLE_API_KEY"
+      ],
+      "nodes": {
+        "unknown": 9
+      },
+      "roundtrips": {
+        "unknown": 4
+      },
+      "archive": {
+        "file": "domdomegg-airtable.tar.gz",
+        "bytes": 40966868,
+        "sha256": "03580ff0049efc58aac07ca4d509e236460ec131598ddd1a2ff189fcd0ddb775",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "devinchen2014-kuaishou",
+      "name": "快手",
+      "revision": "21432dc7e96d94debbe11d7f358b6af88c8aa9d1",
+      "version": "0.1.1",
+      "changes": [
+        "使用完整 Authorization 请求头变量，按正式网关规则解析",
+        "快手用户搜索透传不透明分页令牌",
+        "将关系和翻页链接按 ASG 正式返回契约封装为 {ref}"
+      ],
+      "capabilities": 16,
+      "automaticCapabilities": 16,
+      "tools": 15,
+      "priorOnly": [],
+      "credentials": [
+        "SOCIALDATAX_AUTHORIZATION"
+      ],
+      "nodes": {
+        "unknown": 16
+      },
+      "roundtrips": {
+        "unknown": 5
+      },
+      "archive": {
+        "file": "devinchen2014-kuaishou.tar.gz",
+        "bytes": 16060,
+        "sha256": "a323e5971a91661b85a9fcc0b71f521da0b23e0adf54e44d7544b0930f035522",
+        "runtime": null
+      }
+    },
+    {
+      "adapterId": "chuluumgl-qqmail-readonly",
+      "name": "QQ 邮箱",
+      "revision": "196c0c02b4b70e87f325eae90aafb6bf2c28d4d8",
+      "version": "0.1.0",
+      "changes": [],
+      "capabilities": 5,
+      "automaticCapabilities": 5,
+      "tools": 4,
+      "priorOnly": [],
+      "credentials": [
+        "QQMAIL_USER",
+        "QQMAIL_AUTH_CODE"
+      ],
+      "nodes": {
+        "unknown": 5
+      },
+      "roundtrips": {
+        "unknown": 1
+      },
+      "archive": {
+        "file": "chuluumgl-qqmail-readonly.tar.gz",
+        "bytes": 22139,
+        "sha256": "6ad59e28e74c4b9a83217b9e5d1b8c4f1520386ec620c9ad0202ba26c0f141a4",
+        "runtime": "linux-x64"
+      }
+    },
+    {
+      "adapterId": "tencent-lexiang-lexiang",
+      "name": "腾讯乐享",
+      "revision": "4140e2b477ceabc2711d2c4094a9ec087909a92c",
+      "version": "1.0.2",
+      "changes": [
+        "使用完整 Authorization 请求头变量，按正式网关规则解析",
+        "按固定提交中的工具表修正块详情工具名，恢复知识条目可解析正文；参数待凭据核实",
+        "将关系和翻页链接按 ASG 正式返回契约封装为 {ref}"
+      ],
+      "capabilities": 12,
+      "automaticCapabilities": 11,
+      "tools": 13,
+      "priorOnly": [],
+      "credentials": [
+        "LEXIANG_AUTHORIZATION"
+      ],
+      "nodes": {
+        "unknown": 12
+      },
+      "roundtrips": {},
+      "archive": {
+        "file": "tencent-lexiang-lexiang.tar.gz",
+        "bytes": 14316,
+        "sha256": "0063dc49f7acb4e52cd16409f7f8db8a8fa804a151dfbe3b062e6489b739a2d1",
+        "runtime": null
+      }
+    },
+    {
+      "adapterId": "perplexityai-modelcontextprotocol",
+      "name": "Perplexity",
+      "revision": "9d0b780b66126195eae88c7faac497df422721b1",
+      "version": "0.1.1",
+      "changes": [
+        "使用完整 Authorization 请求头变量，按正式网关规则解析"
+      ],
+      "capabilities": 3,
+      "automaticCapabilities": 3,
+      "tools": 5,
+      "priorOnly": [],
+      "credentials": [
+        "PERPLEXITY_AUTHORIZATION"
+      ],
+      "nodes": {
+        "unknown": 3
+      },
+      "roundtrips": {},
+      "archive": {
+        "file": "perplexityai-modelcontextprotocol.tar.gz",
+        "bytes": 11000,
+        "sha256": "d79b78c2f534aac31d0e24103387398bf20e5944a29bd7556dfb277480a9a70a",
+        "runtime": null
+      }
+    }
+  ],
+  "liveSamples": [
+    {
+      "adapterId": "buuzzy-tushare",
+      "ref": "buuzzy-tushare@security=00700?market=hk",
+      "expected": {
+        "code": "00700",
+        "market": "HK",
+        "name": "腾讯控股"
+      },
+      "status": "passed",
+      "fields": {
+        "code": "00700",
+        "market": "HK",
+        "name": "腾讯控股"
+      },
+      "type": "security"
+    },
+    {
+      "adapterId": "pab1it0-chess",
+      "ref": "pab1it0-chess@player=erik",
+      "expected": {
+        "username": "erik",
+        "player_id": 41
+      },
+      "status": "passed",
+      "fields": {
+        "username": "erik",
+        "player_id": 41
+      },
+      "type": "player"
+    },
+    {
+      "adapterId": "wangkezun-qq-music",
+      "ref": "wangkezun-qq-music@song=0039MnYb0qxYhV",
+      "expected": {
+        "mid": "0039MnYb0qxYhV",
+        "name": "晴天",
+        "singers": "周杰伦"
+      },
+      "status": "passed",
+      "fields": {
+        "mid": "0039MnYb0qxYhV",
+        "name": "晴天",
+        "singers": "周杰伦"
+      },
+      "type": "song"
+    },
+    {
+      "adapterId": "zsy-arch-stackoverflow-com",
+      "ref": "zsy-arch-stackoverflow-com@question=3295496",
+      "expected": {
+        "question_id": 3295496,
+        "title": "What is a JavaBean exactly?"
+      },
+      "status": "passed",
+      "fields": {
+        "question_id": 3295496,
+        "title": "What is a JavaBean exactly?"
+      },
+      "type": "question"
+    }
+  ]
+}

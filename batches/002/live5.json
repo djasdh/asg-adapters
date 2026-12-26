@@ -1,0 +1,76 @@
+{
+  "batch": "002-20261225-013203",
+  "generatedAt": "2026-12-26T01:01:44+08:00",
+  "counts": {
+    "passed": 25
+  },
+  "objects": {
+    "direct": 23,
+    "oneHop": 70,
+    "overlap": 4,
+    "unique": 89,
+    "verifiedOneHop": 70
+  },
+  "platforms": [
+    {
+      "platform": "铁路 12306",
+      "adapterId": "mcp-12306-mcp",
+      "objects": {"direct":4,"oneHop":44,"overlap":3,"unique":45,"verifiedOneHop":44,"byType":{"city":1,"route":1,"station":2,"ticket":40,"tickets":1},"oneHopSources":{"搜索候选":2,"关联对象":2,"集合成员":40}},
+      "samples": [
+        {"input":"search('北京南 上海虹桥', engines=['gateway.search:mcp-12306-mcp'])","status":"passed","evidence":"返回北京南（VNP）和上海虹桥（AOH），引用分别为 mcp-12306-mcp@station=VNP 和 mcp-12306-mcp@station=AOH。"},
+        {"input":"fetch('mcp-12306-mcp@station=AOH')","status":"passed","evidence":"按搜索引用读到上海虹桥，站码 AOH、城市上海与预期一致，返回原引用并关联 mcp-12306-mcp@city=上海。"},
+        {"input":"fetch('mcp-12306-mcp@tickets=2026-12-27:VNP:AOH')","status":"passed","evidence":"上海时间 2026-12-26 01:00:10 查得 40 趟，均为 12 月 27 日北京南（VNP）至上海虹桥（AOH）；40 个单车引用互异且日期、站码、train_no 全部匹配。此时已过常规售票时段，余票为查询快照。"},
+        {"input":"fetch('mcp-12306-mcp@ticket=2026-12-27:VNP:AOH:24000000G10L')","status":"passed","evidence":"按列表引用读到 G1（24000000G10L），2026-12-27 北京南 06:30 至上海虹桥 11:24，二等座有票、598 元；与列表各字段一致，回链指向原余票集合。"},
+        {"input":"fetch('mcp-12306-mcp@route=2026-12-27:G1')","status":"passed","evidence":"2026-12-27 共 7 站，均标 G1：北京南→沧州西→德州东→曲阜东→南京南→苏州北→上海虹桥。首末站与 06:30 发、11:24 到均与单车详情一致，返回引用匹配。"}
+      ]
+    },
+    {
+      "platform": "A 股行情",
+      "adapterId": "mcp-cn-a-stock",
+      "objects": {"direct":5,"oneHop":10,"overlap":0,"unique":15,"verifiedOneHop":10,"byType":{"stock_brief":5,"stock_full":5,"stock_medium":5},"oneHopSources":{"关联对象":10}},
+      "samples": [
+        {"input":"mcp-cn-a-stock@stock_brief=SH600519","status":"passed","evidence":"SH600519 贵州茅台，2026-12-25，报告与结构化字段一致；当日价1531.490，含沪深300对比，无财务或技术专章；同股medium/full引用均正确。"},
+        {"input":"mcp-cn-a-stock@stock_medium=SZ002594","status":"passed","evidence":"SZ002594 比亚迪，2026-12-25，报告与结构化字段一致；当日价74.700，含沪深300对比；2026年三季报主营收入5663.04亿、净利润223.45亿，无技术专章；同股brief/full引用均正确。"},
+        {"input":"mcp-cn-a-stock@stock_full=SH601318","status":"passed","evidence":"SH601318 中国平安，2026-12-25，报告与结构化字段一致；当日价54.930，含沪深300对比；2026年三季报主营收入7281.34亿、净利润966.45亿；技术明细30日，当日MACD柱-0.06、RSI(6) 61.08；同股brief/medium引用均正确。"},
+        {"input":"mcp-cn-a-stock@stock_full=SZ300750","status":"passed","evidence":"SZ300750 宁德时代，2026-12-25，报告与结构化字段一致；当日价206.400，含沪深300对比；2026年三季报主营收入4421.37亿、净利润645.30亿；技术明细30日，当日MACD柱4.08、RSI(6) 44.76；同股brief/medium引用均正确。"},
+        {"input":"mcp-cn-a-stock@stock_medium=SH600036","status":"passed","evidence":"SH600036 招商银行，2026-12-25，报告与结构化字段一致；当日价44.090，含沪深300对比；2026年三季报主营收入2648.52亿、净利润1164.76亿，无技术专章；同股brief/full引用均正确。"}
+      ]
+    },
+    {
+      "platform": "掘金",
+      "adapterId": "open-websearch",
+      "objects": {"direct":5,"oneHop":0,"overlap":0,"unique":5,"verifiedOneHop":0,"byType":{"juejin_article":5},"oneHopSources":{}},
+      "samples": [
+        {"input":"https://juejin.cn/post/7331635329790672896","status":"passed","evidence":"URL一致，正文7732字符，命中「预解析器」「延迟解析」「CreateClosure」。"},
+        {"input":"https://juejin.cn/post/7233626231580573755","status":"passed","evidence":"URL一致，正文2641字符，命中「Golang」「缓存空对象或特殊值」「布隆过滤」。"},
+        {"input":"https://juejin.cn/post/7497804336568942631","status":"passed","evidence":"URL一致，正文19334字符，命中「缓存穿透原理分析」「缓存中间件已成为标配」「导致Redis失效」。"},
+        {"input":"https://juejin.cn/post/7177613948907159607","status":"passed","evidence":"URL一致，正文45112字符，命中「3.2.30」「派发更新」「ReactiveEffect」。"},
+        {"input":"https://juejin.cn/post/7558050672823337014","status":"passed","evidence":"URL一致，正文3708字符，命中「activeSub」「dep.track()」「依赖收集」。"}
+      ]
+    },
+    {
+      "platform": "YouTube 字幕",
+      "adapterId": "mcp-youtube-transcript",
+      "objects": {"direct":5,"oneHop":10,"overlap":0,"unique":15,"verifiedOneHop":10,"byType":{"languages":2,"timed_transcript":4,"transcript":4,"video":5},"oneHopSources":{"关联对象":10}},
+      "samples": [
+        {"input":"mcp-youtube-transcript@video=iG9CE55wbtY","status":"passed","evidence":"返回 TED 上传的 Sir Ken Robinson《Do schools kill creativity?》，时长 20 分钟，简介讨论教育如何培养创造力，视频 ID 和链接一致。"},
+        {"input":"mcp-youtube-transcript@languages=arj7oStGLkU","status":"passed","evidence":"Tim Urban 拖延症演讲的 ID 和链接匹配，返回 50 个不同字幕条目，含英语、自动生成英语、简体中文和繁体中文；英语两轨分列。"},
+        {"input":"mcp-youtube-transcript@transcript=D9Ihs241zeg:en","status":"passed","evidence":"Adichie《The Danger of a Single Story》英文字幕 15979 字符，从尼日利亚童年讲到室友，结尾呼应拒绝单一叙事的主题并致谢，无下一页。"},
+        {"input":"mcp-youtube-transcript@timed_transcript=eIho2S0ZahI:en","status":"passed","evidence":"Julian Treasure 演讲英文字幕 229 段，13.960 秒从人声开场，184.523 秒讲 HAIL，202.320 秒解释诚实，591.933 秒掌声结束。起点严格递增，时长均为正。"},
+        {"input":"mcp-youtube-transcript@timed_transcript=iCvmsMzlF7o:en","status":"passed","evidence":"Brené Brown《The Power of Vulnerability》英文字幕 391 段，16.860 秒开场，279.364 秒谈羞耻，321.174 秒转入脆弱感，1214.220 秒掌声结束。起点严格递增，时长均为正。"}
+      ]
+    },
+    {
+      "platform": "arXiv",
+      "adapterId": "mcp-simple-arxiv",
+      "objects": {"direct":4,"oneHop":6,"overlap":1,"unique":9,"verifiedOneHop":6,"byType":{"paper":5,"paper_text":4},"oneHopSources":{"搜索候选":2,"关联对象":4}},
+      "samples": [
+        {"input":"search('ti:\"attention is all you need\"', engines=['gateway.search:mcp-simple-arxiv'])","status":"passed","evidence":"ASG 返回 10 行、2 个不同引用（2609.13531v2、2606.02332v3），两篇标题均含检索短语，行内编号与引用相符。首篇作者为 Jinyoung Jeong 等，预览讨论激波输运；本次未显示 1706.03762 原作。"},
+        {"input":"mcp-simple-arxiv@paper=2609.13531v2","status":"passed","evidence":"直接读取搜索首条引用，Attention Is All You Need (to Avoid Spurious Oscillations) 的编号、6 位作者与摘要开头均与搜索一致。摘要讨论 CFL 条件注意力通量和 Burgers 输运，PDF 与全文引用均保留 v2。"},
+        {"input":"mcp-simple-arxiv@paper_text=1706.03762","status":"passed","evidence":"正文标注 1706.03762v7，标题 Attention Is All You Need，Ashish Vaswani 等 8 位作者。15 页连续、39817 字符，含多头注意力、英德翻译 28.4 BLEU 和文献 [1] Layer normalization；反向引用指向 paper=1706.03762。"},
+        {"input":"mcp-simple-arxiv@paper=1512.03385","status":"passed","evidence":"Deep Residual Learning for Image Recognition，Kaiming He 等 4 位作者。摘要报告 152 层残差网络和 ImageNet 集成错误率 3.57%；摘要页与 PDF 编号为 1512.03385v1，全文引用为 paper_text=1512.03385。"},
+        {"input":"mcp-simple-arxiv@paper=1810.04805","status":"passed","evidence":"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding，Jacob Devlin 等 4 位作者。摘要说明双向预训练及 GLUE 80.5%、SQuAD v1.1 F1 93.2；PDF 编号为 1810.04805v2，全文引用为 paper_text=1810.04805。"}
+      ]
+    }
+  ]
+}

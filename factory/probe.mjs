@@ -1,12 +1,14 @@
 /** 固定黑盒实验探针：真实 MCP 探查、对照扰动与适配器解析。 */
 
 import fs from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
 import { parse as parseYaml } from 'yaml';
+import { sourceValue } from './perturbation.mjs';
 
 const DEFAULT_TIMEOUT_MS = 30_000;
 const MAX_LIST_PAGES = 1_000;
@@ -255,7 +257,7 @@ async function withMcpClient(request, root, fn) {
       transport.stderr?.on('data', part => { diagnostic = (diagnostic + part).slice(-2000); });
       entry = { client, transport };
       await client.connect(transport, { signal, timeout: timeoutMs });
-      return await fn(client, signal, timeoutMs);
+      return await fn(client, signal, timeoutMs, normalized.type);
     });
   } catch (e) {
     if (diagnostic) throw makeError(e.code ?? 'MCP_FAILED', `${e.message}\n${diagnostic}`);
@@ -299,7 +301,7 @@ async function loadGateway(adapterDir, root) {
   return { found: false, sources: {} };
 }
 
-async function loadAdapterModule(root) {
+export async function loadAdapterModule(root) {
   const adapterDir = await findAdapterDir(root);
   const entryPath = path.join(adapterDir, 'index.mjs');
   if (!(await pathExists(entryPath))) {
@@ -437,10 +439,14 @@ function collectPerturbInputs(request) {
   });
 }
 
-async function opPerturb(request, root, calls) {
+async function opPerturb(request, root, calls, session) {
   const tool = requireTool(request);
   const inputs = collectPerturbInputs(request);
-  const runs = await withMcpClient(request, root, async (client, signal, timeoutMs) => {
+  const runs = await withMcpClient(request, root, async (client, signal, timeoutMs, transport) => {
+    if (session) {
+      const { name, version } = client.getServerVersion();
+      Object.assign(session, { transport, server: { name, version }, capturedAt: new Date().toISOString() });
+    }
     const output = [];
     for (let index = 0; index < inputs.length; index += 1) {
       const { args } = inputs[index];
@@ -502,42 +508,98 @@ async function opCompare(request) {
   return { equal: diffs.length === 0, diffs };
 }
 
+const observationId = id => typeof id === 'string' && /^[\w-][\w.-]*$/.test(id);
+const observationFile = (root, id) => path.join(root, 'observations', `${id}.trace.json`);
+const digest = raw => createHash('sha256').update(raw).digest('hex');
+
+function observationExperiment(trace, index, sha256) {
+  const { node, tool, source, markers } = trace;
+  const { input, args, value } = trace.runs[index];
+  const expected = markers.map(({ from, to }) => {
+    const equals = sourceValue(value, from);
+    if (equals === undefined) throw makeError('INVALID_REQUEST', `上游响应没有 ${from}`);
+    return { path: to, equals };
+  });
+  const call = { source, args };
+  return { id: `${node.id}-${index}`, node: node.id,
+    ...(node.kind === 'object' ? { op: 'resolve', ref: input } : { op: 'search', query: input }),
+    observed: { tool, index, markers, sha256 }, mocks: [{ ...call, result: value }], expect: { calls: [call], markers: expected } };
+}
+
+// 摘要只关联本地采集批次；可写工作区的内容不能证明服务端身份或防止协同伪造。
+// 从独立采集记录重建基线，避免把实验自报的 observed、模拟响应或改写后的断言当作观测。
+export async function observationBaselines(root, node) {
+  if (!observationId(node.id)) return;
+  try {
+    let meta = node.observation;
+    // 补写业务说明时可能丢失图中的 observation。仅当节点仍独立记录了来源和工具，
+    // 且实验锚点与原始采集摘要、后续重建出的完整断言均一致，才接受这种记录。
+    if (!meta && node.source && node.upstream_tool && node.evidence?.[0] === `${node.id}-0`) {
+      const first = JSON.parse(await fs.readFile(path.join(root, 'experiments', `${node.id}-0.json`), 'utf8'));
+      meta = { source:node.source, tool:node.upstream_tool, sha256:first.observed?.sha256 };
+    }
+    if (!meta?.sha256 || !meta.source || !meta.tool) return;
+    const raw = await fs.readFile(observationFile(root, node.id), 'utf8');
+    if (digest(raw) !== meta.sha256) return;
+    const trace = JSON.parse(raw);
+    const { session, runs, markers } = trace;
+    if (trace.version !== 1 || !['http', 'stdio'].includes(session.transport) || !session.server?.name
+      // MCP ImplementationSchema 要求 version 为字符串，部分上游明确返回空字符串。
+      || typeof session.server.version !== 'string' || !Number.isFinite(Date.parse(session.capturedAt))
+      || trace.tool !== meta.tool || trace.source !== meta.source || trace.simulated
+      || !sameValue(trace.node, { id: node.id, kind: node.kind, type: node.type })
+      || !Array.isArray(markers) || !markers.length || !Array.isArray(runs) || runs.length < 2
+      || new Set(runs.map(r => r.input)).size !== runs.length
+      || runs[0].input !== (node.kind === 'object' ? node.ref : node.query)
+      || runs.some((r, i) => !r.value || r.value.isError || r.error || r.simulated || !node.evidence.includes(`${node.id}-${i}`)
+        || (i > 0 && sameValue(r.args, runs[0].args)))) return;
+    return runs.map((_, index) => observationExperiment(trace, index, meta.sha256));
+  } catch {
+    // 无法核对时仅取消观测资格，调用、字段与扰动断言仍由回放执行。
+  }
+}
+
 // 记录上游原始输入输出，生成对象或搜索节点和独立回放。业务字段映射由调用者明确给出。
 async function observe(request, root, calls) {
   const { node, source, cases, markers } = request;
-  const object = node.kind === 'object';
-  const key = object ? 'ref' : 'query';
-  if (!node.id || !source || !Array.isArray(cases) || cases.length < 2 || !markers?.length) {
+  if (!observationId(node?.id) || !['object', 'search'].includes(node.kind) || !node.type || !source
+    || !Array.isArray(cases) || cases.length < 2 || !Array.isArray(markers) || !markers.length) {
     throw makeError('INVALID_REQUEST', 'observe 需要 node、source、至少两组 cases 和 markers');
   }
+  if ([request, node, ...cases].some(x => x.simulated || x.mocks !== undefined)) {
+    throw makeError('INVALID_REQUEST', 'observe 只能用于实际 MCP 调用，模拟实验请另存 simulated:true');
+  }
+  const key = node.kind === 'object' ? 'ref' : 'query';
   if (cases.some(c => !c[key] || !c.args)) throw makeError('INVALID_REQUEST', `每组需要 ${key} 与 args`);
   if (new Set(cases.map(c => c[key])).size !== cases.length || cases.slice(1).some(c => sameValue(c.args, cases[0].args))) {
     throw makeError('INVALID_REQUEST', '对照需要不同的业务输入和上游实参');
   }
+  const session = {};
   const observation = await opPerturb({ transport: request.transport, tool: request.tool,
-    timeout_ms: request.timeout_ms, inputs: cases.map(c => ({ args: c.args })) }, root, calls);
+    timeout_ms: request.timeout_ms, inputs: cases.map(c => ({ args: c.args })) }, root, calls, session);
+  // 只保留显式传入的配置名，不能把探针专用环境视作交付配置。
+  session.keys = Object.keys(session.transport === 'http' ? request.transport.headers ?? {} : request.transport.env ?? {}).sort();
   const paths = observation.comparisons.flatMap(c => c.paths);
+  const runs = observation.runs.map(({ args, value, error }, index) => {
+    if (error || value?.isError) throw makeError('UPSTREAM_ERROR', `上游对照组 ${index} 调用失败：${JSON.stringify(error ?? value)}`);
+    return { input: cases[index][key], args, value };
+  });
+  const trace = { version: 1, session, tool: request.tool, source, node: { id: node.id, kind: node.kind, type: node.type }, markers, runs };
+  const raw = JSON.stringify(trace) + '\n';
+  const sha256 = digest(raw);
+  const experiments = runs.map((_, index) => observationExperiment(trace, index, sha256));
   const graphPath = path.join(root, 'business.dag.json');
   const graph = await pathExists(graphPath) ? JSON.parse(await fs.readFile(graphPath, 'utf8')) : { nodes: [] };
-  const evidence = [];
+  const evidence = experiments.map(exp => exp.id);
   const dir = path.join(root, 'experiments');
   await fs.mkdir(dir, { recursive: true });
-  for (const [index, run] of observation.runs.entries()) {
-    if (run.error || run.value?.isError) throw makeError('UPSTREAM_ERROR', `上游对照组 ${index} 调用失败：${JSON.stringify(run.error ?? run.value)}`);
-    const id = `${node.id}-${index}`;
-    const expected = markers.map(({ from, to }) => {
-      const equals = from.split('.').reduce((v, k) => k === '$json' ? JSON.parse(v) : v?.[k], run.value);
-      if (equals === undefined) throw makeError('INVALID_REQUEST', `上游响应没有 ${from}`);
-      return { path: to, equals };
-    });
-    const call = { source, args: run.args };
-    const experiment = { id, node: node.id, op: object ? 'resolve' : 'search', [key]: cases[index][key],
-      observed: { tool: request.tool, index, markers }, mocks: [{ ...call, result: run.value }], expect: { calls: [call], markers: expected } };
-    await fs.writeFile(path.join(dir, `${id}.json`), JSON.stringify(experiment, null, 2) + '\n');
-    evidence.push(id);
+  await fs.mkdir(path.join(root, 'observations'), { recursive: true });
+  await fs.writeFile(observationFile(root, node.id), raw);
+  for (const experiment of experiments) {
+    await fs.writeFile(path.join(dir, `${experiment.id}.json`), JSON.stringify(experiment, null, 2) + '\n');
   }
   const result = { dependsOn: [], ...node, [key]: cases[0][key], examples: cases.map(c => c[key]), evidence,
-    observation: { tool: request.tool, source, paths: [...new Set(paths)] } };
+    observation: { tool: request.tool, source, sha256, paths: [...new Set(paths)] } };
   graph.nodes = [...graph.nodes.filter(n => n.id !== node.id), result];
   await fs.writeFile(graphPath, JSON.stringify(graph, null, 2) + '\n');
   return result;

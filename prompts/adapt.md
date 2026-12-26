@@ -1,55 +1,52 @@
 # 将一个 MCP 适配成 ASG 只读原子能力
 
-工作区的 `task.json` 给出 adapterId、repo、revision、目标平台和 tools 的绝对路径。`upstream/` 已检出对应提交。直接写文件并实际运行工具；可联网、克隆关联仓库、构建及修正。交付标准是用户只装 ASG 即可使用，凭据、私有数据和必须由用户提供的外部应用另列。无需输出整段代码到对话中。
+在当前工作区直接交付，使用 task.json 的 adapterId、repo、revision、target 和工具绝对路径。upstream/ 已检出。用户仅安装 ASG 就能运行；凭据、私有数据和必须由用户提供的应用另列。只在当前任务目录找材料，必要时在其中克隆关联仓库。缺凭据记缺项，不搜索本机其他目录或账号。下文是完整工厂契约，不阅读工厂、网关实现、其他适配器或历史样例。简查上游 README、入口与依赖文件，按需追查具体实现。批量操作，限制日志，不打印整份源码和大响应。
 
-## 1. 建部署依赖图，判定是否完全远端
+工具：`node <tools.kit> '<JSON>'`，或将多条请求组成数组后 `node <tools.kit> @requests.json`，按顺序执行。探针加 `"save":"sample_1"` 将完整 `{value,calls,error?}` 存入 observations/previews/sample_1.json。以下文件均相对工作区。
 
-阅读上游 README、安装指南、脚本和所链接项目的文档，递归追到运行所需的程序、库、服务和资源。核对实际调用方式和版本，区分运行依赖、可选能力和仅作致谢的引用。写：
+文件写好就能用 `{"op":"lint"}` 预检已有内容，不下载或构建。一次修完全部 `issues`；`blocked` 是等待其他文件或上游规则，`unknown` 是证据缺口。检查报告保存为 `<op>.report.json`。不要在文件未变化时反复 lint。
 
-- `deployment.json`：`{"fullyRemote":true,"reason":"依据及位置"}`。只有全部目标能力都可直接使用已托管 HTTP MCP 且不需要本地程序才是 true。仅有凭据要求仍可为 true。自托管 HTTP、代理、本地服务或混合部署均为 false。无法确定填 null 并写缺口。
-- `dependency.dag.json`：`{"nodes":[{"id":"api","kind":"remote","dependsOn":[],"source":"上游地址"}]}`。kind 为 remote/local/build/asset/external。每个节点写清来源、版本、依赖和必要的构建 `steps`。凭据不是节点。相互依赖的进程并为同一组装节点。纯远端只需要 remote 节点。
+## 1. 部署依赖图
 
-本地包至少一个 local 节点。工厂按拓扑序、每节点 steps 数组顺序重建，每步是一次固定打包工具请求。可先从工作区运行 `node <tools.pack> '<JSON>'`。例如：
+阅读文档和相关仓库，核对运行链路。写 deployment.json `{"fullyRemote":true,"reason":"判断依据"}`。仅全部使用已托管 HTTP MCP 且不需要本地程序时为 true（需要凭据不改变判断），自托管、stdio、混合均为 false。不确定为 null 并列缺口。
 
+写 dependency.dag.json，节点 kind 为 remote/local/build/asset/external，注明来源和版本、dependsOn，依赖先于被依赖方的使用者构建。远端只含 remote。否则至少一个 local，steps 按序执行。示例：
 ```json
-{"nodes":[
-  {"id":"deps","kind":"build","dependsOn":[],"steps":[{"op":"custom","cwd":"upstream","command":["npm","ci"]}]},
-  {"id":"app","kind":"local","dependsOn":["deps"],"steps":[{"op":"node","entry":"upstream/src/main.ts"},{"op":"assemble","kind":"node","entry":"app.mjs"}]}
-]}
+{"nodes":[{"id":"deps","kind":"build","dependsOn":[],"steps":[{"op":"custom","cwd":"upstream","command":["npm","ci"]}]},{"id":"app","kind":"local","dependsOn":["deps"],"steps":[{"op":"node","entry":"upstream/src/index.ts"},{"op":"assemble","kind":"node","entry":"app.mjs"}]}]}
 ```
+写完部署与依赖图就用 `{"op":"build"}`，自动检查、构建、冷启动并返回本地工具和参数。只改配置或复查已有运行包时用 `{"op":"runtime"}`，不重新构建。纯托管 HTTP 跳过本地构建。打包步骤均为 `{op,...}`，路径相对工作区：
+- node: entry，esbuild 打成 runtime/app.mjs，另带依赖文件用 assets。python: entry（只复制这个入口文件）、可选 packages 数组或 requirements 文件，输出 runtime/launcher.py；用 ASG_PYTHON，缺 pip 时可用 custom 调用 `uv pip install --python "$ASG_PYTHON" --target runtime/python/site-packages ...`。包代码和元数据都须携带。
+- go: cwd、entry；rust: manifest、binary；native: entry、sources 数组，默认输出 runtime/app。java: input、jar、name、mainClass。dotnet: project、rid、name。
+- assets: from、to（如 runtime/app/data）；custom: command 字符串或数组、可选 cwd、env；可写特殊启动脚本，将本地 HTTP 桥接为 stdio。最后 assemble: kind 为 node/python/executable，entry **相对 runtime/**，可选 args 数组。运行时支持 ASG_RUNTIME_ROOT、ASG_RUNTIME_DATA、ASG_RUNTIME_NODE、ASG_RUNTIME_PYTHON。不依赖构建目录、容器、首次下载、全局缓存或包管理器。保留可重建的全部输入，工厂负责归档。
 
-按实际项目选择 node、python、go、rust、native、java、dotnet、assets、custom、assemble；参数见 tools.pack 文件开头。工作区路径相对当前目录，assemble.entry 相对 runtime/。最后必须生成 `runtime/runtime.json`，kind 为 node/python/executable，入口使用 stdio MCP。可自行编写启动器管理多个进程、转发本机 HTTP。通过 ASG_RUNTIME_ROOT、ASG_RUNTIME_DATA、ASG_RUNTIME_NODE、ASG_RUNTIME_PYTHON 定位路径。运行时不依赖构建目录、Docker、全局包缓存、包管理器或首次下载。保留重建所需文件，压缩交给工厂。
+## 2. 真实观测与业务对象图
 
-## 2. 在写适配器前，用上游黑盒扰动建业务图
-
-用 `node <tools.probe> '<JSON>'`，transport 取真实 `{type:"stdio",command,args,env}` 或 `{type:"http",url,headers}`。先 inspect 取工具目录；invoke 试单次参数；perturb 传 tool 和 inputs 数组，每次只改变一项，包括标识、查询、过滤、页、分集、排序等。根据响应差异追踪必要调用和可独立选取的对象，核实跨工具标识。记录没法验证的部分。保留所有只读业务结果；能独立读取的给稳定引用，不能独立寻址的行内嵌。不能用列表位置替代稳定身份。
-
-单操作直接映射可用 observe 自动写入 `business.dag.json` 和两组以上 `experiments/<id>.json`。例（替换为真实值）：
-
+先黑盒实验，再写适配器。kit 本地探针默认使用构建的 runtime，远端加 `transport:{type:"http",url,headers}`，凭据仅写 env:NAME。inspect 列工具，invoke 传 tool 和 args；perturb 传 tool 和 inputs（实参数组），每次只变一个变量。检查返回身份、翻页、筛选、版本和关联选择。优先用 observe 批量生成真实证据与 business.dag.json 节点：
 ```json
-{"op":"observe","transport":{"type":"stdio","command":"node","args":["runtime/app.mjs"]},"tool":"read","source":"doc_read","node":{"id":"doc","kind":"object","type":"doc","dependsOn":[]},"cases":[{"ref":"demo@doc=1","args":{"id":"1"}},{"ref":"demo@doc=2","args":{"id":"2"}}],"markers":[{"from":"structuredContent.title","to":"data.title"}]}
+{"op":"observe","tool":"read","source":"doc_read","node":{"id":"doc","kind":"object","type":"doc","dependsOn":[]},"cases":[{"ref":"demo@doc=1","args":{"id":"1"}},{"ref":"demo@doc=2","args":{"id":"2"}}],"markers":[{"from":"structuredContent.title","to":"data.title"}]}
 ```
+至少两个不同实参。`from:content.0.text.$json.results.0.id` 表示解析文本 JSON 取首行 ID；to 必须与返回值完全相等（不要把标题映射到标题加摘要）。工具自动做直映字段扰动，受格式限制的字段可设 perturb:false。搜索用 kind:search、type 为候选对象类型、cases 用 query 替代 ref，to 如 results.0.text。只增补已生成的图节点，不要覆盖 observation、examples 和 evidence。禁止篡改工具观测、将错误页、模拟或空结果当作成功业务。
 
-`from` 可用 `content.0.text.$json.results.0.title` 解码文本 JSON。直映字符串或整数字段会额外替换为新值再回放；有格式限制或与其他字段关联的字段用 `perturb:false`，另写符合约束的对照。
+business.dag.json 为 `{"nodes":[{"id":"doc","kind":"object","type":"doc","ref":"demo@doc=1","dependsOn":[],"inputSources":{"id":{"kind":"user","description":"用户提供的文献号"}},"evidence":[]}]}`。逐节点记录 inputSources、上游工具、关联对象、证据缺口。来源 kind 为 user、internal（内部技术参数）或 node（另填 node:上游节点ID、path:输出字段路径，并把该 ID 列入 dependsOn）。dependsOn 只表达发现/数据依赖；实际 links 可回指。无法取得对照时保留 evidence:[] 和原因，不手写大量模拟实验。不因缺凭证、临时限流而删除只读能力。
 
-多操作、无凭据等情形直接写：`business.dag.json` 为 `{"nodes":[{"id":"doc","kind":"object","type":"doc","ref":"demo@doc=1","dependsOn":[],"evidence":["read1"]}]}`。搜索节点 kind=search，用 query 替代 ref，type 为候选目标类型，sourceId 为搜索引擎 ID。dependsOn 是发现/数据依赖；实际 links 可以回指。各节点注明参数、上游调用、依据和未验证条件。图中对象与 manifest 对齐。
+用 `{"op":"contrast","node":"doc"}` 离线检查观测：pairs 是只变一个参数的样本对，coupled 是只与其他参数一起变化的参数，asserted 是断言字段。对决定对象身份、版本、语言、分页的参数补单变量对照，断言业务正文而非只验标题。不同实参返回相同内容时检查隐式报错或默认回退；替代实现与原服务、临时环境与交付默认环境的证据分开注明。
 
-每个证据是可复跑的黑盒用例：输入、依次注入的 MCP 返回、预期请求及输出字段。例 `experiments/read1.json`：
+## 3. 交付 adapter/ 下的四个文件
 
+所有 demo 换为 task.adapterId。展示名用正式业务名，不照抄 MCP 仓库名。让不知道平台的 AI 能以自然语言发现并理解调用方式：每个对象、搜索能力都有准确的中文 description（用途、必填参数含义及如何获得、结果和后续能力）、aliases 数组（如中英文业务别称、用户口语和同义词）、examples。每个能力独立描述，不用通用模板充数。
+
+1. asg-extension.json 示例：
 ```json
-{"id":"read1","node":"doc","op":"resolve","ref":"demo@doc=1","simulated":true,"mocks":[{"source":"doc_read","args":{"id":"1"},"result":{"structuredContent":{"title":"A"}}}],"expect":{"calls":[{"source":"doc_read","args":{"id":"1"}}],"markers":[{"path":"data.title","equals":"A"}]},"perturbations":[{"set":{"mocks.0.result.structuredContent.title":"B"},"expect":{"markers":[{"path":"data.title","equals":"B"}]}}]}
+{"api_version":2,"id":"demo","name":"文献库","description":"检索和读取文献","version":"0.1.0","entry":"index.mjs","services":["mcp"],"provides":[],"objects":[{"type":"doc","description":"根据搜索结果中的文献编号读取标题和全文","aliases":["论文全文","文章正文","document"],"ref_syntax":"demo@doc=<id>","examples":["demo@doc=1"],"schema":{"type":"object"}}]}
 ```
+对象 type、关系、自定义数据键、来源键均为小写蛇形；原始上游字段原样保留。引用必须是 `adapterId@type=稳定身份`，多参数如 `demo@doc=42?lang=en&page=2`，禁止 `demo@doc?id=42`。ref_syntax 用 `<id>` 等简短参数名，可选参数用 `[&page=<page>]` 标示。动态值用 URL 编码；区分可选版本、轨道、语言等，不以序号充当身份。所有引用须能独立冷读，声明、图、代码一致。
 
-搜索用 op=search、query；错误用 expect.error.code。模拟必须标 simulated:true，实验无法设计时 evidence 留空并说明。对输入变化应保持不变的实验明确 `expect.changed:false`。保存可复核材料，不用上游错误或空壳假装读到了对象。
+2. gateway.yaml 可直接写 JSON：`{"search":{"sources":{"doc_read":{"type":"mcp","adapter_only":true,"tool":"read","transport":{"type":"stdio","runtime":"upstream"}}}},"extensions":{"demo":{"mcp_sources":["doc_read"]}}}`。远端用 HTTP transport。凭据 `env:NAME` 放在 `transport.env` 或 `transport.headers` 内。mcp_sources 列齐来源。
 
-## 3. 根据两张图和部署判定生成 adapter/
+3. index.mjs：独立 ESM，导出 `async function resolve(address,{signal,version},ctx)`，address 是第一个 @ 之后原文。只通过 `await ctx.mcp.call('doc_read',{id},{signal})` 读上游，返回原始 MCP CallToolResult，检查 isError、structuredContent 或 content。返回 `{type,data,links?}`，失败抛带 code 的异常。完整保留业务数据；独立可读的关联对象给 `links:{关系:{ref}}`，集合 data.items 每项含 ref，翻页 links.next/prev。仅无独立阅读能力的行内嵌。必要技术步骤内部处理，禁止预取、代选首条、代选分集等下一步业务选择。
 
-- `asg-extension.json`：`{"api_version":2,"id":"demo","name":"名称","version":"0.1.0","entry":"index.mjs","services":["mcp"],"provides":[],"objects":[{"type":"doc","ref_syntax":"demo@doc=<id>","examples":["demo@doc=1"],"schema":{"type":"object"}}]}`。demo 换成任务 adapterId。
-- `gateway.yaml`：仅 `search.sources` 和 `extensions.<adapterId>.mcp_sources`。来源键小写蛇形，每个包含 `type: mcp`、`adapter_only: true`、`tool: 实际工具名`、`transport`。托管用 `{type: http, url: 实际地址}`，本地用 `{type: stdio, runtime: upstream}`。凭据在 headers 或 env 内用 `env:NAME`。mcp_sources 列出全部来源键。
-- `index.mjs`：独立 ESM，仅经 `ctx.mcp.call(来源键, 参数)` 取上游结果。导出 `async function resolve(address,{signal,version},ctx)`，address 是首个 @ 之后的部分。返回 `{type,data,links?}`；出错抛异常带 code。一次只完成指定读取，必要技术步骤内部完成，不替用户做业务选择。每个引用必须能冷启动。关联对象只给 `links:{关系:{ref}}`，不预取。collection 的 data.items 为引用记录数组，翻页 links.next/prev。
-- 支持搜索时增加 `provides:["search"]`、`search_engines:[{"id":"gateway.search:demo","name":"名称"}]`。导出 `engine={id:'gateway.search:demo',group:'gateway.search',name:'demo',displayName:'名称',capabilities:()=>[{category:'general',requiresQuery:true,examples:['真实查询']}],runtime:{kind:'search',async search(query,options,ctx){ /* 实现 */ }}}`。成功返回 `{ok:true,latencyMs,results:[{ref,text}]}`，失败返回 `{ok:false,latencyMs,error:{kind:'api',message}}`。不能取首条冒充指定结果。
-- `README.md`：写明对象、部署、凭据、测试结果和未覆盖条件。
+有搜索则 manifest 改为 `provides:["search"]` 并加 `search_engines:[{id:"gateway.search:demo",name:"文献搜索",description:"按题名检索文献"}]`。index.mjs 导出 `engine={id:'gateway.search:demo',group:'gateway.search',name:'demo',displayName:'文献搜索',capabilities:()=>[{category:'science',requiresQuery:true,description:'按题名查询论文，返回可读的文献编号与摘要',aliases:['文献检索','paper search'],examples:['数据库']}],runtime:{kind:'search',async search(query,options,ctx){ /* 实现 */ }}}`。类别按用途选 general/news/finance/images/videos/science/map/music/it/files/social_media/other。返回 `{ok:true,latencyMs,results:[{ref,text}]}`，失败 `{ok:false,latencyMs,error:{kind:'api',message}}`。搜索节点 sourceId 与 engine.id 一致。
 
-## 4. 自检并修复
+集合成员的 ref 必须读回成员本身，相关对象放 links。对可独立读取的同构集合，在业务 DAG 的集合节点填 `"roundtrip":{"path":"items","identity":["id","version"]}`，换成成员与详情共有的完整稳定身份字段（相对 data，排除易变值）。严格验收会独立冷读，默认抽两项。可用 `{"op":"roundtrip","ref":"demo@list=all","identity":["id","version"]}` 复查反例。
 
-`node <tools.probe> '{"op":"resolve","ref":"demo@doc=1","mocks":[...]}'` 检查请求轨迹和返回；省略 mocks 可用真实来源，使用 `transports` 按来源键指定本地试运行命令。用 compare 比较 left/right。最后运行 `node <tools.pipeline> check . --rebuild`，阅读反例修正实现。上游真实观测、模拟回放、业务实测分别记录。
+4. README.md：简述业务、参数来源、部署凭据、实测和未验证条件。最后执行 `{"op":"lint"}`，确认 `status:passed`；搜索 `engine.id` 必须等于 `group + ':' + name`，展示名另填 displayName。保留证据。resolve 传 ref 或 search 传 query 可实调代表样本。正式归档、安装和重新构建由工厂统一执行，不重复调用 pipeline。完成后简短回复。

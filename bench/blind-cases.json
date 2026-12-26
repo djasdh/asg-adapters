@@ -1,0 +1,31 @@
+[
+  {"id":"rail-1","adapterId":"mcp-12306-mcp","type":"search","question":"帮我一起查一下北京南和上海虹桥这两个火车站的铁路电报码。"},
+  {"id":"stock-1","adapterId":"mcp-cn-a-stock","type":"stock_brief","symbol":"SH600519","name":"贵州茅台","question":"查一下贵州茅台（沪市 600519）的 A 股行情简报，看看最近一个交易日的股价。"},
+  {"id":"juejin-1","adapterId":"open-websearch","type":"juejin_article","post":"7331635329790672896","markers":["预解析器","延迟解析","CreateClosure"],"question":"请提取这篇掘金文章的正文，我想离线读：https://juejin.cn/post/7331635329790672896"},
+  {"id":"youtube-1","adapterId":"mcp-youtube-transcript","type":"video","video":"iG9CE55wbtY","title":"Do schools kill creativity","question":"帮我查 YouTube 视频 https://www.youtube.com/watch?v=iG9CE55wbtY 的标题、上传者和时长。"},
+  {"id":"arxiv-1","adapterId":"mcp-simple-arxiv","type":"search","question":"在 arXiv 上搜一下，找一篇标题包含完整短语“Attention Is All You Need”的论文，给我标题和论文编号。"},
+
+  {"id":"rail-2","adapterId":"mcp-12306-mcp","type":"station","question":"铁路电报码 AOH 对应哪座车站？请查到它的站名和所在城市。"},
+  {"id":"stock-2","adapterId":"mcp-cn-a-stock","type":"stock_medium","symbol":"SZ002594","name":"比亚迪","question":"想查比亚迪（深市 002594）的 A 股行情和最新财报中的主营收入、净利润，需要中等详略的报告，不用技术分析。"},
+  {"id":"juejin-2","adapterId":"open-websearch","type":"juejin_article","post":"7233626231580573755","markers":["Golang","缓存空对象或特殊值","布隆过滤"],"question":"帮我读出掘金这篇文章的完整内容：https://juejin.cn/post/7233626231580573755"},
+  {"id":"youtube-2","adapterId":"mcp-youtube-transcript","type":"languages","video":"arj7oStGLkU","question":"YouTube 上 https://www.youtube.com/watch?v=arj7oStGLkU 有哪些字幕语言？想看看中文和英文都有哪些选项。"},
+  {"id":"arxiv-2","adapterId":"mcp-simple-arxiv","type":"paper","paper":"2609.13531v2","title":"Attention Is All You Need (to Avoid Spurious Oscillations)","author":"Jinyoung Jeong","marker":"Burgers","question":"帮我查 arXiv 编号 2609.13531 的第二版论文的标题、作者和摘要。"},
+
+  {"id":"rail-3","adapterId":"mcp-12306-mcp","type":"tickets","question":"请查询 {date} 从北京南到上海虹桥的直达火车车次和余票列表。"},
+  {"id":"stock-3","adapterId":"mcp-cn-a-stock","type":"stock_full","symbol":"SH601318","name":"中国平安","question":"找中国平安（沪市 601318）的完整 A 股分析报告，要有财务数据、MACD 和 RSI 技术指标。"},
+  {"id":"juejin-3","adapterId":"open-websearch","type":"juejin_article","post":"7497804336568942631","markers":["缓存穿透原理分析","缓存中间件已成为标配","导致Redis失效"],"question":"我收藏了这篇掘金帖子 https://juejin.cn/post/7497804336568942631 ，请把文章正文取出来。"},
+  {"id":"youtube-3","adapterId":"mcp-youtube-transcript","type":"transcript","video":"D9Ihs241zeg","title":"The Danger of a Single Story","question":"提取 https://www.youtube.com/watch?v=D9Ihs241zeg 的完整英文字幕，纯文本即可，不用时间码。"},
+  {"id":"arxiv-3","adapterId":"mcp-simple-arxiv","type":"paper_text","paper":"1706.03762","title":"Attention Is All You Need","question":"请从 arXiv 取回 1706.03762 的论文正文全文，我要读实验部分和参考文献。"},
+
+  {"id":"rail-4","adapterId":"mcp-12306-mcp","type":"ticket","question":"帮我调出 {date} 北京南至上海虹桥 G1 这趟高铁的单车次票务详情，核对二等座票价和余票。"},
+  {"id":"stock-4","adapterId":"mcp-cn-a-stock","type":"stock_full","symbol":"SZ300750","name":"宁德时代","question":"帮我找宁德时代（深市 300750）的 A 股完整版行情报告，想看财报和 MACD、RSI 指标。"},
+  {"id":"juejin-4","adapterId":"open-websearch","type":"juejin_article","post":"7177613948907159607","markers":["3.2.30","派发更新","ReactiveEffect"],"question":"请获取 https://juejin.cn/post/7177613948907159607 这篇掘金长文的原文，不要只给摘要。"},
+  {"id":"youtube-4","adapterId":"mcp-youtube-transcript","type":"timed_transcript","video":"eIho2S0ZahI","title":"How to Speak So That People Want to Listen","marker":"hail","question":"要给 https://www.youtube.com/watch?v=eIho2S0ZahI 做字幕对齐，请提取带开始时间和时长的英文字幕。"},
+  {"id":"arxiv-4","adapterId":"mcp-simple-arxiv","type":"paper","paper":"1512.03385","title":"Deep Residual Learning for Image Recognition","author":"Kaiming He","marker":"3.57%","question":"查一下 arXiv 论文 1512.03385 的标题、作者和摘要，想核实其中提到的 ImageNet 成绩。"},
+
+  {"id":"rail-5","adapterId":"mcp-12306-mcp","type":"route","question":"请查一下 {date} G1 次列车从始发到终点的全部经停站和到发时间。"},
+  {"id":"stock-5","adapterId":"mcp-cn-a-stock","type":"stock_medium","symbol":"SH600036","name":"招商银行","question":"请查招商银行（沪市 600036）的 A 股中等篇幅报告，包含股价、主营收入和净利润即可，省略技术分析。"},
+  {"id":"juejin-5","adapterId":"open-websearch","type":"juejin_article","post":"7558050672823337014","markers":["activeSub","dep.track()","依赖收集"],"question":"请打开掘金文章 https://juejin.cn/post/7558050672823337014 并提取全文。"},
+  {"id":"youtube-5","adapterId":"mcp-youtube-transcript","type":"timed_transcript","video":"iCvmsMzlF7o","title":"The Power of Vulnerability","marker":"vulnerability","question":"我要剪辑 YouTube 视频 https://www.youtube.com/watch?v=iCvmsMzlF7o ，请拿到分段带时间戳的英文字幕。"},
+  {"id":"arxiv-5","adapterId":"mcp-simple-arxiv","type":"paper","paper":"1810.04805","title":"BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding","author":"Jacob Devlin","marker":"80.5%","question":"请获取 arXiv 上 1810.04805 这篇论文的标题、作者、摘要和 PDF 链接。"}
+]

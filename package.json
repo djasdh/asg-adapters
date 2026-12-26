@@ -4,8 +4,11 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
+    "setup:cli": "node factory/setup-cli.mjs",
     "factory": "node factory/pipeline.mjs",
     "test": "node --test test/*.test.mjs"
   },

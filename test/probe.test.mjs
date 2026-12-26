@@ -7,6 +7,7 @@ import { spawnSync } from 'node:child_process';
 import http from 'node:http';
 import { fileURLToPath } from 'node:url';
 import { probe } from '../factory/probe.mjs';
+import { verifyBusiness } from '../factory/dag.mjs';
 
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -42,7 +43,7 @@ rl.on('line', (line) => {
       result: {
         protocolVersion: message.params.protocolVersion,
         capabilities: { tools: {} },
-        serverInfo: { name: 'probe-test-server', version: '1.0.0' },
+      serverInfo: { name: 'probe-test-server', version: process.env.SERVER_VERSION ?? '1.0.0' },
       },
     });
     return;
@@ -341,6 +342,86 @@ test('perturb 批量输入并记录差异路径', async (t) => {
   assert.ok(result.value.comparisons[0].paths.includes('$.structuredContent.text'));
   assert.equal(result.value.comparisons[1].equal, true);
   assert.deepEqual(result.value.comparisons[1].paths, []);
+});
+
+test('observe: 从真实 stdio 会话复核两组回放，实验被改写、记录损坏或缺失时不计作观测', async t => {
+  const dir = await writeAdapter(t);
+  const { serverPath } = await writeServer(t);
+  await fs.writeFile(path.join(dir, 'adapter/asg-extension.json'), JSON.stringify({id:'demo', objects:[{type:'item'}]}));
+  const request = {
+    op: 'observe', tool: 'echo', source: 'items_get', node: {id:'doc', kind:'object', type:'item'},
+    transport: {type:'stdio', command:process.execPath, args:[serverPath], env:{TOKEN:'omit-this-token', SERVER_VERSION:''}},
+    cases: [1, 2].map(id => ({ref:`demo@item=${id}`, args:{id}})),
+    markers: [{from:'structuredContent.id', to:'data.id'}],
+  };
+  for (const extra of [{simulated:true}, {mocks:[]}, {node:{...request.node, id:'../unsafe'}}]) {
+    const rejected = await probe({...request, ...extra}, dir);
+    assert.equal(rejected.error.code, 'INVALID_REQUEST');
+    assert.deepEqual(rejected.calls, []);
+  }
+  const result = await probe(request, dir);
+  assert.equal(result.error, undefined);
+  const record = path.join(dir, 'observations/doc.trace.json');
+  const raw = await fs.readFile(record, 'utf8');
+  assert.ok(!raw.includes('omit-this-token'));
+  const trace = JSON.parse(raw);
+  assert.equal(trace.session.server.name, 'probe-test-server');
+  assert.equal(trace.session.server.version, '');
+  assert.equal(trace.runs[1].value.structuredContent.id, 2);
+  const verify = () => verifyBusiness(dir, 'demo', probe);
+  const ok = await verify();
+  assert.equal(ok.status, 'passed');
+  assert.deepEqual(ok.nodes[0].evidence.map(e => e.perturbations), [1, 1]);
+  const dag = path.join(dir,'business.dag.json');
+  const originalGraph = await fs.readFile(dag,'utf8');
+  const graph = JSON.parse(originalGraph);
+  delete graph.nodes[0].observation;
+  Object.assign(graph.nodes[0], { source:'items_get', upstream_tool:'echo' });
+  await fs.writeFile(dag, JSON.stringify(graph));
+  assert.equal((await verify()).status, 'passed');
+  graph.nodes[0].source = 'wrong';
+  await fs.writeFile(dag, JSON.stringify(graph));
+  assert.equal((await verify()).status, 'unknown');
+  await fs.writeFile(dag,originalGraph);
+
+  const file = path.join(dir, 'experiments/doc-0.json');
+  const original = await fs.readFile(file, 'utf8');
+  const exp = JSON.parse(original);
+  exp.mocks[0].result.structuredContent.id = 42;
+  exp.expect.markers[0].equals = 42;
+  await fs.writeFile(file, JSON.stringify(exp));
+  const changed = await verify();
+  assert.equal(changed.status, 'unknown');
+  assert.deepEqual(changed.nodes[0].evidence.map(e => e.status), ['unknown', 'passed']);
+  await fs.writeFile(file, original);
+  await fs.writeFile(record, raw.replace('probe-test-server', 'other-server'));
+  assert.equal((await verify()).status, 'unknown');
+  await fs.rm(record);
+  assert.equal((await verify()).status, 'unknown');
+  exp.expect.markers[0].equals = 0;
+  await fs.writeFile(file, JSON.stringify(exp));
+  const failed = await verify();
+  assert.equal(failed.status, 'failed');
+  assert.equal(failed.issues[0].code, 'MARKER_MISMATCH');
+});
+
+test('observe 采集双通道原始样本：纠正映射后重新采集，基线与扰动都通过才计为有证据', async t=>{
+  const dir=await writeAdapter(t);
+  const {serverPath}=await writeServer(t);
+  await fs.writeFile(path.join(dir,'adapter/asg-extension.json'),JSON.stringify({id:'demo',objects:[{type:'item'}]}));
+  const collect=async from=>{
+    const result=await probe({op:'observe',tool:'echo',source:'items_get',node:{id:'doc',kind:'object',type:'item'},
+      transport:{type:'stdio',command:process.execPath,args:[serverPath]},
+      cases:[1,2].map(id=>({ref:`demo@item=${id}`,args:{id}})),markers:[{from,to:'data'}]},dir);
+    assert.equal(result.error,undefined);
+    return verifyBusiness(dir,'demo',probe);
+  };
+  const wrong=await collect('content.0.text.$json');
+  assert.equal(wrong.status,'failed');
+  assert.deepEqual(wrong.issues.map(i=>i.detectedSource),['structuredContent.id','structuredContent.id']);
+  const fixed=await collect('structuredContent');
+  assert.equal(fixed.status,'passed');
+  assert.deepEqual(fixed.nodes[0].evidence.map(e=>[e.baseline,e.perturbations,e.sourceProbes]),[['passed',1,0],['passed',1,0]]);
 });
 
 test('resolve 注入 mocks、记录 calls 并保留适配器错误码', async (t) => {

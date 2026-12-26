@@ -6,6 +6,10 @@ on:
         description: '填适配器 ID（空格分隔），全批填 all；test 仅运行测试'
         default: test
         required: true
+      gateway_ref:
+        description: '网关分支或提交（新对象别名与混合检索需要对应的网关版本）'
+        type: string
+        default: 8c15c4484595ec64ae307c78de27516376c78167
       jobs:
         description: 最大并行任务数
         type: number
@@ -39,7 +43,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: djasdh/agent_search_gateway
-          ref: 8c15c4484595ec64ae307c78de27516376c78167
+          ref: ${{ inputs.gateway_ref }}
           path: gateway
       - run: npm ci --prefix gateway
       - run: npm run build --prefix gateway
@@ -91,14 +95,12 @@ jobs:
         with: {name: gateway-dist, path: gateway}
       - run: npm ci --omit=dev --prefix gateway
       - run: npm ci
-      - run: |
-          npm install --prefix "$RUNNER_TEMP/cli" --ignore-scripts @opencode/cli@2.6.6
-          node "$RUNNER_TEMP/cli/node_modules/@opencode/cli/postinstall.mjs"
-          echo "$RUNNER_TEMP/cli/node_modules/.bin" >> "$GITHUB_PATH"
+      - run: npm run setup:cli
       - run: node factory/pipeline.mjs run "$TASK" --retries "$RETRIES" ${{ inputs.smoke && '--smoke' || '' }}
         env:
           RETRIES: ${{ inputs.retries }}
-          OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
+          ASG_FACTORY_VARIANT: high
+          ASG_FACTORY_MODEL_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
       - if: always()
         uses: actions/upload-artifact@v7
         with:
@@ -108,6 +110,7 @@ jobs:
             .runs/${{ matrix.id }}/*.json
             .runs/${{ matrix.id }}/adapter/
             .runs/${{ matrix.id }}/experiments/
+            .runs/${{ matrix.id }}/observations/*.trace.json
       - run: tar -czf "$TASK.tar.gz" -C ".runs/$TASK/delivery" .
       - uses: actions/upload-artifact@v7
         with:
@@ -120,8 +123,10 @@ jobs:
     runs-on: ubuntu-24.04
     permissions: {contents: write}
     steps:
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: {node-version: 24}
+      - run: npm ci --omit=dev
       - uses: actions/download-artifact@v8
         with: {pattern: 'evidence-*', path: reports}
       - env:
@@ -129,15 +134,13 @@ jobs:
         run: |
           node --input-type=module <<'JS' >> "$GITHUB_STEP_SUMMARY"
           import { readFileSync, globSync, writeFileSync } from 'node:fs';
+          import { summarize } from './factory/pipeline.mjs';
           const ids = JSON.parse(process.env.IDS);
           const rows = globSync('reports/**/generation.json').map(p => JSON.parse(readFileSync(p)));
-          const first = rows.filter(x => x.attempts[0]?.state === 'generated').length;
-          const retried = rows.filter(x => x.attempts.length > 1);
-          const ok = rows.filter(x => x.state === 'generated').length;
-          const rate = (n,d) => d ? `${n}/${d} (${(100*n/d).toFixed(2)}%)` : '未执行';
+          const summary = summarize(rows,ids.length);
           const missing = ids.filter(id=>!rows.some(r=>r.adapterId===id));
-          console.log(`首轮 ${rate(first,ids.length)}；重试 ${rate(ok-first,retried.length)}；累计 ${rate(ok,ids.length)}。回放通过 ${rows.filter(x=>x.replay==='passed').length}，缺报告 ${missing.length}。`);
-          writeFileSync('results.json',JSON.stringify({missing,rows},null,2));
+          console.log(`首轮 ${summary.first}；重试 ${summary.retry}；累计 ${summary.cumulative}；回放通过 ${summary.replay}，缺报告 ${missing.length}。模型步骤 ${summary.tokens.steps}。`);
+          writeFileSync('results.json',JSON.stringify({missing,summary,rows},null,2));
           JS
       - uses: actions/upload-artifact@v7
         with: {name: batch-002-results, path: results.json}

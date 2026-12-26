@@ -1,6 +1,9 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { isDeepStrictEqual as equal } from 'node:util';
+import { observationBaselines } from './probe.mjs';
+import { matchesRef } from './quality.mjs';
+import { at, checkMappings, markerDifferences, display, outputParts } from './perturbation.mjs';
 
 const string = s => typeof s === 'string' && s.trim() !== '';
 const record = v => v !== null && typeof v === 'object' && !Array.isArray(v);
@@ -14,58 +17,81 @@ function checkRef(ref, owner) {
 }
 
 // 两张图共享拓扑排序；对象 links 不是依赖边，允许反向引用。
-function order(graph, validate) {
-  requireThat(Array.isArray(graph?.nodes), 'GRAPH_INVALID', '缺少 nodes');
+function order(graph, validate, issue) {
+  if (!Array.isArray(graph?.nodes)) { issue('GRAPH_INVALID', 'nodes', '缺少 nodes'); return []; }
   const nodes = new Map(), children = new Map(), pending = new Map();
-  for (const node of graph.nodes) {
-    requireThat(string(node?.id) && Array.isArray(node.dependsOn) && node.dependsOn.every(string)
-      && new Set(node.dependsOn).size === node.dependsOn.length, 'NODE_INVALID', `检查节点 ${node?.id} 和 dependsOn`);
-    requireThat(!nodes.has(node.id), 'DUPLICATE_NODE_ID', node.id);
-    validate(node);
-    nodes.set(node.id, node);
+  for (const [i, node] of graph.nodes.entries()) {
+    const path = `nodes[${i}]`;
+    if (!record(node)) { issue('NODE_INVALID', path, '需要节点对象'); continue; }
+    if (!string(node.id)) issue('NODE_INVALID', `${path}.id`, '需要非空节点 ID');
+    const deps = Array.isArray(node.dependsOn) ? node.dependsOn : [];
+    if (!Array.isArray(node.dependsOn) || !deps.every(string) || new Set(deps).size !== deps.length) {
+      issue('NODE_INVALID', `${path}.dependsOn`, '需要无重复的依赖 ID 数组');
+    }
+    validate(node, path);
+    if (!string(node.id)) continue;
+    if (nodes.has(node.id)) { issue('DUPLICATE_NODE_ID', `${path}.id`, node.id); continue; }
+    nodes.set(node.id, { path, deps: new Set(deps.filter(string)) });
     children.set(node.id, []);
-    pending.set(node.id, node.dependsOn.length);
+    pending.set(node.id, 0);
   }
-  for (const { id, dependsOn } of nodes.values()) {
-    for (const dep of dependsOn) {
-      requireThat(nodes.has(dep), 'MISSING_DEPENDENCY', `${id} 依赖 ${dep}`);
+  for (const [id, { path, deps }] of nodes) {
+    for (const dep of deps) {
+      if (!nodes.has(dep)) { issue('MISSING_DEPENDENCY', `${path}.dependsOn`, `${id} 依赖 ${dep}`); continue; }
+      pending.set(id, pending.get(id) + 1);
       children.get(dep).push(id);
     }
   }
-  const sorted = graph.nodes.filter(n => !pending.get(n.id)).map(n => n.id);
+  const sorted = [...nodes.keys()].filter(id => !pending.get(id));
   for (const id of sorted) {
     for (const child of children.get(id)) {
       pending.set(child, pending.get(child) - 1);
       if (!pending.get(child)) sorted.push(child);
     }
   }
-  requireThat(sorted.length === nodes.size, 'CYCLE', `无法排序：${[...nodes.keys()].filter(k => pending.get(k)).join(', ')}`);
+  if (sorted.length !== nodes.size) issue('CYCLE', 'nodes', `无法排序：${[...nodes.keys()].filter(k => pending.get(k)).join(', ')}`);
   return sorted;
 }
 
-function businessOrder(graph, adapterId) {
-  return order(graph, n => {
-    requireThat(['search', 'object'].includes(n.kind), 'INVALID_BUSINESS_KIND', n.id);
-    requireThat(string(n.type), 'NODE_INVALID', `${n.id} 缺少 type`);
-    if (n.kind === 'object') checkRef(n.ref, adapterId);
-    else requireThat(string(n.query), 'NODE_INVALID', `${n.id} 缺少 query`);
+function fail(code, path, message) { requireThat(false, code, `${path}: ${message}`); }
+
+export function businessOrder(graph, adapterId, issue = fail) {
+  return order(graph, (n, path) => {
+    if (!['search', 'object'].includes(n.kind)) issue('INVALID_BUSINESS_KIND', `${path}.kind`, '需要 search 或 object');
+    if (!string(n.type)) issue('NODE_INVALID', `${path}.type`, `${n.id} 缺少 type`);
+    if (n.kind === 'object') {
+      try { checkRef(n.ref, adapterId); } catch (e) { issue(e.code, `${path}.ref`, e.message); }
+    } else if (n.kind === 'search' && !string(n.query)) issue('NODE_INVALID', `${path}.query`, `${n.id} 缺少 query`);
     const ids = n.evidence ?? [];
-    requireThat(Array.isArray(ids) && ids.every(x => string(x) && /^[\w-][\w.-]*$/.test(x))
-      && new Set(ids).size === ids.length, 'INVALID_EVIDENCE_ID', n.id);
-  });
+    if (!Array.isArray(ids) || !ids.every(x => string(x) && /^[\w-][\w.-]*$/.test(x)) || new Set(ids).size !== ids.length) {
+      issue('INVALID_EVIDENCE_ID', `${path}.evidence`, `${n.id} 实验 ID 非法或重复`);
+    }
+  }, issue);
+}
+
+export function checkAdapterId(id, issue = fail) {
+  if (!string(id) || !/^[a-z0-9][a-z0-9._-]{1,62}[a-z0-9]$/.test(id) || ['web', 'file'].includes(id)) {
+    issue('INVALID_ADAPTER_ID', 'adapterId', `无效的适配器 ID：${id}`);
+  }
+}
+
+export function checkDeployment(deployment, issue = fail) {
+  if (deployment?.fullyRemote === null) issue('DEPLOYMENT_UNDECIDED', 'fullyRemote', '是否完全远端尚未确定');
+  else if (typeof deployment?.fullyRemote !== 'boolean') issue('DEPLOYMENT_INVALID', 'fullyRemote', 'fullyRemote 必须是布尔值');
+}
+
+export function dependencyOrder(graph, remote, issue = fail) {
+  return order(graph, (n, path) => {
+    if (!['remote', 'local', 'build', 'asset', 'external'].includes(n.kind)) issue('INVALID_DEPENDENCY_KIND', `${path}.kind`, `非法依赖类型：${n.kind}`);
+    else if (remote && n.kind !== 'remote') issue('NOT_FULLY_REMOTE', `${path}.kind`, `${n.id} 需要本地部署`);
+  }, issue);
 }
 
 export function validateGraphs({ dependency, business, deployment, adapterId }) {
-  requireThat(string(adapterId) && /^[a-z0-9][a-z0-9._-]{1,62}[a-z0-9]$/.test(adapterId)
-    && !['web', 'file'].includes(adapterId), 'INVALID_ADAPTER_ID', adapterId);
-  const remote = deployment?.fullyRemote;
-  requireThat(remote !== null, 'DEPLOYMENT_UNDECIDED', '是否完全远端尚未确定');
-  requireThat(typeof remote === 'boolean', 'DEPLOYMENT_INVALID', 'fullyRemote 必须是布尔值');
-  const dependencyOrder = order(dependency, n => {
-    requireThat(['remote', 'local', 'build', 'asset', 'external'].includes(n.kind), 'INVALID_DEPENDENCY_KIND', n.id);
-    requireThat(!remote || n.kind === 'remote', 'NOT_FULLY_REMOTE', `${n.id} 需要本地部署`);
-  });
-  return { fullyRemote: remote, dependencyOrder, businessOrder: businessOrder(business, adapterId) };
+  checkAdapterId(adapterId);
+  checkDeployment(deployment);
+  return { fullyRemote: deployment.fullyRemote, dependencyOrder: dependencyOrder(dependency, deployment.fullyRemote),
+    businessOrder: businessOrder(business, adapterId) };
 }
 
 async function read(path) {
@@ -77,12 +103,6 @@ async function read(path) {
   }
 }
 
-function keys(path) {
-  requireThat(string(path) && /^[^.\[\]]+(?:\[\d+\]|\.[^.\[\]]+)*$/.test(path), 'EXPERIMENT_INVALID', `无效路径 ${path}`);
-  return path.replace(/\[(\d+)\]/g, '.$1').split('.');
-}
-const at = (value, parts) => parts.reduce((obj, key) => obj != null && Object.hasOwn(obj, key) ? obj[key] : undefined, value);
-
 function validateExperiment(exp, node, id, adapterId) {
   const object = node.kind === 'object';
   const input = object ? exp.ref : exp.query;
@@ -93,150 +113,191 @@ function validateExperiment(exp, node, id, adapterId) {
   requireThat(Array.isArray(exp.mocks) && exp.mocks.every(m => string(m.source) && record(m.args) && ('result' in m || 'error' in m))
     && Array.isArray(exp.expect?.calls) && (exp.expect.error || exp.expect.markers?.length && exp.expect.calls.length),
   'EXPERIMENT_INVALID', `${id} 缺少回放、调用或断言`);
+  if (exp.observed?.markers !== undefined) {
+    requireThat(Array.isArray(exp.observed.markers) && exp.observed.markers.every(m => string(m?.from) && string(m.to)
+      && (m.perturb === undefined || typeof m.perturb === 'boolean')), 'EXPERIMENT_INVALID', `${id} 的直映字段声明无效`);
+  }
   for (const variant of exp.perturbations ?? []) {
     requireThat(record(variant.expect) && record(variant.set) && Object.keys(variant.set).length === 1,
       'EXPERIMENT_INVALID', '每个对照只能改变一个变量，且需要 expect');
   }
 }
 
-function checkValue(value, node, types, issue) {
+function checkValue(value, node, { types, adapterId, strict }, issue) {
+  function checkTarget(ref, field, allowed = types) {
+    try { checkRef(ref, strict ? adapterId : undefined); }
+    catch (e) { issue(e.code, e.message, field); return; }
+    if (strict && !allowed.some(type => matchesRef(ref, adapterId, type))) {
+      issue('REF_TYPE_MISMATCH', `${field} 需要指向已声明的 ${allowed.join('/')}，实际 ${ref}`, field);
+    }
+  }
   if (node.kind === 'search') {
     requireThat(value?.ok === true && Array.isArray(value.results), 'OUTPUT_INVALID', '搜索失败或缺少 results');
-    for (const item of value.results) {
-      checkRef(item?.ref);
-      requireThat(string(item.text), 'OUTPUT_INVALID', '候选缺少 text');
+    for (const [i, item] of value.results.entries()) {
+      checkTarget(item?.ref, `results[${i}].ref`, [node.type]);
+      if (!string(item?.text)) issue('OUTPUT_INVALID', '候选缺少 text', `results[${i}].text`);
     }
     return;
   }
   if (!types.includes(value?.type)) issue('ASG_TYPE_UNDECLARED', value?.type);
   if (value?.type !== node.type) issue('ASG_TYPE_MISMATCH', `期望 ${node.type}，实际 ${value?.type}`);
-  requireThat(value?.data !== undefined && (value.version === undefined || string(value.version)), 'OUTPUT_INVALID', '缺少 data 或版本无效');
-  if (value.links !== undefined) requireThat(record(value.links), 'OUTPUT_INVALID', 'links 必须为对象');
-  const links = Object.values(value.links ?? {});
+  if (value?.data === undefined) issue('OUTPUT_INVALID', '缺少 data', 'data');
+  if (!record(value)) return;
+  if (value.version !== undefined && !string(value.version)) issue('OUTPUT_INVALID', '版本无效', 'version');
+  if (value.links !== undefined && !record(value.links)) issue('OUTPUT_INVALID', 'links 必须为对象', 'links');
+  function checkLink(link, field) {
+    checkTarget(link?.ref, `${field}.ref`);
+    if (link?.version !== undefined && !string(link.version) || link?.text !== undefined && typeof link.text !== 'string') {
+      issue('OUTPUT_INVALID', `${field} 关联对象格式无效`, field);
+    }
+  }
+  for (const [key, link] of Object.entries(record(value.links) ? value.links : {})) {
+    if (strict && !/^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$/.test(key)) issue('INVALID_RELATION', `links.${key} 需要小写蛇形关系名`, `links.${key}`);
+    checkLink(link, `links.${key}`);
+  }
   if (value.type === 'collection') {
     requireThat(Array.isArray(value.data?.items), 'OUTPUT_INVALID', '集合缺少 data.items');
-    links.push(...value.data.items);
-  }
-  for (const l of links) {
-    checkRef(l?.ref);
-    requireThat((l.version === undefined || string(l.version)) && (l.text === undefined || typeof l.text === 'string'),
-      'OUTPUT_INVALID', '关联对象格式无效');
+    for (const [i, item] of value.data.items.entries()) checkLink(item, `data.items[${i}]`);
+  } else if (strict && Array.isArray(value.data?.items)) {
+    for (const [i, item] of value.data.items.entries()) {
+      if (record(item) && Object.hasOwn(item, 'ref')) checkLink(item, `data.items[${i}]`);
+    }
   }
 }
 
-async function replay(exp, node, context, add) {
-  const { cwd, probe, types } = context;
-  let problems = 0;
-  const issue = (code, message) => { problems++; add(code, message); };
-  async function run(input, expect) {
-    const request = { op: exp.op, mocks: structuredClone(input.mocks) };
+function checkMarkers(value, expect, issue, observed) {
+  for (const marker of expect.markers ?? []) {
+    const actual = at(value, outputParts(marker.path));
+    requireThat(['exists', 'equals', 'contains'].some(k => k in marker), 'EXPERIMENT_INVALID', `缺少字段断言：${marker.path}`);
+    if ('equals' in marker) {
+      const source = observed?.markers?.find(m => m.to === marker.path);
+      for (const difference of markerDifferences(marker, actual, source?.from)) {
+        issue('MARKER_MISMATCH', '字段值与预期不符', difference.output, difference);
+      }
+    }
+    if ('exists' in marker && marker.exists !== (actual !== undefined)
+      || 'contains' in marker && !(typeof actual === 'string' && actual.includes(marker.contains))) {
+      const { path:output, ...expected } = marker;
+      issue('MARKER_MISMATCH', '字段与断言不符', output, { output, expected, actual:display(actual) });
+    }
+  }
+}
+
+// 每次对照独立收集问题，候选来源试验不污染正式反例，也不因一条扰动失败中止其他字段。
+async function replayOnce(input, expect, node, context, change) {
+  const issues = [];
+  const issue = (code, message, path, details) => issues.push({code, message, path, ...details});
+  try {
+    const request = { op:input.op, mocks:structuredClone(input.mocks) };
     if (node.kind === 'object') request.ref = input.ref;
     else request.query = input.query;
-    const { calls, value, error } = await probe(request, cwd);
+    change?.(request.mocks);
+    const { calls, value, error } = await context.probe(request, context.cwd);
     const failure = error ?? (node.kind === 'search' && value?.ok === false
-      ? { code: value.error?.code ?? value.error?.kind, message: value.error?.message } : undefined);
+      ? { code:value.error?.code ?? value.error?.kind, message:value.error?.message } : undefined);
     const actual = calls.map(({ source, args }) => ({ source, args }));
-    if (!equal(actual, expect.calls)) issue('CALL_MISMATCH', `期望 ${JSON.stringify(expect.calls)}，实际 ${JSON.stringify(actual)}`);
+    if (!equal(actual, expect.calls)) issue('CALL_MISMATCH', '调用来源或实参与预期不符', 'calls', {expected:expect.calls,actual});
     if (expect.error) {
       const { code, message, messageIncludes } = expect.error;
       if (!failure || failure.code !== code || message !== undefined && failure.message !== message
-        || messageIncludes && !failure.message?.includes(messageIncludes)) issue('ERROR_MISMATCH', `期望 ${code}，实际 ${failure?.code}`);
-      return { error: failure };
+        || messageIncludes && !failure.message?.includes(messageIncludes)) {
+        issue('ERROR_MISMATCH', `期望 ${code}，实际 ${failure?.code}`, 'error', {expected:expect.error,actual:display(failure)});
+      }
+      return { value:{error:failure}, issues };
     }
     requireThat(!error, 'UNEXPECTED_ERROR', error?.message);
-    checkValue(value, node, types, issue);
-    for (const marker of expect.markers ?? []) {
-      const found = at(value, keys(marker.path));
-      requireThat(['exists', 'equals', 'contains'].some(k => k in marker), 'EXPERIMENT_INVALID', `缺少字段断言：${marker.path}`);
-      if ('exists' in marker && marker.exists !== (found !== undefined)
-        || 'equals' in marker && !equal(found, marker.equals)
-        || 'contains' in marker && !(typeof found === 'string' && found.includes(marker.contains))) {
-        issue('MARKER_MISMATCH', `${marker.path} 与预期不符`);
-      }
-    }
-    return value;
+    checkValue(value, node, context, issue);
+    checkMarkers(value, expect, issue, input.observed);
+    return { value, issues };
+  } catch (e) {
+    issue(e.code ?? 'PROBE_FAILED', e.message);
+    return { issues };
   }
+}
+
+async function replay(exp, node, context, add, stats) {
+  const run = (input, expect, change) => replayOnce(input, expect, node, context, change);
   const baseline = await run(exp, exp.expect);
-  if (problems) return 0;
-  let perturbations = 0;
-  // 对直映字段额外生成一次新值，检出只对已给样本返回常量的实现。
-  for (const {from, to, perturb = true} of exp.observed?.markers ?? []) {
-    if (!perturb) continue;
-    const input = structuredClone(exp);
-    const path = from.split('.');
-    const field = path.pop();
-    const result = input.mocks[0].result;
-    const decode = path.indexOf('$json');
-    let parent = result, encode;
-    if (decode >= 0) {
-      const text = at(result, path.slice(0, decode - 1));
-      const key = path[decode - 1];
-      const data = JSON.parse(text[key]);
-      parent = at(data, path.slice(decode + 1));
-      encode = () => { text[key] = JSON.stringify(data); };
-    } else parent = at(result, path);
-    const original = parent?.[field];
-    if (!string(original) && !Number.isSafeInteger(original)) continue;
-    const replacement = string(original) ? `${original}-asg-37` : original + 37;
-    parent[field] = replacement;
-    encode?.();
-    await run(input, { calls: exp.expect.calls, markers: [{path:to, equals:replacement}] });
-    perturbations++;
+  stats.baseline = baseline.issues.length ? 'failed' : 'passed';
+  stats.perturbations = stats.sourceProbes = stats.skippedMarkers = 0;
+  for (const {code,message,path,...details} of baseline.issues) {
+    add(code,message,path,{phase:'baseline',baseline:'failed',...details});
   }
+  if (baseline.issues.length) return;
+  const issue = (code,message,path,details) => add(code,message,path,{phase:'perturbation',baseline:'passed',...details});
+  await checkMappings(exp, {run, issue, stats, strict:context.strict});
   for (const { set, expect } of exp.perturbations ?? []) {
     const input = structuredClone(exp);
     const [[path, replacement]] = Object.entries(set);
-    const parts = keys(path);
-    if (path === 'ref' || path === 'query') {
-      if (path === 'ref') checkRef(replacement, context.adapterId);
-      input[path] = replacement;
-      // 先让新请求取到原响应，再单独比较它发出的实参。
-      for (const mock of input.mocks) delete mock.args;
-    } else {
-      const field = parts.pop(), parent = at(input, parts);
-      requireThat(parts[0] === 'mocks' && parent && Object.hasOwn(parent, field), 'EXPERIMENT_INVALID', path);
-      parent[field] = replacement;
+    const info = {declaredSource:path,injected:replacement};
+    try {
+      const parts = outputParts(path);
+      info.original = display(at(exp,parts));
+      if (path === 'ref' || path === 'query') {
+        if (path === 'ref') checkRef(replacement, context.adapterId);
+        input[path] = replacement;
+        // 先让新请求取到原响应，再单独比较它发出的实参。
+        for (const mock of input.mocks) delete mock.args;
+      } else {
+        const field = parts.pop(), parent = at(input, parts);
+        requireThat(parts[0] === 'mocks' && parent && Object.hasOwn(parent, field), 'EXPERIMENT_INVALID', path);
+        parent[field] = replacement;
+      }
+    } catch (e) {
+      issue(e.code ?? 'EXPERIMENT_INVALID', e.message, path, info);
+      continue;
     }
-    const value = await run(input, { calls: exp.expect.calls, ...expect });
-    perturbations++;
-    if (equal(baseline, value) === (expect.changed ?? true)) issue('PERTURBATION_UNDETECTED', `${path} 的输出变化与预期不符`);
+    const {value,issues} = await run(input, { calls: exp.expect.calls, ...expect });
+    stats.perturbations++;
+    for (const {code,message,path:field,...details} of issues) issue(code,message,field,{...details,...info});
+    const changed = !equal(baseline.value,value);
+    if (changed !== (expect.changed ?? true)) issue('PERTURBATION_UNDETECTED', '输出变化与预期不符', path,
+      {...info,expected:expect.changed ?? true,actual:changed});
   }
-  return perturbations;
 }
 
 // 回放通过仅代表复现了给定样本；实际网关调用另记在 gateway.smoke。
-export async function verifyBusiness(cwd, adapterId, probe) {
+export async function verifyBusiness(cwd, adapterId, probe, { strict = true, snapshot } = {}) {
   const report = { adapterId, status: 'failed', issues: [], unknown: [], nodes: [] };
   try {
-    const manifest = await read(join(cwd, 'adapter/asg-extension.json'));
-    requireThat(manifest.id === adapterId, 'MANIFEST_ID_MISMATCH', manifest.id);
-    const graph = await read(join(cwd, 'business.dag.json'));
-    report.businessOrder = businessOrder(graph, adapterId);
-    const types = (manifest.objects ?? []).map(o => o.type);
+    const manifest = snapshot?.manifest ?? await read(join(cwd, 'adapter/asg-extension.json'));
+    if (!snapshot) requireThat(manifest.id === adapterId, 'MANIFEST_ID_MISMATCH', manifest.id);
+    const graph = snapshot?.business ?? await read(join(cwd, 'business.dag.json'));
+    report.businessOrder = snapshot?.order ?? businessOrder(graph, adapterId);
+    const types = (Array.isArray(manifest.objects) ? manifest.objects : []).map(o => o?.type);
     const produced = [...new Set(graph.nodes.map(n => n.type))];
     report.types = { manifest: types, business: produced };
-    for (const type of types) if (!produced.includes(type)) report.issues.push({code:'TYPE_COVERAGE_MISSING', message:type});
-    for (const type of produced) if (!types.includes(type)) report.issues.push({code:'TYPE_NOT_DECLARED', message:type});
-    if (report.issues.length) return report;
+    // 独立调用时保留旧接口；统一预检已逐字段检查覆盖，允许其他节点继续回放。
+    if (!snapshot) {
+      for (const type of types) if (!produced.includes(type)) report.issues.push({code:'TYPE_COVERAGE_MISSING', message:type});
+      for (const type of produced) if (!types.includes(type)) report.issues.push({code:'TYPE_NOT_DECLARED', message:type});
+      if (report.issues.length) return report;
+    }
     const nodes = new Map(graph.nodes.map(node => [node.id, node]));
     for (const nodeId of report.businessOrder) {
       const node = nodes.get(nodeId);
       const evidence = [];
+      const baselines = await observationBaselines(cwd, node);
       if (!node.evidence?.length) report.unknown.push({ nodeId, code: 'EVIDENCE_MISSING' });
       for (const id of node.evidence ?? []) {
         const detail = { id, mode: 'replay', status: 'passed' };
         evidence.push(detail);
-        const issue = (code, message) => {
+        const issue = (code, message, path, details) => {
           detail.status = 'failed';
-          report.issues.push({ nodeId, experimentId: id, code, message });
+          report.issues.push({ nodeId, experimentId: id, code, message, ...(path ? { path } : {}), ...details });
         };
         try {
           const exp = await read(join(cwd, 'experiments', `${id}.json`));
           validateExperiment(exp, node, id, adapterId);
-          detail.perturbations = await replay(exp, node, { cwd, probe, types, adapterId }, issue);
-          if (exp.simulated && detail.status !== 'failed') {
+          const baseline = baselines?.[exp.observed?.index];
+          const { perturbations, ...sample } = exp;
+          const simulated = exp.simulated || node.simulated || node.observation?.simulated;
+          const verified = !simulated && baseline && equal(sample, baseline);
+          await replay(exp, node, { cwd, probe, types, adapterId, strict }, issue, detail);
+          if (!verified && detail.status !== 'failed') {
             detail.status = 'unknown';
-            report.unknown.push({ nodeId, experimentId: id, code: 'EXPERIMENT_SIMULATED' });
+            const code = simulated ? 'EXPERIMENT_SIMULATED' : 'OBSERVATION_UNVERIFIED';
+            report.unknown.push({ nodeId, experimentId: id, code });
           }
         } catch (e) {
           if (e.code !== 'FILE_MISSING') issue(e.code ?? 'PROBE_FAILED', e.message);

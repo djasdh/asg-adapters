@@ -1,5 +1,6 @@
 // 随交付包分发。把可迁移的 runtime 引用在目标机器上转换成 ASG V1 的具体启动命令。
-import { execFileSync } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
+import { promisify } from 'node:util';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
@@ -26,7 +27,7 @@ function unpack(bundle, root, runtime) {
   return directory;
 }
 
-function launch(directory, root, id, python) {
+export function launch(directory, root, id, python) {
   const { kind, entry, args = [] } = read(join(directory, 'runtime.json'));
   const path = resolve(directory, entry);
   if (!existsSync(path)) throw Error(`运行入口不存在：${entry}`);
@@ -42,6 +43,13 @@ function launch(directory, root, id, python) {
   };
 }
 
+// 预检、探针和正式安装用同一份投影，业务 env 覆盖启动器提供的环境。
+export function bindTransport(transport, start) {
+  if (!transport?.runtime) return transport;
+  if (!start) throw Error('缺少运行包');
+  return { ...start, env: { ...start.env, ...transport.env } };
+}
+
 export function materialize(bundle, root, python) {
   const { id, runtime, sources, draft } = read(join(bundle, 'delivery.json'));
   const repo = join(root, 'data', 'adapter-repositories', id);
@@ -51,10 +59,7 @@ export function materialize(bundle, root, python) {
   const start = runtime && launch(unpack(bundle, root, runtime), root, id, python);
   const commands = new Set(), credentials = new Set();
   for (const source of Object.values(sources)) {
-    if (source.transport.runtime) {
-      if (!start) throw Error('缺少运行包');
-      source.transport = { ...start, env: { ...start.env, ...source.transport.env } };
-    }
+    source.transport = bindTransport(source.transport, start);
     const { command, env, headers } = source.transport;
     if (command) commands.add(command);
     for (const value of Object.values(env ?? headers ?? {})) {
@@ -96,6 +101,7 @@ export async function install(bundle, root, gateway, { testRoot = false, smoke =
   const spec = {
     target: { repository:alias, adapterId:id, packageSha256:record.packageSha256 },
     keys: [...new Set(record.capabilities.map(x => x.sourceId))],
+    types: record.objects,
     smoke: smoke ? read(join(bundle, 'delivery.json')).smoke : [],
   };
   const code = `import json
@@ -104,6 +110,11 @@ ack=install(spec['target'])
 caps=[]
 for key in spec['keys']:
     rows=discover(key, match='exact',limit=50)
+    if len(rows)==50:
+        seen={r['capability'].get('type') for r in rows if r['sourceId']==key}
+        for t in spec['types']:
+            if key==spec['target']['adapterId'] and t not in seen:
+                rows.extend(discover(key+':'+t,tool='object',match='exact'))
     for row in rows:
         if row['sourceId']==key:
             caps.append({k:row[k] for k in ('tool','sourceId','capability')})
@@ -114,23 +125,28 @@ for item in spec['smoke']:
             result=fetch(item['ref'])
             if result['type']!=item['type']: raise ValueError('对象类型错误')
         else:
-            result=search(item['query'],engines=[item['sourceId']])
+            engines=[row for row in caps if row['tool']=='search' and row['sourceId']==item['sourceId']]
+            result=search(item['query'],engines=engines,categories=engines)
             if not (result.get('results') if isinstance(result,dict) else result): raise ValueError('搜索无可核对结果')
         tests.append({'id':item['id'],'status':'executed'})
     except Exception as e:
         tests.append({'id':item['id'],'status':'error','code':getattr(e,'code',None),'message':str(e)[:250]})
 print('ASG_RESULT '+json.dumps({'ack':ack,'capabilities':caps,'smoke':tests}))`;
-  const stdout = execFileSync(process.execPath, [cli, '--root', root, 'python', '-c', code], {
-    cwd: root, env: { ...process.env, ASG_PYTHON: python }, encoding: 'utf8', timeout: 300000,
+  const { stdout } = await promisify(execFile)(process.execPath, [cli, '--root', root, 'python', '-c', code], {
+    cwd: root, env: { ...process.env, ASG_PYTHON: python }, encoding: 'utf8', timeout: 300000, maxBuffer: 8 << 20,
+  }).catch(error => {
+    // execFile 会把整个内嵌 Python 和目录数据放进 message；真正的拒绝原因位于 stderr。
+    const stderr = error.stderr?.trim();
+    if (stderr) error.message = stderr.match(/^AsgError: [\s\S]+/m)?.[0] ?? stderr;
+    throw error;
   });
   const line = stdout.split('\n').find(l => l.startsWith('ASG_RESULT '));
   if (!line) throw Error('网关未返回安装结果');
   const report = JSON.parse(line.slice(11));
   if (!report.ack.loaded || report.ack.packageSha256 !== record.packageSha256) throw Error('网关未加载当前交付包');
-  for (const cap of record.capabilities) {
-    if (!report.capabilities.some(x => x.tool === cap.tool && x.sourceId === cap.sourceId &&
-      (cap.tool !== 'object' || x.capability.type === cap.capability.type))) throw Error(`正式能力目录缺失：${JSON.stringify(cap)}`);
-  }
+  const absent = record.capabilities.filter(cap => !report.capabilities.some(x =>
+    x.tool === cap.tool && x.sourceId === cap.sourceId && (cap.tool !== 'object' || x.capability.type === cap.capability.type)));
+  if (absent.length) throw Error(`正式能力目录缺失：${JSON.stringify(absent)}`);
   write(join(repo, 'catalog/index.json'), [{ ...record, capabilities: report.capabilities }]);
   return { ...report, sources };
 }

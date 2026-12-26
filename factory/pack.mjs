@@ -154,9 +154,6 @@ async function opNode(root, request) {
     options.external = stringArray(request.external, "external");
   }
   if (request.define !== undefined) {
-    if (!isPlainObject(request.define) || !Object.values(request.define).every((item) => typeof item === "string")) {
-      throw new Error("define 必须是字符串键值对象");
-    }
     options.define = request.define;
   }
   try {
@@ -190,11 +187,6 @@ async function opPython(root, request) {
   const entry = resolveInCwd(root, request.entry, "entry");
   await requireFile(entry, "entry");
   const packages = stringArray(request.packages, "packages").map((item) => item.trim());
-  for (const spec of packages) {
-    if (!spec || spec.startsWith("-") || /[\0\r\n]/.test(spec)) {
-      throw new Error(`packages 包含非法包规格: ${JSON.stringify(spec)}`);
-    }
-  }
   const requirements = request.requirements === undefined
     ? null
     : resolveInCwd(root, request.requirements, "requirements");
@@ -252,16 +244,12 @@ async function opGo(root, request) {
   }
   const args = ["build", "-o", outfile];
   if (request.ldflags !== undefined) {
-    if (typeof request.ldflags !== "string") throw new Error("ldflags 必须是字符串");
     args.push("-ldflags", request.ldflags);
   }
   args.push(target);
   const env = {};
   for (const key of ["goos", "goarch"]) {
     if (request[key] === undefined) continue;
-    if (typeof request[key] !== "string" || !/^[a-z0-9]+$/.test(request[key])) {
-      throw new Error(`${key} 必须是合法的小写目标值`);
-    }
     env[key.toUpperCase()] = request[key];
   }
   await ensureParent(outfile);
@@ -383,22 +371,15 @@ async function opCustom(root, request) {
   const env = stringEnv(request.env);
   let result;
   if (typeof request.command === "string") {
-    if (!request.command.trim()) throw new Error("command 不能为空");
     result = await run(request.command, [], { cwd: workdir, env, shell: true });
-  } else if (Array.isArray(request.command) && request.command.length > 0
-    && request.command.every((item) => typeof item === "string") && request.command[0]) {
+  } else {
     const [command, ...args] = request.command;
     result = await run(resolveExecutable(root, command, "command[0]"), args, { cwd: workdir, env });
-  } else {
-    throw new Error("command 必须是非空字符串或字符串数组");
   }
   return { op: "custom", cwd: workdir, exitCode: 0, stdout: result.stdout, stderr: result.stderr };
 }
 
 async function opAssemble(root, request) {
-  if (!KINDS.has(request.kind)) {
-    throw new Error("kind 必须是 node、python 或 executable");
-  }
   const entry = runtimeRelative(request.entry, "entry");
   const args = request.args === undefined ? [] : stringArray(request.args, "args");
   const runtimeDir = join(root, "runtime");
@@ -431,11 +412,7 @@ function sha256File(file) {
   });
 }
 
-async function opBundle(root, request) {
-  const target = request.target;
-  if (typeof target !== "string" || !/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(target)) {
-    throw new Error("bundle 的 target 必须匹配 [A-Za-z0-9][A-Za-z0-9._-]*");
-  }
+export async function readRuntime(root) {
   const runtimeDir = join(root, "runtime");
   const runtimeText = await readFile(join(runtimeDir, "runtime.json"), "utf8").catch((error) => {
     if (error.code === "ENOENT") throw new Error("缺少 runtime/runtime.json，请先执行 assemble");
@@ -454,6 +431,13 @@ async function opBundle(root, request) {
   if (runtime.kind === "executable" && (entryInfo.mode & 0o111) === 0) {
     throw new Error(`可执行入口缺少执行权限: ${runtime.entry}`);
   }
+  return runtime;
+}
+
+async function opBundle(root, request) {
+  const target = request.target;
+  const runtimeDir = join(root, 'runtime');
+  await readRuntime(root);
   const outfile = request.outfile === undefined
     ? join(root, "dist", `runtime-${target}.tar.gz`)
     : resolveInCwd(root, request.outfile, "outfile");
@@ -507,15 +491,68 @@ const OPERATIONS = {
   bundle: opBundle,
 };
 
+// 只检查声明，不要求中间产物已由前一步生成。路径、数组、环境变量沿用打包器的解析规则。
+export function checkStep(step, issue, cwd = process.cwd()) {
+  if (!isPlainObject(step) || typeof step.op !== 'string' || !Object.hasOwn(OPERATIONS, step.op)) return issue('op', `不支持的 op: ${step?.op}`);
+  const check = (key, fn) => { try { fn(); } catch (e) { issue(key, e.message); } };
+  const { op, command } = step;
+  const root = resolve(cwd);
+  const required = { node:['entry'], python:['entry'], native:['entry'], assets:['from'],
+    java:['input','jar','name'], dotnet:['project','rid','name'] };
+  for (const key of new Set([...(required[op] ?? []), ...['cwd','outfile','targetDir','manifest','requirements','launcher','to','entry']
+    .filter(k => step[k] !== undefined && !(op === 'assemble' && k === 'entry'))])) {
+    check(key, () => resolveInCwd(root, step[key], key));
+  }
+  if (op === 'assemble') {
+    check('entry', () => runtimeRelative(step.entry));
+    if (!KINDS.has(step.kind)) issue('kind', 'kind 必须是 node、python 或 executable');
+  }
+  if (op === 'bundle' && (typeof step.target !== 'string' || !/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(step.target))) {
+    issue('target', 'bundle 的 target 必须匹配 [A-Za-z0-9][A-Za-z0-9._-]*');
+  }
+  if (op === 'custom') {
+    if (!(typeof command === 'string' && command.trim() || Array.isArray(command) && command[0] && command.every(x => typeof x === 'string'))) {
+      issue('command', 'command 必须是非空字符串或字符串数组');
+    }
+    check('env', () => stringEnv(step.env));
+    if (Array.isArray(command) && typeof command[0] === 'string') check('command[0]', () => resolveExecutable(root, command[0], 'command[0]'));
+  }
+  if (op === 'go') {
+    if (step.ldflags !== undefined && typeof step.ldflags !== 'string') issue('ldflags', 'ldflags 必须是字符串');
+    for (const key of ['goos','goarch']) {
+      if (step[key] !== undefined && (typeof step[key] !== 'string' || !/^[a-z0-9]+$/.test(step[key]))) issue(key, `${key} 必须是合法的小写目标值`);
+    }
+  }
+  if (op === 'node' && step.define !== undefined && (!isPlainObject(step.define) || Object.values(step.define).some(v=>typeof v !== 'string'))) {
+    issue('define','define 必须是字符串键值对象');
+  }
+  if (op === 'python' && Array.isArray(step.packages)) {
+    step.packages.forEach((spec,i) => {
+      if (typeof spec === 'string' && (!spec.trim() || /^-/.test(spec.trim()) || /[\0\r\n]/.test(spec.trim()))) {
+        issue(`packages[${i}]`, 'packages 包含非法包规格');
+      }
+    });
+  }
+  if (op === 'native' && Array.isArray(step.sources)) {
+    step.sources.forEach((v,i) => check(`sources[${i}]`, () => resolveInCwd(root, v, `sources[${i}]`)));
+  }
+  for (const key of ['python','go','compiler','cargo']) {
+    if (step[key] !== undefined) check(key, () => resolveExecutable(root, step[key], key));
+  }
+  for (const key of ['args','external','packages','sources','cflags','ldflags']) {
+    if (key === 'ldflags' && op === 'go') continue;
+    if (step[key] !== undefined) check(key, () => stringArray(step[key], key));
+  }
+}
+
 export async function pack(request, cwd = process.cwd()) {
   if (!isPlainObject(request)) throw new Error("request 必须是对象");
-  const handler = OPERATIONS[request.op];
-  if (!handler) throw new Error(`不支持的 op: ${String(request.op)}`);
   if (typeof cwd !== "string" || !cwd.trim()) throw new Error("cwd 必须是非空目录路径");
   const root = resolve(cwd);
+  checkStep(request, (_, message) => { throw Error(message); }, root);
   const info = await stat(root).catch(() => null);
   if (!info?.isDirectory()) throw new Error(`cwd 不是目录: ${cwd}`);
-  return handler(root, request);
+  return OPERATIONS[request.op](root, request);
 }
 
 async function runCli(argv) {

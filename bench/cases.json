@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {"query":"明天北京到上海还有高铁票吗","targets":["mcp-12306-mcp:object:tickets"]},
+    {"query":"查贵州茅台的股价","targets":["mcp-cn-a-stock:object:stock_brief","akshare-one-mcp:object:realtime_data","mcp-cn-a-stock:object:stock_medium","mcp-cn-a-stock:object:stock_full"]},
+    {"query":"帮我读这篇掘金文章","targets":["open-websearch:object:juejin_article"]},
+    {"query":"帮我提取视频的中文字幕","targets":["mcp-youtube-transcript:object:transcript","mcp-youtube-transcript:object:timed_transcript"]},
+    {"query":"找一篇关于注意力的论文","targets":["mcp-simple-arxiv:search","arxiv-latex-mcp:search","semantic-scholar-mcp-server:search","openalex-research-mcp:search","cnki-mcp:search","mcp-dblp:search"]},
+    {"query":"查询这趟列车的经停站","targets":["mcp-12306-mcp:object:route"]},
+    {"query":"这个视频有哪些语言的字幕","targets":["mcp-youtube-transcript:object:languages"]},
+    {"query":"查看这篇论文的完整正文","targets":["mcp-simple-arxiv:object:paper_text","arxiv-latex-mcp:object:paper"]},
+    {"query":"查一下这家上市公司的资产负债表","targets":["akshare-one-mcp:object:balance_sheet"]},
+    {"query":"我想在杭州找一份前端开发的工作","targets":["mcp-jobs:search"]},
+    {"query":"帮我找一张雪山的摄影图片","targets":["unsplash-mcp-server:search"]},
+    {"query":"给我看一下这个开源仓库的 README","targets":["open-websearch:object:github_readme"]},
+    {"query":"亚马逊买的东西快递到哪了","targets":["amazon-orders:object:tracking"]},
+    {"query":"查一下这本书的作者资料","targets":["open-library:object:author"]},
+    {"query":"我想看一下过去一周在 Strava 的运动汇总","targets":["mcp-strava:object:weekly_summary"]},
+    {"query":"明日方舟这个干员的技能是什么","targets":["prts-mcp:object:operator_skills"]},
+    {"query":"用谷歌地图规划一条驾车路线","targets":["mcp-google-map:object:route"]},
+    {"query":"帮我查下彩云天气发布的气象预警","targets":["mcp-caiyun-weather:object:weather_alerts"]},
+    {"query":"读取 Figma 设计稿里的这个节点","targets":["figma-context-mcp:object:figma_node"]},
+    {"query":"帮我找知网上有关电池的文献","targets":["cnki-mcp:search"]}
+  ],
+  "unrelated": [
+    "把卧室的灯调成暖黄色",
+    "请把客厅空调调到二十六度",
+    "给我的电动牙刷升级固件",
+    "让扫地机器人回充电座",
+    "给我家的猫粮机投放半份猫粮",
+    "帮我把这件毛衣的袖口缝好",
+    "给咖啡机设置双份浓缩",
+    "请将这张纸上的图案绣到手帕上",
+    "把这段话改写成一首七言绝句",
+    "请用小提琴演奏一段摇篮曲"
+  ]
+}
