@@ -1,0 +1,461 @@
+{
+  "before": {
+    "state": "generated",
+    "phase": "check",
+    "strict": true,
+    "model": "opencode-go/deepseek-v4.1-flash#low",
+    "revision": "55d4f47b8fbabe743bb7174b1faf5fa3d89f4fa8",
+    "prompt": "5194cc79a7a78c897cfce8208c179b423b25fb67ff4c68e14ee2585b7ca3d03b",
+    "attempts": 1,
+    "elapsedSeconds": 867.273,
+    "steps": 92,
+    "tokens": {
+      "input": 129589,
+      "output": 36575,
+      "reasoning": 59761,
+      "cacheRead": 7040512,
+      "cacheWrite": 0,
+      "total": 7266437
+    },
+    "listPriceUSD": 0.098361486,
+    "kit": {
+      "build": 3,
+      "invoke": 16,
+      "observe": 18,
+      "lint": 76,
+      "help": 1,
+      "replay": 1,
+      "resolve": 2,
+      "contrast": 3,
+      "roundtrip": 1
+    },
+    "lint": 76,
+    "lintStatus": {
+      "failed": 74,
+      "completed": 2
+    },
+    "lintIssueCounts": {
+      "NODE_INVALID": 1,
+      "INPUT_SOURCE_INVALID": 6,
+      "MARKER_MISMATCH": 3161,
+      "CALL_MISMATCH": 201,
+      "ASG_TYPE_MISMATCH": 188,
+      "EXPERIMENT_INVALID": 1,
+      "UNEXPECTED_ERROR": 15,
+      "ENTRY_INVALID": 3,
+      "ASG_TYPE_UNDECLARED": 173,
+      "OUTPUT_INVALID": 6
+    },
+    "lintSeconds": 18.752,
+    "firstLintPassed": 75,
+    "loaded": true,
+    "available": "full",
+    "capabilities": 10,
+    "tools": [
+      "get_album_cover",
+      "get_album_detail",
+      "get_album_songs",
+      "get_batch_song_urls",
+      "get_lyric",
+      "get_playlist_detail",
+      "get_song_detail",
+      "get_song_quality",
+      "get_song_url",
+      "search_music"
+    ],
+    "replay": {
+      "passed": 8,
+      "unknown": 2
+    },
+    "unknown": [
+      "search",
+      "playlist"
+    ],
+    "experiments": 17,
+    "evidence": {
+      "passed": 17
+    },
+    "perturbations": 0,
+    "sourceProbes": 0,
+    "skippedMarkers": null,
+    "roundtrips": {
+      "passed": 1,
+      "unknown": 1
+    },
+    "members": {
+      "passed": 2
+    }
+  },
+  "after": {
+    "state": "generated",
+    "phase": "check",
+    "strict": true,
+    "model": "opencode-go/deepseek-v4.1-flash#low",
+    "revision": "55d4f47b8fbabe743bb7174b1faf5fa3d89f4fa8",
+    "prompt": "5194cc79a7a78c897cfce8208c179b423b25fb67ff4c68e14ee2585b7ca3d03b",
+    "attempts": 1,
+    "elapsedSeconds": 278.543,
+    "steps": 39,
+    "tokens": {
+      "input": 65723,
+      "output": 17133,
+      "reasoning": 11956,
+      "cacheRead": 1608960,
+      "cacheWrite": 0,
+      "total": 1703772
+    },
+    "listPriceUSD": 0.03213873,
+    "kit": {
+      "build": 3,
+      "runtime": 1,
+      "probe": 1,
+      "invoke": 25,
+      "lint": 4,
+      "observe": 24,
+      "contrast": 12,
+      "roundtrip": 1
+    },
+    "lint": 4,
+    "lintStatus": {
+      "blocked": 1,
+      "failed": 2,
+      "completed": 1
+    },
+    "lintIssueCounts": {
+      "NODE_INVALID": 1,
+      "PERTURBATION_SOURCE_MISMATCH": 57
+    },
+    "lintSeconds": 1.052,
+    "firstLintPassed": 4,
+    "loaded": true,
+    "available": "full",
+    "capabilities": 10,
+    "tools": [
+      "get_album_cover",
+      "get_album_detail",
+      "get_album_songs",
+      "get_batch_song_urls",
+      "get_lyric",
+      "get_playlist_detail",
+      "get_song_detail",
+      "get_song_quality",
+      "get_song_url",
+      "search_music"
+    ],
+    "replay": {
+      "unknown": 1,
+      "passed": 9
+    },
+    "unknown": [
+      "search"
+    ],
+    "experiments": 21,
+    "evidence": {
+      "passed": 21
+    },
+    "perturbations": 57,
+    "sourceProbes": 0,
+    "skippedMarkers": 0,
+    "roundtrips": {
+      "passed": 1
+    },
+    "members": {
+      "passed": 2
+    }
+  },
+  "offline": [
+    {
+      "field": true,
+      "from": "content.0.text",
+      "status": "failed",
+      "baselines": 17,
+      "perturbations": 46,
+      "sourceProbes": 104,
+      "skippedMarkers": 0,
+      "detected": 46,
+      "example": {
+        "code": "PERTURBATION_SOURCE_MISMATCH",
+        "file": "experiments/song-0.json",
+        "path": "data.name",
+        "message": "单独扰动另一来源时输出才匹配",
+        "experimentId": "song-0",
+        "nodeId": "song",
+        "phase": "perturbation",
+        "baseline": "passed",
+        "declaredSource": "content.0.text.$json.name",
+        "output": "data.name",
+        "original": "晴天",
+        "injected": "晴天-asg-37",
+        "expected": "晴天-asg-37",
+        "actual": "晴天",
+        "candidateCount": 1,
+        "detectedSource": "structuredContent.result.$json.name",
+        "suggestion": "按实际读取路径修正 observe 的 from 并重新采集，或修正适配器读取路径"
+      }
+    },
+    {
+      "field": true,
+      "from": "structuredContent.result",
+      "status": "passed",
+      "baselines": 17,
+      "perturbations": 46,
+      "sourceProbes": 0,
+      "skippedMarkers": 0,
+      "detected": 0
+    },
+    {
+      "field": false,
+      "from": "content.0.text",
+      "status": "failed",
+      "baselines": 17,
+      "perturbations": 257,
+      "sourceProbes": 352,
+      "skippedMarkers": 0,
+      "detected": 257,
+      "example": {
+        "code": "PERTURBATION_SOURCE_MISMATCH",
+        "file": "experiments/song-0.json",
+        "path": "data.name",
+        "message": "单独扰动另一来源时输出才匹配",
+        "experimentId": "song-0",
+        "nodeId": "song",
+        "phase": "perturbation",
+        "baseline": "passed",
+        "declaredSource": "content.0.text.$json.name",
+        "output": "data.name",
+        "original": "晴天",
+        "injected": "晴天-asg-37",
+        "expected": "晴天-asg-37",
+        "actual": "晴天",
+        "candidateCount": 1,
+        "markerFrom": "content.0.text.$json",
+        "candidateFrom": "structuredContent.result.$json",
+        "detectedSource": "structuredContent.result.$json.name",
+        "suggestion": "按实际读取路径修正 observe 的 from 并重新采集，或修正适配器读取路径"
+      }
+    },
+    {
+      "field": false,
+      "from": "structuredContent.result",
+      "status": "passed",
+      "baselines": 17,
+      "perturbations": 257,
+      "sourceProbes": 0,
+      "skippedMarkers": 0,
+      "detected": 0
+    }
+  ],
+  "checks": [
+    {
+      "label": "歌曲《晴天》",
+      "ref": "wangkezun-qq-music@song=0039MnYb0qxYhV",
+      "status": "passed",
+      "expected": {
+        "mid": "0039MnYb0qxYhV",
+        "name": "晴天",
+        "singers": "周杰伦"
+      },
+      "actual": {
+        "mid": "0039MnYb0qxYhV",
+        "name": "晴天",
+        "singers": "周杰伦"
+      },
+      "type": "song"
+    },
+    {
+      "label": "歌曲《以父之名》",
+      "ref": "wangkezun-qq-music@song=001n4C3p1yv0FU",
+      "status": "passed",
+      "expected": {
+        "mid": "001n4C3p1yv0FU",
+        "name": "以父之名",
+        "singers": "周杰伦"
+      },
+      "actual": {
+        "mid": "001n4C3p1yv0FU",
+        "name": "以父之名",
+        "singers": "周杰伦"
+      },
+      "type": "song"
+    },
+    {
+      "label": "从歌曲读取专辑《叶惠美》",
+      "ref": "wangkezun-qq-music@album=000MkMni19ClKG",
+      "status": "passed",
+      "expected": {
+        "mid": "000MkMni19ClKG",
+        "name": "叶惠美",
+        "singers": "周杰伦"
+      },
+      "actual": {
+        "mid": "000MkMni19ClKG",
+        "name": "叶惠美",
+        "singers": "周杰伦"
+      },
+      "type": "album"
+    },
+    {
+      "label": "从专辑读取曲目表",
+      "ref": "wangkezun-qq-music@album_songs=000MkMni19ClKG",
+      "status": "passed",
+      "expected": {
+        "album_mid": "000MkMni19ClKG",
+        "song_count": 11
+      },
+      "actual": {
+        "album_mid": "000MkMni19ClKG",
+        "song_count": 11
+      },
+      "type": "album_songs"
+    },
+    {
+      "label": "曲目表第二首独立冷读",
+      "ref": "wangkezun-qq-music@song=000ZauFj0E8qi0",
+      "status": "passed",
+      "expected": {
+        "mid": "000ZauFj0E8qi0",
+        "name": "懦夫",
+        "album_mid": "000MkMni19ClKG"
+      },
+      "actual": {
+        "mid": "000ZauFj0E8qi0",
+        "name": "懦夫",
+        "album_mid": "000MkMni19ClKG"
+      },
+      "type": "song"
+    }
+  ],
+  "rates": {
+    "currency": "USD",
+    "unit": "百万 Token",
+    "input": 0.15,
+    "cacheRead": 0.003,
+    "outputIncludingReasoning": 0.6,
+    "source": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  "method": "固定上游仓库、提交、提示词及模型档位，每次均从全新目录生产，最多一次修复。上次在四路任务中执行，本次单项独立执行。动态上游响应与模型输出可能变化。 上游 Python MCP 依赖分别为 1.26.0 和 1.30.0。费用为工厂生成模型的公开单价折算，非订阅实际扣款。",
+  "lintTimeline": [
+    {
+      "index": 1,
+      "ms": 214,
+      "status": "blocked",
+      "codes": {}
+    },
+    {
+      "index": 2,
+      "ms": 194,
+      "status": "failed",
+      "codes": {
+        "NODE_INVALID": 1
+      }
+    },
+    {
+      "index": 3,
+      "ms": 330,
+      "status": "failed",
+      "codes": {
+        "PERTURBATION_SOURCE_MISMATCH": 57
+      },
+      "baselines": 21,
+      "perturbations": 57,
+      "sourceProbes": 103,
+      "skippedMarkers": 0
+    },
+    {
+      "index": 4,
+      "ms": 314,
+      "status": "completed",
+      "codes": {},
+      "baselines": 21,
+      "perturbations": 57,
+      "sourceProbes": 0,
+      "skippedMarkers": 0
+    }
+  ],
+  "sourceFeedbackToPassSeconds": 25.052,
+  "recollectionCalls": 12,
+  "relativeReductionPercent": {
+    "lint": 94.74,
+    "steps": 57.61,
+    "elapsedSeconds": 67.88,
+    "listPriceUSD": 67.33,
+    "totalTokens": 76.55
+  },
+  "offlineMethod": "17 份既有样本。字段组根据第 2 次历史诊断路径及最终响应重建映射；整对象组使用最终断言。对照只在临时副本中改动映射，两入口的完整诊断已对齐，副本中改写的断言不计作真实采集。",
+  "compatibility": [
+    {
+      "label": "旧引用兼容",
+      "ref": "wangkezun-qq-music@playback=0039MnYb0qxYhV?quality=128",
+      "status": "unsupported",
+      "code": "UNSUPPORTED_TYPE",
+      "reason": "[UNSUPPORTED_TYPE] 对象 wangkezun-qq-music@playback=0039MnYb0qxYhV?quality=128 读取失败：不支持的引用类型: playback"
+    },
+    {
+      "label": "旧引用兼容",
+      "ref": "wangkezun-qq-music@playback_batch=0039MnYb0qxYhV,001n4C3p1yv0FU?quality=128",
+      "status": "unsupported",
+      "code": "UNSUPPORTED_TYPE",
+      "reason": "[UNSUPPORTED_TYPE] 对象 wangkezun-qq-music@playback_batch=0039MnYb0qxYhV,001n4C3p1yv0FU?quality=128 读取失败：不支持的引用类型: playback_batch"
+    }
+  ],
+  "archiveInstall": {
+    "total": 1,
+    "loaded": 1,
+    "capabilities": 10,
+    "withAliases": 10
+  },
+  "archive": {
+    "name": "wangkezun-qq-music.tar.gz",
+    "sha256": "30adfb0f096884842ed0d5b23eac525b0d42ff5c148341ae0d56ca80a0c8c0a7",
+    "bytes": 10970088,
+    "target": "linux-x64"
+  },
+  "regression": {
+    "total": 100,
+    "aligned": 100,
+    "detected": 17,
+    "accepted": 82,
+    "newlyRejected": [
+      "clickhouse-clickhouse"
+    ],
+    "diagnostics": 365,
+    "unexpected": []
+  },
+  "priorRewriteRecheck": {
+    "aligned": 17,
+    "passed": 16,
+    "rejected": [
+      {
+        "adapterId": "wangkezun-qq-music",
+        "status": "failed",
+        "issues": {
+          "PERTURBATION_SOURCE_MISMATCH": 257
+        },
+        "replay": {
+          "baselines": 17,
+          "perturbations": 257,
+          "sourceProbes": 352,
+          "skippedMarkers": 0
+        }
+      }
+    ]
+  },
+  "caveats": [
+    "本次为单次对照，模型输出、上游可用性、运行依赖和并发环境会影响耗时和费用。",
+    "两包各有 10 条能力且绑定相同的 10 个上游工具。新包将 playback、playback_batch 改名为 song_url、song_urls，两个旧地址实测均不支持。包版本同为 0.1.0，比较件单独保存。",
+    "本次生成期间搜索上游返回 HTTP 500；6 份单曲与批量播放实验中的链接均为空。没有验证可播放性。",
+    "两个不同歌单参数的响应 id 都是 7011264，60 个条目均没有歌曲 MID，歌单身份和成员独立读取未验证。新包仅对专辑曲目声明了集合冷读。",
+    "历史 100 个工作区的 89 条原始反例仍全部检出。旧 ClickHouse 工作区的数组直映在增强预检下被拒绝；旧 Stack Overflow 失败稿另检出布尔字段映射问题。"
+  ],
+  "controlFilesVerified": 34,
+  "factoryChanges": {
+    "contract.mjs": "35564d058bf8edbc9fd2053f913562ccf8aa30a2dcef9b9174cdb82cc210487e",
+    "dag.mjs": "078b527b7097e0def45bf56282b98f59cd217e026fb39c9f470e122f320bfaba",
+    "diagnostics.mjs": "f69b199437616030c39ecfa1947160afb099b6c0e40f554f64a1892c65557818",
+    "kit.mjs": "95f2623f7f5c46638b4773fc1491fe28f711fd1ae54620a7abf91b5407d018fc",
+    "perturbation.mjs": "32a5c8b7df2fb40482ae37f1d24cf7d029278c00cae744062f63513e239ed741",
+    "probe.mjs": "b35373ec7e663fcd19b1fdd7316ad867c28b0e04ec32bd6dd12a5b4d67820fa5"
+  },
+  "started": "2026-12-26T11:29:30.276169+00:00",
+  "ended": "2026-12-26T11:34:09.297626+00:00"
+}

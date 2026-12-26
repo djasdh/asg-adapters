@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {"query": "帮我把 https://example.com/guide 这个网页用 Markdownify 转成 Markdown 保存下来", "targets": ["markdownify-mcp:object:webpage"]},
+    {"query": "用 DuckDuckGo 搜一下 2026 年欧洲热浪的新闻报道", "targets": ["duckduckgo-mcp-server:search"]},
+    {"query": "用 SearXNG 对 https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Example.jpg/320px-Example.jpg 做以图搜图，看看它出现在哪些网页", "targets": ["mcp-searxng:object:image_matches"]},
+    {"query": "用 Tavily 深度调研一下 2026 年固态电池的量产进展", "targets": ["tavily-mcp:object:research"]},
+    {"query": "查一下 junit:junit 在 Maven Central 上的最新版本号", "targets": ["maven-tools-mcp:object:latest_version"]},
+    {"query": "查一下 io.ktor:ktor-client-core 这个 Kotlin 库的最新版本", "targets": ["kotlin-lib-mcp:object:latest_version"]},
+    {"query": "帮我看一下这个 Rails 项目里 articles 控制器的路由定义", "targets": ["rails-ai-context:object:routes"]},
+    {"query": "用 Laravel Telescope 看一下今天凌晨到现在应用的运行概览", "targets": ["laravel-telescope-mcp:object:overview"]},
+    {"query": "帮我读取 RenderDoc 捕获文件 fixtures/vkcube.rdc 的基本信息", "targets": ["renderdoc-mcp:object:capture"]},
+    {"query": "用 Video Analyzer 读取 https://www.youtube.com/watch?v=jNQXAC9IVRw 的元数据、评论和章节信息", "targets": ["mcp-video-analyzer:object:metadata"]},
+    {"query": "查一下 Prometheus 里 node_load1 指标现在的值", "targets": ["prometheus-mcp:object:query_result"]},
+    {"query": "用 CSVQL 对 sample.csv 跑一条 SQL，统计每个城市的人数", "targets": ["csvql:object:query_result"]},
+    {"query": "查看一下 PostgreSQL 里 app 这个 schema 下有哪些表和字段", "targets": ["postgresql-mcp-server:object:schema"]},
+    {"query": "查一下 DuckDB 里 orders 表的字段结构和数据量", "targets": ["duckdb-mcp:object:table"]},
+    {"query": "帮我查一下巴西大豆最近的每日现货价格", "targets": ["agrobr-mcp:object:preco_diario"]},
+    {"query": "在 mcp-swiss 里查一下瑞士伯尔尼现在的空气质量", "targets": ["mcp-swiss:object:air-quality"]},
+    {"query": "用 google-trends-for-agent 看看美国区现在最热门的搜索趋势", "targets": ["google-trends-for-agent:object:trending_now"]},
+    {"query": "用 Google News 搜一下最近关于人工智能监管的新闻", "targets": ["google-news-trends-mcp:search"]},
+    {"query": "查一下 PMID 23193287 这篇论文在 NIH iCite 上的引用指标", "targets": ["pubmed-mcp-server:object:citation_metrics"]},
+    {"query": "帮我查一下苹果 AAPL 在 Borsa 上的最新报价", "targets": ["borsa-mcp:object:quote"]}
+  ],
+  "unrelated": [
+    "帮我把羽绒服卡住的拉链齿一点点理顺",
+    "夏天腌黄瓜时糖醋汁的比例怎么调比较爽口",
+    "阳台上的小番茄叶子发黄了，该怎么调整浇水频率",
+    "木头餐桌上有几道浅划痕，能用核桃仁擦掉吗",
+    "机械手表的表带扣松了，教我怎么自己紧一下",
+    "皮鞋被雨淋湿后应该怎样晾干才不会变形",
+    "毛巾用久了发硬，怎么洗才能重新变软",
+    "冰箱门胶条密封不严，怎么检查是不是老化了",
+    "自行车坐垫高度怎么调才骑着不累",
+    "教我用口琴吹一段简单的中文民谣旋律"
+  ]
+}

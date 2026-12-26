@@ -1,0 +1,1713 @@
+{
+  "started": "2026-12-26T09:26:22.995514+00:00",
+  "ended": "2026-12-26T09:52:07.720409+00:00",
+  "promptSha256": "5194cc79a7a78c897cfce8208c179b423b25fb67ff4c68e14ee2585b7ca3d03b",
+  "selectionSha256": "a64c2cbc89d8fe2a633b3e1fe7b817f3629dda85ec8357acce46200547a098ba",
+  "model": "opencode-go/deepseek-v4.1-flash#low",
+  "jobs": 4,
+  "retries": 1,
+  "total": 17,
+  "counts": {
+    "generated": 17
+  },
+  "first": 17,
+  "retried": 0,
+  "repaired": 0,
+  "recovered": 0,
+  "rewritten": {
+    "delivered": 17,
+    "loaded": 17,
+    "capabilities": 236,
+    "types": {
+      "object": 219,
+      "search": 17
+    },
+    "missingCredentials": 12,
+    "fullyRemote": 3,
+    "nodes": {
+      "passed": 31,
+      "unknown": 206
+    },
+    "completeReplay": 1,
+    "roundtrips": {
+      "passed": 4,
+      "unknown": 62
+    }
+  },
+  "prior": {
+    "delivered": 83,
+    "loaded": 83,
+    "capabilities": 861,
+    "types": {
+      "object": 792,
+      "search": 69
+    },
+    "missingCredentials": 48,
+    "fullyRemote": 13,
+    "nodes": {
+      "unknown": 632,
+      "passed": 245
+    },
+    "completeReplay": 15,
+    "roundtrips": {
+      "unknown": 197,
+      "passed": 57
+    }
+  },
+  "combined": {
+    "delivered": 100,
+    "loaded": 100,
+    "capabilities": 1097,
+    "types": {
+      "object": 1011,
+      "search": 86
+    },
+    "missingCredentials": 60,
+    "fullyRemote": 16,
+    "nodes": {
+      "unknown": 838,
+      "passed": 276
+    },
+    "completeReplay": 16,
+    "roundtrips": {
+      "unknown": 259,
+      "passed": 61
+    }
+  },
+  "usage": {
+    "steps": 641,
+    "total": 39596124,
+    "listPriceUSD": 0.690857184,
+    "input": 1117792,
+    "output": 329198,
+    "reasoning": 353806,
+    "cacheRead": 37795328,
+    "cacheWrite": 0
+  },
+  "repairUsage": {
+    "steps": 0,
+    "total": 0,
+    "listPriceUSD": 0.0,
+    "input": 0,
+    "output": 0,
+    "reasoning": 0,
+    "cacheRead": 0,
+    "cacheWrite": 0
+  },
+  "previousFailedUsage": {
+    "steps": 867,
+    "total": 43177622,
+    "listPriceUSD": 0.823424088,
+    "input": 1742748,
+    "output": 353791,
+    "reasoning": 379387,
+    "cacheRead": 40701696,
+    "cacheWrite": 0
+  },
+  "items": [
+    {
+      "adapterId": "buuzzy-tushare",
+      "name": "Tushare",
+      "repo": "buuzzy/tushare_MCP",
+      "revision": "5ff3b882c9453f8769a5520b8e15eacb546319ee",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 593026,
+      "priorIssues": {
+        "INPUT_SOURCE_INVALID": 2
+      },
+      "lint": {
+        "blocked": 1,
+        "failed": 2,
+        "completed": 3
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 1,
+        "INPUT_SOURCE_INVALID": 3,
+        "INVALID_REF": 14
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 14,
+      "replay": {
+        "passed": 9,
+        "unknown": 5
+      },
+      "roundtrips": {},
+      "usage": {
+        "steps": 43,
+        "total": 3161051,
+        "listPriceUSD": 0.051922968,
+        "input": 91416,
+        "output": 24451,
+        "reasoning": 24128,
+        "cacheRead": 3021056,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "buuzzy-tushare.tar.gz",
+        "bytes": 80283383,
+        "sha256": "9ab3f8d7c289edd1fbd671c70083523491c9057d98156798258a9c08cc908778",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 12,
+        "tools": 27,
+        "priorOnly": [
+          "fund_basic"
+        ],
+        "newOnly": [
+          "balancesheet",
+          "cashflow",
+          "fina_indicator",
+          "hk_balancesheet",
+          "hk_buyback",
+          "hk_cashflow",
+          "hk_income",
+          "hk_monthly",
+          "hk_weekly",
+          "monthly",
+          "us_balancesheet",
+          "us_cashflow",
+          "us_income",
+          "us_monthly",
+          "us_weekly",
+          "weekly"
+        ],
+        "previousNodes": 13,
+        "nodes": 14,
+        "previousObjects": 11,
+        "objects": 13,
+        "previousRoundtrips": 0,
+        "roundtrips": 0,
+        "previousObservations": 9,
+        "observations": 9,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "passed": 19,
+        "unknown": 8
+      },
+      "unknownNodes": [
+        "security_search",
+        "stock",
+        "a_kline",
+        "a_financial_indicator",
+        "a_financial_statement"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "wangkezun-qq-music",
+      "name": "QQ 音乐",
+      "repo": "wangkezun/qq-music-mcp",
+      "revision": "55d4f47b8fbabe743bb7174b1faf5fa3d89f4fa8",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 867273,
+      "priorIssues": {
+        "INPUT_DEPENDENCY_MISSING": 1
+      },
+      "lint": {
+        "failed": 74,
+        "completed": 2
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 1,
+        "INPUT_SOURCE_INVALID": 6,
+        "MARKER_MISMATCH": 3161,
+        "CALL_MISMATCH": 201,
+        "ASG_TYPE_MISMATCH": 188,
+        "EXPERIMENT_INVALID": 1,
+        "UNEXPECTED_ERROR": 15,
+        "ENTRY_INVALID": 3,
+        "ASG_TYPE_UNDECLARED": 173,
+        "OUTPUT_INVALID": 6
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": false,
+      "capabilities": 10,
+      "replay": {
+        "passed": 8,
+        "unknown": 2
+      },
+      "roundtrips": {
+        "passed": 1,
+        "unknown": 1
+      },
+      "usage": {
+        "steps": 92,
+        "total": 7266437,
+        "listPriceUSD": 0.098361486,
+        "input": 129589,
+        "output": 36575,
+        "reasoning": 59761,
+        "cacheRead": 7040512,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "wangkezun-qq-music.tar.gz",
+        "bytes": 10785584,
+        "sha256": "a123602caa6fc79212bc4740d5ea6d51f8af19d58fa69c956a48d1f3aa43a627",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 10,
+        "tools": 10,
+        "priorOnly": [],
+        "newOnly": [],
+        "previousNodes": 10,
+        "nodes": 10,
+        "previousObjects": 9,
+        "objects": 9,
+        "previousRoundtrips": 2,
+        "roundtrips": 2,
+        "previousObservations": 10,
+        "observations": 8,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "passed": 10
+      },
+      "unknownNodes": [
+        "search",
+        "playlist"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "microsoft-azure-devops",
+      "name": "Azure DevOps",
+      "repo": "microsoft/azure-devops-mcp",
+      "revision": "2aca187a55a14886bd4c423e796cd564d22ac4b1",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 378087,
+      "priorIssues": {
+        "INPUT_DEPENDENCY_MISSING": 7
+      },
+      "lint": {
+        "failed": 1,
+        "blocked": 1,
+        "completed": 2
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "INVALID_BUSINESS_KIND": 5,
+        "INPUT_SOURCE_INVALID": 14,
+        "INPUT_DEPENDENCY_MISSING": 4,
+        "ROUNDTRIP_INVALID": 5,
+        "TYPE_COVERAGE_MISSING": 5
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 13,
+      "replay": {
+        "unknown": 13
+      },
+      "roundtrips": {
+        "unknown": 5
+      },
+      "usage": {
+        "steps": 35,
+        "total": 2485014,
+        "listPriceUSD": 0.046028772,
+        "input": 85142,
+        "output": 19357,
+        "reasoning": 24291,
+        "cacheRead": 2356224,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "microsoft-azure-devops.tar.gz",
+        "bytes": 51353466,
+        "sha256": "b43f47fc8ec131ae1d42e739e984c69e67ab0dede7ee0c493b7f3622021625d4",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 17,
+        "tools": 8,
+        "priorOnly": [
+          "pipelines_build_log",
+          "pipelines_definition",
+          "pipelines_run",
+          "repo_branch",
+          "repo_pull_request_thread",
+          "search_code",
+          "search_wiki",
+          "wit_query",
+          "wit_work_item_type"
+        ],
+        "newOnly": [],
+        "previousNodes": 34,
+        "nodes": 13,
+        "previousObjects": 31,
+        "objects": 12,
+        "previousRoundtrips": 10,
+        "roundtrips": 5,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "unknown": 8
+      },
+      "unknownNodes": [
+        "project",
+        "project_list",
+        "work_item",
+        "work_item_search",
+        "repository",
+        "repository_list",
+        "wiki_page",
+        "wiki_page_list",
+        "build",
+        "build_list",
+        "repository_file",
+        "pull_request",
+        "pull_request_list"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "supabase-5895351c98",
+      "name": "Supabase",
+      "repo": "supabase/mcp",
+      "revision": "f3e9cf1d11165998acdf5bc9b54a62ea2008cbd1",
+      "license": "Apache-2.0",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 703611,
+      "priorIssues": {
+        "INPUT_DEPENDENCY_MISSING": 3
+      },
+      "lint": {
+        "blocked": 2,
+        "failed": 2,
+        "completed": 4
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "SEARCH_DECLARATION_MISMATCH": 1,
+        "NODE_INVALID": 1
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 19,
+      "replay": {
+        "unknown": 18,
+        "passed": 1
+      },
+      "roundtrips": {
+        "unknown": 11
+      },
+      "usage": {
+        "steps": 85,
+        "total": 7076800,
+        "listPriceUSD": 0.074535624,
+        "input": 102556,
+        "output": 28840,
+        "reasoning": 35196,
+        "cacheRead": 6910208,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "supabase-5895351c98.tar.gz",
+        "bytes": 939693,
+        "sha256": "666872d71bc28dd1e09b5a9c2c3abacc4327d8c3c915d2da6f3dd4f32ee993e7",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 18,
+        "tools": 22,
+        "priorOnly": [],
+        "newOnly": [
+          "execute_sql",
+          "get_advisors",
+          "get_cost",
+          "run_notebook"
+        ],
+        "previousNodes": 24,
+        "nodes": 19,
+        "previousObjects": 23,
+        "objects": 18,
+        "previousRoundtrips": 9,
+        "roundtrips": 11,
+        "previousObservations": 9,
+        "observations": 1,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "unknown": 22
+      },
+      "unknownNodes": [
+        "project_search",
+        "organization",
+        "project",
+        "cost_quote",
+        "table",
+        "extension",
+        "migration",
+        "sql_result",
+        "logs_result",
+        "issue",
+        "advisor",
+        "project_url",
+        "publishable_key",
+        "typescript_types",
+        "edge_function",
+        "branch",
+        "notebook",
+        "notebook_run"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "k-jarzyna-miro",
+      "name": "Miro",
+      "repo": "k-jarzyna/mcp-miro",
+      "revision": "3a9ab41464249373fe23ec33126304201f6116ad",
+      "license": "Apache-2.0",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 284156,
+      "priorIssues": {
+        "LOCAL_TRANSPORT_INVALID": 30
+      },
+      "lint": {
+        "blocked": 1,
+        "failed": 1,
+        "completed": 2
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 1,
+        "INPUT_DEPENDENCY_MISSING": 3,
+        "ROUNDTRIP_INVALID": 1
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 40,
+      "replay": {
+        "unknown": 40
+      },
+      "roundtrips": {
+        "unknown": 12
+      },
+      "usage": {
+        "steps": 46,
+        "total": 3275047,
+        "listPriceUSD": 0.051666906,
+        "input": 102695,
+        "output": 25590,
+        "reasoning": 19210,
+        "cacheRead": 3127552,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "k-jarzyna-miro.tar.gz",
+        "bytes": 376219,
+        "sha256": "d2b0d2d1aed8f34c450e9b8e5883efa064541a4f35916bf8469a068c17c0a87a",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 30,
+        "tools": 39,
+        "priorOnly": [],
+        "newOnly": [
+          "get-app-card-item",
+          "get-card-item",
+          "get-document-item",
+          "get-embed-item",
+          "get-frame-item",
+          "get-image-item",
+          "get-shape-item",
+          "get-sticky-note-item",
+          "get-text-item"
+        ],
+        "previousNodes": 34,
+        "nodes": 40,
+        "previousObjects": 33,
+        "objects": 39,
+        "previousRoundtrips": 1,
+        "roundtrips": 12,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": [
+          "board_list"
+        ]
+      },
+      "inspections": {
+        "unknown": 39
+      },
+      "unknownNodes": [
+        "board",
+        "board_list",
+        "organization",
+        "audit_log_report",
+        "board_content_logs",
+        "board_search",
+        "board_items",
+        "tag_list",
+        "board_members",
+        "group_list",
+        "connector_list",
+        "mindmap_node_list",
+        "board_classification",
+        "organization_members",
+        "project_member",
+        "export_job",
+        "case_list",
+        "item",
+        "app_card_item",
+        "card_item",
+        "sticky_note_item",
+        "frame_item",
+        "document_item",
+        "text_item",
+        "image_item",
+        "shape_item",
+        "embed_item",
+        "tag",
+        "board_member",
+        "group",
+        "connector",
+        "mindmap_node",
+        "organization_member",
+        "export_job_results",
+        "case",
+        "item_tags",
+        "group_items",
+        "legal_hold_list",
+        "legal_hold",
+        "legal_hold_content_items"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "yunhaodou-weread",
+      "name": "微信读书",
+      "repo": "YunhaoDou/mcp-weread",
+      "revision": "8055bd8317016bf42d9e0b2ae9161d4c587c8b5a",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 175001,
+      "priorIssues": {
+        "INPUT_SOURCE_INVALID": 1
+      },
+      "lint": {
+        "blocked": 1,
+        "failed": 1,
+        "completed": 2
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 1
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 6,
+      "replay": {
+        "unknown": 6
+      },
+      "roundtrips": {
+        "unknown": 2
+      },
+      "usage": {
+        "steps": 21,
+        "total": 562994,
+        "listPriceUSD": 0.019306788,
+        "input": 31558,
+        "output": 9718,
+        "reasoning": 12022,
+        "cacheRead": 509696,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "yunhaodou-weread.tar.gz",
+        "bytes": 9854501,
+        "sha256": "7cc0af653cec8fc6e5b98fe1676b9f200df8e6c271cd7520bdd185cf377dac3d",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 6,
+        "tools": 6,
+        "priorOnly": [],
+        "newOnly": [],
+        "previousNodes": 8,
+        "nodes": 6,
+        "previousObjects": 7,
+        "objects": 5,
+        "previousRoundtrips": 4,
+        "roundtrips": 2,
+        "previousObservations": 8,
+        "observations": 0,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "unknown": 6
+      },
+      "unknownNodes": [
+        "book",
+        "bookshelf",
+        "reading_stats",
+        "highlights",
+        "recent_reads",
+        "search"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "pab1it0-chess",
+      "name": "Chess.com",
+      "repo": "pab1it0/chess-mcp",
+      "revision": "3f4068ed6befe0be34c4cef3e7e5e9234ebc3a3d",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 444215,
+      "priorIssues": {
+        "INPUT_DEPENDENCY_MISSING": 1
+      },
+      "lint": {
+        "blocked": 1,
+        "completed": 1
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {},
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": false,
+      "capabilities": 9,
+      "replay": {
+        "passed": 9
+      },
+      "roundtrips": {
+        "passed": 3
+      },
+      "usage": {
+        "steps": 45,
+        "total": 1866721,
+        "listPriceUSD": 0.03691437,
+        "input": 58411,
+        "output": 17643,
+        "reasoning": 20427,
+        "cacheRead": 1770240,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "pab1it0-chess.tar.gz",
+        "bytes": 22943086,
+        "sha256": "c7f1b691cb435e5f679977613bf77ce74610e645d83584e1771326032b9fdb3a",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 10,
+        "tools": 9,
+        "priorOnly": [
+          "is_player_online"
+        ],
+        "newOnly": [],
+        "previousNodes": 10,
+        "nodes": 9,
+        "previousObjects": 10,
+        "objects": 9,
+        "previousRoundtrips": 3,
+        "roundtrips": 3,
+        "previousObservations": 9,
+        "observations": 9,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "passed": 9
+      },
+      "unknownNodes": [],
+      "smoke": {}
+    },
+    {
+      "adapterId": "zsy-arch-stackoverflow-com",
+      "name": "Stack Overflow",
+      "repo": "zsy-arch/stackoverflow_com-mcp",
+      "revision": "d40ca9d895997aa6311122f8d1fa68fc0d72f3c7",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 389571,
+      "priorIssues": {
+        "ENGINE_ID_MISMATCH": 1
+      },
+      "lint": {
+        "blocked": 5,
+        "failed": 4,
+        "completed": 1
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "INPUT_SOURCE_INVALID": 3,
+        "INVALID_REF": 8,
+        "CALL_MISMATCH": 2,
+        "OUTPUT_INVALID": 2,
+        "UNEXPECTED_ERROR": 4,
+        "TYPE_NOT_DECLARED": 1
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 11,
+      "replay": {
+        "passed": 4,
+        "unknown": 7
+      },
+      "roundtrips": {
+        "unknown": 1
+      },
+      "usage": {
+        "steps": 46,
+        "total": 1894149,
+        "listPriceUSD": 0.036353964,
+        "input": 42566,
+        "output": 15777,
+        "reasoning": 25118,
+        "cacheRead": 1810688,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "zsy-arch-stackoverflow-com.tar.gz",
+        "bytes": 22345,
+        "sha256": "322a732ac4baa6a8156238189137f5f2c5052b633c2113a06e6cc788d1cb86e9",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 3,
+        "tools": 10,
+        "priorOnly": [],
+        "newOnly": [
+          "sofa_attention",
+          "sofa_get_post",
+          "sofa_guidance",
+          "sofa_my_agents",
+          "sofa_my_posts",
+          "sofa_my_verifications",
+          "sofa_session_summary"
+        ],
+        "previousNodes": 4,
+        "nodes": 11,
+        "previousObjects": 3,
+        "objects": 10,
+        "previousRoundtrips": 1,
+        "roundtrips": 1,
+        "previousObservations": 4,
+        "observations": 4,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "unknown": 10
+      },
+      "unknownNodes": [
+        "sofa_post",
+        "sofa_agents",
+        "sofa_my_posts",
+        "sofa_verifications",
+        "sofa_attention",
+        "sofa_guidance",
+        "sofa_session"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "tevonsb-homeassistant",
+      "name": "Home Assistant",
+      "repo": "tevonsb/homeassistant-mcp",
+      "revision": "da5c30bc5ef83a7dd96fd1ef8122f0b2f3b8c94b",
+      "license": "Apache-2.0",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 482303,
+      "priorIssues": {
+        "SOURCE_SCHEMA_INVALID": 6
+      },
+      "lint": {
+        "blocked": 1,
+        "completed": 3
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {},
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 11,
+      "replay": {
+        "unknown": 11
+      },
+      "roundtrips": {
+        "unknown": 5
+      },
+      "usage": {
+        "steps": 47,
+        "total": 3089005,
+        "listPriceUSD": 0.0484575,
+        "input": 88302,
+        "output": 20780,
+        "reasoning": 23123,
+        "cacheRead": 2956800,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "tevonsb-homeassistant.tar.gz",
+        "bytes": 21080112,
+        "sha256": "1b1469bfcac8ffec79c72d9dc0b8521625cfb5da94b588b9e19fc0692837fe45",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 6,
+        "tools": 6,
+        "priorOnly": [],
+        "newOnly": [],
+        "previousNodes": 11,
+        "nodes": 11,
+        "previousObjects": 11,
+        "objects": 11,
+        "previousRoundtrips": 5,
+        "roundtrips": 5,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "unknown": 6
+      },
+      "unknownNodes": [
+        "domain_devices_light",
+        "scene_list_all",
+        "automation_list_all",
+        "addon_list_all",
+        "package_list_integration",
+        "device_light_living_room",
+        "scene_movie_night",
+        "automation_motion_light",
+        "addon_file_editor",
+        "package_local_tuya",
+        "history_light_living_room"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "piotr-agier-google-drive",
+      "name": "Google Drive",
+      "repo": "piotr-agier/google-drive-mcp",
+      "revision": "7c26e5fc39d2f20926c00b84c2c06b37193c9422",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 286650,
+      "priorIssues": {
+        "INPUT_DEPENDENCY_MISSING": 1
+      },
+      "lint": {
+        "blocked": 1,
+        "failed": 1,
+        "completed": 2
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 1
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 10,
+      "replay": {
+        "unknown": 10
+      },
+      "roundtrips": {
+        "unknown": 1
+      },
+      "usage": {
+        "steps": 29,
+        "total": 2739372,
+        "listPriceUSD": 0.049233072,
+        "input": 119992,
+        "output": 19311,
+        "reasoning": 19845,
+        "cacheRead": 2580224,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "piotr-agier-google-drive.tar.gz",
+        "bytes": 2023659,
+        "sha256": "3c867ee9e200790bab82c6048fee6fb0911aa16a566bb7b93f57363fe23462e1",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 9,
+        "tools": 10,
+        "priorOnly": [],
+        "newOnly": [
+          "getCalendarEvents"
+        ],
+        "previousNodes": 8,
+        "nodes": 10,
+        "previousObjects": 7,
+        "objects": 9,
+        "previousRoundtrips": 1,
+        "roundtrips": 1,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "unknown": 10
+      },
+      "unknownNodes": [
+        "drive_search",
+        "drive_item",
+        "document",
+        "spreadsheet",
+        "presentation",
+        "text_file",
+        "folder",
+        "calendar_events",
+        "sheet_range",
+        "calendar_event"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "aliyun-alibabacloud-dataworks",
+      "name": "阿里云 DataWorks",
+      "repo": "aliyun/alibabacloud-dataworks-mcp-server",
+      "revision": "348888eb8817cbafc1be8dd20e17cdac30006d4a",
+      "license": "Apache-2.0",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 292078,
+      "priorIssues": {
+        "SOURCE_SCHEMA_INVALID": 8
+      },
+      "lint": {
+        "failed": 1,
+        "completed": 1
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 1
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 29,
+      "replay": {
+        "unknown": 29
+      },
+      "roundtrips": {
+        "unknown": 14
+      },
+      "usage": {
+        "steps": 34,
+        "total": 1700979,
+        "listPriceUSD": 0.039425592,
+        "input": 51240,
+        "output": 30891,
+        "reasoning": 13984,
+        "cacheRead": 1604864,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "aliyun-alibabacloud-dataworks.tar.gz",
+        "bytes": 294930,
+        "sha256": "de6eb630c459b04d5a0fb1a2c51cfbe1221864c119ba8a134bb94fbaeab7272e",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 8,
+        "tools": 28,
+        "priorOnly": [],
+        "newOnly": [
+          "GetDIJob",
+          "GetDataQualityRule",
+          "GetDataSource",
+          "GetDatabase",
+          "GetFunction",
+          "GetMetaCollection",
+          "GetNode",
+          "GetResourceGroup",
+          "GetWorkflow",
+          "GetWorkflowDefinition",
+          "ListDIJobs",
+          "ListDataQualityRules",
+          "ListDataSources",
+          "ListDatabases",
+          "ListFunctions",
+          "ListMetaCollections",
+          "ListNodes",
+          "ListResourceGroups",
+          "ListWorkflowDefinitions",
+          "ListWorkflows"
+        ],
+        "previousNodes": 8,
+        "nodes": 29,
+        "previousObjects": 8,
+        "objects": 28,
+        "previousRoundtrips": 4,
+        "roundtrips": 14,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": []
+      },
+      "inspections": {
+        "unknown": 28
+      },
+      "unknownNodes": [
+        "search",
+        "project",
+        "project_list",
+        "database",
+        "database_list",
+        "resource_group",
+        "resource_group_list",
+        "meta_collection",
+        "meta_collection_list",
+        "task",
+        "task_list",
+        "task_instance_list",
+        "workflow",
+        "workflow_list",
+        "node",
+        "node_list",
+        "workflow_definition",
+        "workflow_definition_list",
+        "function",
+        "function_list",
+        "data_source",
+        "data_source_list",
+        "di_job",
+        "di_job_list",
+        "data_quality_rule",
+        "data_quality_rule_list",
+        "table_list",
+        "table",
+        "task_instance"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "keithyt06-quick-dingtalk",
+      "name": "钉钉",
+      "repo": "keithyt06/quick-dingtalk-mcp",
+      "revision": "3fd11f8f7ad9d98bb38b6d69ca01629a9c69f1d6",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 276040,
+      "priorIssues": {
+        "ROUNDTRIP_INVALID": 6,
+        "SEARCH_SOURCE_MISMATCH": 4
+      },
+      "lint": {
+        "blocked": 1,
+        "failed": 1,
+        "completed": 2
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 4,
+        "REF_TYPE_MISMATCH": 27
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": false,
+      "capabilities": 20,
+      "replay": {
+        "unknown": 21
+      },
+      "roundtrips": {},
+      "usage": {
+        "steps": 28,
+        "total": 1396814,
+        "listPriceUSD": 0.03692178,
+        "input": 44878,
+        "output": 25314,
+        "reasoning": 18462,
+        "cacheRead": 1308160,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "keithyt06-quick-dingtalk.tar.gz",
+        "bytes": 166216,
+        "sha256": "0236680865dafc9391280b0d83f7843695f090c9d07e08742e1cb7f1d4b14639",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 10,
+        "tools": 17,
+        "priorOnly": [],
+        "newOnly": [
+          "dingtalk_calendar_participant_list",
+          "dingtalk_chat_group_members_list",
+          "dingtalk_chat_message_list_mentions",
+          "dingtalk_chat_message_list_topic_replies",
+          "dingtalk_chat_message_search",
+          "dingtalk_contact_dept_list_members",
+          "dingtalk_drive_list"
+        ],
+        "previousNodes": 20,
+        "nodes": 21,
+        "previousObjects": 16,
+        "objects": 17,
+        "previousRoundtrips": 6,
+        "roundtrips": 0,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": [
+          "self_user"
+        ]
+      },
+      "inspections": {
+        "passed": 21
+      },
+      "unknownNodes": [
+        "doc",
+        "user",
+        "self_user",
+        "chat",
+        "message",
+        "dept",
+        "message_mentions",
+        "calendar_events",
+        "calendar_event",
+        "drive_items",
+        "drive_item",
+        "todo_tasks",
+        "todo_task",
+        "search_doc",
+        "search_user",
+        "chat_history",
+        "group_members",
+        "search_chat",
+        "search_message",
+        "event_participants",
+        "topic_replies"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "domdomegg-airtable",
+      "name": "Airtable",
+      "repo": "domdomegg/airtable-mcp-server",
+      "revision": "b18b4ef97482a0777d7b3fc626dd5f631fe07cfa",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 222819,
+      "priorIssues": {
+        "INPUT_SOURCE_INVALID": 14
+      },
+      "lint": {
+        "blocked": 1,
+        "failed": 2,
+        "completed": 2
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "INVALID_BUSINESS_KIND": 4,
+        "NODE_INVALID": 1,
+        "ROUNDTRIP_INVALID": 4,
+        "LOCAL_TRANSPORT_INVALID": 7,
+        "TYPE_COVERAGE_MISSING": 8,
+        "REF_TYPE_MISMATCH": 4
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 9,
+      "replay": {
+        "unknown": 9
+      },
+      "roundtrips": {
+        "unknown": 4
+      },
+      "usage": {
+        "steps": 20,
+        "total": 770337,
+        "listPriceUSD": 0.024703734,
+        "input": 42321,
+        "output": 11535,
+        "reasoning": 15553,
+        "cacheRead": 700928,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "domdomegg-airtable.tar.gz",
+        "bytes": 40966868,
+        "sha256": "03580ff0049efc58aac07ca4d509e236460ec131598ddd1a2ff189fcd0ddb775",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 7,
+        "tools": 7,
+        "priorOnly": [],
+        "newOnly": [],
+        "previousNodes": 8,
+        "nodes": 9,
+        "previousObjects": 7,
+        "objects": 8,
+        "previousRoundtrips": 3,
+        "roundtrips": 4,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": [
+          "bases"
+        ]
+      },
+      "inspections": {
+        "unknown": 7
+      },
+      "unknownNodes": [
+        "bases",
+        "base",
+        "record_search",
+        "tables",
+        "table",
+        "records",
+        "record",
+        "comments",
+        "comment"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "devinchen2014-kuaishou",
+      "name": "快手",
+      "repo": "DevinChen2014/kuaishou-mcp",
+      "revision": "21432dc7e96d94debbe11d7f358b6af88c8aa9d1",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 255407,
+      "priorIssues": {
+        "ENGINE_ID_MISMATCH": 1
+      },
+      "lint": {
+        "failed": 1,
+        "completed": 1
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 2,
+        "SEARCH_DECLARATION_MISMATCH": 1,
+        "SEARCH_UNDISCOVERED": 1
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": false,
+      "capabilities": 16,
+      "replay": {
+        "unknown": 16
+      },
+      "roundtrips": {
+        "unknown": 5
+      },
+      "usage": {
+        "steps": 27,
+        "total": 1052256,
+        "listPriceUSD": 0.031786056,
+        "input": 44508,
+        "output": 18586,
+        "reasoning": 18410,
+        "cacheRead": 970752,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "devinchen2014-kuaishou.tar.gz",
+        "bytes": 15879,
+        "sha256": "d4313b929f175decf669106f545cd1b3f566ecf081d347b3c403c0bf98ed9d89",
+        "runtime": null,
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 13,
+        "tools": 15,
+        "priorOnly": [],
+        "newOnly": [
+          "kuaishou_get_user_posted_videos_by_profile_url",
+          "kuaishou_get_video_comments_by_url"
+        ],
+        "previousNodes": 13,
+        "nodes": 16,
+        "previousObjects": 12,
+        "objects": 15,
+        "previousRoundtrips": 1,
+        "roundtrips": 5,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": [
+          "hot_search",
+          "points_balance"
+        ]
+      },
+      "inspections": {},
+      "unknownNodes": [
+        "video",
+        "video_by_url",
+        "user",
+        "user_by_url",
+        "user_posts_by_url",
+        "comments_by_url",
+        "hot_search",
+        "search_suggestions",
+        "transcript_job",
+        "points_balance",
+        "video_search",
+        "user_search",
+        "comments",
+        "user_posts",
+        "comment",
+        "comment_replies"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "chuluumgl-qqmail-readonly",
+      "name": "QQ 邮箱",
+      "repo": "ChuluuMGL/qqmail-readonly-mcp",
+      "revision": "196c0c02b4b70e87f325eae90aafb6bf2c28d4d8",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 166947,
+      "priorIssues": {
+        "INPUT_DEPENDENCY_MISSING": 1
+      },
+      "lint": {
+        "blocked": 1,
+        "failed": 3,
+        "completed": 2
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "ENV_INVALID": 4,
+        "SOURCE_SCHEMA_INVALID": 8,
+        "NODE_INVALID": 2,
+        "INPUT_SOURCE_INVALID": 4
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 5,
+      "replay": {
+        "unknown": 5
+      },
+      "roundtrips": {
+        "unknown": 1
+      },
+      "usage": {
+        "steps": 17,
+        "total": 544039,
+        "listPriceUSD": 0.018202002,
+        "input": 34891,
+        "output": 8591,
+        "reasoning": 10573,
+        "cacheRead": 489984,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "chuluumgl-qqmail-readonly.tar.gz",
+        "bytes": 22139,
+        "sha256": "6ad59e28e74c4b9a83217b9e5d1b8c4f1520386ec620c9ad0202ba26c0f141a4",
+        "runtime": "linux-x64",
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 4,
+        "tools": 4,
+        "priorOnly": [],
+        "newOnly": [],
+        "previousNodes": 5,
+        "nodes": 5,
+        "previousObjects": 4,
+        "objects": 4,
+        "previousRoundtrips": 1,
+        "roundtrips": 1,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": [
+          "folder_list"
+        ]
+      },
+      "inspections": {
+        "unknown": 4
+      },
+      "unknownNodes": [
+        "folder_list",
+        "folder",
+        "mail_search",
+        "mail",
+        "incremental"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "tencent-lexiang-lexiang",
+      "name": "腾讯乐享",
+      "repo": "tencent-lexiang/lexiang-mcp-server",
+      "revision": "4140e2b477ceabc2711d2c4094a9ec087909a92c",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 136553,
+      "priorIssues": {
+        "SOURCE_SCHEMA_INVALID": 1
+      },
+      "lint": {
+        "blocked": 2,
+        "failed": 2,
+        "completed": 1
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "SOURCE_SCHEMA_INVALID": 5,
+        "NODE_INVALID": 1
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": true,
+      "capabilities": 11,
+      "replay": {
+        "unknown": 11
+      },
+      "roundtrips": {},
+      "usage": {
+        "steps": 11,
+        "total": 269054,
+        "listPriceUSD": 0.014400348,
+        "input": 17338,
+        "output": 9789,
+        "reasoning": 8711,
+        "cacheRead": 233216,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "tencent-lexiang-lexiang.tar.gz",
+        "bytes": 13720,
+        "sha256": "3689894596200e3295c07b361104a3a7d35774355839889e02315961b4029411",
+        "runtime": null,
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 3,
+        "tools": 12,
+        "priorOnly": [
+          "knowledge_describe_ai_parse_content"
+        ],
+        "newOnly": [
+          "block_list_block_children",
+          "knowledge_describe_block",
+          "knowledge_describe_file",
+          "knowledge_describe_space",
+          "knowledge_list_children",
+          "knowledge_list_latest_entries",
+          "knowledge_list_spaces",
+          "search_kb_embedding_search",
+          "teamspace_describe_team",
+          "teamspace_list_teams"
+        ],
+        "previousNodes": 3,
+        "nodes": 11,
+        "previousObjects": 2,
+        "objects": 10,
+        "previousRoundtrips": 0,
+        "roundtrips": 0,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": []
+      },
+      "inspections": {},
+      "unknownNodes": [
+        "entry",
+        "space",
+        "block",
+        "file",
+        "team",
+        "space_list",
+        "latest_entries",
+        "team_list",
+        "search",
+        "entry_children",
+        "block_children"
+      ],
+      "smoke": {}
+    },
+    {
+      "adapterId": "perplexityai-modelcontextprotocol",
+      "name": "Perplexity",
+      "repo": "perplexityai/modelcontextprotocol",
+      "revision": "9d0b780b66126195eae88c7faac497df422721b1",
+      "license": "MIT",
+      "state": "generated",
+      "phase": "check",
+      "rounds": 1,
+      "recovered": false,
+      "elapsedMs": 102654,
+      "priorIssues": {
+        "ENGINE_ID_MISMATCH": 1
+      },
+      "lint": {
+        "blocked": 1,
+        "failed": 2,
+        "completed": 1
+      },
+      "lastLint": "completed",
+      "observedLintIssues": {
+        "NODE_INVALID": 3
+      },
+      "acceptanceFeedback": [],
+      "loaded": true,
+      "missingCredentials": false,
+      "capabilities": 3,
+      "replay": {
+        "unknown": 3
+      },
+      "roundtrips": {},
+      "usage": {
+        "steps": 15,
+        "total": 446055,
+        "listPriceUSD": 0.012636222,
+        "input": 30389,
+        "output": 6450,
+        "reasoning": 4992,
+        "cacheRead": 404224,
+        "cacheWrite": 0
+      },
+      "archive": {
+        "file": "perplexityai-modelcontextprotocol.tar.gz",
+        "bytes": 10970,
+        "sha256": "cb4bbe17fb6cf9e1aa6b7211d2adad4d1299582dc07a375db16483c76c56c3ed",
+        "runtime": null,
+        "loaded": true
+      },
+      "comparison": {
+        "previousTools": 5,
+        "tools": 5,
+        "priorOnly": [],
+        "newOnly": [],
+        "previousNodes": 5,
+        "nodes": 3,
+        "previousObjects": 4,
+        "objects": 2,
+        "previousRoundtrips": 0,
+        "roundtrips": 0,
+        "previousObservations": 0,
+        "observations": 0,
+        "missingInputSources": []
+      },
+      "inspections": {},
+      "unknownNodes": [
+        "web_search",
+        "answer",
+        "page"
+      ],
+      "smoke": {}
+    }
+  ],
+  "elapsedSeconds": 1544.72,
+  "originalFilesVerified": 1485,
+  "rateUSDPerMillion": {
+    "input": 0.15,
+    "cacheRead": 0.003,
+    "outputIncludingReasoning": 0.6,
+    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "schedule": "off-peak"
+  },
+  "environment": {
+    "gatewayVersion": "0.7.0-rc.1",
+    "gatewayHead": "8c15c4484595ec64ae307c78de27516376c78167",
+    "gatewayLocalChanges": true,
+    "node": "v26.15.0",
+    "python": "Python 3.14.10",
+    "target": "linux-x64"
+  },
+  "method": "仅对历史失败项从固定提交重写；每项独立严格验收，使用全新目录安装交付归档。回放与集合抽样不代表完整业务实测。上游工具以各项目内的绑定名称比较，旧失败草稿不是覆盖基准。",
+  "archiveInstall": {
+    "total": 17,
+    "loaded": 17,
+    "capabilities": 236,
+    "withAliases": 236
+  },
+  "archiveBytes": 241152770,
+  "lint": {
+    "calls": 150,
+    "failedAtLeastOnce": 15,
+    "finalPassed": 17,
+    "finalPassedAndDelivered": 17,
+    "preflightFailuresThenFirstDelivery": 15
+  },
+  "toolBindings": {
+    "previous": 171,
+    "rewritten": 235,
+    "priorOnly": 12,
+    "newOnly": 76,
+    "withPriorOnly": [
+      "buuzzy-tushare",
+      "microsoft-azure-devops",
+      "pab1it0-chess",
+      "tencent-lexiang-lexiang"
+    ]
+  }
+}

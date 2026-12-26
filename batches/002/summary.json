@@ -1,0 +1,120 @@
+{
+  "batch": "002-20261225-013203",
+  "model": "opencode-go/deepseek-v4.1-flash#high",
+  "promptSha256": "a30ae1bb23e73d4ad0d4c94e3d70aa2cdbe30b4c4afd5658d17349393f8a8479",
+  "selectionSha256": "c1cbbe08f4558d6ca141823cae001d4e966a67ad5fb27d59ffc6d1d98761a8d7",
+  "gateway": {
+    "version": "0.7.0-rc.1",
+    "revision": "8c15c4484595ec64ae307c78de27516376c78167"
+  },
+  "generation": {
+    "total": 100,
+    "first": {
+      "generated": 91,
+      "failed": 7,
+      "interrupted": 2
+    },
+    "firstErrors": {
+      "OpenCode_exit_1": 2,
+      "EACCES": 5
+    },
+    "retry": {
+      "generated": 7
+    },
+    "recovered": [
+      "figma-context-mcp",
+      "mcp-crypto-price"
+    ],
+    "final": {
+      "generated": 100
+    }
+  },
+  "batchEnd": {
+    "source": "批次刚结束时的汇总记录",
+    "deployment": {"runtimeBytes": 4401420969},
+    "replay": {
+      "adapters": {"passed": 53, "unknown": 47},
+      "nodes": {"total": 1049, "passed": 549, "unknown": 500}
+    },
+    "smoke": {"executed": 0}
+  },
+  "retained": {
+    "source": "当前留存的 100 份 report.json，含批次结束后更新的报告",
+    "reportsModifiedAfterBatchEnd": [
+      "akshare-one-mcp",
+      "cnki-mcp",
+      "mcp-jobs",
+      "whatsapp-mcp"
+    ],
+    "deployment": {
+      "fullyRemote": 22,
+      "runtimes": {"linux-x64": 78},
+      "runtimeBytes": 4408452345,
+      "dependencyNodes": 447
+    },
+    "replay": {
+      "adapters": {"passed": 53, "unknown": 47},
+      "nodes": {"total": 1054, "passed": 550, "unknown": 504},
+      "unknownReasons": {"EXPERIMENT_SIMULATED": 868, "EVIDENCE_MISSING": 1},
+      "evidence": {"passed": 1150, "unknown": 868}
+    },
+    "inspections": {"passed": 476, "unknown": 300},
+    "installed": 100,
+    "loaded": 100,
+    "available": {"full": 62, "none": 38},
+    "smoke": {"executed": 10, "adapterId": "akshare-one-mcp"},
+    "capabilities": {"object": 866, "search": 75},
+    "objectsWithoutDescription": 444,
+    "searchesWithDefaultDescription": 63,
+    "reportedCapabilitiesWithAliases": 0
+  },
+  "recordedUsage": {
+    "adapters": 99,
+    "steps": 4229,
+    "input": 13411324,
+    "output": 2571923,
+    "reasoning": 2929073,
+    "cache": {
+      "read": 517839232,
+      "write": 0
+    }
+  },
+  "discovery": {
+    "snapshot": "retained",
+    "node": "v26.15.0",
+    "catalogSha256": "222433d691d22a015c7433a890ecb7d072102e602770f208dde7dffff0a3191b",
+    "casesSha256": "ca6574003a676d4dae0ad9b47d66ab2382e00661275e22e4b86a0da61561e016",
+    "candidatesSha256": "5c198c491dc19b20edb1bf378c2703a130b3b7acd92778cfcdd80ef2ea228bc4",
+    "natural": {
+      "total": 20,
+      "top1": 0,
+      "top3": 0,
+      "top5": 0,
+      "noTarget": 0
+    },
+    "negative": {
+      "total": 10,
+      "falsePositives": 0
+    },
+    "exact": {
+      "total": 941,
+      "top1": 941,
+      "failedIds": [],
+      "sources": 175,
+      "sourceTop1": 175,
+      "failedSources": []
+    }
+  },
+  "live5": {
+    "samples": {
+      "passed": 25
+    },
+    "objects": {
+      "direct": 23,
+      "oneHop": 70,
+      "overlap": 4,
+      "unique": 89,
+      "verifiedOneHop": 70
+    }
+  }
+}

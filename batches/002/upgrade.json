@@ -1,0 +1,868 @@
+{
+  "model": "opencode-go/deepseek-v4.1-flash#high",
+  "metadataSha256": "ae1a53d08670b70a3fe2bd62e11ba9fc689f6f8fde84eead20f2dc019ffda3d7",
+  "oldSelectionSha256": "c1cbbe08f4558d6ca141823cae001d4e966a67ad5fb27d59ffc6d1d98761a8d7",
+  "upgrade": {
+    "model": "opencode-go/deepseek-v4.1-flash#high",
+    "generated": 95,
+    "attempts": 117,
+    "extraReview": [
+      "bitview",
+      "google-keyword-planner-mcp",
+      "google-news-trends-mcp",
+      "mcp-searxng",
+      "mcp-simple-pubmed"
+    ],
+    "tokens": {
+      "input": 220219,
+      "output": 110523,
+      "reasoning": 318536,
+      "cache": {
+        "read": 0,
+        "write": 0
+      }
+    },
+    "listPriceUSD": 0.290468,
+    "scope": "补充描述和别名；费用仅含独立 CLI 的 117 次尝试，不含另行复核、旧包生成或其他工程任务。真实安装与声明检查不代表业务实测。",
+    "compatibility": {
+      "adapters": 100,
+      "idChanged": 0,
+      "removedObjects": 0,
+      "refSyntaxChanged": 0,
+      "placeholderOnly": 0,
+      "examplesChanged": 0,
+      "removedSearch": 0,
+      "addedSearch": 0,
+      "manualRegression": 0
+    },
+    "installation": {
+      "total": 100,
+      "loaded": 100,
+      "capabilities": 941,
+      "withAliases": 941
+    }
+  },
+  "checks": {
+    "control-lexical": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "5c198c491dc19b20edb1bf378c2703a130b3b7acd92778cfcdd80ef2ea228bc4",
+      "casesSha256": "ca6574003a676d4dae0ad9b47d66ab2382e00661275e22e4b86a0da61561e016",
+      "natural": {
+        "total": 20,
+        "top1": 7,
+        "top3": 10,
+        "top5": 10,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 0
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": false,
+        "queries": 0,
+        "passages": 0,
+        "errors": 0
+      }
+    },
+    "control-e5": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "5c198c491dc19b20edb1bf378c2703a130b3b7acd92778cfcdd80ef2ea228bc4",
+      "casesSha256": "ca6574003a676d4dae0ad9b47d66ab2382e00661275e22e4b86a0da61561e016",
+      "natural": {
+        "total": 20,
+        "top1": 9,
+        "top3": 12,
+        "top5": 14,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 0
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": true,
+        "queries": 30,
+        "passages": 941,
+        "errors": 0
+      }
+    },
+    "holdout-lexical": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "5c198c491dc19b20edb1bf378c2703a130b3b7acd92778cfcdd80ef2ea228bc4",
+      "casesSha256": "83f98c09ff97bc45a727c1fa8ad1a18273ef976e2f0141ea4a906d3f12881ac4",
+      "natural": {
+        "total": 32,
+        "top1": 21,
+        "top3": 23,
+        "top5": 24,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 0
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": false,
+        "queries": 0,
+        "passages": 0,
+        "errors": 0
+      }
+    },
+    "holdout-e5": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "5c198c491dc19b20edb1bf378c2703a130b3b7acd92778cfcdd80ef2ea228bc4",
+      "casesSha256": "83f98c09ff97bc45a727c1fa8ad1a18273ef976e2f0141ea4a906d3f12881ac4",
+      "natural": {
+        "total": 32,
+        "top1": 19,
+        "top3": 27,
+        "top5": 28,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 1
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": true,
+        "queries": 42,
+        "passages": 941,
+        "errors": 0
+      }
+    },
+    "cards-control-lexical": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "f3b928aa2b0a9002433ce6af3056b119f0c13bb0fa9a38734ae56b7a89ad408d",
+      "casesSha256": "ca6574003a676d4dae0ad9b47d66ab2382e00661275e22e4b86a0da61561e016",
+      "natural": {
+        "total": 20,
+        "top1": 8,
+        "top3": 12,
+        "top5": 12,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 1
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": false,
+        "queries": 0,
+        "passages": 0,
+        "errors": 0
+      }
+    },
+    "cards-control-e5": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "f3b928aa2b0a9002433ce6af3056b119f0c13bb0fa9a38734ae56b7a89ad408d",
+      "casesSha256": "ca6574003a676d4dae0ad9b47d66ab2382e00661275e22e4b86a0da61561e016",
+      "natural": {
+        "total": 20,
+        "top1": 9,
+        "top3": 15,
+        "top5": 15,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 2
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": true,
+        "queries": 30,
+        "passages": 941,
+        "errors": 0
+      }
+    },
+    "cards-holdout-lexical": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "f3b928aa2b0a9002433ce6af3056b119f0c13bb0fa9a38734ae56b7a89ad408d",
+      "casesSha256": "83f98c09ff97bc45a727c1fa8ad1a18273ef976e2f0141ea4a906d3f12881ac4",
+      "natural": {
+        "total": 32,
+        "top1": 19,
+        "top3": 26,
+        "top5": 27,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 2
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": false,
+        "queries": 0,
+        "passages": 0,
+        "errors": 0
+      }
+    },
+    "cards-holdout-e5": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "f3b928aa2b0a9002433ce6af3056b119f0c13bb0fa9a38734ae56b7a89ad408d",
+      "casesSha256": "83f98c09ff97bc45a727c1fa8ad1a18273ef976e2f0141ea4a906d3f12881ac4",
+      "natural": {
+        "total": 32,
+        "top1": 22,
+        "top3": 28,
+        "top5": 29,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 3
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": true,
+        "queries": 42,
+        "passages": 941,
+        "errors": 0
+      }
+    },
+    "cards-unseen-e5": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "f3b928aa2b0a9002433ce6af3056b119f0c13bb0fa9a38734ae56b7a89ad408d",
+      "casesSha256": "4cdada2416dff7197168370c572a84d5f0aa2ce435419b09d9780254a3decd5c",
+      "natural": {
+        "total": 20,
+        "top1": 13,
+        "top3": 19,
+        "top5": 19,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 0
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": true,
+        "queries": 30,
+        "passages": 941,
+        "errors": 0
+      }
+    },
+    "cards-unseen-lexical": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "f3b928aa2b0a9002433ce6af3056b119f0c13bb0fa9a38734ae56b7a89ad408d",
+      "casesSha256": "4cdada2416dff7197168370c572a84d5f0aa2ce435419b09d9780254a3decd5c",
+      "natural": {
+        "total": 20,
+        "top1": 11,
+        "top3": 18,
+        "top5": 19,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 0
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": false,
+        "queries": 0,
+        "passages": 0,
+        "errors": 0
+      }
+    },
+    "unseen-e5": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "5c198c491dc19b20edb1bf378c2703a130b3b7acd92778cfcdd80ef2ea228bc4",
+      "casesSha256": "4cdada2416dff7197168370c572a84d5f0aa2ce435419b09d9780254a3decd5c",
+      "natural": {
+        "total": 20,
+        "top1": 10,
+        "top3": 15,
+        "top5": 17,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 1
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": true,
+        "queries": 30,
+        "passages": 941,
+        "errors": 0
+      }
+    },
+    "unseen-lexical": {
+      "catalogSha256": "63559c5b284c6b67d42e7e8d9fc7337d3c1eac3fcd67669b4d071e7037c6dcb7",
+      "rankingSha256": "e7e124e9f31b49be506afe0aa53692e33cccbf84b0c38d7589ab71957baded09",
+      "candidatesSha256": "5c198c491dc19b20edb1bf378c2703a130b3b7acd92778cfcdd80ef2ea228bc4",
+      "casesSha256": "4cdada2416dff7197168370c572a84d5f0aa2ce435419b09d9780254a3decd5c",
+      "natural": {
+        "total": 20,
+        "top1": 11,
+        "top3": 11,
+        "top5": 15,
+        "noTarget": 0
+      },
+      "negative": {
+        "total": 10,
+        "falsePositives": 0
+      },
+      "exact": {
+        "total": 941,
+        "top1": 941,
+        "failedIds": [],
+        "sources": 175,
+        "sourceTop1": 175,
+        "failedSources": []
+      },
+      "semantic": {
+        "enabled": false,
+        "queries": 0,
+        "passages": 0,
+        "errors": 0
+      }
+    }
+  },
+  "blind": {
+    "control": {
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "total": 25,
+      "passed": 19,
+      "failed": 6,
+      "top1": 9,
+      "top3": 10,
+      "top5": 10,
+      "discovered": 23,
+      "modelCalls": 92,
+      "gatewayCalls": 84,
+      "tokens": {
+        "input": 70254,
+        "output": 1802,
+        "reasoning": 14307,
+        "cache": {
+          "read": 2304,
+          "write": 0
+        }
+      },
+      "platforms": {
+        "mcp-12306-mcp": {
+          "total": 5,
+          "passed": 4,
+          "failed": 1,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "discovered": 5,
+          "modelCalls": 22,
+          "gatewayCalls": 22,
+          "tokens": {
+            "input": 20903,
+            "output": 422,
+            "reasoning": 4813,
+            "cache": {
+              "read": 768,
+              "write": 0
+            }
+          }
+        },
+        "mcp-cn-a-stock": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "discovered": 5,
+          "modelCalls": 21,
+          "gatewayCalls": 20,
+          "tokens": {
+            "input": 16357,
+            "output": 347,
+            "reasoning": 1810,
+            "cache": {
+              "read": 256,
+              "write": 0
+            }
+          }
+        },
+        "open-websearch": {
+          "total": 5,
+          "passed": 0,
+          "failed": 5,
+          "top1": 2,
+          "top3": 2,
+          "top5": 2,
+          "discovered": 3,
+          "modelCalls": 26,
+          "gatewayCalls": 19,
+          "tokens": {
+            "input": 18163,
+            "output": 609,
+            "reasoning": 5941,
+            "cache": {
+              "read": 1280,
+              "write": 0
+            }
+          }
+        },
+        "mcp-youtube-transcript": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 3,
+          "top3": 4,
+          "top5": 4,
+          "discovered": 5,
+          "modelCalls": 11,
+          "gatewayCalls": 11,
+          "tokens": {
+            "input": 7403,
+            "output": 211,
+            "reasoning": 1011,
+            "cache": {
+              "read": 0,
+              "write": 0
+            }
+          }
+        },
+        "mcp-simple-arxiv": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 4,
+          "top3": 4,
+          "top5": 4,
+          "discovered": 5,
+          "modelCalls": 12,
+          "gatewayCalls": 12,
+          "tokens": {
+            "input": 7428,
+            "output": 213,
+            "reasoning": 732,
+            "cache": {
+              "read": 0,
+              "write": 0
+            }
+          }
+        }
+      }
+    },
+    "cards": {
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "total": 25,
+      "passed": 22,
+      "failed": 3,
+      "top1": 10,
+      "top3": 14,
+      "top5": 15,
+      "discovered": 25,
+      "modelCalls": 79,
+      "gatewayCalls": 77,
+      "tokens": {
+        "input": 78426,
+        "output": 1525,
+        "reasoning": 8866,
+        "cache": {
+          "read": 2048,
+          "write": 0
+        }
+      },
+      "platforms": {
+        "mcp-12306-mcp": {
+          "total": 5,
+          "passed": 4,
+          "failed": 1,
+          "top1": 2,
+          "top3": 2,
+          "top5": 2,
+          "discovered": 5,
+          "modelCalls": 23,
+          "gatewayCalls": 23,
+          "tokens": {
+            "input": 27246,
+            "output": 413,
+            "reasoning": 3150,
+            "cache": {
+              "read": 1536,
+              "write": 0
+            }
+          }
+        },
+        "mcp-cn-a-stock": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 1,
+          "top3": 1,
+          "top5": 1,
+          "discovered": 5,
+          "modelCalls": 19,
+          "gatewayCalls": 19,
+          "tokens": {
+            "input": 21001,
+            "output": 307,
+            "reasoning": 1721,
+            "cache": {
+              "read": 256,
+              "write": 0
+            }
+          }
+        },
+        "open-websearch": {
+          "total": 5,
+          "passed": 3,
+          "failed": 2,
+          "top1": 0,
+          "top3": 3,
+          "top5": 4,
+          "discovered": 5,
+          "modelCalls": 14,
+          "gatewayCalls": 12,
+          "tokens": {
+            "input": 13040,
+            "output": 383,
+            "reasoning": 2109,
+            "cache": {
+              "read": 0,
+              "write": 0
+            }
+          }
+        },
+        "mcp-youtube-transcript": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 4,
+          "top3": 5,
+          "top5": 5,
+          "discovered": 5,
+          "modelCalls": 10,
+          "gatewayCalls": 10,
+          "tokens": {
+            "input": 7690,
+            "output": 201,
+            "reasoning": 951,
+            "cache": {
+              "read": 0,
+              "write": 0
+            }
+          }
+        },
+        "mcp-simple-arxiv": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 3,
+          "top3": 3,
+          "top5": 3,
+          "discovered": 5,
+          "modelCalls": 13,
+          "gatewayCalls": 13,
+          "tokens": {
+            "input": 9449,
+            "output": 221,
+            "reasoning": 935,
+            "cache": {
+              "read": 256,
+              "write": 0
+            }
+          }
+        }
+      }
+    },
+    "reviewed": {
+      "model": "opencode-go/deepseek-v4.1-flash#high",
+      "total": 25,
+      "passed": 24,
+      "failed": 1,
+      "top1": 10,
+      "top3": 14,
+      "top5": 15,
+      "discovered": 23,
+      "modelCalls": 76,
+      "gatewayCalls": 74,
+      "tokens": {
+        "input": 90271,
+        "output": 1382,
+        "reasoning": 8086,
+        "cache": {
+          "read": 512,
+          "write": 0
+        }
+      },
+      "platforms": {
+        "mcp-12306-mcp": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 2,
+          "top3": 4,
+          "top5": 4,
+          "discovered": 5,
+          "modelCalls": 16,
+          "gatewayCalls": 16,
+          "tokens": {
+            "input": 16696,
+            "output": 292,
+            "reasoning": 2304,
+            "cache": {
+              "read": 0,
+              "write": 0
+            }
+          }
+        },
+        "mcp-cn-a-stock": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 0,
+          "top3": 0,
+          "top5": 0,
+          "discovered": 5,
+          "modelCalls": 19,
+          "gatewayCalls": 19,
+          "tokens": {
+            "input": 30656,
+            "output": 319,
+            "reasoning": 1965,
+            "cache": {
+              "read": 0,
+              "write": 0
+            }
+          }
+        },
+        "open-websearch": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 1,
+          "top3": 2,
+          "top5": 3,
+          "discovered": 5,
+          "modelCalls": 13,
+          "gatewayCalls": 12,
+          "tokens": {
+            "input": 15840,
+            "output": 274,
+            "reasoning": 815,
+            "cache": {
+              "read": 256,
+              "write": 0
+            }
+          }
+        },
+        "mcp-youtube-transcript": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0,
+          "top1": 2,
+          "top3": 3,
+          "top5": 3,
+          "discovered": 3,
+          "modelCalls": 14,
+          "gatewayCalls": 14,
+          "tokens": {
+            "input": 14488,
+            "output": 257,
+            "reasoning": 1898,
+            "cache": {
+              "read": 0,
+              "write": 0
+            }
+          }
+        },
+        "mcp-simple-arxiv": {
+          "total": 5,
+          "passed": 4,
+          "failed": 1,
+          "top1": 5,
+          "top3": 5,
+          "top5": 5,
+          "discovered": 5,
+          "modelCalls": 14,
+          "gatewayCalls": 13,
+          "tokens": {
+            "input": 12591,
+            "output": 240,
+            "reasoning": 1104,
+            "cache": {
+              "read": 256,
+              "write": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "pilot": {
+    "model": "opencode-go/deepseek-v4.1-flash#high",
+    "prompt": "d33d3c9ac8e5e88b306d8c7f9b6b734374dbad12b19b9cb7da99c0d6ae0f7c5f",
+    "control": {
+      "steps": 216,
+      "tokens": 21650510,
+      "listPriceUSD": 0.274711
+    },
+    "pilot": {
+      "steps": 249,
+      "tokens": 12363079,
+      "listPriceUSD": 0.28243
+    },
+    "generated": 2,
+    "items": [
+      {
+        "id": "mcp-12306-mcp",
+        "state": "failed",
+        "replay": null,
+        "rounds": 2,
+        "error": "搜索节点、provides 和 search_engines 不一致",
+        "steps": 45,
+        "tokens": 2176361,
+        "listPriceUSD": 0.05042
+      },
+      {
+        "id": "mcp-cn-a-stock",
+        "state": "generated",
+        "replay": "unknown",
+        "rounds": 2,
+        "error": "",
+        "steps": 53,
+        "tokens": 2278083,
+        "listPriceUSD": 0.063726
+      },
+      {
+        "id": "mcp-simple-arxiv",
+        "state": "failed",
+        "replay": null,
+        "rounds": 2,
+        "error": "依赖图缺少本地入口",
+        "steps": 51,
+        "tokens": 2552320,
+        "listPriceUSD": 0.056913
+      },
+      {
+        "id": "mcp-youtube-transcript",
+        "state": "failed",
+        "replay": null,
+        "rounds": 2,
+        "error": "实验反例：{\"adapterId\":\"mcp-youtube-transcript\",\"status\":\"failed\",\"issues\":[{\"nodeId\":\"video\",\"experimentId\":\"video-0\",\"code\":\"INVALID_REF\",\"message\":\"INVALID_REF: 无效对象引用",
+        "steps": 40,
+        "tokens": 1887048,
+        "listPriceUSD": 0.056996
+      },
+      {
+        "id": "open-websearch",
+        "state": "generated",
+        "replay": "unknown",
+        "rounds": 2,
+        "error": "",
+        "steps": 60,
+        "tokens": 3469267,
+        "listPriceUSD": 0.054374
+      }
+    ]
+  },
+  "pilotCompatibility": {
+    "adapters": 5,
+    "idChanged": 0,
+    "removedObjects": 11,
+    "refSyntaxChanged": 3,
+    "placeholderOnly": 8,
+    "examplesChanged": 9,
+    "removedSearch": 0,
+    "addedSearch": 0,
+    "manualRegression": 5
+  }
+}

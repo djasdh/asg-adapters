@@ -1,7 +1,4 @@
 node_modules/
-.state/
-.inputs/
-.out/
+.runs/
+.env
 *.log
-*.env
-secrets.yaml

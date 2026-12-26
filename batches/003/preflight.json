@@ -1,0 +1,1191 @@
+{
+  "summary": {
+    "total": 100,
+    "aligned": 100,
+    "detected": 17,
+    "accepted": 83,
+    "diagnostics": 89,
+    "unexpected": []
+  },
+  "items": [
+    {
+      "adapterId": "jackjin1997-douban",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "cyanheads-wikipedia",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "xzxzzx-ai-bilibili",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "haris-musa-excel",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "yuque-yuque",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "cyanheads-obsidian",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "sugarforever-amap",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "marcelmarais-spotify",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "vael-ky-netease-music",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "nspady-google-calendar",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "kristhl181-zhihu-toolkit",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "dsp-steam",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "baidu-maps-4abdda4a04",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "redis-redis",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "larksuite-lark-openapi",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "mongodb-js-mongodb",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "szxiulin-wechat-article-fetcher",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "cyanheads-openstreetmap",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "yunhaodou-weread",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_SOURCE_INVALID",
+      "issues": [
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[7].inputSources.book_title.description"
+        }
+      ]
+    },
+    {
+      "adapterId": "cyanheads-open-meteo",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "wangkezun-qq-music",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_DEPENDENCY_MISSING",
+      "issues": [
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[4].inputSources.song_mid.node"
+        }
+      ]
+    },
+    {
+      "adapterId": "devrelopers-hackernews",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "yunsur-douyin",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "zsy-arch-stackoverflow-com",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "ENGINE_ID_MISMATCH",
+      "issues": [
+        {
+          "code": "ENGINE_ID_MISMATCH",
+          "file": "adapter/index.mjs",
+          "path": "engine.id"
+        }
+      ]
+    },
+    {
+      "adapterId": "bzlrj-java-xiaohongshu",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "zereight-gitlab",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "wangcch-weibo",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "atlassian-trello",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "haonanyu123-jd-taobao",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "pipeworx-io-twitch",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "tinadu-ai-tencent-meeting",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "adeze-raindrop",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "sie-operations-and-maintenance-team-wecom-doc",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "jaredtrent-jellyfin",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "keithyt06-quick-dingtalk",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "SEARCH_SOURCE_MISMATCH",
+      "issues": [
+        {
+          "code": "ROUNDTRIP_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[8].roundtrip.identity"
+        },
+        {
+          "code": "ROUNDTRIP_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[10].roundtrip.identity"
+        },
+        {
+          "code": "ROUNDTRIP_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[13].roundtrip.identity"
+        },
+        {
+          "code": "ROUNDTRIP_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[15].roundtrip.identity"
+        },
+        {
+          "code": "ROUNDTRIP_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[17].roundtrip.identity"
+        },
+        {
+          "code": "ROUNDTRIP_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[19].roundtrip.identity"
+        },
+        {
+          "code": "SEARCH_SOURCE_MISMATCH",
+          "file": "business.dag.json",
+          "path": "nodes[0].sourceId"
+        },
+        {
+          "code": "SEARCH_SOURCE_MISMATCH",
+          "file": "business.dag.json",
+          "path": "nodes[1].sourceId"
+        },
+        {
+          "code": "SEARCH_SOURCE_MISMATCH",
+          "file": "business.dag.json",
+          "path": "nodes[2].sourceId"
+        },
+        {
+          "code": "SEARCH_SOURCE_MISMATCH",
+          "file": "business.dag.json",
+          "path": "nodes[3].sourceId"
+        }
+      ]
+    },
+    {
+      "adapterId": "tacticlaunch-linear",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "oschina-gitee",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "cyanheads-bluesky",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "godisabug-flomo-web",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "piotr-agier-google-drive",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_DEPENDENCY_MISSING",
+      "issues": [
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[4].inputSources.pageToken.node"
+        }
+      ]
+    },
+    {
+      "adapterId": "tencent-lexiang-lexiang",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "SOURCE_SCHEMA_INVALID",
+      "issues": [
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.entry_search.adapter_only"
+        }
+      ]
+    },
+    {
+      "adapterId": "navbuildz-multi-account-gmail",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "capwitf-baidu-netdisk-knowledge",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "pab1it0-chess",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_DEPENDENCY_MISSING",
+      "issues": [
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[9].inputSources.username.node"
+        }
+      ]
+    },
+    {
+      "adapterId": "qiutiandog-alipan-rt",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "cyanheads-openfoodfacts",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "kuaidi100-api-kuaidi100",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "richarvey-mastodon",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "27dream-eastmoney",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "cyanheads-tmdb",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "cnqqc-xueqiu",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "yuna0x0-anilist",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "buuzzy-tushare",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_SOURCE_INVALID",
+      "issues": [
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[8].inputSources.ts_code.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[9].inputSources.ts_code.description"
+        }
+      ]
+    },
+    {
+      "adapterId": "wmde-wikidatamcp",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "devinchen2014-toutiao",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "mark-esparza-wikimedia-commons",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "serenakeyitan-xiaoyuzhoufm",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "mrgo2-icloud",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "snseam-boss-zhipin",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "saseq-discord",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "weber-pan-ctrip",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "domdomegg-airtable",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_SOURCE_INVALID",
+      "issues": [
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[1].inputSources.baseId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[2].inputSources.baseId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[3].inputSources.baseId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[3].inputSources.tableId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[4].inputSources.baseId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[4].inputSources.tableId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[5].inputSources.baseId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[5].inputSources.tableId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[6].inputSources.recordId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[6].inputSources.baseId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[6].inputSources.tableId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[7].inputSources.recordId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[7].inputSources.baseId.description"
+        },
+        {
+          "code": "INPUT_SOURCE_INVALID",
+          "file": "business.dag.json",
+          "path": "nodes[7].inputSources.tableId.description"
+        }
+      ]
+    },
+    {
+      "adapterId": "luffy666code-meituan-travel",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "xing5-google-sheets",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "gehaiyi-xiaomi-home",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "k-jarzyna-miro",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "LOCAL_TRANSPORT_INVALID",
+      "issues": [
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.board_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.board_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.item_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.item_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.connector_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.connector_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.tag_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.tag_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.item_tag_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.board_member_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.board_member_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.group_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.group_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.group_item_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.mindmap_node_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.mindmap_node_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.board_classification_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.organization_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.organization_member_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.organization_member_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.project_member_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.board_export_job_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.board_export_job_result_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.audit_log_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.board_content_log_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.case_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.case_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.legal_hold_list.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.legal_hold_get.transport"
+        },
+        {
+          "code": "LOCAL_TRANSPORT_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.legal_hold_content_item_list.transport"
+        }
+      ]
+    },
+    {
+      "adapterId": "leaderxin-csdn",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "roychri-asana",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "mab-go-xmind",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "atlassian-atlassian",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "fengyucn-hefeng-qweather",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "suekou-notion",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "code-monkeyzhang-ticktick-enhanced",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "tevonsb-homeassistant",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "SOURCE_SCHEMA_INVALID",
+      "issues": [
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.list_devices.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.get_history.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.scene.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.automation.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.addon.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.package.env"
+        }
+      ]
+    },
+    {
+      "adapterId": "sabatech-dev-huawei-health",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "deepl-deepl",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "devinchen2014-kuaishou",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "ENGINE_ID_MISMATCH",
+      "issues": [
+        {
+          "code": "ENGINE_ID_MISMATCH",
+          "file": "adapter/index.mjs",
+          "path": "engine.id"
+        }
+      ]
+    },
+    {
+      "adapterId": "chromedevtools-chrome-devtools",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "chuluumgl-qqmail-readonly",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_DEPENDENCY_MISSING",
+      "issues": [
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[3].inputSources.folder.node"
+        }
+      ]
+    },
+    {
+      "adapterId": "coding-solo-godot",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "rira2-xianyu",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "microsoft-azure-devops",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_DEPENDENCY_MISSING",
+      "issues": [
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[20].inputSources.project.node"
+        },
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[21].inputSources.project.node"
+        },
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[24].inputSources.project.node"
+        },
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[25].inputSources.project.node"
+        },
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[29].inputSources.project.node"
+        },
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[30].inputSources.project.node"
+        },
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[30].inputSources.wikiIdentifier.node"
+        }
+      ]
+    },
+    {
+      "adapterId": "whycantiusemyname-bangumi",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "postmanlabs-postman",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "aliyun-alibaba-cloud-ops",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "containers-kubernetes",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "tencentcloudbase-cloudbase-ai-toolkit",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "grafana-grafana",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "aliyun-alibabacloud-dataworks",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "SOURCE_SCHEMA_INVALID",
+      "issues": [
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.project_get.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.project_list.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.task_get.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.task_list.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.task_instance_get.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.task_instance_list.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.table_get.env"
+        },
+        {
+          "code": "SOURCE_SCHEMA_INVALID",
+          "file": "adapter/gateway.yaml",
+          "path": "search.sources.table_list.env"
+        }
+      ]
+    },
+    {
+      "adapterId": "clickhouse-clickhouse",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "aliyun-alibabacloud-devops",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "cr7258-elasticsearch",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "caiyili-baidu-search",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "jparkerweb-sqlite",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "lingpfeng1-ux-apifox",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "supabase-5895351c98",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "INPUT_DEPENDENCY_MISSING",
+      "issues": [
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[1].inputSources.id.node"
+        },
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[21].inputSources.id.node"
+        },
+        {
+          "code": "INPUT_DEPENDENCY_MISSING",
+          "file": "business.dag.json",
+          "path": "nodes[22].inputSources.id.node"
+        }
+      ]
+    },
+    {
+      "adapterId": "youhaozhao-cninfo",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "perplexityai-modelcontextprotocol",
+      "original": "failed",
+      "preflight": "failed",
+      "matches": true,
+      "expectedCode": "ENGINE_ID_MISMATCH",
+      "issues": [
+        {
+          "code": "ENGINE_ID_MISMATCH",
+          "file": "adapter/index.mjs",
+          "path": "engine.id"
+        }
+      ]
+    },
+    {
+      "adapterId": "hizml-yapi",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    },
+    {
+      "adapterId": "kagisearch-kagimcp",
+      "original": "generated",
+      "preflight": "passed",
+      "matches": true,
+      "issues": []
+    }
+  ]
+}

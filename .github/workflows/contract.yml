@@ -1,0 +1,28 @@
+name: 工厂契约一致性
+on:
+  pull_request:
+    paths: ['factory/**', 'test/**', 'prompts/**', 'package*.json', '.github/workflows/contract.yml']
+  push:
+    branches: [dev, main]
+    paths: ['factory/**', 'test/**', 'prompts/**', 'package*.json', '.github/workflows/contract.yml']
+permissions:
+  contents: read
+jobs:
+  contract:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: {node-version: 24}
+      - uses: actions/checkout@v7
+        with:
+          repository: djasdh/agent_search_gateway
+          ref: bd36fe0dbfd45ba771982bce0a14ccab26b27eee
+          path: gateway
+      - run: npm ci
+      - run: npm ci --prefix gateway
+      - run: npm run build --prefix gateway
+      - run: node --test test/contract.test.mjs test/dag.test.mjs test/probe.test.mjs test/quality.test.mjs test/pipeline.test.mjs test/batch.test.mjs
+        env:
+          ASG_GATEWAY_ROOT: ${{ github.workspace }}/gateway
+          ASG_PYTHON: /usr/bin/python3

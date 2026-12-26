@@ -1,103 +1,82 @@
 # ASG Adapters
 
-将 MCP 的信息读取能力转换为 [ASG](https://github.com/djasdh/agent_search_gateway) 可用的业务对象。一个上游一个生成会话，可通过 `fetch(ref)` 直接读取。按对象报告实测结果，缺少凭据照样收录。
+ASG 的 `official` 仓库从 `main` 读取[首批已发布的 689 个适配器](catalog/README.md)（[仓库描述](repository.json) · [机器目录](catalog/index.json) · [上游变更快照](batches/001/changes.jsonl)）。第二、三批的生成与验收记录见下方各批次页面。
 
-**[浏览适配器](catalog/README.md) · [机器目录](catalog/index.json) · [不兼容报告](catalog/incompatible.json) · [仓库描述](repository.json) · [首批选材](batches/001/selection.jsonl) · [运行进度](batches/001/report.md) · [Actions](https://github.com/djasdh/asg-adapters/actions)**
+[第三批：国内外知名软件，各 50 个](batches/003/README.md) · `node factory/pipeline.mjs list --batch 003` 查看，`node factory/pipeline.mjs run --batch 003 --all --jobs 4 --retries 1 --work .runs/apps-003 --resume` 生产。省略 `--batch` 默认使用第二批。
 
-## 适配器只提供业务原子能力
+**[调整唯一生成提示词](prompts/adapt.md) · [能力契约](docs/capability-contract.md) · [第二批名单](batches/002/selection.jsonl) · [第二批统计与实测](batches/002/README.md) · [全目录发现基准](bench/README.md) · [第一批生成基线](batches/001/baseline.md) · [手动流水线](.github/workflows/batch.yml) · [Open-Meteo 实验](test/open-meteo.md)**
 
-一次调用只完成调用者指定的一项搜索或读取。**判断是否原子，看要不要替调用者做下一步业务选择，不看调用了几次 MCP。** 当前工厂只生成 MCP 适配器，沿用 Extension V2 的 `services` 与 `ctx.mcp.call`。平台特有的标识转换和必要调用顺序写在适配器的 `index.mjs` 里，ASG 只负责分发与调用。
-
-| 调用者要什么 | 适配器负责 | 留给 Agent 的 Python 脚本 |
-| --- | --- | --- |
-| 读取指定视频的字幕 | 如上游直接接受 BV 号，就直接读；如必须转换标识，就在本次读取内完成 | 要不要继续读评论、分析或导出 |
-| 按应用名读取部署状态 | 唯一定位应用 ID 后读取状态；可用 `links` 指向日志 | 是否继续读取日志、如何排查问题 |
-| 按关键词找对象 | 返回候选 `ref`；不能把模糊搜索第一名当成精确对象 | 选哪个、读几个、如何筛选或合并 |
-
-验收时从已知 `ref` 直接读取，不要求先搜索或先打开父对象。示例必须返回自己声明的业务类型；其他对象通过引用单独读取。测试可以模拟 MCP，检查传参、必要调用顺序和失败时是否停止；模拟结果不计入真实业务验收。
-
-## V1 静态仓库
-
-以下三文件要求适用于本工厂生成的 MCP 包。ASG 的通用仓库协议也支持第三方发布 HTTP、CLI 等实现；不使用 MCP 的包只需在 `adapter.json.files` 中声明 `asg-extension.json` 和 `index.mjs`。
-
-本仓库按 [ASG Adapter Repository Protocol V1](https://github.com/djasdh/agent_search_gateway/blob/dev/docs/adapter-repository-contract.md) 组织静态元数据与索引，供 ASG 0.7.0 消费；包内统一声明 `gateway_min: "0.7.0"`。仓库根目录布局：
+一个 MCP 一个 OpenCode 工作区。生产和盲测默认使用 `opencode-go/deepseek-v4.1-flash`，可用 `ASG_FACTORY_MODEL=提供商/模型` 切换，档位由 `ASG_FACTORY_VARIANT` 单独指定。自定义提供商需要通过 `ASG_FACTORY_CLI` 指向为隔离环境配置好该提供商的 CLI 入口。Agent 可读写文件、克隆关联项目、运行构建和实验工具。多个 MCP 可并行，每次修改提示词重新运行时，上一份工作区会保存在旁边，报告记录提示词摘要、模型各步用量和各轮结果。
 
 ```text
-repository.json                 # 仓库描述，catalog 固定为 catalog/index.json
-catalog/index.json              # 已收录合规包的增强索引（含能力、摘要、依赖）
-catalog/README.md               # 由同一份合规索引生成的人类可读列表
-catalog/incompatible.json       # 未通过正式结构校验的存量目录及原因
-adapters/<adapterId>/
-├── adapter.json                # 生产端生成的安装元数据（不在 files 摘要内）
-├── asg-extension.json          # V2 manifest，entry 固定 index.mjs
-├── index.mjs                   # 单文件入口
-├── gateway.yaml                # 包内私有 MCP 来源配置
-├── README.md                   # 可选，不安装
-├── verification.json           # 可选业务实测报告，不安装
-└── generation.json             # 可选生成记录，不安装
+固定提交 → OpenCode：探索依赖、判定部署、扰动上游、根据两张图写适配器
+         → 校验部署依赖 DAG 和业务对象 DAG
+         → IF 完全托管 HTTP：直接绑定；否则按拓扑顺序调用打包工具组
+         → 按业务 DAG 回放 → 新目录安装 → ASG 加载和发现 → 本地 MCP 冷启动
+         → 可选正式业务调用 → 交付包（失败把反例交给同一工作区修复）
 ```
 
-- `adapter.json` 只由三个安装文件原始字节与派生依赖生成：`requires.commands` 来自私有 `gateway.yaml` 的 stdio 命令，`requires.credentials` 来自 transport `env`/`headers` 中精确的 `env:NAME` 占位（只声明名称，不含密钥值）。`catalog/index.json` 的 `packageSha256` 是 `adapter.json` 原始字节的 SHA-256。
-- `catalog/index.json` 的 `capabilities` 非空：`search` 的 `sourceId`/`capability.category` 从正式 ASG 能力目录提取；`object` 的 `sourceId` 为 `adapterId` 且 `refSyntax` 来自 manifest；`fetch` 来自入口导出的抓取能力。
-- `gateway.yaml` 为私有配置，只允许 `search.sources`（`type: mcp`、`adapter_only: true`）与 `extensions.<adapterId>.mcp_sources`；`asg-extension.json` 的 `services` 必须包含 `mcp`。
-- `validation.json` 是发布流水线校验任务的临时报告，不写入 `adapters/`，也不属于安装文件。
-- 入口必须独立单文件：不得相对/绝对引用仓库或本机文件、不得使用 `import.meta`、动态 `import()`、`require()` 或外部辅助文件。
-- 私有配置与 manifest 中的搜索源身份与示例保持一致；生成提示见 [prompts/asg-contract.md](prompts/asg-contract.md)（搜索 `engine.id` 必须严格等于 `gateway.search:<engine.name>`，不能用 adapterId 替代不同的 `engine.name`）。
+## 使用
 
-### 校验与重建
+构建机使用 Linux、Node.js 24+、Git、flock、系统 tar 和上游需要的编译工具。原基线使用 [ASG 0.7.0-rc.1](https://github.com/djasdh/agent_search_gateway/tree/8c15c4484595ec64ae307c78de27516376c78167)。对象别名与混合发现使用[配套网关提交](https://github.com/djasdh/agent_search_gateway/tree/bd36fe0dbfd45ba771982bce0a14ccab26b27eee)（`npm ci`、`npm run build`），将 `ASG_GATEWAY_ROOT` 指向本地构建；Actions 默认使用该提交，可用 `gateway_ref` 覆盖。源码版需设置 `ASG_PYTHON`，Python 上游要与目标解释器及平台匹配。默认词法检索离线运行，语义增强按需启用。
 
-使用 Node.js 24+，先 `npm ci --ignore-scripts`。正式校验需要显式提供已编译的 ASG 网关 `dist`（兼容 0.6.2 与 0.7.0）：设置 `ASG_GATEWAY_ROOT` 或 `ASG_ROOT`；工作流由 `factory/runtime.sh` 下载并设置固定 0.6.2 发行包，不依赖任何个人目录。网关 0.7.0 存在 `dist/extensions/bindings.js` 时直接复用其 `parseAdapterBindings` 校验私有 `gateway.yaml` 并派生依赖；0.6.2 使用同一语义的本地校验，两者构建出的仓库索引与元数据一致。
-
-隔离校验要求 Node 26+：Node 24 的权限模型不包含网络限制（没有 `--allow-net`），因此 `factory/validation.mjs` 会拒绝在不支持 `--allow-net` 的 Node 上运行隔离探针。CI 的 `verify`/测试步骤使用 Node 26。
+工厂使用 `.runs/.cli/opencode`（2.6.6，运行 `npm run setup:cli` 获取），每次生成有独立的临时 HOME、配置、缓存、状态目录、服务、TMPDIR 和会话库，位于 `<work>/.workers/`，结束后清理；子进程环境会剔除个人 `OPENCODE_*`、`XDG_*` 和 `ASG_FACTORY_*` 变量。这是目录与变量隔离，不是操作系统级沙箱。工厂仅从环境变量 `ASG_FACTORY_MODEL_KEY` 获取 Go 密钥，不读取个人登录；Actions 使用同名 secret。`ASG_FACTORY_VARIANT` 可选 `low`、`high`、`max`。
 
 ```sh
-# 校验单个包并写出临时 validation.json
-ASG_GATEWAY_ROOT=/path/to/agent_search_gateway \
-  node factory/check.mjs adapters/open-meteo-cmer81 open-meteo-cmer81 /tmp/validation.json
-
-# 重建整个静态仓库：合规包写 adapter.json，更新 repository.json / catalog/index.json /
-# catalog/README.md，未通过目录只写入 catalog/incompatible.json，不改动其业务入口、文档或实测状态
-ASG_GATEWAY_ROOT=/path/to/agent_search_gateway npm run rebuild
-# 等价于 node factory/rebuild.mjs
+npm ci
+npm run setup:cli
+export ASG_GATEWAY_ROOT=/path/to/agent_search_gateway
+export ASG_PYTHON="$(command -v python3)"
+npm test
+node factory/pipeline.mjs list
 ```
 
-校验与重建的安全/一致性约束：
+`prepare` 只取源码；`run` 才调用模型。可传第二批 ID 或 GitHub 地址（追加 `#提交SHA` 固定版本，省略时解析 HEAD）。新 URL 的 ID 保留所有者并去掉通用协议词，例如 `https://github.com/cmer81/open-meteo-mcp` 对应工作区 `.runs/cmer81-open-meteo`；已有批次的 ID 是稳定引用前缀，不随规则改写。`run --resume --work <原批次目录>` 会跳过模型、提示词与提交均匹配且已严格验收并有交付包的成功项；验收中断项只重新验收，失败项只使用剩余修复预算。非续跑重新生成时旧目录改名为 `<id>.previous-<时间>`。
 
-- 可信父进程只做目录/路径/符号链接、入口静态单文件检查、YAML 形状检查与暂存；真正导入入口在独立子进程中通过 `node --permission` 执行。
-- 子进程只暴露锁定可读路径（沙箱内网关 `dist`/`scripts`、只读 `node_modules` 与仅含 manifest 和 `index.mjs` 的暂存目录），环境变量仅保留非敏感最小集合；Node 26 权限模型默认禁止写文件、网络、派生子进程、worker/native addon。权限模型是“安全带”而非完整沙箱（例如已有 fd 等限制），因此不将其宣传为绝对安全边界。
-- 校验过程不执行任何上游调用或模型调用。
-- `publish.mjs` 与 `rebuild.mjs` 都先完成全部预检：任何同 `adapterId`/`version` 的索引或已有 `adapter.json` 摘要变化都会在写入前拒绝；写入使用校验阶段捕获的同一批原始字节/摘要，避免校验后重读导致摘要漂移。探测工具或系统性失败时拒绝清空既有索引。
-- 业务验收报告以 `adapterId`、`version`、`packageSha256` 绑定受测包。`verify_only` 写入前还会比对本轮结构校验产物、磁盘包和现有索引，身份不符则拒写。重建时只保留同一包已记录的验收状态；换包且没有匹配报告时为 `untested`。报告文件本身不参与包摘要。
-
-### 首批存量迁移
-
-首次执行 `npm run rebuild` 的迁移结果（2026-12-21）：365 个已生成目录中收录 245 个，排除 120 个。排除原因与逐包详情见 [catalog/incompatible.json](catalog/incompatible.json)：91 个 `LOAD_FAILED`（入口/引擎不符合正式网关加载约束，全部为 engine 的 `id` 与 `group:name` 不一致）、23 个 `GATEWAY_CONFIG_INVALID`（如 `extensions` 键名不是 `adapterId` 或来源不是 `adapter_only`）、6 个 `CAPABILITIES_EMPTY`。迁移保留所有原始目录、业务入口、README 与实测状态；仅合规包新增 `adapter.json`，并写入仓库元数据/索引/README 与报告。
-
-## 直接读取（兼容）
-
-V1 消费端应通过静态仓库发现、安装并加载包。旧版手动方式仍可参考：把目标目录中的 `asg-extension.json` 与 `index.mjs` 放入 ASG 安装根的 `data/extensions/<adapterId>/`，并将 `gateway.yaml` 的 `search.sources` 和 `extensions.<adapterId>.mcp_sources` 合并到主配置，按适配器说明准备上游环境并重启网关。
-
-在 HTTP `/mcp` 的 `python` 工具中：
-
-```python
-place = fetch('open-meteo-cmer81@geocoding=Berlin')
-weather = fetch(place['links']['forecast'])
-print(weather['data']['daily'])
+```sh
+node factory/pipeline.mjs prepare https://github.com/cmer81/open-meteo-mcp
+node factory/pipeline.mjs run https://github.com/cmer81/open-meteo-mcp --retries 1
+node factory/pipeline.mjs run --all --jobs 4 --retries 1 --timeout 2700
+node factory/pipeline.mjs run https://github.com/cmer81/open-meteo-mcp --resume --work .runs
+node factory/pipeline.mjs check .runs/cmer81-open-meteo --preflight
+node factory/pipeline.mjs check .runs/cmer81-open-meteo --rebuild --smoke
 ```
 
-已知地址也可以直接 `fetch('open-meteo-cmer81@forecast=52.52,13.41')`。参见 [GitHub Runner 真实验收](adapters/open-meteo-cmer81/verification.json)。[Bilibili 首轮原稿](adapters/bilibili-mcp/) 使用上游时需安装 `mcp<2`，该版本上游依赖 FastMCP 1.x 接口。首次实测为 5 项成功、字幕失败，详见[记录](adapters/bilibili-mcp/verification.json)。
+`run` 参数：`--jobs` 并行数；`--retries` 是非基础设施验收失败后的追加修复次数（默认 1，基础设施错误不重试），预算记录在 `generation.json`，续跑不会重复消耗，提高预算才追加轮次；`--timeout` 是正整数秒数（默认 2700），覆盖生成和同步验收并清理任务子进程组/独立的子进程；`--smoke` 通过正式网关调用业务示例，可能需要外部账号和网络；`--resume` 仅复用同一 `adapterId`、提交、模型和提示词的记录。批次目录使用 `flock` 锁定 `<work>/resume.lock`，同一 `--work` 不能并发启动批次；`SIGINT`/`SIGTERM` 会终止任务、落盘已统计用量并释放锁。
 
-## 首批 001
+`check` 不调用模型。`--rebuild` 从依赖 DAG 重建运行目录；`--smoke` 用正式网关执行每个业务节点的示例；`--strict` 按新生产契约检查对象/搜索能力的业务名、描述、别名、示例、引用语法和安装后的能力目录。`check` 不加 `--strict` 时保留旧交付包兼容路径，`run` 自动验收始终使用严格模式。`run` 本轮逐项结果见 `<work>/results.json`，首轮、重试、累计和回放通过率见 `<work>/summary.json`。
 
-2026-12-20 在 GitHub 托管 Ubuntu 上从 106,845 条原始记录选出 1,000 个唯一任务，覆盖 [16 个垂域](config/domains.json)。已有两个样本占两个名额。平台、对象标签来自规则匹配，可能缺失或误判，不代表运行时能力；具体能力以适配器声明和实测为准。
+生产流水线由 GitHub Actions 手动触发。`selection=test` 运行测试；指定 ID（可空格分隔）或 `all` 运行第二批。默认最多同时 4 项、失败后修复一次。每个任务上传独立实验报告（含 `observations/*.trace.json`）和成功交付包，勾选 `release` 时生成 GitHub 预发布。另有[契约一致性 CI](.github/workflows/contract.yml)，在相关 PR 和 dev/main 推送时执行，只运行测试。
 
-- [发现与选材](.github/workflows/discover.yml)：每天 UTC 03:37 更新官方 Registry、GitHub 和社区目录。断点与压缩快照存入 `data` 分支。首次 `version=latest`，之后按 `updated_since` 增量同步。跨来源按仓库、发布子目录、包名及端点去重，优先新平台、对象和发布方；名额不足回流。固定名单不随每日采集变化。检测登记版本和端点变更、轮换核对 GitHub 提交，变化写入 `batches/001/changes.jsonl`。
-- [适配与收录](.github/workflows/batch.yml)：北京时间 2026-12-21 08:10 前禁止批量生成。08:11 起至 20:11 每两小时检查队列（GitHub 可能延迟）。按领域轮转，每轮十项，最多十并发，自动衔接下一轮。完成或已尝试失败的项目不会再生成；仅额度、认证导致未生成的项目保留待派发。手动填写 `verify_only` 可复测已收录项目，无模型调用。流程拆分为 `generate`（模型/仓库只读，不执行产物）、`verify`（仓库只读，检测 paused 生成后先运行无密钥的结构校验，再按需用上游凭据做业务验收）与 `publish`（仓库写权限，只读取 `validation.json` 与文件摘要生成 `adapter.json`/索引，绝不导入或执行未信任入口）。生成与校验产物上传只包含明确白名单文件（最终产物含 `validation.json`），不使用整个 `.out` 目录。
-- [单源提示](prompts/adapt.md) + [精简 ASG 契约](prompts/asg-contract.md)：按固定提交准备 README、依赖与接口片段。批量采用 `opencode-go/deepseek-v4.1-flash#low`，每个来源一个会话，程序装配配置、检查入口，再经 ASG 正式 HTTP Python 读取对象。没有第二轮修复或审查模型。额度检查以 OpenCode Go 的 rolling、weekly、monthly 为准，不代表按次费用上限。
-- [进度明细](batches/001/progress.jsonl)：`generated` 交付、`failed` 无有效产物、`paused` 未获模型额度或授权。实测单列 `passed`、`partial`、`failed`、`untested`。配置和发现通过不算业务读取通过。仅发布固定清单中的适配文件、调用状态和用量计数，生成与验收任务没有仓库写权限。
+## 工具与证据
 
-## 运行与测试
+在任务工作区内按 `task.json` 的 `tools` 路径运行 `node <工具路径> '<JSON>'`，详细例子见[生成提示词](prompts/adapt.md)与[能力契约](docs/capability-contract.md)。`kit` 可一次接收单条请求或 `@requests.json` 数组，按顺序执行批量操作；默认只回显截断摘要，`"save":"sample_1"` 把完整结果存入 `observations/previews/sample_1.json`。已有包仅需补充业务描述与别名时，参考[提取、补充、校验流程](bench/README.md#已有交付包升级)。
 
-使用 Node.js 24+ 构建/发布；正式结构校验使用 Node 26+（支持 `--permission` 网络限制）。`npm ci --ignore-scripts`，`npm test`，`npm run lint`，`npm run rebuild`。测试使用离线样本与隔离加载；测试/CI 先通过 `factory/runtime.sh` 或 `ASG_GATEWAY_ROOT`/`ASG_ROOT` 提供正式网关 dist。模型凭据在 Actions Secret `ASG_FACTORY_MODEL_KEY`。平台凭据按 `UPSTREAM_<适配器ID大写并将连字符换成下划线>` 单独配置为 JSON 键值映射，仅将本源引用的 `env:NAME` 注入验收。缺失时保留产物，标注未实测。
+`{"op":"lint"}` 与 `check <目录> --preflight` 共用严格预检。文件写完即可调用，按已有输入执行，缺前置条件返回 `blocked`，有确定错误返回 `failed`，二者退出码均非零。提供已编译的 `ASG_GATEWAY_ROOT` 才能完成网关规则。预检在临时目录加载入口并用已保存样本回放，不执行构建、安装或真实业务调用。完整验收重新读取工作区；预检不通过就不会构建。`{"op":"build"}` 构建后直接检查本地 MCP，`{"op":"runtime"}` 仅复查已有运行包。三个检查命令在工作区写入 `<op>.report.json`，检查结果不截断。全部可独立修复的问题和阻塞项通过 `failure.json` 一并返回修复轮。
 
-仓库使用 MIT 许可，上游各自保留原许可。官方 Registry 元数据为 CC0 1.0，第三方包及服务不随目录再许可。
+| 文件 | 作用 |
+| --- | --- |
+| `factory/pack.mjs` | Node/TS、Python、Go、Rust、C/C++、Java、.NET、资源、特殊命令、组装及压缩。`dependency.dag.json` 中每个 `steps[]` 是一个请求。 |
+| `factory/probe.mjs` | `inspect` 列出工具，`invoke` 实调，`perturb` 对照输入，`observe` 从实际响应生成节点和回放证据，`resolve/search` 拦截或调用，`compare` 比对路径。 |
+| `factory/dag.mjs` | 校验两图、拓扑排序、引用及 manifest 覆盖，复跑基线、扰动、注入失败和字段断言。 |
+| `factory/perturbation.mjs` | [对直映对象逐叶扰动并诊断重复来源](docs/capability-contract.md#回放单字段扰动与来源诊断)。`phase` 区分基线与扰动，`sourceHints` 汇总经独立对照命中的候选来源，详细字段差异保留在 `issues`。 |
+| `factory/contract.mjs`、`factory/gateway-check.mjs` | 生成和验收共用的规则表，调用正式网关的清单解析、来源校验、V1 加载器和能力描述。新增规则须同步提供 `test/contract.test.mjs` 反例。 |
+| `factory/runtime.mjs` | 拓扑构建、入口检查、本地冷启动与工具枚举。不同分支独立收集错误，依赖失败的节点列为阻塞。 |
+| `factory/kit.mjs` | 生成期批量工具入口，支持 `build`、`inspect`、`invoke`、`perturb`、`observe`、`contrast`、`resolve`、`search`、`roundtrip`、`compare`、`lint`。CLI 在工作区 `kit.jsonl` 记录操作、工具名、节点、耗时和执行状态，供跨任务比较。 |
+| `factory/build-cache.mjs` | 单项修复期间可复用正式构建的运行目录，限纯资源复制、无依赖 Python 入口与组装。复核输入、DAG、任务和运行目录字节；自定义命令、编译和安装依赖一律重建。 |
+| `factory/pipeline.mjs` | 调度、分流、按图重建、复核、反馈和汇总。 |
+| `factory/install.mjs` | 交付包自带的安装入口。把具体命令和路径写到目标机的本地 V1 仓库，调用 ASG 的 `install()` 和 `discover()`。 |
+
+`observe` 的 `markers` 将原始结果字段映射到适配器输出。`from: "content.0.text.$json.results.0.id"` 表示先解析第一段 MCP 文本内的 JSON，再读取首行 ID。`to: "data.results.0.id"` 是对应输出。字段映射与业务边界由 Agent 提出；工具记录并回放输入和响应，不把没有观测到的业务算作覆盖。真实观测保存到 `observations/<节点ID>.trace.json`，包含会话、原始运行、字段标记和摘要，供回放重建基线；模拟实验必须单独标记。缺少凭据、文件缺失、模拟或摘要不得核对时，节点/证据保持 `unknown`，不能当作通过。
+
+`generation.json` 的 `generated` 表示流水线完成；`report.json` 中 `replay` 是样本回放结论（`passed`/`failed`/`unknown`），`inspections` 是本地工具目录检查，`gateway.smoke` 是有限的正式调用记录。回放通过只代表给定样本和观测可复现，`--smoke` 只执行声明示例，缺凭据、模拟、`unknown` 均不能作为线上业务正确的证明。`unknown` 保留在报告中；有反例则触发修复。`deployment.json` 的 `fullyRemote:null` 不能交付。生成成功、回放通过、安装加载、能力发现和正式抽测是不同指标；[第二批说明](batches/002/README.md)记录口径差异，[发现基准](bench/README.md)只衡量候选发现，不判断业务结果。
+
+## 安装交付包
+
+解压下载的 `<id>.tar.gz`，或直接进入本地 `.runs/<id>/delivery/`，执行：
+
+```sh
+node install.mjs /path/to/asg-config-root /path/to/compiled-asg
+```
+
+安装脚本复用网关的 YAML 依赖和解释器。运行包按内容摘要解压到 `data/runtimes/`；用户数据在 `data/runtime-data/<id>/`，本地适配器仓库在 `data/adapter-repositories/<id>/`。适配器最终由网关放入 `data/extensions/<id>/`。纯远端包没有运行归档。更换机器需在目标机重新执行安装脚本，不能直接复制已写入绝对路径的配置。安装器遵循 ASG 的同源同版本复用规则，兼容旧版交付包。

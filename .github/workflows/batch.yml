@@ -1,187 +1,153 @@
-name: 适配与收录
+name: 第二批 MCP 适配
 on:
-  # UTC，对应北京时间 08:11 首发；白天每两小时补派未完成的首批任务。
-  schedule:
-    - cron: '11 0,2,4,6,8,10,12 * * *'
   workflow_dispatch:
     inputs:
-      size:
-        description: 本轮数量（1–100，最多同时 10 个）
+      selection:
+        description: '填适配器 ID（空格分隔），全批填 all；test 仅运行测试'
+        default: test
+        required: true
+      gateway_ref:
+        description: '网关分支或提交（新对象别名与混合检索需要对应的网关版本）'
+        type: string
+        default: bd36fe0dbfd45ba771982bce0a14ccab26b27eee
+      jobs:
+        description: 最大并行任务数
         type: number
-        default: 10
-      continue_batch:
-        description: 自动派发后续轮次，额度不足暂停
+        default: 4
+      retries:
+        description: 每项失败后追加修复次数
+        type: number
+        default: 1
+      smoke:
+        description: 通过正式 ASG 调用业务示例
         type: boolean
         default: false
-      verify_only:
-        description: 只复测仓库内指定适配器（不消耗模型额度）
-        type: string
-        default: ''
-permissions:
-  contents: read
-concurrency: asg-batch-001
+      release:
+        description: 将本次通过检查的交付包上传为预发布
+        type: boolean
+        default: false
+
 jobs:
   prepare:
     runs-on: ubuntu-24.04
     outputs:
-      ids: ${{ steps.queue.outputs.ids }}
-      available: ${{ steps.allowance.outputs.available }}
+      ids: ${{ steps.choose.outputs.ids }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with: {ref: main, persist-credentials: false}
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
-        with: {node-version: '24'}
-      - id: queue
-        run: node factory/dispatch.mjs "$SIZE" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: {node-version: 24}
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.12'}
+      - run: echo "ASG_PYTHON=$(command -v python3)" >> "$GITHUB_ENV"
+      - run: npm ci
+      - uses: actions/checkout@v7
+        with:
+          repository: djasdh/agent_search_gateway
+          ref: ${{ inputs.gateway_ref }}
+          path: gateway
+      - run: npm ci --prefix gateway
+      - run: npm run build --prefix gateway
+      - run: npm test
         env:
-          SIZE: ${{ inputs.size || 10 }}
-          VERIFY_ONLY: ${{ inputs.verify_only }}
-      - id: allowance
-        if: steps.queue.outputs.ids != '[]' && !inputs.verify_only
-        run: node factory/allowance.mjs
+          ASG_GATEWAY_ROOT: ${{ github.workspace }}/gateway
+      - id: choose
         env:
-          OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
+          TASKS: ${{ inputs.selection }}
+        run: |
+          node --input-type=module <<'JS' >> "$GITHUB_OUTPUT"
+          import { selection } from './factory/pipeline.mjs';
+          const all = (await selection()).map(x => x.adapterId);
+          const input = process.env.TASKS.trim();
+          const ids = input === 'test' ? [] : input === 'all' ? all : [...new Set(input.split(/\s+/))];
+          for (const id of ids) if (!all.includes(id)) throw Error(`批次无此 ID: ${id}`);
+          console.log(`ids=${JSON.stringify(ids)}`);
+          JS
+      - if: steps.choose.outputs.ids != '[]'
+        uses: actions/upload-artifact@v7
+        with:
+          name: gateway-dist
+          path: |
+            gateway/dist
+            gateway/runtime/python
+            gateway/scripts
+            gateway/package*.json
+          retention-days: 1
   generate:
     needs: prepare
-    if: needs.prepare.outputs.ids != '[]' && (needs.prepare.outputs.available == 'true' || inputs.verify_only != '')
+    if: needs.prepare.outputs.ids != '[]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
-    permissions:
-      contents: read
     strategy:
       fail-fast: false
-      max-parallel: 10
+      max-parallel: ${{ inputs.jobs }}
       matrix:
         id: ${{ fromJSON(needs.prepare.outputs.ids) }}
     env:
-      TASK_ID: ${{ matrix.id }}
+      TASK: ${{ matrix.id }}
+      ASG_GATEWAY_ROOT: ${{ github.workspace }}/gateway
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with: {ref: main, persist-credentials: false}
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
-        with: {node-version: '24'}
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      - if: inputs.verify_only != ''
-        run: |
-          mkdir -p .out
-          cp -r "adapters/$TASK_ID/." .out/
-          rm -f .out/verification.json .out/validation.json
-      - if: ${{ !inputs.verify_only }}
-        run: npm install -g @opencode/cli@2.6.6
-      - if: ${{ !inputs.verify_only }}
-        run: node factory/prepare.mjs "$TASK_ID"
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: {node-version: 24}
+      - uses: actions/setup-python@v7
+        with: {python-version: '3.12'}
+      - run: echo "ASG_PYTHON=$(command -v python3)" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v8
+        with: {name: gateway-dist, path: gateway}
+      - run: npm ci --omit=dev --prefix gateway
+      - run: npm ci
+      - run: npm run setup:cli
+      - run: node factory/pipeline.mjs run "$TASK" --retries "$RETRIES" ${{ inputs.smoke && '--smoke' || '' }}
         env:
-          GITHUB_TOKEN: ${{ github.token }}
-      - if: ${{ !inputs.verify_only }}
-        run: node factory/generate.mjs
-        env:
-          OPENCODE_API_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
-      # 本任务只产出生成文件，不导入或执行外部入口。
+          RETRIES: ${{ inputs.retries }}
+          ASG_FACTORY_VARIANT: high
+          ASG_FACTORY_MODEL_KEY: ${{ secrets.ASG_FACTORY_MODEL_KEY }}
       - if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        uses: actions/upload-artifact@v7
         with:
-          name: raw-${{ matrix.id }}
-          path: |
-            .out/asg-extension.json
-            .out/index.mjs
-            .out/gateway.yaml
-            .out/README.md
-            .out/generation.json
+          name: evidence-${{ matrix.id }}
           include-hidden-files: true
-          retention-days: 5
+          path: |
+            .runs/${{ matrix.id }}/*.json
+            .runs/${{ matrix.id }}/adapter/
+            .runs/${{ matrix.id }}/experiments/
+            .runs/${{ matrix.id }}/observations/*.trace.json
+      - run: tar -czf "$TASK.tar.gz" -C ".runs/$TASK/delivery" .
+      - uses: actions/upload-artifact@v7
+        with:
+          name: bundle-${{ matrix.id }}
+          path: ${{ matrix.id }}.tar.gz
           if-no-files-found: error
-  verify:
+  summary:
     needs: [prepare, generate]
-    if: always() && !cancelled() && needs.prepare.result == 'success' && needs.prepare.outputs.ids != '[]' && (needs.prepare.outputs.available == 'true' || inputs.verify_only != '')
+    if: always() && !cancelled() && needs.generate.result != 'skipped'
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
-    permissions:
-      contents: read
-    strategy:
-      fail-fast: false
-      max-parallel: 10
-      matrix:
-        id: ${{ fromJSON(needs.prepare.outputs.ids) }}
-    env:
-      TASK_ID: ${{ matrix.id }}
+    permissions: {contents: write}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with: {ref: main, persist-credentials: false}
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
-        with: {node-version: '26'}
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
-        with:
-          name: raw-${{ matrix.id }}
-          path: .out
-      - id: paused
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: {node-version: 24}
+      - run: npm ci --omit=dev
+      - uses: actions/download-artifact@v8
+        with: {pattern: 'evidence-*', path: reports}
+      - env:
+          IDS: ${{ needs.prepare.outputs.ids }}
         run: |
-          skip=false
-          if [ -f .out/generation.json ]; then
-            if node -e 'const g=JSON.parse(require("fs").readFileSync(".out/generation.json","utf8")); process.exit(["quota","model_auth"].includes(g.reason)?0:1)'; then
-              skip=true
-            fi
-          fi
-          echo "skip=$skip" >> "$GITHUB_OUTPUT"
-      - if: steps.paused.outputs.skip != 'true'
-        run: bash factory/runtime.sh
-      # 结构校验：本步骤无密钥；Node 26 的 node --permission 默认禁止网络，
-      # check.mjs 的隔离子进程使用精简环境并限制可读路径、禁止写文件、联网与派生子进程。
-      - if: steps.paused.outputs.skip != 'true'
-        run: node factory/check.mjs .out "$TASK_ID" .out/validation.json
-      - if: steps.paused.outputs.skip != 'true'
-        id: binding
-        run: echo "name=UPSTREAM_${TASK_ID//-/_}" >> "$GITHUB_OUTPUT"
-      - if: steps.paused.outputs.skip != 'true'
-        run: timeout 210s node factory/verify.mjs .out .out/verification.json
-        env:
-          ASG_UPSTREAM_ENV: ${{ secrets[steps.binding.outputs.name] }}
-      - if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: ${{ matrix.id }}-final
-          path: |
-            .out/asg-extension.json
-            .out/index.mjs
-            .out/gateway.yaml
-            .out/README.md
-            .out/generation.json
-            .out/verification.json
-            .out/validation.json
-          include-hidden-files: true
-          retention-days: 5
-          if-no-files-found: error
-  publish:
-    needs: [prepare, verify]
-    if: always() && !cancelled() && needs.prepare.result == 'success' && needs.prepare.outputs.ids != '[]' && (needs.prepare.outputs.available == 'true' || inputs.verify_only != '')
-    runs-on: ubuntu-24.04
-    permissions:
-      contents: write
-      actions: write
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with: {ref: main}
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
-        with: {node-version: '24'}
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
-        with:
-          path: .out
-          pattern: '*-final'
-      # 发布任务含仓库写权限：只读取校验报告与文件摘要生成元数据/索引，不导入或执行外部入口。
-      - id: publish
-        run: node factory/publish.mjs
-        env:
-          TASKS: ${{ needs.prepare.outputs.ids }}
-          VERIFY_ONLY: ${{ inputs.verify_only }}
-      - run: |
-          git add adapters catalog batches/001 repository.json
-          if ! git diff --cached --quiet; then
-            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "batch: 首批适配结果 $GITHUB_RUN_ID"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
-      - if: (github.event_name == 'schedule' || inputs.continue_batch) && !inputs.verify_only && steps.publish.outputs.more == 'true'
+          node --input-type=module <<'JS' >> "$GITHUB_STEP_SUMMARY"
+          import { readFileSync, globSync, writeFileSync } from 'node:fs';
+          import { summarize } from './factory/pipeline.mjs';
+          const ids = JSON.parse(process.env.IDS);
+          const rows = globSync('reports/**/generation.json').map(p => JSON.parse(readFileSync(p)));
+          const summary = summarize(rows,ids.length);
+          const missing = ids.filter(id=>!rows.some(r=>r.adapterId===id));
+          console.log(`首轮 ${summary.first}；重试 ${summary.retry}；累计 ${summary.cumulative}；回放通过 ${summary.replay}，缺报告 ${missing.length}。模型步骤 ${summary.tokens.steps}。`);
+          writeFileSync('results.json',JSON.stringify({missing,summary,rows},null,2));
+          JS
+      - uses: actions/upload-artifact@v7
+        with: {name: batch-002-results, path: results.json}
+      - uses: actions/download-artifact@v8
+        if: inputs.release
+        with: {pattern: 'bundle-*', path: bundles, merge-multiple: true}
+      - if: inputs.release && hashFiles('bundles/*.tar.gz') != ''
+        run: gh release create "batch-002-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" bundles/*.tar.gz --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "第二批运行包 $GITHUB_RUN_ID"
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run batch.yml --ref main -f size=10 -f continue_batch=true
