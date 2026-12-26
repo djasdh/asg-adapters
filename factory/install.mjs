@@ -109,7 +109,8 @@ spec=json.loads(${JSON.stringify(JSON.stringify(spec))})
 ack=install(spec['target'])
 caps=[]
 for key in spec['keys']:
-    rows=discover(key, match='exact',limit=50)
+    # rc.2 迭代分页对象可取全目录，rc.1 返回至多 50 条的列表。
+    rows=list(discover(key, match='exact',limit=50))
     if len(rows)==50:
         seen={r['capability'].get('type') for r in rows if r['sourceId']==key}
         for t in spec['types']:

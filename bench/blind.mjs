@@ -62,14 +62,21 @@ function gateway(path, root) {
     const code = `import base64,json
 r=json.loads(base64.b64decode('${data}'))
 try:
-    value={'result': {'discover':discover,'search':search,'fetch':fetch,'resolve':resolve}[r['op']](**r['params'])}
+    # 对象引用按位置传入，兼容 fetch 的 url 和 target 两版签名。
+    result=fetch(r['params']['url']) if r['op']=='fetch' else {'discover':discover,'search':search,'resolve':resolve}[r['op']](**r['params'])
+    value={'result':result}
 except Exception as e:
     value={'error':getattr(e,'code',None) or type(e).__name__}
 print('BLIND_RESULT '+json.dumps(value,ensure_ascii=False))`;
     const { stdout, error } = await run(process.execPath, [path, '--root', root, 'python', '-c', code], root, env);
     const line = stdout.split('\n').findLast(s => s.startsWith('BLIND_RESULT '));
     if (error || !line) return { error: `ASG: ${error || '无回执'}` };
-    return JSON.parse(line.slice('BLIND_RESULT '.length));
+    const response = JSON.parse(line.slice('BLIND_RESULT '.length));
+    // 盲测按请求页宽计分，不自动扩大候选范围。旧版网关直接返回数组。
+    if (['discover','search'].includes(request.op) && Array.isArray(response.result?.results)) {
+      response.result = response.result.results;
+    }
+    return response;
   };
 }
 

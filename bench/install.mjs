@@ -49,7 +49,7 @@ try {
             throw Error(`正式网关未发现预期别名：${cap.type ?? sourceId}`);
           }
         }
-        results.push({id, loaded:ack.loaded, available:ack.available, capabilities:capabilities.length,
+        results.push({id, loaded:ack.loaded, available:ack.availability ?? ack.available, capabilities:capabilities.length,
           withAliases:capabilities.filter(c => c.capability.aliases?.length).length});
       } catch (error) {
         results.push({id, loaded:false, reason:error.message.split('\n')[0].replaceAll(/\/[^\s]+/g, '[路径]').slice(0,160)});

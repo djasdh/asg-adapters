@@ -86,7 +86,8 @@ async function auditOne(cwd, id) {
   if (!ack || typeof ack !== 'object') addIssue(install.issues, 'ACK_MISSING');
   else {
     install.installed = ack.installed === true; install.loaded = ack.loaded === true; install.changed = ack.changed === true;
-    install.available = typeof ack.available === 'string' ? ack.available : null;
+    const availability = ack.availability ?? ack.available;
+    install.available = typeof availability === 'string' ? availability : null;
     install.missingCredentials = Array.isArray(ack.missing?.credentials) ? ack.missing.credentials.length : 0;
     const bad = [
       [!install.installed, 'ACK_NOT_INSTALLED'], [!install.loaded, 'ACK_NOT_LOADED'], [ack.id !== id, 'ACK_ID_MISMATCH'],

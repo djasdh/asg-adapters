@@ -1,6 +1,6 @@
 # ASG 全目录能力发现基准
 
-用 Node.js 24+ 和已编译的[正式 ASG](https://github.com/djasdh/agent_search_gateway/tree/8c15c4484595ec64ae307c78de27516376c78167)（MIT）。在网关目录完成 `npm ci`、`npm run build` 后，从本仓库执行：
+用 Node.js 24+ 和已编译的[配套 ASG 网关](https://github.com/djasdh/agent_search_gateway/tree/bd36fe0dbfd45ba771982bce0a14ccab26b27eee)（MIT）。在网关目录完成 `npm ci`、`npm run build` 后，从本仓库执行：
 
 ```sh
 export ASG_GATEWAY_ROOT=../agent_search_gateway

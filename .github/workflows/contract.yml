@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           repository: djasdh/agent_search_gateway
-          ref: 8c15c4484595ec64ae307c78de27516376c78167
+          ref: bd36fe0dbfd45ba771982bce0a14ccab26b27eee
           path: gateway
       - run: npm ci
       - run: npm ci --prefix gateway

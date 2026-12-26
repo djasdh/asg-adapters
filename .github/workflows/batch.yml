@@ -9,7 +9,7 @@ on:
       gateway_ref:
         description: '网关分支或提交（新对象别名与混合检索需要对应的网关版本）'
         type: string
-        default: 8c15c4484595ec64ae307c78de27516376c78167
+        default: bd36fe0dbfd45ba771982bce0a14ccab26b27eee
       jobs:
         description: 最大并行任务数
         type: number

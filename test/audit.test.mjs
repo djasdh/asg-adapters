@@ -118,6 +118,10 @@ test('audit: overlay 按 id 替换或新增并保留旧包质量问题', async t
   await mkdir(base); await mkdir(overlay);
   await workspace(base, 'demo');
   const replaced = await workspace(overlay, 'demo');
+  await replaced.patch('report.json', data => {
+    const {available,...ack}=data.gateway.ack;
+    data.gateway.ack={...ack,availability:'partial'};
+  });
   await replaced.patch('adapter/asg-extension.json', data => ({ ...data, objects: data.objects.map(({ aliases, ...rest }) => rest) }));
   await replaced.patch('delivery/asg-extension.json', data => ({ ...data, objects: data.objects.map(({ aliases, ...rest }) => rest) }));
   await workspace(overlay, 'fresh');
@@ -126,6 +130,8 @@ test('audit: overlay 按 id 替换或新增并保留旧包质量问题', async t
   const out = JSON.parse(result.stdout);
   assert.deepEqual(out.overlay, { replaced: ['demo'], added: ['fresh'] });
   assert.equal(out.adapters.demo.quality.ok, false);
+  assert.equal(out.adapters.demo.install.available, 'partial');
+  assert.deepEqual(out.adapters.demo.install.issues, []);
   assert.match(out.adapters.demo.quality.issues[0], /aliases/);
   assert.equal(out.adapters.fresh.quality.ok, true);
   assert.doesNotMatch(result.stdout, new RegExp(root.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));

@@ -16,7 +16,7 @@
 
 ## 使用
 
-构建机使用 Linux、Node.js 24+、Git、flock、系统 tar 和上游需要的编译工具。原基线使用 [ASG 0.7.0-rc.1](https://github.com/djasdh/agent_search_gateway/tree/8c15c4484595ec64ae307c78de27516376c78167)。对象别名与混合发现需构建新版网关（`npm ci`、`npm run build`），将 `ASG_GATEWAY_ROOT` 指向本地构建；Actions 可用 `gateway_ref` 指定网关提交。源码版需设置 `ASG_PYTHON`，Python 上游要与目标解释器及平台匹配。默认词法检索离线运行，语义增强按需启用。
+构建机使用 Linux、Node.js 24+、Git、flock、系统 tar 和上游需要的编译工具。原基线使用 [ASG 0.7.0-rc.1](https://github.com/djasdh/agent_search_gateway/tree/8c15c4484595ec64ae307c78de27516376c78167)。对象别名与混合发现使用[配套网关提交](https://github.com/djasdh/agent_search_gateway/tree/bd36fe0dbfd45ba771982bce0a14ccab26b27eee)（`npm ci`、`npm run build`），将 `ASG_GATEWAY_ROOT` 指向本地构建；Actions 默认使用该提交，可用 `gateway_ref` 覆盖。源码版需设置 `ASG_PYTHON`，Python 上游要与目标解释器及平台匹配。默认词法检索离线运行，语义增强按需启用。
 
 工厂使用 `.runs/.cli/opencode`（2.6.6，运行 `npm run setup:cli` 获取），每次生成有独立的临时 HOME、配置、缓存、状态目录、服务、TMPDIR 和会话库，位于 `<work>/.workers/`，结束后清理；子进程环境会剔除个人 `OPENCODE_*`、`XDG_*` 和 `ASG_FACTORY_*` 变量。这是目录与变量隔离，不是操作系统级沙箱。工厂仅从环境变量 `ASG_FACTORY_MODEL_KEY` 获取 Go 密钥，不读取个人登录；Actions 使用同名 secret。`ASG_FACTORY_VARIANT` 可选 `low`、`high`、`max`。
 

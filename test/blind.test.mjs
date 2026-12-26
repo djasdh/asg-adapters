@@ -135,6 +135,7 @@ let result;
 if (op === 'discover') result = [{tool:'search',sourceId:'gateway.search:mcp-12306-mcp',description:'private-mark'}, {tool:'object',sourceId, capability:{type,refSyntax:sourceId+'@'+type+'=<symbol>',examples:['private-mark']}}];
 if (op === 'search' && params.engines[0] === 'gateway.search:mcp-12306-mcp') result = [{ref:'mcp-12306-mcp@station=VNP',text:'北京南（VNP）'},{ref:'mcp-12306-mcp@station=AOH',text:'上海虹桥（AOH）'}];
 if (op === 'fetch' && params.url === ref) result = {ok:true,type,ref,data:{symbol:'SH600519',name:'贵州茅台',dataDate:'2026-12-25',report:fs.existsSync('ready')?'贵州茅台 SH600519 2026-12-25 ## 价格\\n- 当日: 123.45':''}};
+if (op === 'discover' || op === 'search') result = {page:1,page_size:10,total:result.length,total_pages:1,results:result};
 console.log('BLIND_RESULT '+JSON.stringify({result}));
 `);
   const env = { PATH: process.env.PATH, ASG_FACTORY_MODEL_KEY: 'mock-key', ASG_FACTORY_CLI: cli,
